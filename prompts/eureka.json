@@ -24,7 +24,13 @@
   "s16": "a skinny bald ancient greek goldsmith with a long hooked nose, thin sly moustache, sage-green tunic and a brown leather apron terrified and sweating, kneeling in front of a fat ancient greek king of Syracuse with a huge jaw, thick black curly beard, golden laurel wreath, magenta robe embroidered with gold over a cream tunic who glares at him angrily in the palace hall",
   "s17": "an old bald ancient greek scholar Archimedes with a long white beard, deeply wrinkled forehead, bushy white eyebrows, cream toga with a cobalt-blue sash shouting with joy, both arms raised in the air, in a sunny marble courtyard",
   "s18": "an old bald ancient greek scholar Archimedes with a long white beard, deeply wrinkled forehead, bushy white eyebrows, cream toga with a cobalt-blue sash running joyfully through a narrow ancient greek street with white houses, shouting, surprised people watching",
-  "s19": "an ancient greek ship with a big cream sail with a red stripe floating on a calm blue sea at sunset, Syracuse in the distance"
+  "s19": "an ancient greek ship with a big cream sail with a red stripe floating on a calm blue sea at sunset, Syracuse in the distance",
+  "c01": "extreme close-up on the narrowed suspicious eyes and furrowed brows of a fat ancient greek king of Syracuse with a huge jaw, thick black curly beard, golden laurel wreath, magenta robe embroidered with gold over a cream tunic",
+  "c02": "extreme close-up of a magnificent golden laurel crown resting on a red velvet cushion, sparkling highlights, dark palace background",
+  "c03": "extreme close-up of the sly grinning face of a skinny bald ancient greek goldsmith with a long hooked nose, thin sly moustache, sage-green tunic and a brown leather apron, one eyebrow raised, sweat on his bald head",
+  "c04": "close-up of an old bald ancient greek scholar Archimedes with a long white beard, deeply wrinkled forehead, bushy white eyebrows, cream toga with a cobalt-blue sash at night lit by a candle, eyes half closed, exhausted, scrolls around him",
+  "c05": "close-up of bath water overflowing over the edge of a stone bathtub and splashing on a mosaic floor",
+  "c06": "extreme close-up of the terrified face of a skinny bald ancient greek goldsmith with a long hooked nose, thin sly moustache, sage-green tunic and a brown leather apron, eyes wide, drops of sweat, mouth trembling"
  },
  "videos": {
   "s01": {
@@ -121,7 +127,37 @@
    "image": "images/eureka/s19.jpg",
    "prompt": "the ship gently bobs on the waves, sail moving in the wind, 2D hand-drawn animation style, keep exactly the same character design and art style, no text",
    "dur": 3.5
+  },
+  "c01": {
+   "image": "images/eureka/c01.jpg",
+   "prompt": "his eyes narrow slowly, brows push down, slow zoom in, 2D hand-drawn animation style, keep exactly the same character design and art style, no text",
+   "dur": 3.5
+  },
+  "c02": {
+   "image": "images/eureka/c02.jpg",
+   "prompt": "light glints travel across the gold leaves, slow camera orbit, 2D hand-drawn animation style, keep exactly the same character design and art style, no text",
+   "dur": 3.5
+  },
+  "c03": {
+   "image": "images/eureka/c03.jpg",
+   "prompt": "he grins wider and raises an eyebrow, slow zoom in, 2D hand-drawn animation style, keep exactly the same character design and art style, no text",
+   "dur": 3.5
+  },
+  "c04": {
+   "image": "images/eureka/c04.jpg",
+   "prompt": "his head nods with fatigue, candle flame flickers, slow push in, 2D hand-drawn animation style, keep exactly the same character design and art style, no text",
+   "dur": 3.5
+  },
+  "c05": {
+   "image": "images/eureka/c05.jpg",
+   "prompt": "water spills over the edge and splashes, slow motion, 2D hand-drawn animation style, keep exactly the same character design and art style, no text",
+   "dur": 3.5
+  },
+  "c06": {
+   "image": "images/eureka/c06.jpg",
+   "prompt": "he gulps, sweat drops run down, eyes widen, quick zoom in, 2D hand-drawn animation style, keep exactly the same character design and art style, no text",
+   "dur": 3.5
   }
  },
- "try": 4
+ "try": 5
 }
