@@ -1,2 +1,2 @@
-err agnes images/zelva1/archi.jpg <HTTPError 401: 'Unauthorized'> {"error":{"code":"","message":"Invalid token (request id: 20261129144503256359683voIL4G34)","type":"AgnesAI_error"}} keylen 50 prefix skB
-err agnes images/zelva1/roi.jpg <HTTPError 401: 'Unauthorized'> {"error":{"code":"","message":"Invalid token (request id: 2026112914450646483253118U6w0OQ)","type":"AgnesAI_error"}} keylen 50 prefix skB
+ok agnes images/zelva1/archi.jpg 1799700
+ok agnes images/zelva1/roi.jpg 1776782
