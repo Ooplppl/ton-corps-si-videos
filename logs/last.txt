@@ -1,2 +1,1 @@
-ok agnes images/zelva1/archi.jpg 1799700
-ok agnes images/zelva1/roi.jpg 1776782
+video task roi_anim {"http": 500, "body": "{\"error\":{\"code\":\"get_channel_failed\",\"message\":\"Model agnes-video-v2.0 is temporarily unavailable. Please try again later (request id: 20261129144645881128267bdWunPrb)\",\"type\":\"AgnesAI_error\"}}"}
