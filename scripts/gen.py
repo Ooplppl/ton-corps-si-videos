@@ -93,7 +93,7 @@ if AK:
                     continue
                 os.makedirs(f'videos/{b}', exist_ok=True)
                 img = f'https://raw.githubusercontent.com/{repo}/main/' + v['image']
-                body = {'model': 'agnes-video-v2.0', 'prompt': v['prompt'], 'image': img, 'mode': 'ti2vid',
+                body = {'model': v.get('model', J.get('video_model', 'agnes-video-2.5-flash')), 'prompt': v['prompt'], 'image': img, 'mode': 'ti2vid',
                         'width': v.get('w', 768), 'height': v.get('h', 1344), 'num_frames': v.get('frames', 121), 'frame_rate': 24, 'seed': 7,
                         'negative_prompt': 'text, watermark, deformed face, extra fingers, blurry'}
                 r = agnes_req('POST', '/v1/videos', AK, body)
