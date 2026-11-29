@@ -14,10 +14,14 @@ for pf in sorted(glob.glob('prompts/*.json')):
             continue
         full = (pr + ', ' + style).strip(', ')
         seed = J.get('seed', 7)
-        url = 'https://image.pollinations.ai/prompt/' + urllib.parse.quote(full) + f'?width={w}&height={h}&model={J.get("model", "flux")}&seed={seed}&nologo=true&private=true'
+        tok = os.environ.get('POLLINATIONS_TOKEN', '').strip()
+        base = 'https://gen.pollinations.ai/image/' if tok else 'https://image.pollinations.ai/prompt/'
+        url = base + urllib.parse.quote(full) + f'?width={w}&height={h}&model={J.get("model", "flux")}&seed={seed}&nologo=true&private=true'
         for k in range(4):
             try:
-                req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'})
+                hd = {'User-Agent': 'Mozilla/5.0'}
+                if tok: hd['Authorization'] = 'Bearer ' + tok
+                req = urllib.request.Request(url, headers=hd)
                 data = urllib.request.urlopen(req, timeout=180).read()
                 if len(data) < 5000:
                     raise RuntimeError('small ' + data[:200].decode('utf8', 'ignore'))
@@ -27,6 +31,6 @@ for pf in sorted(glob.glob('prompts/*.json')):
             except Exception as e:
                 print('err', out, k, repr(e)[:300], file=log, flush=True)
                 time.sleep(20 * (k + 1))
-        time.sleep(16)
+        time.sleep(6 if tok else 16)
 log.close()
 print(open('logs/last.txt').read())
