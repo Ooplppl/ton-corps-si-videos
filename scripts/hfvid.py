@@ -6,7 +6,7 @@ tok = os.environ.get('HF_TOKEN') or None
 log = open('logs/hfvid.txt', 'a')
 SPACES = [('zerogpu-aoti/wan2-2-fp8da-aoti-faster', 'wan22'), ('multimodalart/wan2-1-fast', 'wan21'), ('Lightricks/ltx-video-distilled', 'ltx')]
 def run(sp, kind, img, pr, dur):
-    c = Client(sp, hf_token=tok, verbose=False)
+    c = Client(sp, token=tok, verbose=False) if tok else Client(sp, verbose=False)
     if kind == 'wan22':
         r = c.predict(input_image=handle_file(img), prompt=pr, steps=6, duration_seconds=dur, api_name='/generate_video')
     elif kind == 'wan21':
@@ -33,3 +33,4 @@ for pf in sorted(glob.glob('prompts/*.json')):
                 shutil.copy(p, out); print('ok', out, sp, round(time.time() - t), 's', file=log, flush=True); break
             except Exception as e:
                 print('err', sp, repr(e)[:300], file=log, flush=True)
+# r2
