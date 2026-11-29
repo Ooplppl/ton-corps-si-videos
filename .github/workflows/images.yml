@@ -19,6 +19,6 @@ jobs:
       - name: commit
         run: |
           git config user.email "actions@github.com"; git config user.name "images-bot"
-          git add images logs || true
+          git add images videos logs || true
           git commit -m "images" || exit 0
           for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done

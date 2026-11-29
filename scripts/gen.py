@@ -64,3 +64,67 @@ for pf in sorted(glob.glob('prompts/*.json')):
         time.sleep(6 if tok else 16)
 log.close()
 print(open('logs/last.txt').read())
+
+
+# ---------- videos: {"videos": {name: {"image": "images/b/x.jpg", "prompt": "..."}}} ----------
+def agnes_req(method, path, key, body=None):
+    req = urllib.request.Request('https://apihub.agnes-ai.com' + path, method=method,
+                                 data=json.dumps(body).encode() if body is not None else None,
+                                 headers={'Authorization': 'Bearer ' + key, 'Content-Type': 'application/json', 'User-Agent': 'Mozilla/5.0'})
+    try:
+        r = json.loads(urllib.request.urlopen(req, timeout=120).read())
+    except urllib.error.HTTPError as e:
+        r = {'http': e.code, 'body': e.read().decode('utf8', 'ignore')[:400]}
+    t = json.dumps(r).lower()
+    if 'payment' in t or 'insufficient' in t or 'quota' in t or 'balance' in t or 'credit' in t:
+        raise SystemExit('STOP payment/quota: ' + json.dumps(r)[:300])
+    return r
+
+if AK:
+    log = open('logs/last.txt', 'a')
+    repo = os.environ.get('GITHUB_REPOSITORY', '')
+    try:
+        for pf in sorted(glob.glob('prompts/*.json')):
+            b = os.path.splitext(os.path.basename(pf))[0]
+            J = json.load(open(pf))
+            for name, v in J.get('videos', {}).items():
+                out = f'videos/{b}/{name}.mp4'
+                if os.path.exists(out):
+                    continue
+                os.makedirs(f'videos/{b}', exist_ok=True)
+                img = f'https://raw.githubusercontent.com/{repo}/main/' + v['image']
+                body = {'model': 'agnes-video-v2.0', 'prompt': v['prompt'], 'image': img, 'mode': 'ti2vid',
+                        'width': v.get('w', 768), 'height': v.get('h', 1344), 'num_frames': v.get('frames', 121), 'frame_rate': 24, 'seed': 7,
+                        'negative_prompt': 'text, watermark, deformed face, extra fingers, blurry'}
+                r = agnes_req('POST', '/v1/videos', AK, body)
+                vid = r.get('video_id') or r.get('id') or r.get('task_id')
+                print('video task', name, json.dumps(r)[:300], file=log, flush=True)
+                if not vid:
+                    continue
+                for k in range(90):
+                    time.sleep(20)
+                    s = agnes_req('GET', f'/agnesapi?video_id={vid}', AK)
+                    st = json.dumps(s)
+                    if '"completed"' in st or 'video_url' in st:
+                        u = None
+                        def find(o):
+                            global u
+                            if isinstance(o, dict):
+                                for kk, vv in o.items():
+                                    if kk in ('video_url', 'url') and isinstance(vv, str) and vv.startswith('http'): u = u or vv
+                                    find(vv)
+                            elif isinstance(o, list):
+                                for x in o: find(x)
+                        find(s)
+                        if u:
+                            open(out, 'wb').write(urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'Mozilla/5.0'}), timeout=300).read())
+                            print('ok video', out, file=log, flush=True)
+                        else:
+                            print('done but no url', st[:300], file=log, flush=True)
+                        break
+                    if '"failed"' in st:
+                        print('video failed', st[:300], file=log, flush=True); break
+    except SystemExit as e:
+        print(str(e), file=log, flush=True)
+    log.close()
+    print(open('logs/last.txt').read())
