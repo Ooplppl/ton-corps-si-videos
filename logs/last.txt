@@ -1,1 +1,9 @@
-video task roi_anim {"http": 400, "body": "{\"code\":\"invalid_request\",\"message\":\"frame_rate is not an allowed request field (request id: 2026112914570523277776YOZUCyBX)\",\"data\":{\"param\":\"frame_rate\"}}"}
+drop field duration
+drop field num_frames
+drop field negative_prompt
+drop field height
+drop field width
+drop field frame_rate
+drop field ratio
+drop field mode
+video task roi_anim {"http": 400, "body": "{\"code\":\"invalid_request\",\"message\":\"mode is required (request id: 20261129145735546773330X2gk6Ynr)\",\"data\":{\"param\":\"mode\"}}"}
