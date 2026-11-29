@@ -46,3 +46,4 @@ subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-framerate', '24', '-i', 
 subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-framerate', '24', '-i', '/tmp/up/%04d.png', '-c:v', 'libx264', '-crf', '14', '-pix_fmt', 'yuv420p', f'videos/cputest/{name}_wan1080.mp4'])
 L('total', round(time.time() - t0))
 # r2
+# r3

@@ -17,7 +17,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - run: pip install -q torch --index-url https://download.pytorch.org/whl/cpu && pip install -q diffusers transformers accelerate sentencepiece protobuf tiktoken ftfy spandrel imageio imageio-ffmpeg
+      - run: pip install -q torch torchvision --index-url https://download.pytorch.org/whl/cpu && pip install -q diffusers transformers accelerate sentencepiece protobuf tiktoken ftfy spandrel imageio imageio-ffmpeg
       - run: curl -sL -o /tmp/realesr-animevideov3.pth https://github.com/xinntao/Real-ESRGAN/releases/download/v0.2.5.0/realesr-animevideov3.pth
       - run: mkdir -p logs && W=704 H=1280 NF=49 python3 scripts/cpu_wan.py s12 2>&1 | tail -40 > logs/cpu_err.txt || true; tail -5 logs/cpu_err.txt
       - run: |
