@@ -27,7 +27,16 @@ jobs:
           git add images logs || true
           git commit -m "images" || true
           for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
-      - name: animate (free HF Spaces)
+      - name: animate (Kaggle free GPU)
+        env:
+          KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+          KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+          KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+        run: |
+          pip install -q -U kaggle
+          if [ -z "$KAGGLE_API_TOKEN" ]; then unset KAGGLE_API_TOKEN; fi
+          python3 scripts/kaggle_run.py || true
+      - name: animate leftovers (free HF Spaces)
         env:
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
         run: pip install -q gradio_client && python3 scripts/hfvid.py || true
