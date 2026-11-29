@@ -96,7 +96,15 @@ if AK:
                 body = {'model': v.get('model', J.get('video_model', 'agnes-video-2.5-flash')), 'prompt': v['prompt'], 'image': img, 'mode': 'ti2vid',
                         'width': v.get('w', 768), 'height': v.get('h', 1344), 'num_frames': v.get('frames', 121), 'frame_rate': 24, 'seed': 7,
                         'negative_prompt': 'text, watermark, deformed face, extra fingers, blurry'}
-                r = agnes_req('POST', '/v1/videos', AK, body)
+                if 'flash' in body['model']:
+                    body.update({'size': '720x1280', 'aspect_ratio': '9:16', 'ratio': '9:16', 'duration': v.get('dur', 5), 'seconds': v.get('dur', 5)})
+                import re
+                for attempt in range(12):
+                    r = agnes_req('POST', '/v1/videos', AK, body)
+                    m = re.search(r'(\\w+) is a forbidden field|unknown field[^\\w]*(\\w+)|(\\w+) is not allowed', r.get('body', '')) if r.get('http') == 400 else None
+                    if not m:
+                        break
+                    f = next(g for g in m.groups() if g); print('drop field', f, file=log, flush=True); body.pop(f, None)
                 vid = r.get('video_id') or r.get('id') or r.get('task_id')
                 print('video task', name, json.dumps(r)[:300], file=log, flush=True)
                 if not vid:
