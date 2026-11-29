@@ -42,8 +42,8 @@ for i in range(len(fr)):
         o = m(torch.from_numpy(im).permute(2, 0, 1)[None])[0].clamp(0, 1).permute(1, 2, 0).numpy()
     Image.fromarray((o * 255).round().astype('uint8')).resize((1080, 1920), Image.LANCZOS).save(f'/tmp/up/{i:04d}.png')
 L('upscaled', round(time.time() - t2), 's')
-subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-framerate', '24', '-i', '/tmp/fr/%04d.png', '-c:v', 'libx264', '-crf', '14', '-pix_fmt', 'yuv420p', f'videos/cputest/{name}_wan720.mp4'])
-subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-framerate', '24', '-i', '/tmp/up/%04d.png', '-c:v', 'libx264', '-crf', '14', '-pix_fmt', 'yuv420p', f'videos/cputest/{name}_wan1080.mp4'])
+subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-framerate', '24', '-i', '/tmp/fr/%04d.png', '-c:v', 'libx264', '-crf', '14', '-pix_fmt', 'yuv420p', f'videos/cputest/{name}_wan576.mp4'])
+subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-framerate', '24', '-i', '/tmp/up/%04d.png', '-c:v', 'libx264', '-crf', '14', '-pix_fmt', 'yuv420p', f'videos/cputest/{name}_wan576up.mp4'])
 L('total', round(time.time() - t0))
 # r2
 # r3
