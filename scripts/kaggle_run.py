@@ -1,7 +1,7 @@
 """Animate pending clips on Kaggle's free GPU (30 h/week). Runs inside GitHub Actions."""
 import os, json, glob, subprocess, time, shutil
 repo = os.environ['GITHUB_REPOSITORY']
-user = os.environ.get('KAGGLE_USERNAME', '').strip().lstrip('@')
+user = os.environ.get('KAGGLE_OWNER') or os.environ.get('KAGGLE_USERNAME', '').strip().lstrip('@')
 log = open('logs/kaggle.txt', 'a')
 def L(*a):
     print(*a, file=log, flush=True); print(*a, flush=True)
