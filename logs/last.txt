@@ -1,1 +1,1 @@
-video task roi_anim {"http": 500, "body": "{\"error\":{\"code\":\"get_channel_failed\",\"message\":\"Model agnes-video-v2.0 is temporarily unavailable. Please try again later (request id: 20261129144645881128267bdWunPrb)\",\"type\":\"AgnesAI_error\"}}"}
+video task roi_anim {"http": 400, "body": "{\"code\":\"invalid_request\",\"message\":\"height is a forbidden field (request id: 202611291456363507019766AwwA9zc)\",\"data\":{\"param\":\"height\"}}"}
