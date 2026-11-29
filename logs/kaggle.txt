@@ -29,3 +29,4 @@ push Kernel version 1 successfully pushed.  Please check progress at https://www
   Sessions run on the default GPU (NvidiaTeslaT4) instead.
 
 running TKTPAS4/TCS-ANIM3 HAS STATUS "KERNELWORKERSTATUS.QUEUED"
+running TKTPAS4/TCS-ANIM3 HAS STATUS "KERNELWORKERSTATUS.QUEUED"
