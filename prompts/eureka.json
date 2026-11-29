@@ -30,7 +30,10 @@
   "c03": "extreme close-up of the sly grinning face of a skinny bald ancient greek goldsmith with a long hooked nose, thin sly moustache, sage-green tunic and a brown leather apron, one eyebrow raised, sweat on his bald head",
   "c04": "close-up of an old bald ancient greek scholar Archimedes with a long white beard, deeply wrinkled forehead, bushy white eyebrows, cream toga with a cobalt-blue sash at night lit by a candle, eyes half closed, exhausted, scrolls around him",
   "c05": "close-up of bath water overflowing over the edge of a stone bathtub and splashing on a mosaic floor",
-  "c06": "extreme close-up of the terrified face of a skinny bald ancient greek goldsmith with a long hooked nose, thin sly moustache, sage-green tunic and a brown leather apron, eyes wide, drops of sweat, mouth trembling"
+  "c06": "extreme close-up of the terrified face of a skinny bald ancient greek goldsmith with a long hooked nose, thin sly moustache, sage-green tunic and a brown leather apron, eyes wide, drops of sweat, mouth trembling",
+  "w01": "symmetrical wide shot of an immense marble throne hall at dusk, a fat ancient greek king of Syracuse with a huge jaw, thick black curly beard, golden laurel wreath, magenta robe embroidered with gold over a cream tunic small in the distance on a golden throne, two long rows of greek hoplite guards with bronze helmets, round shields and spears lining the red carpet, burning braziers, warm light shafts",
+  "w02": "an old bald ancient greek scholar Archimedes with a long white beard, deeply wrinkled forehead, bushy white eyebrows, cream toga with a cobalt-blue sash walking down a red carpet between two rows of greek hoplite guards with spears and bronze helmets in a marble palace hall, guards staring at him",
+  "w03": "high wide view of an old bald ancient greek scholar Archimedes with a long white beard, deeply wrinkled forehead, bushy white eyebrows, cream toga with a cobalt-blue sash small in a crowded ancient greek street of Syracuse at noon, white houses, market stalls, the sea behind"
  },
  "videos": {
   "s01": {
@@ -157,7 +160,22 @@
    "image": "images/eureka/c06.jpg",
    "prompt": "he gulps, sweat drops run down, eyes widen, quick zoom in, 2D hand-drawn animation style, keep exactly the same character design and art style, no text",
    "dur": 3.5
+  },
+  "w01": {
+   "image": "images/eureka/w01.jpg",
+   "prompt": "the camera slowly pulls back down the long hall revealing more and more guards on both sides, braziers flickering, dolly out, 2D hand-drawn animation style, keep exactly the same character design and art style, no text",
+   "dur": 3.5
+  },
+  "w02": {
+   "image": "images/eureka/w02.jpg",
+   "prompt": "the camera tracks backward in front of him as he walks between the guards, guards turn their heads, 2D hand-drawn animation style, keep exactly the same character design and art style, no text",
+   "dur": 3.5
+  },
+  "w03": {
+   "image": "images/eureka/w03.jpg",
+   "prompt": "the camera rises and pulls back to reveal the whole city and the sea, people turning to look at him, 2D hand-drawn animation style, keep exactly the same character design and art style, no text",
+   "dur": 3.5
   }
  },
- "try": 5
+ "try": 6
 }
