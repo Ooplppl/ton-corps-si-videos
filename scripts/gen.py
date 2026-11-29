@@ -39,7 +39,10 @@ for pf in sorted(glob.glob('prompts/*.json')):
             except SystemExit as e:
                 print(str(e), file=log, flush=True); log.close(); print(open('logs/last.txt').read()); raise SystemExit(0)
             except Exception as e:
-                print('err agnes', out, repr(e)[:400], file=log, flush=True)
+                body = ''
+                try: body = e.read().decode('utf8', 'ignore')[:300]
+                except Exception: pass
+                print('err agnes', out, repr(e)[:200], body, 'keylen', len(AK), 'prefix', AK[:3], file=log, flush=True)
             time.sleep(3)
             continue
         for k in range(4):
