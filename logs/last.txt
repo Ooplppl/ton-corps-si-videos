@@ -1,9 +1,2 @@
-drop field duration
-drop field num_frames
-drop field negative_prompt
-drop field height
-drop field width
-drop field frame_rate
-drop field ratio
-drop field mode
-video task roi_anim {"http": 400, "body": "{\"code\":\"invalid_request\",\"message\":\"mode is required (request id: 20261129145735546773330X2gk6Ynr)\",\"data\":{\"param\":\"mode\"}}"}
+drop field aspect_ratio
+video task roi_anim {"http": 503, "body": "{\"code\":\"video_queue_full\",\"message\":\"video queue is full, please retry later (request id: 20261129145812449439653z3Xykau3)\",\"data\":null}"}
