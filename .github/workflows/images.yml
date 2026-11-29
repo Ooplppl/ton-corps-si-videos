@@ -3,8 +3,13 @@ on:
   push:
     paths: ['prompts/*.json']
   workflow_dispatch:
+  schedule:
+    - cron: '17 2 * * *'
 permissions:
   contents: write
+concurrency:
+  group: gen
+  cancel-in-progress: false
 jobs:
   gen:
     runs-on: ubuntu-latest
