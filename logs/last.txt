@@ -1,7 +1,2 @@
-err images/test/archi.jpg 0 <HTTPError 503: 'Service Unavailable'>
-err images/test/archi.jpg 1 <HTTPError 402: 'Payment Required'>
-err images/test/archi.jpg 2 <HTTPError 503: 'Service Unavailable'>
-ok images/test/archi.jpg 65688
-err images/test/roi.jpg 0 <HTTPError 402: 'Payment Required'>
-err images/test/roi.jpg 1 <HTTPError 402: 'Payment Required'>
-ok images/test/roi.jpg 81482
+err agnes images/zelva1/archi.jpg <HTTPError 401: 'Unauthorized'>
+err agnes images/zelva1/roi.jpg <HTTPError 401: 'Unauthorized'>
