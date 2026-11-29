@@ -1,0 +1,21 @@
+name: images
+on:
+  push:
+    paths: ['prompts/*.json']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  gen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - name: generate
+        run: python3 scripts/gen.py
+      - name: commit
+        run: |
+          git config user.email "actions@github.com"; git config user.name "images-bot"
+          git add images logs || true
+          git commit -m "images" || exit 0
+          for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
