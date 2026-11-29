@@ -1,17 +1,19 @@
 name: probe
 on:
   push:
-    paths: ['scripts/hfprobe.py']
+    paths: ['scripts/hfprobe.py', 'scripts/hfvid.py']
 permissions:
   contents: write
 jobs:
   p:
     runs-on: ubuntu-latest
     timeout-minutes: 20
+    env:
+      HF_TOKEN: ${{ secrets.HF_TOKEN }}
     steps:
       - uses: actions/checkout@v4
-      - run: pip install -q gradio_client && mkdir -p logs && python3 scripts/hfprobe.py; cat logs/hfprobe.txt
+      - run: pip install -q gradio_client && mkdir -p logs && python3 scripts/hfvid.py; cat logs/hfvid.txt
       - run: |
           git config user.email "actions@github.com"; git config user.name "images-bot"
-          git add logs; git commit -m "probe" || exit 0
+          git add logs videos; git commit -m "probe" || exit 0
           for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
