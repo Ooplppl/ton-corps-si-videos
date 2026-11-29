@@ -1,0 +1,3 @@
+pending 14
+push Kernel version 1 successfully pushed.  Please check progress at https://www.kaggle.com/code/tktpas4/tcs-anim
+ 
