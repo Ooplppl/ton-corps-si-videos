@@ -100,7 +100,7 @@ if AK:
                     body = {'model': body['model'], 'mode': 'keyframe', 'prompt': v['prompt'], 'first_frame': img,
                             'seconds': str(v.get('dur', 5)), 'size': '720P', 'aspect_ratio': '9:16', 'n': 1}
                 import re
-                for attempt in range(40):
+                for attempt in range(20):
                     r = agnes_req('POST', '/v1/videos', AK, body)
                     if r.get('http') in (429, 500, 502, 503):
                         print('busy, retry', attempt, file=log, flush=True); time.sleep(60); continue
@@ -112,6 +112,8 @@ if AK:
                         break
                     print('drop field', f, file=log, flush=True); body.pop(f, None)
                 vid = r.get('video_id') or r.get('id') or r.get('task_id')
+                if not vid and r.get('http') in (429, 500, 502, 503):
+                    print('agnes video queue still full, leaving the rest to Kaggle/HF', file=log, flush=True); raise SystemExit('queue full')
                 print('video task', name, json.dumps(r)[:300], file=log, flush=True)
                 if not vid:
                     continue

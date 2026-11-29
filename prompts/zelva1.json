@@ -9,11 +9,5 @@
  "images": {
   "archi": "close-up of an old bald ancient greek scholar with a long white beard made of many fine strands, deeply wrinkled forehead, bushy white eyebrows, small hooded eyes, cream toga with a cobalt sash, standing in a marble study full of scrolls and columns, warm sunset shaft of light through a window",
   "roi": "fat ancient greek king of Syracuse with a huge jaw, black curly beard and a golden laurel wreath, magenta robe embroidered with gold patterns, sitting on an ornate golden throne in a marble palace hall with red curtains and burning bronze braziers, suspicious frowning expression"
- },
- "videos": {
-  "roi_anim": {
-   "image": "images/zelva1/roi.jpg",
-   "prompt": "The fat king on his throne slowly frowns, leans forward suspiciously and taps his fingers on the armrest, the braziers' flames flicker, subtle camera push-in, 2D hand-drawn animation style, keep the exact same character and drawing style"
-  }
  }
 }
