@@ -5,6 +5,27 @@ user = os.environ.get('KAGGLE_USERNAME', '').strip().lstrip('@')
 log = open('logs/kaggle.txt', 'a')
 def L(*a):
     print(*a, file=log, flush=True); print(*a, flush=True)
+def status():
+    r = subprocess.run(['kaggle', 'kernels', 'status', f'{user}/tcs-anim'], capture_output=True, text=True)
+    return (r.stdout + r.stderr).upper()
+def collect():
+    od = '/tmp/kout'; shutil.rmtree(od, ignore_errors=True); os.makedirs(od)
+    subprocess.run(['kaggle', 'kernels', 'output', f'{user}/tcs-anim', '-p', od], capture_output=True, text=True)
+    for f in glob.glob(f'{od}/*.mp4'):
+        b, n = os.path.basename(f)[:-4].split('__', 1)
+        os.makedirs(f'videos/{b}', exist_ok=True); shutil.copy(f, f'videos/{b}/{n}.mp4'); L('ok', b, n)
+    for f in glob.glob(f'{od}/*.txt'):
+        L('kernel log tail:', open(f, errors='ignore').read()[-1500:])
+# first: wait for / collect a previous run
+if user:
+    for i in range(300):
+        st = status()
+        if 'RUNNING' in st or 'QUEUED' in st:
+            if i % 15 == 0: L('previous run still going', st.strip()[:150])
+            time.sleep(60); continue
+        if 'COMPLETE' in st or 'ERROR' in st:
+            L('previous run', st.strip()[:150]); collect()
+        break
 jobs = []
 for pf in sorted(glob.glob('prompts/*.json')):
     b = os.path.splitext(os.path.basename(pf))[0]
@@ -34,15 +55,9 @@ if r.returncode != 0:
 t0 = time.time()
 while time.time() - t0 < 5.3 * 3600:
     time.sleep(60)
-    s = subprocess.run(['kaggle', 'kernels', 'status', f'{user}/{slug}'], capture_output=True, text=True).stdout
-    if 'complete' in s.lower() or 'error' in s.lower() or 'cancel' in s.lower():
-        L('status', s.strip()); break
+    st = status()
+    if 'COMPLETE' in st or 'ERROR' in st or 'CANCEL' in st:
+        L('status', st.strip()[:200]); break
     if int(time.time() - t0) % 900 < 60:
-        L('running', s.strip()[:200]); sync()
-od = '/tmp/kout'; shutil.rmtree(od, ignore_errors=True); os.makedirs(od)
-subprocess.run(['kaggle', 'kernels', 'output', f'{user}/{slug}', '-p', od], capture_output=True, text=True)
-for f in glob.glob(f'{od}/*.mp4'):
-    b, n = os.path.basename(f)[:-4].split('__', 1)
-    os.makedirs(f'videos/{b}', exist_ok=True); shutil.copy(f, f'videos/{b}/{n}.mp4'); L('ok', b, n)
-for f in glob.glob(f'{od}/*.log') + glob.glob(f'{od}/*.txt'):
-    L('kernel log tail:', open(f, errors='ignore').read()[-1500:])
+        L('running', st.strip()[:200]); sync()
+collect()
