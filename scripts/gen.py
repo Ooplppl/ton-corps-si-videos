@@ -16,6 +16,8 @@ def agnes(prompt, w, h, key, model):
 
 os.makedirs('logs', exist_ok=True)
 AK = os.environ.get('AGNES_API_KEY', '').strip()
+if AK.startswith('sk') and not AK.startswith('sk-'):
+    AK = 'sk-' + AK[2:]  # the dash got lost when pasting
 log = open('logs/last.txt', 'w')
 for pf in sorted(glob.glob('prompts/*.json')):
     b = os.path.splitext(os.path.basename(pf))[0]
