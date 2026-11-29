@@ -9,3 +9,10 @@ status raw: CANNOT ACCESS KERNEL 'TKTPASAB/TCS-ANIM' (PERMISSION 'KERNELS.GET' W
 pending 20
 push  409 Client Error: Conflict for url: https://api.kaggle.com/v1/kernels.KernelsApiService/SaveKernel
 
+previous run TKTPAS4/TCS-ANIM HAS STATUS "KERNELWORKERSTATUS.ERROR"
+kernel log tail: gpu none
+
+status raw: TKTPAS4/TCS-ANIM HAS STATUS "KERNELWORKERSTATUS.ERROR"
+pending 17
+push Kernel version 2 successfully pushed.  Please check progress at https://www.kaggle.com/code/tktpas4/tcs-anim
+ 
