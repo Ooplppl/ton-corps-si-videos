@@ -34,7 +34,10 @@ jobs:
           KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
         run: |
           pip install -q -U kaggle
-          if [ -z "$KAGGLE_API_TOKEN" ]; then unset KAGGLE_API_TOKEN; fi
+          if [ -z "$KAGGLE_API_TOKEN" ]; then export KAGGLE_API_TOKEN="$KAGGLE_KEY"; fi
+          mkdir -p ~/.kaggle && printf '%s' "$KAGGLE_API_TOKEN" > ~/.kaggle/access_token && chmod 600 ~/.kaggle/access_token
+          python3 -c "import json,os;json.dump({'username':os.environ.get('KAGGLE_USERNAME','').lstrip('@'),'key':os.environ.get('KAGGLE_KEY','')},open(os.path.expanduser('~/.kaggle/kaggle.json'),'w'))" && chmod 600 ~/.kaggle/kaggle.json
+          kaggle config view 2>&1 | grep -iv key | head -5 || true
           python3 scripts/kaggle_run.py || true
       - name: animate leftovers (free HF Spaces)
         env:
