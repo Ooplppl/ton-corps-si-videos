@@ -96,8 +96,9 @@ if AK:
                 body = {'model': v.get('model', J.get('video_model', 'agnes-video-2.5-flash')), 'prompt': v['prompt'], 'image': img, 'mode': 'ti2vid',
                         'width': v.get('w', 768), 'height': v.get('h', 1344), 'num_frames': v.get('frames', 121), 'frame_rate': 24, 'seed': 7,
                         'negative_prompt': 'text, watermark, deformed face, extra fingers, blurry'}
-                if 'flash' in body['model']:
-                    body.update({'size': '720x1280', 'aspect_ratio': '9:16', 'ratio': '9:16', 'duration': v.get('dur', 5), 'seconds': v.get('dur', 5)})
+                if '2.5' in body['model']:
+                    body = {'model': body['model'], 'mode': 'keyframe', 'prompt': v['prompt'], 'first_frame': img,
+                            'seconds': str(v.get('dur', 5)), 'size': '720P', 'aspect_ratio': '9:16', 'n': 1}
                 import re
                 for attempt in range(12):
                     r = agnes_req('POST', '/v1/videos', AK, body)
@@ -114,7 +115,7 @@ if AK:
                     continue
                 for k in range(90):
                     time.sleep(20)
-                    s = agnes_req('GET', f'/agnesapi?video_id={vid}', AK)
+                    s = agnes_req('GET', f'/agnesapi?video_id={vid}&model_name=' + body['model'], AK)
                     st = json.dumps(s)
                     if '"completed"' in st or 'video_url' in st:
                         u = None
