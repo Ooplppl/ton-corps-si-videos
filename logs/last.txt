@@ -1,0 +1,22 @@
+drop field seconds
+drop field aspect_ratio
+busy, retry 2
+busy, retry 3
+busy, retry 4
+busy, retry 5
+busy, retry 6
+busy, retry 7
+busy, retry 8
+busy, retry 9
+busy, retry 10
+busy, retry 11
+busy, retry 12
+busy, retry 13
+busy, retry 14
+busy, retry 15
+busy, retry 16
+busy, retry 17
+busy, retry 18
+busy, retry 19
+agnes video queue still full, leaving the rest to Kaggle/HF
+queue full
