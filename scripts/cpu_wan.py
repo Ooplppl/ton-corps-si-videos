@@ -25,3 +25,4 @@ L('generated', name, round(time.time() - t1), 's')
 os.makedirs('videos/cputest', exist_ok=True)
 export_to_video(fr, f'videos/cputest/{name}_wan.mp4', fps=24)
 L('total', round(time.time() - t0))
+# r2
