@@ -1,41 +1,19 @@
-drop field aspect_ratio
-busy, retry 1
-busy, retry 2
-busy, retry 3
-busy, retry 4
-busy, retry 5
-busy, retry 6
-busy, retry 7
-busy, retry 8
-busy, retry 9
-busy, retry 10
-busy, retry 11
-busy, retry 12
-busy, retry 13
-busy, retry 14
-busy, retry 15
-busy, retry 16
-busy, retry 17
-busy, retry 18
-busy, retry 19
-busy, retry 20
-busy, retry 21
-busy, retry 22
-busy, retry 23
-busy, retry 24
-busy, retry 25
-busy, retry 26
-busy, retry 27
-busy, retry 28
-busy, retry 29
-busy, retry 30
-busy, retry 31
-busy, retry 32
-busy, retry 33
-busy, retry 34
-busy, retry 35
-busy, retry 36
-busy, retry 37
-busy, retry 38
-busy, retry 39
-video task roi_anim {"http": 503, "body": "{\"code\":\"video_queue_full\",\"message\":\"video queue is full, please retry later (request id: 20261129153650658494426EewdNXRM)\",\"data\":null}"}
+ok agnes images/eureka/s01.jpg 1908850
+ok agnes images/eureka/s02.jpg 1841894
+ok agnes images/eureka/s03.jpg 1733640
+ok agnes images/eureka/s04.jpg 1617820
+ok agnes images/eureka/s05.jpg 1585211
+ok agnes images/eureka/s06.jpg 1646228
+ok agnes images/eureka/s07.jpg 1786458
+ok agnes images/eureka/s08.jpg 1777391
+ok agnes images/eureka/s09.jpg 1580531
+ok agnes images/eureka/s10.jpg 1719680
+ok agnes images/eureka/s11.jpg 1879454
+ok agnes images/eureka/s12.jpg 1673456
+ok agnes images/eureka/s13.jpg 1655900
+ok agnes images/eureka/s14.jpg 1750051
+ok agnes images/eureka/s15.jpg 1745989
+ok agnes images/eureka/s16.jpg 1665581
+ok agnes images/eureka/s17.jpg 1688461
+ok agnes images/eureka/s18.jpg 1956617
+ok agnes images/eureka/s19.jpg 1453420
