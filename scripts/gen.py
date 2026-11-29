@@ -101,10 +101,13 @@ if AK:
                 import re
                 for attempt in range(12):
                     r = agnes_req('POST', '/v1/videos', AK, body)
-                    m = re.search(r'(\\w+) is a forbidden field|unknown field[^\\w]*(\\w+)|(\\w+) is not allowed', r.get('body', '')) if r.get('http') == 400 else None
-                    if not m:
+                    f = None
+                    if r.get('http') == 400:
+                        try: f = json.loads(r['body']).get('data', {}).get('param')
+                        except Exception: f = None
+                    if not f or f not in body:
                         break
-                    f = next(g for g in m.groups() if g); print('drop field', f, file=log, flush=True); body.pop(f, None)
+                    print('drop field', f, file=log, flush=True); body.pop(f, None)
                 vid = r.get('video_id') or r.get('id') or r.get('task_id')
                 print('video task', name, json.dumps(r)[:300], file=log, flush=True)
                 if not vid:
