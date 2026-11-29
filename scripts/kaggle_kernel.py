@@ -7,6 +7,8 @@ JOBS = __JOBS__
 NEG = 'worst quality, inconsistent motion, blurry, jittery, distorted, deformed face, extra limbs, text, watermark'
 log = open('/kaggle/working/run.txt', 'w')
 print('gpu', torch.cuda.get_device_name(0) if torch.cuda.is_available() else 'none', file=log, flush=True)
+if not torch.cuda.is_available():
+    print('NO GPU - stop', file=log, flush=True); sys.exit(0)
 pipe = LTXImageToVideoPipeline.from_pretrained('Lightricks/LTX-Video', torch_dtype=torch.bfloat16)
 pipe.enable_model_cpu_offload()
 pipe.vae.enable_tiling()

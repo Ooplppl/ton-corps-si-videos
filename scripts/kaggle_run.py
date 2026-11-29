@@ -43,7 +43,7 @@ src = open('scripts/kaggle_kernel.py').read().replace('__JOBS__', json.dumps(job
 open(f'{k}/anim.py', 'w').write(src)
 slug = 'tcs-anim'
 json.dump({'id': f'{user}/{slug}', 'title': slug, 'code_file': 'anim.py', 'language': 'python', 'kernel_type': 'script',
-           'is_private': True, 'enable_gpu': True, 'enable_internet': True, 'dataset_sources': [], 'competition_sources': [], 'kernel_sources': []},
+           'is_private': True, 'enable_gpu': True, 'machine_shape': 'NvidiaTeslaT4', 'enable_internet': True, 'dataset_sources': [], 'competition_sources': [], 'kernel_sources': []},
           open(f'{k}/kernel-metadata.json', 'w'))
 r = subprocess.run(['kaggle', 'kernels', 'push', '-p', k], capture_output=True, text=True)
 L('push', r.stdout[-500:], r.stderr[-500:])
