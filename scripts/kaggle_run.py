@@ -26,6 +26,9 @@ json.dump({'id': f'{user}/{slug}', 'title': slug, 'code_file': 'anim.py', 'langu
           open(f'{k}/kernel-metadata.json', 'w'))
 r = subprocess.run(['kaggle', 'kernels', 'push', '-p', k], capture_output=True, text=True)
 L('push', r.stdout[-500:], r.stderr[-500:])
+def sync():
+    subprocess.run('git add logs && git commit -qm "kaggle log" && (git pull -q --rebase; git push -q)', shell=True)
+sync()
 if r.returncode != 0:
     raise SystemExit(0)
 t0 = time.time()
@@ -34,6 +37,8 @@ while time.time() - t0 < 5.3 * 3600:
     s = subprocess.run(['kaggle', 'kernels', 'status', f'{user}/{slug}'], capture_output=True, text=True).stdout
     if 'complete' in s.lower() or 'error' in s.lower() or 'cancel' in s.lower():
         L('status', s.strip()); break
+    if int(time.time() - t0) % 900 < 60:
+        L('running', s.strip()[:200]); sync()
 od = '/tmp/kout'; shutil.rmtree(od, ignore_errors=True); os.makedirs(od)
 subprocess.run(['kaggle', 'kernels', 'output', f'{user}/{slug}', '-p', od], capture_output=True, text=True)
 for f in glob.glob(f'{od}/*.mp4'):
