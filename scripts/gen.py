@@ -100,8 +100,10 @@ if AK:
                     body = {'model': body['model'], 'mode': 'keyframe', 'prompt': v['prompt'], 'first_frame': img,
                             'seconds': str(v.get('dur', 5)), 'size': '720P', 'aspect_ratio': '9:16', 'n': 1}
                 import re
-                for attempt in range(12):
+                for attempt in range(40):
                     r = agnes_req('POST', '/v1/videos', AK, body)
+                    if r.get('http') in (429, 500, 502, 503):
+                        print('busy, retry', attempt, file=log, flush=True); time.sleep(60); continue
                     f = None
                     if r.get('http') == 400:
                         try: f = json.loads(r['body']).get('data', {}).get('param')
