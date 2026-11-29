@@ -25,7 +25,7 @@ if user:
             time.sleep(60); continue
         if 'COMPLETE' in st or 'ERROR' in st:
             L('previous run', st.strip()[:150]); collect()
-        break
+        L('status raw:', st.strip()[:400]); break
 jobs = []
 for pf in sorted(glob.glob('prompts/*.json')):
     b = os.path.splitext(os.path.basename(pf))[0]
