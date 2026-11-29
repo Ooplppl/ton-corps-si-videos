@@ -12,8 +12,10 @@ jobs:
       - uses: actions/checkout@v4
       - name: free disk
         run: sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL; df -h / | tail -1; free -g | head -2; nproc
+      - name: swap
+        run: sudo swapoff -a; sudo fallocate -l 20G /swapx && sudo chmod 600 /swapx && sudo mkswap /swapx && sudo swapon /swapx; free -g
       - run: pip install -q torch --index-url https://download.pytorch.org/whl/cpu && pip install -q diffusers transformers accelerate sentencepiece imageio imageio-ffmpeg
-      - run: mkdir -p logs && STEPS=20 python3 scripts/cpu_ltx.py s12 || true
+      - run: mkdir -p logs && STEPS=20 python3 scripts/cpu_ltx.py s12 2>&1 | tail -40 > logs/cpu_err.txt || true; tail -5 logs/cpu_err.txt
       - run: |
           git config user.email "actions@github.com"; git config user.name "images-bot"
           git add logs videos; git commit -m "cpu ltx test" || exit 0
