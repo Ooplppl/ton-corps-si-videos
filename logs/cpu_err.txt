@@ -1,40 +1,40 @@
-    from tiktoken.load import load_tiktoken_bpe
-ModuleNotFoundError: No module named 'tiktoken'
-
-During handling of the above exception, another exception occurred:
-
-Traceback (most recent call last):
-  File "/home/runner/work/ton-corps-si-videos/ton-corps-si-videos/scripts/cpu_ltx.py", line 10, in <module>
-    pipe = LTXImageToVideoPipeline.from_pretrained('Lightricks/LTX-Video', torch_dtype=torch.bfloat16)
-  File "/home/runner/.local/lib/python3.14/site-packages/huggingface_hub/utils/_validators.py", line 89, in _inner_fn
-    return fn(*args, **kwargs)
-  File "/home/runner/.local/lib/python3.14/site-packages/diffusers/pipelines/pipeline_utils.py", line 1025, in from_pretrained
-    loaded_sub_model = load_sub_model(
-        library_name=library_name,
-    ...<19 lines>...
-        trust_remote_code=trust_remote_code,
-    )
-  File "/home/runner/.local/lib/python3.14/site-packages/diffusers/pipelines/pipeline_loading_utils.py", line 905, in load_sub_model
-    loaded_sub_model = load_method(os.path.join(cached_folder, name), **loading_kwargs)
-  File "/home/runner/.local/lib/python3.14/site-packages/transformers/tokenization_utils_base.py", line 1777, in from_pretrained
-    return cls._from_pretrained(
-           ~~~~~~~~~~~~~~~~~~~~^
-        resolved_vocab_files,
-        ^^^^^^^^^^^^^^^^^^^^^
-    ...<8 lines>...
-        **kwargs,
-        ^^^^^^^^^
-    )
-    ^
-  File "/home/runner/.local/lib/python3.14/site-packages/transformers/tokenization_utils_base.py", line 1968, in _from_pretrained
-    init_kwargs = cls.convert_to_native_format(**init_kwargs)
-  File "/home/runner/.local/lib/python3.14/site-packages/transformers/tokenization_utils_tokenizers.py", line 227, in convert_to_native_format
-    local_kwargs = cls._convert_from_tiktoken(vocab_file, local_kwargs)
-  File "/home/runner/.local/lib/python3.14/site-packages/transformers/tokenization_utils_tokenizers.py", line 288, in _convert_from_tiktoken
-    base_vocab_size = len(TikTokenConverter.load_tiktoken_bpe(vocab_file))
-                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
-  File "/home/runner/.local/lib/python3.14/site-packages/transformers/convert_slow_tokenizer.py", line 1977, in load_tiktoken_bpe
-    raise ValueError(
-        "`tiktoken` is required to read a `tiktoken` file. Install it with `pip install tiktoken`."
-    )
-ValueError: `tiktoken` is required to read a `tiktoken` file. Install it with `pip install tiktoken`.
+Loading weights:  65%|██████▌   | 143/219 [01:00<00:19,  3.87it/s][A
+Loading weights:  66%|██████▌   | 144/219 [01:01<00:33,  2.26it/s][A
+Loading weights:  68%|██████▊   | 148/219 [01:02<00:25,  2.80it/s][A
+Loading weights:  68%|██████▊   | 149/219 [01:04<00:35,  1.99it/s][A
+Loading weights:  69%|██████▉   | 151/219 [01:07<00:58,  1.16it/s][A
+Loading weights:  69%|██████▉   | 152/219 [01:08<00:51,  1.29it/s][A
+Loading weights:  71%|███████   | 155/219 [01:08<00:29,  2.15it/s][A
+Loading weights:  72%|███████▏  | 157/219 [01:09<00:28,  2.19it/s][A
+Loading weights:  72%|███████▏  | 158/219 [01:12<00:52,  1.16it/s][A
+Loading weights:  73%|███████▎  | 160/219 [01:15<01:06,  1.12s/it][A
+Loading weights:  75%|███████▌  | 165/219 [01:15<00:29,  1.84it/s][A
+Loading weights:  76%|███████▌  | 166/219 [01:17<00:37,  1.42it/s][A
+Loading weights:  76%|███████▋  | 167/219 [01:17<00:33,  1.57it/s][A
+Loading weights:  77%|███████▋  | 169/219 [01:18<00:27,  1.83it/s][A
+Loading weights:  78%|███████▊  | 170/219 [01:18<00:25,  1.96it/s][A
+Loading weights:  78%|███████▊  | 171/219 [01:18<00:21,  2.25it/s][A
+Loading weights:  80%|███████▉  | 175/219 [01:18<00:09,  4.58it/s][A
+Loading weights:  81%|████████  | 177/219 [01:19<00:08,  4.79it/s][A
+Loading weights:  82%|████████▏ | 179/219 [01:21<00:16,  2.45it/s][A
+Loading weights:  84%|████████▍ | 184/219 [01:21<00:09,  3.72it/s][A
+Loading weights:  85%|████████▍ | 186/219 [01:22<00:07,  4.20it/s][A
+Loading weights:  85%|████████▌ | 187/219 [01:27<00:31,  1.01it/s][A
+Loading weights:  86%|████████▋ | 189/219 [01:30<00:31,  1.05s/it][A
+Loading weights:  87%|████████▋ | 191/219 [01:30<00:21,  1.31it/s][A
+Loading weights:  89%|████████▉ | 196/219 [01:32<00:14,  1.59it/s][A
+Loading weights:  90%|████████▉ | 197/219 [01:33<00:12,  1.73it/s][A
+Loading weights:  90%|█████████ | 198/219 [01:33<00:10,  1.95it/s][A
+Loading weights:  92%|█████████▏| 201/219 [01:33<00:05,  3.09it/s][A
+Loading weights:  93%|█████████▎| 203/219 [01:33<00:04,  3.88it/s][A
+Loading weights:  94%|█████████▎| 205/219 [01:36<00:07,  1.76it/s][A
+Loading weights:  95%|█████████▍| 207/219 [01:36<00:05,  2.37it/s][A
+Loading weights:  96%|█████████▋| 211/219 [01:36<00:02,  3.69it/s][A
+Loading weights:  98%|█████████▊| 214/219 [01:41<00:03,  1.50it/s][A
+Loading weights:  99%|█████████▊| 216/219 [01:42<00:01,  1.56it/s][A
+Loading weights: 100%|██████████| 219/219 [01:43<00:00,  1.90it/s][ALoading weights: 100%|██████████| 219/219 [01:43<00:00,  2.12it/s]
+Loading pipeline components...: 100%|██████████| 5/5 [02:00<00:00, 39.11s/it]Loading pipeline components...: 100%|██████████| 5/5 [02:00<00:00, 24.02s/it]
+loaded 261
+  0%|          | 0/20 [00:00<?, ?it/s]  5%|▌         | 1/20 [00:53<17:00, 53.70s/it] 10%|█         | 2/20 [01:23<11:53, 39.63s/it] 15%|█▌        | 3/20 [01:52<09:51, 34.77s/it] 20%|██        | 4/20 [02:21<08:39, 32.49s/it] 25%|██▌       | 5/20 [02:50<07:49, 31.27s/it] 30%|███       | 6/20 [03:20<07:09, 30.65s/it] 35%|███▌      | 7/20 [03:50<06:35, 30.44s/it] 40%|████      | 8/20 [04:19<06:02, 30.18s/it] 45%|████▌     | 9/20 [04:48<05:27, 29.78s/it] 50%|█████     | 10/20 [05:18<04:59, 29.93s/it] 55%|█████▌    | 11/20 [05:48<04:29, 29.99s/it] 60%|██████    | 12/20 [06:18<03:59, 29.96s/it] 65%|██████▌   | 13/20 [06:48<03:29, 29.92s/it] 70%|███████   | 14/20 [07:18<02:58, 29.77s/it] 75%|███████▌  | 15/20 [07:48<02:29, 29.89s/it] 80%|████████  | 16/20 [08:18<02:00, 30.06s/it] 85%|████████▌ | 17/20 [08:49<01:30, 30.25s/it] 90%|█████████ | 18/20 [09:19<01:00, 30.20s/it] 95%|█████████▌| 19/20 [09:49<00:30, 30.19s/it]100%|██████████| 20/20 [10:19<00:00, 30.24s/it]100%|██████████| 20/20 [10:19<00:00, 31.00s/it]
+generated 700 s
+total 963
