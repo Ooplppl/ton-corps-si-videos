@@ -12,6 +12,7 @@ J = json.load(open('prompts/eureka.json'))
 name = sys.argv[1]; v = J['videos'][name]
 W, H, NF = int(os.environ.get('W', 480)), int(os.environ.get('H', 832)), int(os.environ.get('NF', 49))
 pipe = WanImageToVideoPipeline.from_pretrained(M, torch_dtype=torch.bfloat16)
+pipe.vae.enable_tiling()
 L('loaded', round(time.time() - t0))
 with torch.no_grad():
     pe, ne = pipe.encode_prompt(prompt=v['prompt'], negative_prompt='', do_classifier_free_guidance=False, device='cpu')
@@ -23,6 +24,25 @@ fr = pipe(image=img, prompt_embeds=pe, width=W, height=H, num_frames=NF, num_inf
           guidance_scale=1.0, generator=torch.Generator().manual_seed(7)).frames[0]
 L('generated', name, round(time.time() - t1), 's')
 os.makedirs('videos/cputest', exist_ok=True)
-export_to_video(fr, f'videos/cputest/{name}_wan.mp4', fps=24)
+import numpy as np, subprocess
+from PIL import Image
+os.makedirs('/tmp/fr', exist_ok=True)
+for i, f in enumerate(fr):
+    a = np.asarray(f); a = (a * 255).round().astype('uint8') if a.dtype != np.uint8 else a
+    Image.fromarray(a).save(f'/tmp/fr/{i:04d}.png')
+del pipe; gc.collect()
+# anime upscaler (Real-ESRGAN animevideo v3) then 1080x1920
+from spandrel import ModelLoader
+m = ModelLoader().load_from_file('/tmp/realesr-animevideov3.pth').eval()
+os.makedirs('/tmp/up', exist_ok=True)
+t2 = time.time()
+for i in range(len(fr)):
+    im = np.asarray(Image.open(f'/tmp/fr/{i:04d}.png').convert('RGB')).astype(np.float32) / 255
+    with torch.no_grad():
+        o = m(torch.from_numpy(im).permute(2, 0, 1)[None])[0].clamp(0, 1).permute(1, 2, 0).numpy()
+    Image.fromarray((o * 255).round().astype('uint8')).resize((1080, 1920), Image.LANCZOS).save(f'/tmp/up/{i:04d}.png')
+L('upscaled', round(time.time() - t2), 's')
+subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-framerate', '24', '-i', '/tmp/fr/%04d.png', '-c:v', 'libx264', '-crf', '14', '-pix_fmt', 'yuv420p', f'videos/cputest/{name}_wan720.mp4'])
+subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-framerate', '24', '-i', '/tmp/up/%04d.png', '-c:v', 'libx264', '-crf', '14', '-pix_fmt', 'yuv420p', f'videos/cputest/{name}_wan1080.mp4'])
 L('total', round(time.time() - t0))
 # r2
