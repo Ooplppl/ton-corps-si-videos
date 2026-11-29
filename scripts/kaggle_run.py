@@ -6,11 +6,11 @@ log = open('logs/kaggle.txt', 'a')
 def L(*a):
     print(*a, file=log, flush=True); print(*a, flush=True)
 def status():
-    r = subprocess.run(['kaggle', 'kernels', 'status', f'{user}/tcs-anim'], capture_output=True, text=True)
+    r = subprocess.run(['kaggle', 'kernels', 'status', f'{user}/tcs-anim2'], capture_output=True, text=True)
     return (r.stdout + r.stderr).upper()
 def collect():
     od = '/tmp/kout'; shutil.rmtree(od, ignore_errors=True); os.makedirs(od)
-    subprocess.run(['kaggle', 'kernels', 'output', f'{user}/tcs-anim', '-p', od], capture_output=True, text=True)
+    subprocess.run(['kaggle', 'kernels', 'output', f'{user}/tcs-anim2', '-p', od], capture_output=True, text=True)
     for f in glob.glob(f'{od}/*.mp4'):
         b, n = os.path.basename(f)[:-4].split('__', 1)
         os.makedirs(f'videos/{b}', exist_ok=True); shutil.copy(f, f'videos/{b}/{n}.mp4'); L('ok', b, n)
@@ -41,7 +41,7 @@ if not jobs or not user:
 k = '/tmp/kern'; shutil.rmtree(k, ignore_errors=True); os.makedirs(k)
 src = open('scripts/kaggle_kernel.py').read().replace('__JOBS__', json.dumps(jobs))
 open(f'{k}/anim.py', 'w').write(src)
-slug = 'tcs-anim'
+slug = 'tcs-anim2'
 json.dump({'id': f'{user}/{slug}', 'title': slug, 'code_file': 'anim.py', 'language': 'python', 'kernel_type': 'script',
            'is_private': True, 'enable_gpu': True, 'machine_shape': 'NvidiaTeslaT4', 'enable_internet': True, 'dataset_sources': [], 'competition_sources': [], 'kernel_sources': []},
           open(f'{k}/kernel-metadata.json', 'w'))
