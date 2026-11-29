@@ -20,3 +20,4 @@ status raw: CANNOT ACCESS KERNEL 'TKTPAS4/TCS-ANIM2' (PERMISSION 'KERNELS.GET' W
 pending 17
 push Kernel version 1 successfully pushed.  Please check progress at https://www.kaggle.com/code/tktpas4/tcs-anim2
  
+running TKTPAS4/TCS-ANIM2 HAS STATUS "KERNELWORKERSTATUS.QUEUED"
