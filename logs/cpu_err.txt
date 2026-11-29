@@ -1,0 +1,40 @@
+    from tiktoken.load import load_tiktoken_bpe
+ModuleNotFoundError: No module named 'tiktoken'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/runner/work/ton-corps-si-videos/ton-corps-si-videos/scripts/cpu_ltx.py", line 10, in <module>
+    pipe = LTXImageToVideoPipeline.from_pretrained('Lightricks/LTX-Video', torch_dtype=torch.bfloat16)
+  File "/home/runner/.local/lib/python3.14/site-packages/huggingface_hub/utils/_validators.py", line 89, in _inner_fn
+    return fn(*args, **kwargs)
+  File "/home/runner/.local/lib/python3.14/site-packages/diffusers/pipelines/pipeline_utils.py", line 1025, in from_pretrained
+    loaded_sub_model = load_sub_model(
+        library_name=library_name,
+    ...<19 lines>...
+        trust_remote_code=trust_remote_code,
+    )
+  File "/home/runner/.local/lib/python3.14/site-packages/diffusers/pipelines/pipeline_loading_utils.py", line 905, in load_sub_model
+    loaded_sub_model = load_method(os.path.join(cached_folder, name), **loading_kwargs)
+  File "/home/runner/.local/lib/python3.14/site-packages/transformers/tokenization_utils_base.py", line 1777, in from_pretrained
+    return cls._from_pretrained(
+           ~~~~~~~~~~~~~~~~~~~~^
+        resolved_vocab_files,
+        ^^^^^^^^^^^^^^^^^^^^^
+    ...<8 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    )
+    ^
+  File "/home/runner/.local/lib/python3.14/site-packages/transformers/tokenization_utils_base.py", line 1968, in _from_pretrained
+    init_kwargs = cls.convert_to_native_format(**init_kwargs)
+  File "/home/runner/.local/lib/python3.14/site-packages/transformers/tokenization_utils_tokenizers.py", line 227, in convert_to_native_format
+    local_kwargs = cls._convert_from_tiktoken(vocab_file, local_kwargs)
+  File "/home/runner/.local/lib/python3.14/site-packages/transformers/tokenization_utils_tokenizers.py", line 288, in _convert_from_tiktoken
+    base_vocab_size = len(TikTokenConverter.load_tiktoken_bpe(vocab_file))
+                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "/home/runner/.local/lib/python3.14/site-packages/transformers/convert_slow_tokenizer.py", line 1977, in load_tiktoken_bpe
+    raise ValueError(
+        "`tiktoken` is required to read a `tiktoken` file. Install it with `pip install tiktoken`."
+    )
+ValueError: `tiktoken` is required to read a `tiktoken` file. Install it with `pip install tiktoken`.
