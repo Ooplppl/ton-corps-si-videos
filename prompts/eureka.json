@@ -1,0 +1,126 @@
+{
+ "engine": "agnes",
+ "size": [
+  768,
+  1344
+ ],
+ "style": "2D animated film still in the style of a modern hand-drawn adult animation short, bold thin ink outlines, flat vivid colors (hot pink, cobalt blue, gold, cream), richly detailed painted background, exaggerated caricature character design, deep wrinkles drawn with fine lines, cinematic lighting, vertical 9:16 composition, no text, no watermark",
+ "images": {
+  "s01": "close-up of a fat ancient greek king of Syracuse with a huge jaw, thick black curly beard, golden laurel wreath, magenta robe embroidered with gold over a cream tunic, sitting on a golden throne, holding a golden laurel crown in his hands and glaring at it with suspicion",
+  "s02": "wide view of the ancient greek city of Syracuse by the sea at sunset, white houses with terracotta roofs, a temple with columns on the hill, harbour with sailing ships",
+  "s03": "in a marble palace hall, a fat ancient greek king of Syracuse with a huge jaw, thick black curly beard, golden laurel wreath, magenta robe embroidered with gold over a cream tunic hands a shiny gold bar to a skinny bald ancient greek goldsmith with a long hooked nose, thin sly moustache, sage-green tunic and a brown leather apron who bows respectfully",
+  "s04": "a skinny bald ancient greek goldsmith with a long hooked nose, thin sly moustache, sage-green tunic and a brown leather apron in his workshop proudly holding up a magnificent golden laurel crown, glowing furnace and tools behind him, sparks in the air",
+  "s05": "a skinny bald ancient greek goldsmith with a long hooked nose, thin sly moustache, sage-green tunic and a brown leather apron with a sly smirk, secretly slipping a small gold nugget into his apron pocket while looking over his shoulder, dim workshop",
+  "s06": "two ancient greek palace servants whispering to each other behind a marble column, gossiping, warm torch light",
+  "s07": "a fat ancient greek king of Syracuse with a huge jaw, thick black curly beard, golden laurel wreath, magenta robe embroidered with gold over a cream tunic on his golden throne pointing forward, while an old bald ancient greek scholar Archimedes with a long white beard, deeply wrinkled forehead, bushy white eyebrows, cream toga with a cobalt-blue sash walks into the marble palace hall",
+  "s08": "close-up of a fat ancient greek king of Syracuse with a huge jaw, thick black curly beard, golden laurel wreath, magenta robe embroidered with gold over a cream tunic with a stern face raising one finger in warning, a golden crown resting on a red cushion beside him",
+  "s09": "an old bald ancient greek scholar Archimedes with a long white beard, deeply wrinkled forehead, bushy white eyebrows, cream toga with a cobalt-blue sash sitting at a wooden desk at night surrounded by scrolls and candles, scratching his bald head, tired and puzzled",
+  "s10": "a fat ancient greek king of Syracuse with a huge jaw, thick black curly beard, golden laurel wreath, magenta robe embroidered with gold over a cream tunic slouched impatiently on his throne, drumming his fingers on the armrest, bored and annoyed",
+  "s11": "an old bald ancient greek scholar Archimedes with a long white beard, deeply wrinkled forehead, bushy white eyebrows, cream toga with a cobalt-blue sash wearing a simple white linen bath tunic, stepping into a big stone bathtub filled to the brim in a greek bath house, water starting to overflow onto the floor",
+  "s12": "close-up of an old bald ancient greek scholar Archimedes with a long white beard, deeply wrinkled forehead, bushy white eyebrows, cream toga with a cobalt-blue sash sitting in a stone bathtub, wearing a white linen bath tunic, eyes wide open with a sudden brilliant idea",
+  "s13": "on an old wooden table, a bronze balance scale holding a small gold bar on one side and a bigger silver bar on the other side, perfectly balanced, candle light",
+  "s14": "two identical glass bowls of water on a wooden table, a golden crown dropped into the left bowl and a gold bar into the right bowl, water level clearly higher in the left bowl",
+  "s15": "an old bald ancient greek scholar Archimedes with a long white beard, deeply wrinkled forehead, bushy white eyebrows, cream toga with a cobalt-blue sash pointing triumphantly at a glass bowl of water with a golden crown inside, big smile, in his study",
+  "s16": "a skinny bald ancient greek goldsmith with a long hooked nose, thin sly moustache, sage-green tunic and a brown leather apron terrified and sweating, kneeling in front of a fat ancient greek king of Syracuse with a huge jaw, thick black curly beard, golden laurel wreath, magenta robe embroidered with gold over a cream tunic who glares at him angrily in the palace hall",
+  "s17": "an old bald ancient greek scholar Archimedes with a long white beard, deeply wrinkled forehead, bushy white eyebrows, cream toga with a cobalt-blue sash shouting with joy, both arms raised in the air, in a sunny marble courtyard",
+  "s18": "an old bald ancient greek scholar Archimedes with a long white beard, deeply wrinkled forehead, bushy white eyebrows, cream toga with a cobalt-blue sash running joyfully through a narrow ancient greek street with white houses, shouting, surprised people watching",
+  "s19": "an ancient greek ship with a big cream sail with a red stripe floating on a calm blue sea at sunset, Syracuse in the distance"
+ },
+ "videos": {
+  "s01": {
+   "image": "images/eureka/s01.jpg",
+   "prompt": "the king turns the golden crown in his hands and glares at it suspiciously, slow push-in, 2D hand-drawn animation style, keep exactly the same character design and art style, no text",
+   "dur": 3.5
+  },
+  "s02": {
+   "image": "images/eureka/s02.jpg",
+   "prompt": "slow cinematic push-in over the city, ships gently bobbing, birds flying, 2D hand-drawn animation style, keep exactly the same character design and art style, no text",
+   "dur": 3.5
+  },
+  "s03": {
+   "image": "images/eureka/s03.jpg",
+   "prompt": "the king hands the gold bar to the goldsmith who bows and takes it, 2D hand-drawn animation style, keep exactly the same character design and art style, no text",
+   "dur": 3.5
+  },
+  "s04": {
+   "image": "images/eureka/s04.jpg",
+   "prompt": "the goldsmith lifts the crown proudly, furnace fire flickering, sparks floating, 2D hand-drawn animation style, keep exactly the same character design and art style, no text",
+   "dur": 3.5
+  },
+  "s05": {
+   "image": "images/eureka/s05.jpg",
+   "prompt": "the goldsmith glances around and slips the gold into his apron pocket with a sly smile, 2D hand-drawn animation style, keep exactly the same character design and art style, no text",
+   "dur": 3.5
+  },
+  "s06": {
+   "image": "images/eureka/s06.jpg",
+   "prompt": "the two servants whisper and glance around nervously, 2D hand-drawn animation style, keep exactly the same character design and art style, no text",
+   "dur": 3.5
+  },
+  "s07": {
+   "image": "images/eureka/s07.jpg",
+   "prompt": "the old scholar walks in and bows, the king points at him, 2D hand-drawn animation style, keep exactly the same character design and art style, no text",
+   "dur": 3.5
+  },
+  "s08": {
+   "image": "images/eureka/s08.jpg",
+   "prompt": "the king wags his finger sternly, 2D hand-drawn animation style, keep exactly the same character design and art style, no text",
+   "dur": 3.5
+  },
+  "s09": {
+   "image": "images/eureka/s09.jpg",
+   "prompt": "the scholar rubs his head and sighs, candles flickering, 2D hand-drawn animation style, keep exactly the same character design and art style, no text",
+   "dur": 3.5
+  },
+  "s10": {
+   "image": "images/eureka/s10.jpg",
+   "prompt": "the king drums his fingers impatiently and rolls his eyes, 2D hand-drawn animation style, keep exactly the same character design and art style, no text",
+   "dur": 3.5
+  },
+  "s11": {
+   "image": "images/eureka/s11.jpg",
+   "prompt": "the scholar sits down in the bath and the water overflows over the edge, 2D hand-drawn animation style, keep exactly the same character design and art style, no text",
+   "dur": 3.5
+  },
+  "s12": {
+   "image": "images/eureka/s12.jpg",
+   "prompt": "his eyes widen and his mouth opens in sudden realization, 2D hand-drawn animation style, keep exactly the same character design and art style, no text",
+   "dur": 3.5
+  },
+  "s13": {
+   "image": "images/eureka/s13.jpg",
+   "prompt": "the scale wobbles slightly then settles balanced, 2D hand-drawn animation style, keep exactly the same character design and art style, no text",
+   "dur": 3.5
+  },
+  "s14": {
+   "image": "images/eureka/s14.jpg",
+   "prompt": "the crown drops into the water and the water level rises higher, 2D hand-drawn animation style, keep exactly the same character design and art style, no text",
+   "dur": 3.5
+  },
+  "s15": {
+   "image": "images/eureka/s15.jpg",
+   "prompt": "he points at the bowl and smiles triumphantly, 2D hand-drawn animation style, keep exactly the same character design and art style, no text",
+   "dur": 3.5
+  },
+  "s16": {
+   "image": "images/eureka/s16.jpg",
+   "prompt": "the goldsmith trembles and begs, the king glares, 2D hand-drawn animation style, keep exactly the same character design and art style, no text",
+   "dur": 3.5
+  },
+  "s17": {
+   "image": "images/eureka/s17.jpg",
+   "prompt": "he raises both arms and shouts with joy, 2D hand-drawn animation style, keep exactly the same character design and art style, no text",
+   "dur": 3.5
+  },
+  "s18": {
+   "image": "images/eureka/s18.jpg",
+   "prompt": "he runs down the street shouting, people turn to look, 2D hand-drawn animation style, keep exactly the same character design and art style, no text",
+   "dur": 3.5
+  },
+  "s19": {
+   "image": "images/eureka/s19.jpg",
+   "prompt": "the ship gently bobs on the waves, sail moving in the wind, 2D hand-drawn animation style, keep exactly the same character design and art style, no text",
+   "dur": 3.5
+  }
+ }
+}

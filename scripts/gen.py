@@ -87,7 +87,7 @@ if AK:
         for pf in sorted(glob.glob('prompts/*.json')):
             b = os.path.splitext(os.path.basename(pf))[0]
             J = json.load(open(pf))
-            for name, v in J.get('videos', {}).items():
+            for name, v in (J.get('videos', {}) if J.get('video_engine') == 'agnes' else {}).items():
                 out = f'videos/{b}/{name}.mp4'
                 if os.path.exists(out):
                     continue

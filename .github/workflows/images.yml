@@ -13,7 +13,7 @@ concurrency:
 jobs:
   gen:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 300
     steps:
       - uses: actions/checkout@v4
       - name: generate
@@ -21,9 +21,18 @@ jobs:
           POLLINATIONS_TOKEN: ${{ secrets.POLLINATIONS_TOKEN }}
           AGNES_API_KEY: ${{ secrets.AGNES_API_KEY }}
         run: python3 scripts/gen.py
-      - name: commit
+      - name: commit images
         run: |
           git config user.email "actions@github.com"; git config user.name "images-bot"
-          git add images videos logs || true
-          git commit -m "images" || exit 0
+          git add images logs || true
+          git commit -m "images" || true
+          for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
+      - name: animate (free HF Spaces)
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: pip install -q gradio_client && python3 scripts/hfvid.py || true
+      - name: commit videos
+        run: |
+          git add videos logs || true
+          git commit -m "videos" || exit 0
           for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
