@@ -8,7 +8,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: gen4
+  group: gen5
   cancel-in-progress: false
 jobs:
   gen:
