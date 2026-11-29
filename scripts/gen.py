@@ -1,6 +1,21 @@
 """For each prompts/<batch>.json ({"style": str, "images": {name: prompt}}), make images/<batch>/<name>.jpg once."""
 import json, os, glob, time, urllib.request, urllib.parse, random
+
+import base64
+def agnes(prompt, w, h, key, model):
+    body = json.dumps({"model": model, "prompt": prompt, "size": f"{w}x{h}", "n": 1}).encode()
+    req = urllib.request.Request('https://apihub.agnes-ai.com/v1/images/generations', data=body,
+                                 headers={'Authorization': 'Bearer ' + key, 'Content-Type': 'application/json', 'User-Agent': 'Mozilla/5.0'})
+    r = json.loads(urllib.request.urlopen(req, timeout=300).read())
+    if r.get('error') or ('payment' in json.dumps(r).lower()) or ('insufficient' in json.dumps(r).lower()):
+        raise SystemExit('STOP: Agnes asks for payment or errors -> ' + json.dumps(r)[:300])
+    d = r['data'][0]
+    if d.get('b64_json'):
+        return base64.b64decode(d['b64_json'])
+    return urllib.request.urlopen(urllib.request.Request(d['url'], headers={'User-Agent': 'Mozilla/5.0'}), timeout=300).read()
+
 os.makedirs('logs', exist_ok=True)
+AK = os.environ.get('AGNES_API_KEY', '').strip()
 log = open('logs/last.txt', 'w')
 for pf in sorted(glob.glob('prompts/*.json')):
     b = os.path.splitext(os.path.basename(pf))[0]
@@ -17,6 +32,16 @@ for pf in sorted(glob.glob('prompts/*.json')):
         tok = os.environ.get('POLLINATIONS_TOKEN', '').strip()
         base = 'https://gen.pollinations.ai/image/' if tok else 'https://image.pollinations.ai/prompt/'
         url = base + urllib.parse.quote(full) + f'?width={w}&height={h}&model={J.get("model", "flux")}&seed={seed}&nologo=true&private=true'
+        if AK and J.get('engine', 'agnes') == 'agnes':
+            try:
+                data = agnes(full, w, h, AK, J.get('agnes_model', 'agnes-image-2.5-flash'))
+                open(out, 'wb').write(data); print('ok agnes', out, len(data), file=log, flush=True)
+            except SystemExit as e:
+                print(str(e), file=log, flush=True); log.close(); print(open('logs/last.txt').read()); raise SystemExit(0)
+            except Exception as e:
+                print('err agnes', out, repr(e)[:400], file=log, flush=True)
+            time.sleep(3)
+            continue
         for k in range(4):
             try:
                 hd = {'User-Agent': 'Mozilla/5.0'}

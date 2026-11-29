@@ -14,6 +14,7 @@ jobs:
       - name: generate
         env:
           POLLINATIONS_TOKEN: ${{ secrets.POLLINATIONS_TOKEN }}
+          AGNES_API_KEY: ${{ secrets.AGNES_API_KEY }}
         run: python3 scripts/gen.py
       - name: commit
         run: |
