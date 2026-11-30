@@ -18,7 +18,7 @@ def run(sp, kind, img, pr, dur):
     v = r[0] if isinstance(r, (list, tuple)) else r
     if isinstance(v, dict): v = v.get('video') or v.get('path')
     return v
-for pf in sorted(glob.glob('prompts/*.json')):
+for pf in sorted(glob.glob('prompts/' + os.environ.get('BATCH', '*') + '.json')):
     b = os.path.splitext(os.path.basename(pf))[0]
     J = json.load(open(pf))
     for name, v in J.get('videos', {}).items():

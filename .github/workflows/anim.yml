@@ -8,7 +8,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: anim-hq1
+  group: anim-tC
   cancel-in-progress: false
 jobs:
   plan:
@@ -25,7 +25,7 @@ jobs:
           python3 - <<'PY' >> $GITHUB_OUTPUT
           import json, glob, os
           todo = []
-          for pf in sorted(glob.glob('prompts/hq1.json')):
+          for pf in sorted(glob.glob('prompts/tC.json')):
               b = os.path.splitext(os.path.basename(pf))[0]
               for n, v in json.load(open(pf)).get('videos', {}).items():
                   if os.path.exists(v['image']) and not os.path.exists(f'videos/{b}/{n}.mp4'):
