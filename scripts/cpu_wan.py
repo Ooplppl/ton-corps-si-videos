@@ -32,6 +32,7 @@ for i, f in enumerate(fr):
     Image.fromarray(a).save(f'/tmp/fr/{i:04d}.png')
 del pipe; gc.collect()
 # anime upscaler (Real-ESRGAN animevideo v3) then 1080x1920
+import imageio_ffmpeg; FF = imageio_ffmpeg.get_ffmpeg_exe()
 from spandrel import ModelLoader
 m = ModelLoader().load_from_file('/tmp/realesr-animevideov3.pth').eval()
 os.makedirs('/tmp/up', exist_ok=True)
@@ -42,8 +43,8 @@ for i in range(len(fr)):
         o = m(torch.from_numpy(im).permute(2, 0, 1)[None])[0].clamp(0, 1).permute(1, 2, 0).numpy()
     Image.fromarray((o * 255).round().astype('uint8')).resize((1080, 1920), Image.LANCZOS).save(f'/tmp/up/{i:04d}.png')
 L('upscaled', round(time.time() - t2), 's')
-subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-framerate', '24', '-i', '/tmp/fr/%04d.png', '-c:v', 'libx264', '-crf', '14', '-pix_fmt', 'yuv420p', f'videos/cputest/{name}_wan576.mp4'])
-subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-framerate', '24', '-i', '/tmp/up/%04d.png', '-c:v', 'libx264', '-crf', '14', '-pix_fmt', 'yuv420p', f'videos/cputest/{name}_wan576up.mp4'])
+subprocess.run([FF, '-y', '-loglevel', 'error', '-framerate', '24', '-i', '/tmp/fr/%04d.png', '-c:v', 'libx264', '-crf', '14', '-pix_fmt', 'yuv420p', f'videos/cputest/{name}_wan576.mp4'])
+subprocess.run([FF, '-y', '-loglevel', 'error', '-framerate', '24', '-i', '/tmp/up/%04d.png', '-c:v', 'libx264', '-crf', '14', '-pix_fmt', 'yuv420p', f'videos/cputest/{name}_wan576up.mp4'])
 L('total', round(time.time() - t0))
 # r2
 # r3
