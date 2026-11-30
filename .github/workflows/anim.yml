@@ -8,7 +8,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: anim
+  group: anim-fix1
   cancel-in-progress: false
 jobs:
   plan:
@@ -18,14 +18,14 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: wait for images
-        run: sleep 30
+        run: sleep 5
       - id: p
         run: |
           git pull -q || true
           python3 - <<'PY' >> $GITHUB_OUTPUT
           import json, glob, os
           todo = []
-          for pf in sorted(glob.glob('prompts/*.json')):
+          for pf in sorted(glob.glob('prompts/fix1.json')):
               b = os.path.splitext(os.path.basename(pf))[0]
               for n, v in json.load(open(pf)).get('videos', {}).items():
                   if os.path.exists(v['image']) and not os.path.exists(f'videos/{b}/{n}.mp4'):
