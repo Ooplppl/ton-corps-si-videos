@@ -1,0 +1,14 @@
+{
+ "engine": "agnes",
+ "size": [
+  768,
+  1344
+ ],
+ "style": "flat vector illustration for a science explainer animation, smooth organic bezier shapes, no outlines, bold saturated neon colors (teal, hot pink, violet, yellow) on a very dark indigo-to-purple gradient background, simple cel shading with one darker tone on the shadow side and small white highlight strokes, soft glowing light, tiny floating particles, cute characters with big round white eyes and tiny pupils, clean minimal composition, vertical 9:16, no text, no watermark",
+ "images": {
+  "k01": "a cute cartoon kid with red-brown hair and a green sweater, side three-quarter view, eating salty potato chips from an orange bag, crumbs flying, happy",
+  "k02": "inside a blood vessel: a glowing red tunnel with flowing red blood cells and many white salt crystals floating among them",
+  "k03": "a group of cute pink cell blobs with big eyes looking worried, little water droplets escaping from them and floating up",
+  "k04": "a cute pink cartoon brain with big eyes, a red alarm siren glowing on top of it, light rays, urgent mood"
+ }
+}
