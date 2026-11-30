@@ -7,3 +7,8 @@ loaded 133
 encoded 154
 generated s12 5738 s
 upscaled 441 s
+loaded 135
+encoded 157
+generated s12 3454 s
+upscaled 297 s
+total 3936
