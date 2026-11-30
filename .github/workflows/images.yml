@@ -8,7 +8,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: gen6
+  group: img7
   cancel-in-progress: false
 jobs:
   gen:
@@ -27,23 +27,6 @@ jobs:
           git add images logs || true
           git commit -m "images" || true
           for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
-      - name: animate (Kaggle free GPU)
-        env:
-          KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
-          KAGGLE_OWNER: tktpas4
-          KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
-          KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
-        run: |
-          pip install -q -U kaggle
-          if [ -z "$KAGGLE_API_TOKEN" ]; then export KAGGLE_API_TOKEN="$KAGGLE_KEY"; fi
-          mkdir -p ~/.kaggle && printf '%s' "$KAGGLE_API_TOKEN" > ~/.kaggle/access_token && chmod 600 ~/.kaggle/access_token
-          python3 -c "import json,os;json.dump({'username':os.environ.get('KAGGLE_USERNAME','').lstrip('@'),'key':os.environ.get('KAGGLE_KEY','')},open(os.path.expanduser('~/.kaggle/kaggle.json'),'w'))" && chmod 600 ~/.kaggle/kaggle.json
-          kaggle config view 2>&1 | grep -iv key | head -5 || true
-          python3 scripts/kaggle_run.py || true
-      - name: animate leftovers (free HF Spaces)
-        env:
-          HF_TOKEN: ${{ secrets.HF_TOKEN }}
-        run: pip install -q gradio_client && python3 scripts/hfvid.py || true
       - name: commit videos
         run: |
           git add videos logs || true
