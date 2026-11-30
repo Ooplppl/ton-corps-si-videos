@@ -18,7 +18,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: wait for images
-        run: sleep 240
+        run: sleep 30
       - id: p
         run: |
           git pull -q || true

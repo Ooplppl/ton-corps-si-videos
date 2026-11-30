@@ -37,3 +37,4 @@ for n in names:
         L('ok', n, round(time.time() - t), 's')
     except Exception as e:
         L('err', n, repr(e)[:300])
+# go
