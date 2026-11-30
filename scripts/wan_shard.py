@@ -30,9 +30,14 @@ for n in names:
         d = f'/tmp/up_{n}'; os.makedirs(d, exist_ok=True)
         for i, f in enumerate(fr):
             a = np.asarray(f); a = (a * 255).round().astype('uint8') if a.dtype != np.uint8 else a
-            x = torch.from_numpy(a.astype(np.float32) / 255).permute(2, 0, 1)[None]
-            with torch.no_grad(): o = up(x)[0].clamp(0, 1).permute(1, 2, 0).numpy()
-            Image.fromarray((o * 255).round().astype('uint8')).resize((1108, 1920), Image.LANCZOS).crop((14, 0, 1094, 1920)).save(f'{d}/{i:04d}.png')
+            if J.get('upscale', 'esrgan') == 'esrgan':
+                x = torch.from_numpy(a.astype(np.float32) / 255).permute(2, 0, 1)[None]
+                with torch.no_grad(): o = up(x)[0].clamp(0, 1).permute(1, 2, 0).numpy()
+                im = Image.fromarray((o * 255).round().astype('uint8'))
+            else:
+                from PIL import ImageFilter
+                im = Image.fromarray(a).resize((1108, 1920), Image.LANCZOS).filter(ImageFilter.UnsharpMask(radius=2, percent=80, threshold=2))
+            im.resize((1108, 1920), Image.LANCZOS).crop((14, 0, 1094, 1920)).save(f'{d}/{i:04d}.png')
         subprocess.run([FF, '-y', '-loglevel', 'error', '-framerate', '24', '-i', f'{d}/%04d.png', '-c:v', 'libx264', '-crf', '16', '-pix_fmt', 'yuv420p', f'videos/{batch}/{n}.mp4'], check=True)
         L('ok', n, round(time.time() - t), 's')
     except Exception as e:

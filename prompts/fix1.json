@@ -1,0 +1,13 @@
+{
+ "upscale": "lanczos",
+ "videos": {
+  "s17": {
+   "image": "images/eureka2/s17.jpg",
+   "prompt": "The old scholar slowly lifts his arms a little higher and his mouth opens wider in a joyful shout, beard moving slightly. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture on skin and clothes, salmon-pink skin, rosy red cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. Subtle, small, slow movements only; the character's face, proportions and colors never change; static or very slow camera."
+  },
+  "s04": {
+   "image": "images/eureka2/s04.jpg",
+   "prompt": "The goldsmith slowly turns the golden laurel crown in his hands and smiles proudly, sparks drifting in the air, furnace glow flickering. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture on skin and clothes, salmon-pink skin, rosy red cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. Subtle, small, slow movements only; the character's face, proportions and colors never change; static or very slow camera."
+  }
+ }
+}
