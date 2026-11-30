@@ -214,3 +214,5 @@ err Lightricks/ltx-video-distilled AppError('You have exceeded your ZeroGPU quot
 err zerogpu-aoti/wan2-2-fp8da-aoti-faster AppError('You have exceeded your ZeroGPU runs limit. Authenticate with a Hugging Face token for more quota - https://huggingface.co/settings/tokens')
 err multimodalart/wan2-1-fast AppError('You have exceeded your ZeroGPU runs limit. Authenticate with a Hugging Face token for more quota - https://huggingface.co/settings/tokens')
 err Lightricks/ltx-video-distilled AppError('You have exceeded your ZeroGPU quota (120s requested vs. -60s left). Try again in 0:00:00. Authenticate with a Hugging Face token for more quota - https://huggingface.co/settings/tokens')
+ok videos/tHF/s04.mp4 zerogpu-aoti/wan2-2-fp8da-aoti-faster 35 s
+ok videos/tHF/s17.mp4 zerogpu-aoti/wan2-2-fp8da-aoti-faster 35 s
