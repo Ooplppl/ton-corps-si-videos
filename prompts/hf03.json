@@ -1,0 +1,92 @@
+{
+ "engine": "agnes",
+ "try": 1,
+ "size": [
+  768,
+  1344
+ ],
+ "style": "flat 2D illustration in the style of a modern European graphic novel and indie animated short film, thin precise black ink outlines, fine stippled dots and small hatching ticks for texture on skin, stubble and clothes, characters with salmon-pink skin, rosy red cheeks and red nose tip, small heavy-lidded eyes, caricatured proportions, muted pastel palette of dusty periwinkle blue, coral pink, mustard yellow, olive green and cream, cool periwinkle-blue shadows and warm coral golden-hour sunlight with hard diagonal light shafts, soft haze and subtle film grain, cinematic composition, vertical 9:16, no text, no watermark",
+ "upscale": "lanczos",
+ "model": "Wan-AI/Wan2.2-TI2V-5B-Diffusers",
+ "steps": 12,
+ "cfg": 3.0,
+ "images": {
+  "s01": "the grand gallery of the Louvre museum in 1911, empty in the early morning, golden light",
+  "s02": "an empty wall in the Louvre with four iron hooks where a painting used to hang",
+  "s03": "a shocked museum guard in a uniform and kepi staring at the empty wall",
+  "s04": "an italian glazier with a thick moustache wearing a white work smock, sneaking in a museum corridor",
+  "s05": "a man hiding inside a dark wooden storage closet, peeking through a crack",
+  "s06": "the man in a white smock walking out of the museum with a flat package hidden under his smock",
+  "s07": "French policemen with kepis searching a Paris street with magnifying glasses",
+  "s08": "newspapers flying in the air above a Paris kiosk with crowds reading",
+  "s09": "a long queue of Parisians in hats in the Louvre looking at an empty wall",
+  "s10": "a small attic room with the man looking at a painting of a woman hidden in a trunk",
+  "s11": "the man in a suit in an art dealer's shop in Florence showing a wrapped painting",
+  "s12": "two Italian policemen with feathered hats arresting the man politely in the shop",
+  "s13": "museum workers carefully hanging a framed painting back on the Louvre wall, crowds cheering",
+  "s14": "a modern crowd with phones raised in front of a famous painting behind glass",
+  "s15": "the museum guard from 1911 smiling with relief in front of the wall"
+ },
+ "videos": {
+  "s01": {
+   "image": "images/hf03/s01.jpg",
+   "prompt": "slow push-in down the long gallery. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+  },
+  "s02": {
+   "image": "images/hf03/s02.jpg",
+   "prompt": "dust floats in the light, slow push-in on the hooks. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+  },
+  "s03": {
+   "image": "images/hf03/s03.jpg",
+   "prompt": "his mouth drops open, slow push-in on his face. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+  },
+  "s04": {
+   "image": "images/hf03/s04.jpg",
+   "prompt": "he looks left and right nervously, slow lateral track. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+  },
+  "s05": {
+   "image": "images/hf03/s05.jpg",
+   "prompt": "his eye moves behind the crack, slow push-in. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+  },
+  "s06": {
+   "image": "images/hf03/s06.jpg",
+   "prompt": "he walks quickly, slow track following him. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+  },
+  "s07": {
+   "image": "images/hf03/s07.jpg",
+   "prompt": "they search and look around, slow pan. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+  },
+  "s08": {
+   "image": "images/hf03/s08.jpg",
+   "prompt": "papers flutter down, slow tilt down. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+  },
+  "s09": {
+   "image": "images/hf03/s09.jpg",
+   "prompt": "people lean forward to look, slow pull-back reveals the queue. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+  },
+  "s10": {
+   "image": "images/hf03/s10.jpg",
+   "prompt": "he lifts the lid slowly, gentle push-in. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+  },
+  "s11": {
+   "image": "images/hf03/s11.jpg",
+   "prompt": "the dealer leans in curiously, slow push-in. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+  },
+  "s12": {
+   "image": "images/hf03/s12.jpg",
+   "prompt": "the man raises his hands, slow pull-back. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+  },
+  "s13": {
+   "image": "images/hf03/s13.jpg",
+   "prompt": "they lift the frame into place, slow push-in. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+  },
+  "s14": {
+   "image": "images/hf03/s14.jpg",
+   "prompt": "phones flash, slow pull-back. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+  },
+  "s15": {
+   "image": "images/hf03/s15.jpg",
+   "prompt": "he wipes his forehead and smiles, slow push-in. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+  }
+ }
+}

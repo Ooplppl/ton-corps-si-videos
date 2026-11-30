@@ -1,0 +1,92 @@
+{
+ "engine": "agnes",
+ "try": 1,
+ "size": [
+  768,
+  1344
+ ],
+ "style": "flat 2D illustration in the style of a modern European graphic novel and indie animated short film, thin precise black ink outlines, fine stippled dots and small hatching ticks for texture on skin, stubble and clothes, characters with salmon-pink skin, rosy red cheeks and red nose tip, small heavy-lidded eyes, caricatured proportions, muted pastel palette of dusty periwinkle blue, coral pink, mustard yellow, olive green and cream, cool periwinkle-blue shadows and warm coral golden-hour sunlight with hard diagonal light shafts, soft haze and subtle film grain, cinematic composition, vertical 9:16, no text, no watermark",
+ "upscale": "lanczos",
+ "model": "Wan-AI/Wan2.2-TI2V-5B-Diffusers",
+ "steps": 12,
+ "cfg": 3.0,
+ "images": {
+  "s01": "a forest in the French countryside in autumn 1940 with a small dog running",
+  "s02": "a small dog sniffing at a dark hole under a fallen tree",
+  "s03": "four teenage boys in 1940s clothes and caps looking down a hole in the forest",
+  "s04": "a teenage boy holding an oil lamp sliding down into a dark cave",
+  "s05": "four boys in a cave holding lamps looking up amazed",
+  "s06": "prehistoric cave paintings of horses and bulls on a cave wall lit by a lamp",
+  "s07": "close-up of a painted red and black horse on a rock wall",
+  "s08": "the boys whispering together in the forest putting a finger on their lips",
+  "s09": "an old village teacher with glasses and a moustache following the boys into the forest",
+  "s10": "the teacher in the cave with his mouth open looking at the paintings",
+  "s11": "a line of visitors in 1950s clothes waiting at a cave entrance",
+  "s12": "a heavy door being closed at the cave entrance by guards",
+  "s13": "a modern museum building in the countryside with visitors looking at a replica cave wall",
+  "s14": "the small dog sitting proudly next to the four boys",
+  "s15": "Dordogne valley at sunset with the forest"
+ },
+ "videos": {
+  "s01": {
+   "image": "images/hf09/s01.jpg",
+   "prompt": "the dog runs through leaves, slow track. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+  },
+  "s02": {
+   "image": "images/hf09/s02.jpg",
+   "prompt": "the dog sniffs and wiggles its tail, slow push-in. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+  },
+  "s03": {
+   "image": "images/hf09/s03.jpg",
+   "prompt": "they lean forward curiously, slow push-in. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+  },
+  "s04": {
+   "image": "images/hf09/s04.jpg",
+   "prompt": "the lamp swings, slow tilt down. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+  },
+  "s05": {
+   "image": "images/hf09/s05.jpg",
+   "prompt": "lamp light flickers on their faces, slow push-in. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+  },
+  "s06": {
+   "image": "images/hf09/s06.jpg",
+   "prompt": "light moves across the wall, slow pan. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+  },
+  "s07": {
+   "image": "images/hf09/s07.jpg",
+   "prompt": "flickering light, slow push-in. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+  },
+  "s08": {
+   "image": "images/hf09/s08.jpg",
+   "prompt": "they whisper and nod, slow push-in. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+  },
+  "s09": {
+   "image": "images/hf09/s09.jpg",
+   "prompt": "they walk together, slow track. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+  },
+  "s10": {
+   "image": "images/hf09/s10.jpg",
+   "prompt": "he raises his lamp, slow push-in. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+  },
+  "s11": {
+   "image": "images/hf09/s11.jpg",
+   "prompt": "people move forward, slow pull-back. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+  },
+  "s12": {
+   "image": "images/hf09/s12.jpg",
+   "prompt": "the door swings shut, slow push-in. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+  },
+  "s13": {
+   "image": "images/hf09/s13.jpg",
+   "prompt": "visitors walk, slow pan. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+  },
+  "s14": {
+   "image": "images/hf09/s14.jpg",
+   "prompt": "the dog wags its tail, slow push-in. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+  },
+  "s15": {
+   "image": "images/hf09/s15.jpg",
+   "prompt": "slow aerial pull-back. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+  }
+ }
+}

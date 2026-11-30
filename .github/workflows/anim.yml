@@ -1,5 +1,8 @@
 name: anim
 on:
+  workflow_run:
+    workflows: [images]
+    types: [completed]
   push:
     paths: ['prompts/*.json', 'scripts/wan_shard.py']
   workflow_dispatch:
@@ -8,7 +11,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: anim-tC
+  group: anim-night
   cancel-in-progress: false
 jobs:
   plan:
@@ -25,14 +28,16 @@ jobs:
           python3 - <<'PY' >> $GITHUB_OUTPUT
           import json, glob, os
           todo = []
-          for pf in sorted(glob.glob('prompts/tC.json')):
+          for pf in sorted(glob.glob('prompts/hf*.json')):
               b = os.path.splitext(os.path.basename(pf))[0]
               for n, v in json.load(open(pf)).get('videos', {}).items():
                   if os.path.exists(v['image']) and not os.path.exists(f'videos/{b}/{n}.mp4'):
                       todo.append((b, n))
-          K = 14
-          shards = [todo[i::K] for i in range(K)]
-          inc = [{'batch': s[0][0], 'names': ','.join(n for b, n in s if b == s[0][0])} for s in shards if s]
+          inc = []
+          for bb in sorted(set(b for b, n in todo)):
+              ns = [n for b, n in todo if b == bb]
+              for i in range(0, len(ns), 5):
+                  inc.append({'batch': bb, 'names': ','.join(ns[i:i + 5])})
           print('m=' + json.dumps({'include': inc} if inc else {'include': [{'batch': 'none', 'names': ''}]}))
           PY
   anim:
@@ -41,7 +46,7 @@ jobs:
     timeout-minutes: 350
     strategy:
       fail-fast: false
-      max-parallel: 14
+      max-parallel: 19
       matrix: ${{ fromJson(needs.plan.outputs.m) }}
     steps:
       - uses: actions/checkout@v4
