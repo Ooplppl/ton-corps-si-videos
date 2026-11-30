@@ -1,0 +1,39 @@
+"""Animate a list of shots with Wan 2.2 TI2V-5B (FastWan, 3 steps) on a free CPU runner, then anime-upscale to 1080x1920."""
+import os, sys, json, time, gc, glob, subprocess, torch, numpy as np
+from PIL import Image
+from diffusers import WanImageToVideoPipeline
+import imageio_ffmpeg
+FF = imageio_ffmpeg.get_ffmpeg_exe()
+torch.set_num_threads(os.cpu_count())
+batch, names = sys.argv[1], sys.argv[2].split(',')
+J = json.load(open(f'prompts/{batch}.json'))
+os.makedirs('logs', exist_ok=True); os.makedirs(f'videos/{batch}', exist_ok=True)
+log = open(f'logs/wan_{batch}_{names[0]}.txt', 'w')
+def L(*a): print(*a, file=log, flush=True); print(*a, flush=True)
+W, H, NF = 480, 832, int(os.environ.get('NF', 49))
+pipe = WanImageToVideoPipeline.from_pretrained('FastVideo/FastWan2.2-TI2V-5B-FullAttn-Diffusers', torch_dtype=torch.bfloat16)
+pipe.vae.enable_tiling()
+te = pipe.text_encoder
+embeds = {}
+with torch.no_grad():
+    for n in names:
+        embeds[n] = pipe.encode_prompt(prompt=J['videos'][n]['prompt'], negative_prompt='', do_classifier_free_guidance=False, device='cpu')[0]
+pipe.text_encoder = None; del te; gc.collect()
+from spandrel import ModelLoader
+up = ModelLoader().load_from_file('/tmp/av3.pth').eval()
+for n in names:
+    t = time.time()
+    try:
+        img = Image.open(J['videos'][n]['image']).convert('RGB').resize((W, H), Image.LANCZOS)
+        fr = pipe(image=img, prompt_embeds=embeds[n], width=W, height=H, num_frames=NF, num_inference_steps=3, guidance_scale=1.0,
+                  generator=torch.Generator().manual_seed(7)).frames[0]
+        d = f'/tmp/up_{n}'; os.makedirs(d, exist_ok=True)
+        for i, f in enumerate(fr):
+            a = np.asarray(f); a = (a * 255).round().astype('uint8') if a.dtype != np.uint8 else a
+            x = torch.from_numpy(a.astype(np.float32) / 255).permute(2, 0, 1)[None]
+            with torch.no_grad(): o = up(x)[0].clamp(0, 1).permute(1, 2, 0).numpy()
+            Image.fromarray((o * 255).round().astype('uint8')).resize((1108, 1920), Image.LANCZOS).crop((14, 0, 1094, 1920)).save(f'{d}/{i:04d}.png')
+        subprocess.run([FF, '-y', '-loglevel', 'error', '-framerate', '24', '-i', f'{d}/%04d.png', '-c:v', 'libx264', '-crf', '16', '-pix_fmt', 'yuv420p', f'videos/{batch}/{n}.mp4'], check=True)
+        L('ok', n, round(time.time() - t), 's')
+    except Exception as e:
+        L('err', n, repr(e)[:300])
