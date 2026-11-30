@@ -25,7 +25,7 @@ for pf in sorted(glob.glob('prompts/*.json')):
     style = J.get('style', '')
     w, h = J.get('size', [768, 1344])
     os.makedirs(f'images/{b}', exist_ok=True)
-    for name, pr in J['images'].items():
+    for name, pr in J.get('images', {}).items():
         out = f'images/{b}/{name}.jpg'
         if os.path.exists(out):
             continue
