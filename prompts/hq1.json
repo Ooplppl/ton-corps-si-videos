@@ -1,0 +1,12 @@
+{
+ "upscale": "lanczos",
+ "model": "Wan-AI/Wan2.2-TI2V-5B-Diffusers",
+ "steps": 25,
+ "cfg": 4.0,
+ "videos": {
+  "s04": {
+   "image": "images/eureka2/s04.jpg",
+   "prompt": "The goldsmith slowly turns the golden laurel crown in his hands and smiles proudly, sparks drifting in the air, furnace glow flickering. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture on skin and clothes, salmon-pink skin, rosy red cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. Subtle, small, slow movements only; the character's face, proportions and colors never change; static or very slow camera."
+  }
+ }
+}

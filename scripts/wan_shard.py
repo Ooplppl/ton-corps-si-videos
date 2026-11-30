@@ -11,13 +11,14 @@ os.makedirs('logs', exist_ok=True); os.makedirs(f'videos/{batch}', exist_ok=True
 log = open(f'logs/wan_{batch}_{names[0]}.txt', 'w')
 def L(*a): print(*a, file=log, flush=True); print(*a, flush=True)
 W, H, NF = 480, 832, int(os.environ.get('NF', 49))
-pipe = WanImageToVideoPipeline.from_pretrained('FastVideo/FastWan2.2-TI2V-5B-FullAttn-Diffusers', torch_dtype=torch.bfloat16)
+MODEL = J.get('model', 'FastVideo/FastWan2.2-TI2V-5B-FullAttn-Diffusers'); STEPS = int(J.get('steps', 3)); CFG = float(J.get('cfg', 1.0))
+pipe = WanImageToVideoPipeline.from_pretrained(MODEL, torch_dtype=torch.bfloat16)
 pipe.vae.enable_tiling()
 te = pipe.text_encoder
 embeds = {}
 with torch.no_grad():
     for n in names:
-        embeds[n] = pipe.encode_prompt(prompt=J['videos'][n]['prompt'], negative_prompt='', do_classifier_free_guidance=False, device='cpu')[0]
+        embeds[n] = pipe.encode_prompt(prompt=J['videos'][n]['prompt'], negative_prompt=J.get('neg', 'color bleeding, color shift, oversaturated, blurry, deformed, morphing, flicker, 3D render, thick outlines'), do_classifier_free_guidance=CFG > 1, device='cpu')
 pipe.text_encoder = None; del te; gc.collect()
 from spandrel import ModelLoader
 up = ModelLoader().load_from_file('/tmp/av3.pth').eval()
@@ -25,7 +26,8 @@ for n in names:
     t = time.time()
     try:
         img = Image.open(J['videos'][n]['image']).convert('RGB').resize((W, H), Image.LANCZOS)
-        fr = pipe(image=img, prompt_embeds=embeds[n], width=W, height=H, num_frames=NF, num_inference_steps=3, guidance_scale=1.0,
+        pe, ne = embeds[n]
+        fr = pipe(image=img, prompt_embeds=pe, negative_prompt_embeds=ne if CFG > 1 else None, width=W, height=H, num_frames=NF, num_inference_steps=STEPS, guidance_scale=CFG,
                   generator=torch.Generator().manual_seed(7)).frames[0]
         d = f'/tmp/up_{n}'; os.makedirs(d, exist_ok=True)
         for i, f in enumerate(fr):
