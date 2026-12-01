@@ -1,6 +1,6 @@
 {
  "engine": "agnes",
- "try": 2,
+ "try": 3,
  "size": [
   768,
   1344
@@ -18,7 +18,7 @@
   "s05": "King Louis XVI and a crowd of nobles watching in the courtyard of Versailles",
   "s06": "the Montgolfier balloon (a huge egg-shaped hot air balloon of royal blue cloth covered with golden ornaments: gold suns, gold fleurs-de-lis and gold garlands, an open round neck at the bottom, no face, not striped, not multicolored) lifting off from a wooden platform in the courtyard of Versailles, a small round wicker cage hanging under it, crowd below",
   "s07": "the sheep, duck and rooster in the basket high in the sky above clouds",
-  "s08": "the Montgolfier balloon (a huge egg-shaped hot air balloon of royal blue cloth covered with golden ornaments: gold suns, gold fleurs-de-lis and gold garlands, an open round neck at the bottom, no face, not striped, not multicolored) flying high above green fields and a small village, seen from above, a small round wicker cage hanging under it",
+  "s08": "the Montgolfier balloon (a huge egg-shaped hot air balloon of royal blue cloth covered with golden ornaments: gold suns, gold fleurs-de-lis and gold garlands, an open round neck at the bottom, no face, not striped, not multicolored) flying high above green fields and a small village, seen from above, a small round wicker cage hanging under it, the cage holds only the sheep, the duck and the rooster, no person, no human face anywhere",
   "s09": "the basket landing in a field and farmers running towards it",
   "s10": "the sheep happily eating grass next to the landed basket",
   "s11": "two brave men in 18th-century coats stepping into a balloon basket",
@@ -33,7 +33,7 @@
   "s20": "close-up of the face of King Louis XVI (plump young man, white powdered wig, royal blue coat with gold embroidery, light blue sash) looking up at the sky in wonder, palace of Versailles behind him",
   "s21": "low angle shot of a crowd of 18th-century Parisians and courtiers pointing up at the sky, amazed",
   "s22": "the Montgolfier balloon (a huge egg-shaped hot air balloon of royal blue cloth covered with golden ornaments: gold suns, gold fleurs-de-lis and gold garlands, an open round neck at the bottom, no face, not striped, not multicolored) rising high above the palace of Versailles, seen from the ground, the crowd small below",
-  "s23": "a small round wicker cage landing between the trees of a forest, branches bending, leaves flying",
+  "s23": "a small round wicker cage landing between the trees of a forest, branches bending, leaves flying, the cage holds only the sheep, the duck and the rooster, no person, no human face anywhere",
   "s24": "close-up of a kind farmer in a straw hat gently lifting a red and orange rooster out of a small round wicker cage in a forest clearing",
   "s25": "close-up of the face of Etienne Montgolfier (slim man in his thirties, long face, dark brown hair tied in a short ponytail, dark brown 18th-century coat, white cravat) smiling with relief, golden sunset light"
  },
