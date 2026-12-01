@@ -31,3 +31,42 @@ Ajouts tirés de l'analyse de 3 shorts de référence (~71 s, vertical, ~35 visu
 15. **Personnages** : une mascotte récurrente qui réagit à tout (notre goutte), un héros humain, et des objets-personnages avec des répliques drôles dans des bulles (« On garde tout ! », « zzz… », « euh… »). Plusieurs copies d'un personnage pour montrer une foule.
 16. **Textes à l'écran** : titres d'option (« Option 1 »), gros chiffres dans des cartes (« 180 000 »), flèches avec pourcentages, cartes géographiques avec étiquettes de lieux, coche verte — toujours ajoutés dans le code.
 17. **À venir** (pas encore fait) : objets en fausse 3D isométrique, explosions / particules lumineuses, cartes du monde, plans en écran partagé plus fréquents.
+
+## Analyse détaillée de 10 shorts de référence (mesures)
+
+**Rythme mesuré** (images analysées 10 fois par seconde) :
+- Vrais changements de plan : **toutes les 3,5 à 6 s** (≈ une phrase / une idée).
+- Petits événements à l'écran (un objet entre, se transforme, un chiffre change, la caméra bouge) : **toutes les ~1 à 1,3 s**.
+- 25 à 45 % du temps, l'image est presque immobile : des **pauses** qui laissent lire. Les fonds bougent peu, le mouvement est sur le sujet.
+- La voix va vite : **≈ 3,2 mots/s** (en anglais). En français on vise 2,9-3,1 mots/s, presque sans blanc entre les phrases.
+→ Règle : **un décor par phrase**, et dans la phrase les éléments arrivent/changent **sur les mots clés**, au lieu de couper tout le temps.
+
+**Écriture des dialogues** (à adapter en français) :
+- La 1re phrase = le titre posé comme une question ou un défi (« Et si tu arrêtais de boire ? », « Ton corps peut-il… »).
+- On parle à « tu » et on met le spectateur dans la scène (« Tu commences à marcher. Bientôt, ça monte. Bizarre. »).
+- Une **image fil rouge** tout au long (la chorale de lumière → « une chorale qui chante avec la lumière »), reprise à la fin.
+- La mascotte sert d'exemple concret (« Si on écrase le canard… »).
+- **Petites blagues sèches** au milieu (« Si c'est le cas, va consulter. », « C'est les bananes. Non, vraiment. », « Pardon, le laser. »).
+- Chiffres concrets + comparaison drôle (« 25 milliards le gramme… 11 centimes par an »).
+- Fin = retournement qui redéfinit tout (« Un frigo n'a jamais fabriqué du froid… tu viens d'inventer la clim. »), pas de « abonne-toi » dans la voix.
+- Les personnages parlent par bulles courtes : « C'est parti ! », « Encore loin ? », « Bizarre… », « (rire) Je suis en danger. », « Encore ?! ».
+
+**Types de personnages** :
+- Une **mascotte animal** récurrente (un oiseau / canard aux couleurs vives), qui change de tenue selon le sujet (combinaison spatiale, capuche, blouse).
+- Des **objets avec un visage** : banane, atomes, photons qui chantent, sucre, frigo, thermomètre, soleil, planète.
+- Des **humains simples et variés** (enfants, scientifiques, homme d'affaires, foule), dessinés plats.
+- Des **animaux secondaires** (chat, pingouin) pour les gags.
+- Les foules = plusieurs copies du même personnage qui chantent / sautent ensemble.
+
+**Décors** :
+1. Ciels en dégradé + paysages simples (collines, cubes, pixels).
+2. Aplat saturé + motif (vagues, pois, zigzag, triangles, hexagones).
+3. Espace sombre avec étoiles / particules pour la science.
+4. Pièces intérieures plates et détaillées (cuisine, labo, salle de cours).
+5. Socles / plateformes en fausse 3D isométrique pour présenter un objet.
+6. Lignes de vitesse / zoom radial pour les moments intenses.
+7. Écran coupé en deux ou en diagonale, inserts ronds (loupes).
+
+**Transitions** : on reste dans le même décor pendant la phrase ; entre deux idées : balayage, zoom à travers un objet, rideau, flash blanc, objet qui traverse l'écran.
+
+**Son** (règles halal gardées) : pas d'instrument. Fond = chœurs vocaux qui **changent d'ambiance selon la partie** (mystère, curieux, tension, chaud, joyeux), pulsation vocale « dou-dou » pour les moments joyeux, ambiances naturelles (bulles d'eau, vent, battements de cœur), petits pops sur chaque apparition, souffle seulement aux changements de scène. **Fond très bas sous la voix** (≈ -30 dB par rapport à la voix), remonte légèrement dans les blancs.
