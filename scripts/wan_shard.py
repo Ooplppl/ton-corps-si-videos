@@ -3,6 +3,7 @@ import os, sys, json, time, gc, glob, subprocess, torch, numpy as np
 from PIL import Image
 from diffusers import WanImageToVideoPipeline
 import imageio_ffmpeg
+START = float(os.environ.get('SHARD_START', time.time())); os.environ['SHARD_START'] = str(START)
 FF = imageio_ffmpeg.get_ffmpeg_exe()
 torch.set_num_threads(os.cpu_count())
 batch, names = sys.argv[1], sys.argv[2].split(',')
@@ -22,7 +23,7 @@ if os.path.exists('prompts/priority.txt'):
                 fresh = os.path.exists(c) and now - float(open(c).read().strip() or 0) < 7 * 3600
                 if not os.path.exists(f'videos/{b}/{n}.mp4') and os.path.exists(f'images/{b}/{n}.jpg') and not fresh:
                     pick.append((b, n))
-            if pick: pick = [p for p in pick if p[0] == pick[0][0]][:3]; break
+            if pick: pick = pick[:1]; break
         if not pick: print('nothing left to animate'); sys.exit(0)
         os.makedirs('claims', exist_ok=True)
         for b, n in pick: open(f'claims/{b}_{n}', 'w').write(str(now))
@@ -76,3 +77,6 @@ for n in names:
     except Exception as e:
         L('err', n, repr(e)[:300])
 # go
+# priority mode: one shot per claim, then claim the next one while the job still has time
+if os.path.exists('prompts/priority.txt') and time.time() - START < 4 * 3600:
+    os.execv(sys.executable, [sys.executable] + sys.argv)
