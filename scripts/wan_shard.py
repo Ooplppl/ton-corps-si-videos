@@ -42,6 +42,13 @@ for n in names:
             im.resize((1108, 1920), Image.LANCZOS).crop((14, 0, 1094, 1920)).save(f'{d}/{i:04d}.png')
         subprocess.run([FF, '-y', '-loglevel', 'error', '-framerate', '24', '-i', f'{d}/%04d.png', '-c:v', 'libx264', '-crf', '16', '-pix_fmt', 'yuv420p', f'videos/{batch}/{n}.mp4'], check=True)
         L('ok', n, round(time.time() - t), 's')
+        # save each clip right away, so a job timeout never loses finished clips
+        sh = lambda c: subprocess.run(c, shell=True)
+        sh('git config user.email "actions@github.com"; git config user.name "anim-bot"')
+        sh(f'git add videos/{batch}/{n}.mp4 && git commit -qm "anim {batch} {n}"')
+        for _ in range(8):
+            if sh('git pull --rebase -q && git push -q').returncode == 0: break
+            time.sleep(7)
     except Exception as e:
         L('err', n, repr(e)[:300])
 # go

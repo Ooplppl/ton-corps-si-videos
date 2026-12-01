@@ -36,8 +36,8 @@ jobs:
           inc = []
           for bb in sorted(set(b for b, n in todo)):
               ns = [n for b, n in todo if b == bb]
-              for i in range(0, len(ns), 5):
-                  inc.append({'batch': bb, 'names': ','.join(ns[i:i + 5])})
+              for i in range(0, len(ns), 3):
+                  inc.append({'batch': bb, 'names': ','.join(ns[i:i + 3])})
           print('m=' + json.dumps({'include': inc} if inc else {'include': [{'batch': 'none', 'names': ''}]}))
           PY
   anim:
