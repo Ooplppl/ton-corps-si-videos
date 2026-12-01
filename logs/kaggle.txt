@@ -49,3 +49,19 @@ push  64/lib/python3.11/site-packages/kaggle/__init__.py", line 3, in <module>
     import six
 ModuleNotFoundError: No module named 'six'
 
+status raw: CANNOT ACCESS KERNEL 'TKTPAS4/TCS-WAN5B' (PERMISSION 'KERNELS.GET' WAS DENIED). THE MOST LIKELY CAUSE IS A WRONG KERNEL SLUG. THE BENCHMARK_TASK_SLUG RETURNED BY GET_BENCHMARK_LEADERBOARD DIFFERS FROM THE ACTUAL KERNEL SLUG — USE THE SLUG FROM THE NOTEBOOK URL (KAGGLE.COM/CODE/OWNER/KERNEL-SLUG), NOT FROM THE LEADERBOARD. IT CAN ALSO OCCUR IF THE NOTEBOOK IS PRIVATE.
+pending 25
+push with OAuth via a web-based authorization flow.
+No token to manage; credentials are cached locally for you.
+    kaggle auth login
+
+If you'd rather not use OAuth, generate an API token at
+  https://www.kaggle.com/settings/api  (click "Generate New Token" under "API")
+and supply it to the CLI in one of these ways:
+
+  Option A: Environment variable
+    export KAGGLE_API_TOKEN=xxxxxxxxxxxxxx  # token copied from the settings UI
+
+  Option B: API token file
+    Save the token to ~/.kaggle/access_token
+ 
