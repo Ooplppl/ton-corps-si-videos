@@ -82,3 +82,4 @@ for n in names:
 # priority mode: one shot per claim, then claim the next one while the job still has time
 if os.path.exists('prompts/priority.txt') and time.time() - START < 4 * 3600:
     os.execv(sys.executable, [sys.executable] + sys.argv)
+# run 2026-12-01T17:37:59

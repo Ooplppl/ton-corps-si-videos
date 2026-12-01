@@ -11,7 +11,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: anim-night
+  group: anim-${{ github.run_id }}
   cancel-in-progress: false
 jobs:
   plan:
