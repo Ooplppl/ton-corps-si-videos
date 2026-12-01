@@ -26,19 +26,21 @@ if AK.startswith('sk') and not AK.startswith('sk-'):
 log = open('logs/last.txt', 'w')
 for pf in sorted(glob.glob('prompts/*.json')):
     b = os.path.splitext(os.path.basename(pf))[0]
+    if os.environ.get('ONLY') and b != os.environ['ONLY']: continue
     J = json.load(open(pf))
     style = J.get('style', '')
     w, h = J.get('size', [768, 1344])
     os.makedirs(f'images/{b}', exist_ok=True)
     # v2: character sheets + a style key image, then every shot is drawn FROM those reference images
     jobs = []
+    KEYP = J.get('style_key_path', 'images/_style/key.jpg')
     if J.get('style_key'):
-        jobs.append(('images/_style/key.jpg', J['style_key'], []))
+        jobs.append((KEYP, J['style_key'], []))
     for k, cp in J.get('chars', {}).items():
-        jobs.append((f'images/{b}/ref_{k}.jpg', cp, ['images/_style/key.jpg'] if J.get('style_key') else []))
+        jobs.append((f'images/{b}/ref_{k}.jpg', cp, [KEYP] if J.get('style_key') else []))
     for name, pr in J.get('images', {}).items():
         if isinstance(pr, dict):
-            jobs.append((f'images/{b}/{name}.jpg', pr['prompt'], [f'images/{b}/ref_{k}.jpg' for k in pr.get('refs', [])] + (['images/_style/key.jpg'] if J.get('style_key') else [])))
+            jobs.append((f'images/{b}/{name}.jpg', pr['prompt'], [f'images/{b}/ref_{k}.jpg' for k in pr.get('refs', [])] + ([KEYP] if J.get('style_key') else [])))
         else:
             jobs.append((f'images/{b}/{name}.jpg', pr, None))
     for out, pr, refs in jobs:

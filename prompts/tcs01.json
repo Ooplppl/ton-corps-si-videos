@@ -1,0 +1,62 @@
+{
+ "engine": "agnes",
+ "size": [
+  768,
+  1344
+ ],
+ "style": "",
+ "img_ver": "v1",
+ "style_key": "style reference: a deep navy underwater cave with glowing cyan plants and floating bubbles, layered shapes. flat vector 2D illustration for an animated science explainer: smooth geometric shapes, bold silhouettes, no outlines, solid colours with one carefully chosen darker shadow colour, soft gradients only in skies and glows, saturated colours against deep dark backgrounds, playful and sophisticated, palette deep navy #09134B, indigo #180A59, royal blue #243CDB, purple #6535A8, cyan #22D7DA, warm orange #FF851D, pink #ED4BA4, yellow #FFD244, light blue #8CAAF7. No photorealism, no anime, no 3D render, no glossy AI look, no text, no letters, no watermark",
+ "chars": {
+  "DROP": "Character design of a cute original water-drop character: a rounded drop body in cyan (#22D7DA) with a lighter cyan belly, two big simple white oval eyes with round dark navy pupils, a tiny simple mouth, two small rounded stubby arms and two short stubby legs, a small white highlight on the top, front view, neutral happy expression. Isolated on a perfectly plain flat chroma green background (#00B140), nothing else in the image, the whole character fully visible and centred with wide margins. flat vector 2D illustration for an animated science explainer: smooth geometric shapes, bold silhouettes, no outlines, solid colours with one carefully chosen darker shadow colour, soft gradients only in skies and glows, saturated colours against deep dark backgrounds, playful and sophisticated, palette deep navy #09134B, indigo #180A59, royal blue #243CDB, purple #6535A8, cyan #22D7DA, warm orange #FF851D, pink #ED4BA4, yellow #FFD244, light blue #8CAAF7. No photorealism, no anime, no 3D render, no glossy AI look, no text, no letters, no watermark"
+ },
+ "images": {
+  "bg_ocean": {
+   "prompt": "Background plate, no characters: a giant stylised human silhouette seen from the side, filled to the brim with deep blue water and gentle waves inside it, standing in a dark navy void with tiny glowing particles, the water level and surface ripples clearly visible, vertical composition with the silhouette filling the frame. flat vector 2D illustration for an animated science explainer: smooth geometric shapes, bold silhouettes, no outlines, solid colours with one carefully chosen darker shadow colour, soft gradients only in skies and glows, saturated colours against deep dark backgrounds, playful and sophisticated, palette deep navy #09134B, indigo #180A59, royal blue #243CDB, purple #6535A8, cyan #22D7DA, warm orange #FF851D, pink #ED4BA4, yellow #FFD244, light blue #8CAAF7. No photorealism, no anime, no 3D render, no glossy AI look, no text, no letters, no watermark",
+   "refs": []
+  },
+  "bg_river": {
+   "prompt": "Background plate, no characters: inside the human body, a winding river of glowing royal-blue and pink liquid flowing through dark indigo tunnels with soft round cell shapes, layered depth, light at the end of the tunnel. flat vector 2D illustration for an animated science explainer: smooth geometric shapes, bold silhouettes, no outlines, solid colours with one carefully chosen darker shadow colour, soft gradients only in skies and glows, saturated colours against deep dark backgrounds, playful and sophisticated, palette deep navy #09134B, indigo #180A59, royal blue #243CDB, purple #6535A8, cyan #22D7DA, warm orange #FF851D, pink #ED4BA4, yellow #FFD244, light blue #8CAAF7. No photorealism, no anime, no 3D render, no glossy AI look, no text, no letters, no watermark",
+   "refs": []
+  },
+  "bg_brain": {
+   "prompt": "Background plate, no characters: inside a giant stylised brain control room, purple rounded walls shaped like brain folds, big round screens and glowing panels (blank, no text), a big round orange alarm light on the ceiling. flat vector 2D illustration for an animated science explainer: smooth geometric shapes, bold silhouettes, no outlines, solid colours with one carefully chosen darker shadow colour, soft gradients only in skies and glows, saturated colours against deep dark backgrounds, playful and sophisticated, palette deep navy #09134B, indigo #180A59, royal blue #243CDB, purple #6535A8, cyan #22D7DA, warm orange #FF851D, pink #ED4BA4, yellow #FFD244, light blue #8CAAF7. No photorealism, no anime, no 3D render, no glossy AI look, no text, no letters, no watermark",
+   "refs": []
+  },
+  "drop_happy": {
+   "prompt": "The same water-drop character as in reference image 1, waving one arm, big smile. Isolated on a perfectly plain flat chroma green background (#00B140), nothing else in the image, the whole character fully visible and centred with wide margins. flat vector 2D illustration for an animated science explainer: smooth geometric shapes, bold silhouettes, no outlines, solid colours with one carefully chosen darker shadow colour, soft gradients only in skies and glows, saturated colours against deep dark backgrounds, playful and sophisticated, palette deep navy #09134B, indigo #180A59, royal blue #243CDB, purple #6535A8, cyan #22D7DA, warm orange #FF851D, pink #ED4BA4, yellow #FFD244, light blue #8CAAF7. No photorealism, no anime, no 3D render, no glossy AI look, no text, no letters, no watermark",
+   "refs": [
+    "DROP"
+   ]
+  },
+  "drop_blink": {
+   "prompt": "The same water-drop character as in reference image 1, exact same pose, size and position as a neutral front view, but with both eyes closed (two simple curved lines). Isolated on a perfectly plain flat chroma green background (#00B140), nothing else in the image, the whole character fully visible and centred with wide margins. flat vector 2D illustration for an animated science explainer: smooth geometric shapes, bold silhouettes, no outlines, solid colours with one carefully chosen darker shadow colour, soft gradients only in skies and glows, saturated colours against deep dark backgrounds, playful and sophisticated, palette deep navy #09134B, indigo #180A59, royal blue #243CDB, purple #6535A8, cyan #22D7DA, warm orange #FF851D, pink #ED4BA4, yellow #FFD244, light blue #8CAAF7. No photorealism, no anime, no 3D render, no glossy AI look, no text, no letters, no watermark",
+   "refs": [
+    "DROP"
+   ]
+  },
+  "drop_worried": {
+   "prompt": "The same water-drop character as in reference image 1, worried expression, eyebrows raised, small sweat drop, arms raised. Isolated on a perfectly plain flat chroma green background (#00B140), nothing else in the image, the whole character fully visible and centred with wide margins. flat vector 2D illustration for an animated science explainer: smooth geometric shapes, bold silhouettes, no outlines, solid colours with one carefully chosen darker shadow colour, soft gradients only in skies and glows, saturated colours against deep dark backgrounds, playful and sophisticated, palette deep navy #09134B, indigo #180A59, royal blue #243CDB, purple #6535A8, cyan #22D7DA, warm orange #FF851D, pink #ED4BA4, yellow #FFD244, light blue #8CAAF7. No photorealism, no anime, no 3D render, no glossy AI look, no text, no letters, no watermark",
+   "refs": [
+    "DROP"
+   ]
+  },
+  "drop_run": {
+   "prompt": "The same water-drop character as in reference image 1, seen from the side running fast to the right, motion pose. Isolated on a perfectly plain flat chroma green background (#00B140), nothing else in the image, the whole character fully visible and centred with wide margins. flat vector 2D illustration for an animated science explainer: smooth geometric shapes, bold silhouettes, no outlines, solid colours with one carefully chosen darker shadow colour, soft gradients only in skies and glows, saturated colours against deep dark backgrounds, playful and sophisticated, palette deep navy #09134B, indigo #180A59, royal blue #243CDB, purple #6535A8, cyan #22D7DA, warm orange #FF851D, pink #ED4BA4, yellow #FFD244, light blue #8CAAF7. No photorealism, no anime, no 3D render, no glossy AI look, no text, no letters, no watermark",
+   "refs": [
+    "DROP"
+   ]
+  },
+  "drop_cargo": {
+   "prompt": "The same water-drop character as in reference image 1, carrying a small orange crate above its head with both arms, cheerful. Isolated on a perfectly plain flat chroma green background (#00B140), nothing else in the image, the whole character fully visible and centred with wide margins. flat vector 2D illustration for an animated science explainer: smooth geometric shapes, bold silhouettes, no outlines, solid colours with one carefully chosen darker shadow colour, soft gradients only in skies and glows, saturated colours against deep dark backgrounds, playful and sophisticated, palette deep navy #09134B, indigo #180A59, royal blue #243CDB, purple #6535A8, cyan #22D7DA, warm orange #FF851D, pink #ED4BA4, yellow #FFD244, light blue #8CAAF7. No photorealism, no anime, no 3D render, no glossy AI look, no text, no letters, no watermark",
+   "refs": [
+    "DROP"
+   ]
+  },
+  "brain_char": {
+   "prompt": "Character design of a cute original brain character: a rounded pink (#ED4BA4) brain with simple folds, two big white oval eyes with navy pupils, small mouth, tiny arms rubbing its eyes, tired. Isolated on a perfectly plain flat chroma green background (#00B140), nothing else in the image, the whole character fully visible and centred with wide margins. flat vector 2D illustration for an animated science explainer: smooth geometric shapes, bold silhouettes, no outlines, solid colours with one carefully chosen darker shadow colour, soft gradients only in skies and glows, saturated colours against deep dark backgrounds, playful and sophisticated, palette deep navy #09134B, indigo #180A59, royal blue #243CDB, purple #6535A8, cyan #22D7DA, warm orange #FF851D, pink #ED4BA4, yellow #FFD244, light blue #8CAAF7. No photorealism, no anime, no 3D render, no glossy AI look, no text, no letters, no watermark",
+   "refs": []
+  }
+ },
+ "style_key_path": "images/tcs01/_key.jpg"
+}

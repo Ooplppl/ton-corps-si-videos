@@ -1,0 +1,32 @@
+name: assets-tcs
+on:
+  push:
+    paths: ['prompts/tcs*.json']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: tcs-assets
+  cancel-in-progress: false
+jobs:
+  gen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - name: generate
+        env:
+          POLLINATIONS_TOKEN: ${{ secrets.POLLINATIONS_TOKEN }}
+          AGNES_API_KEY: ${{ secrets.AGNES_API_KEY }}
+        run: ONLY=tcs01 python3 scripts/gen.py
+      - name: commit images
+        run: |
+          git config user.email "actions@github.com"; git config user.name "images-bot"
+          git add images || true
+          git commit -m "images" || true
+          for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
+      - name: commit videos
+        run: |
+          git add videos logs || true
+          git commit -m "videos" || exit 0
+          for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
