@@ -21,3 +21,13 @@ Ajouts tirés de l'analyse de 3 shorts de référence (~71 s, vertical, ~35 visu
 - Images : Agnes gratuit, limité en nombre de demandes → générateur avec pause entre images et nouvelle tentative automatique en cas de limite (jamais de passage payant).
 - Animation : rebonds, clignements (image « yeux fermés »), écrasement/étirement, caméra virtuelle, transitions balayage / zoom à travers / aplat de couleur.
 - Son : voix 2, chœur vocal sans instrument (baisse sous la voix), bruitages (pops, souffles, gouttes, battements).
+
+## Ajouts après l'analyse de 4 shorts de plus (7 au total)
+
+11. **Rythme** : il se passe quelque chose toutes les ~1 à 2 secondes. Chaque nouveau plan démarre **sur un mot clé** de la voix (timing mot par mot avec faster-whisper), les étiquettes et bulles sortent sur le mot qu'elles illustrent. Sous-titres synchronisés mot par mot, 1 à 3 mots.
+12. **Fonds flashy et variés, faits dans le code** : aplats très saturés (rose vif, jaune, cyan, vert lime, orange, violet) avec motifs animés — rayons qui tournent, vagues, pois, zigzags, grille en perspective, blobs ondulants, coupe en diagonale, ciel étoilé. **Une palette différente à chaque plan**, jamais deux plans de suite pareils. Les grands décors IA sombres sont réservés à 4-6 moments (voyage dans le corps).
+13. **Gros sujet centré** sur fond simple, qui entre avec un rebond (ressort), puis respire / se dandine.
+14. **Effets d'impact** : flash blanc sur les révélations, tremblement d'écran sur les alarmes, zoom brusque, lumière rouge qui clignote, compteurs qui défilent.
+15. **Personnages** : une mascotte récurrente qui réagit à tout (notre goutte), un héros humain, et des objets-personnages avec des répliques drôles dans des bulles (« On garde tout ! », « zzz… », « euh… »). Plusieurs copies d'un personnage pour montrer une foule.
+16. **Textes à l'écran** : titres d'option (« Option 1 »), gros chiffres dans des cartes (« 180 000 »), flèches avec pourcentages, cartes géographiques avec étiquettes de lieux, coche verte — toujours ajoutés dans le code.
+17. **À venir** (pas encore fait) : objets en fausse 3D isométrique, explosions / particules lumineuses, cartes du monde, plans en écran partagé plus fréquents.
