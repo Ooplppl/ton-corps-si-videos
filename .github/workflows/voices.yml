@@ -1,0 +1,17 @@
+name: voices
+on:
+  push:
+    paths: ['scripts/voice_test.py']
+  workflow_dispatch:
+jobs:
+  v:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: pip install -q edge-tts piper-tts && python3 scripts/voice_test.py
+      - run: |
+          git config user.email "actions@github.com"; git config user.name "voice-bot"
+          git add voices; git commit -m "voice samples" || exit 0
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep 5; done
