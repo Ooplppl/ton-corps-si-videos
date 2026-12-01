@@ -20,7 +20,7 @@ if os.path.exists('prompts/priority.txt'):
             Jb = json.load(open(f'prompts/{b}.json'))
             for n in sorted(Jb.get('videos', {})):
                 c = f'claims/{b}_{n}'
-                fresh = os.path.exists(c) and now - float(open(c).read().strip() or 0) < 7 * 3600
+                fresh = os.path.exists(c) and now - float(open(c).read().strip() or 0) < 3 * 3600
                 if not os.path.exists(f'videos/{b}/{n}.mp4') and os.path.exists(f'images/{b}/{n}.jpg') and not fresh:
                     pick.append((b, n))
             if pick: pick = pick[:1]; break
