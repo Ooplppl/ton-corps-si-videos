@@ -31,7 +31,9 @@ for pf in [f'prompts/{b}.json' for b in os.environ.get('KAGGLE_ONLY', '').split(
     b = os.path.splitext(os.path.basename(pf))[0]
     J = json.load(open(pf))
     for name, v in J.get('videos', {}).items():
-        if os.path.exists(f'videos/{b}/{name}.mp4') or not os.path.exists(v['image']):
+        c = f'claims/{b}_{name}'
+        claimed = os.path.exists(c) and time.time() - float(open(c).read().strip() or 0) < 7 * 3600
+        if os.path.exists(f'videos/{b}/{name}.mp4') or not os.path.exists(v['image']) or claimed:
             continue
         jobs.append({'url': f'https://raw.githubusercontent.com/{repo}/main/' + v['image'], 'prompt': v['prompt'], 'out': f'{b}__{name}'})
 jobs = jobs[:int(os.environ.get('KAGGLE_MAX', '40'))]
