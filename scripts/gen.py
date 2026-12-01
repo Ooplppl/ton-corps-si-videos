@@ -44,14 +44,15 @@ for pf in sorted(glob.glob('prompts/*.json')):
     for out, pr, refs in jobs:
         name = os.path.basename(out)[:-4]
         os.makedirs(os.path.dirname(out), exist_ok=True)
-        if os.path.exists(out) and (refs is None or os.path.exists(out + '.v2')):
+        VER = '.' + J.get('img_ver', 'v2')
+        if os.path.exists(out) and (refs is None or os.path.exists(out + VER)):
             continue
         full = (pr + ', ' + style).strip(', ')
         if refs is not None and AK:
             refs = [r for r in refs if os.path.exists(r)]
             try:
                 data = agnes(full, w, h, AK, J.get('agnes_model', 'agnes-image-2.5-flash'), refs)
-                open(out, 'wb').write(data); open(out + '.v2', 'w').write(str(len(refs)))
+                open(out, 'wb').write(data); open(out + VER, 'w').write(str(len(refs)))
                 print('ok agnes-ref', out, len(refs), len(data), file=log, flush=True)
             except SystemExit as e:
                 print(str(e), file=log, flush=True); log.close(); print(open('logs/last.txt').read()); raise SystemExit(0)
