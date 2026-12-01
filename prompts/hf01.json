@@ -9,109 +9,209 @@
  "model": "Wan-AI/Wan2.2-TI2V-5B-Diffusers",
  "steps": 12,
  "cfg": 3.0,
- "style": "flat 2D illustration in the style of a modern European graphic novel and indie animated short film, thin precise black ink outlines, fine stippled dots and small hatching ticks for texture on skin, stubble and clothes, characters with warm salmon-beige skin, soft pink cheeks, natural noses exactly the same skin colour as the face (never a red nose, never a pink nose tip), well-drawn faces with small calm eyes, caricatured proportions, every person clearly separate, muted pastel palette of dusty periwinkle blue, coral pink, mustard yellow, olive green and cream, cool periwinkle-blue shadows and warm coral golden-hour sunlight with hard diagonal light shafts, soft haze and subtle film grain, cinematic composition, vertical 9:16, no text, no watermark",
+ "style": "bold modern European animated-film illustration, thick clean black ink outlines, flat cel shading with hard-edged shadow shapes, gritty ink hatching and halftone texture on clothes and hair, exaggerated graphic-novel proportions (big expressive hands, strong jaws, distinctive silhouettes), warm pink-salmon skin with a soft natural flush on cheeks and nose (a gradient, never a round red clown nose), well-drawn expressive faces, saturated complementary palette: deep indigo and periwinkle-blue shadows against hot coral, pink and golden-yellow light, dramatic cinematic lighting with sun shafts, rim light and long shadows, simple painterly backgrounds with depth haze, only a few characters per image, each clearly separate, cinematic camera angle, vertical 9:16, no text, no letters, no watermark",
+ "style_key": "style reference frame: a burly old fisherman with a grey moustache in a yellow raincoat standing on a wooden dock at sunset, seagulls, boats behind him, low camera angle, sun shafts",
+ "chars": {
+  "NAP": "character sheet of Napoleon Bonaparte (slim man of average height, short dark brown hair with a lock on the forehead, black bicorne hat, dark blue military coat with gold buttons, white breeches, black boots): one full-body view standing and one big close-up of the face, side by side, plain cream background, neutral pose",
+  "CAR": "character sheet of an English caricaturist (thin man, ginger sideburns, brown 1800s coat, white cravat): one full-body view standing and one big close-up of the face, side by side, plain cream background, neutral pose",
+  "GRE": "character sheet of very tall Imperial Guard grenadiers (giant men with tall black bearskin hats, dark blue coats with white straps): one full-body view standing and one big close-up of the face, side by side, plain cream background, neutral pose"
+ },
  "images": {
-  "s01": "an English caricaturist (thin man, ginger sideburns, brown 1800s coat, white cravat) at a wooden desk by candlelight in a London print shop, drawing with a quill, mischievous grin",
-  "s02": "close-up of an ink sketch on cream paper of a tiny cartoon man in a bicorne hat stamping his feet, quill and inkwell beside it, candlelight, no text",
-  "s03": "a crowd of 1800s English people in top hats and bonnets laughing in front of a print shop window on a London street",
-  "s04": "Napoleon Bonaparte (slim man of average height, short dark brown hair with a lock on the forehead, black bicorne hat, dark blue military coat with gold buttons, white breeches, black boots) standing alone on a green hill at sunset, hands behind his back, wind in his coat, looking far away",
-  "s05": "Napoleon Bonaparte (slim man of average height, short dark brown hair with a lock on the forehead, black bicorne hat, dark blue military coat with gold buttons, white breeches, black boots) close-up, raising one eyebrow, slightly offended, looking at the viewer",
-  "s06": "an old tailor measuring Napoleon Bonaparte (slim man of average height, short dark brown hair with a lock on the forehead, black bicorne hat, dark blue military coat with gold buttons, white breeches, black boots) with a long yellow measuring tape, Napoleon standing very straight, palace room",
-  "s07": "close-up of an old leather notebook, a yellow measuring tape and a quill on a wooden table, golden light, no text",
-  "s08": "two old wooden rulers side by side on a table, one clearly longer than the other, candlelight, no text",
-  "s09": "an English caricaturist (thin man, ginger sideburns, brown 1800s coat, white cravat) at his desk scratching his head, then laughing, holding a small paper",
-  "s10": "Napoleon Bonaparte (slim man of average height, short dark brown hair with a lock on the forehead, black bicorne hat, dark blue military coat with gold buttons, white breeches, black boots) standing next to an ordinary Parisian man in a brown coat, both exactly the same height, Paris street 1800s",
-  "s11": "Napoleon Bonaparte (slim man of average height, short dark brown hair with a lock on the forehead, black bicorne hat, dark blue military coat with gold buttons, white breeches, black boots) walking confidently in the courtyard of a Paris palace, morning light",
-  "s12": "Napoleon Bonaparte (slim man of average height, short dark brown hair with a lock on the forehead, black bicorne hat, dark blue military coat with gold buttons, white breeches, black boots) in a busy 1800s Paris market street among ordinary men of the same average height, blending in",
-  "s13": "Napoleon Bonaparte (slim man of average height, short dark brown hair with a lock on the forehead, black bicorne hat, dark blue military coat with gold buttons, white breeches, black boots) surrounded by very tall Imperial Guard grenadiers (giant men with tall black bearskin hats, dark blue coats with white straps) on a parade ground, he looks small among them",
-  "s14": "low angle on the tall black bearskin hats of very tall Imperial Guard grenadiers (giant men with tall black bearskin hats, dark blue coats with white straps) towering against a blue sky",
-  "s15": "wide shot of Napoleon Bonaparte (slim man of average height, short dark brown hair with a lock on the forehead, black bicorne hat, dark blue military coat with gold buttons, white breeches, black boots) between two very tall Imperial Guard grenadiers (giant men with tall black bearskin hats, dark blue coats with white straps), he looks up at them with a comic sigh",
-  "s16": "young soldiers around a campfire at night smiling and toasting with tin cups, Napoleon Bonaparte (slim man of average height, short dark brown hair with a lock on the forehead, black bicorne hat, dark blue military coat with gold buttons, white breeches, black boots) sitting with them, warm firelight",
-  "s17": "a young soldier saluting Napoleon Bonaparte (slim man of average height, short dark brown hair with a lock on the forehead, black bicorne hat, dark blue military coat with gold buttons, white breeches, black boots) with a warm smile, Napoleon smiling back",
-  "s18": "Napoleon Bonaparte (slim man of average height, short dark brown hair with a lock on the forehead, black bicorne hat, dark blue military coat with gold buttons, white breeches, black boots) holding a small caricature drawing and looking at it unimpressed, arms crossed",
-  "s19": "Napoleon Bonaparte (slim man of average height, short dark brown hair with a lock on the forehead, black bicorne hat, dark blue military coat with gold buttons, white breeches, black boots) walking away toward the sunset putting on his bicorne hat, golden light",
-  "s20": "Napoleon Bonaparte (slim man of average height, short dark brown hair with a lock on the forehead, black bicorne hat, dark blue military coat with gold buttons, white breeches, black boots) portrait in a golden palace room, confident, looking at the viewer with a slight smile"
+  "s01": {
+   "prompt": "Reference images: image 1 is the character sheet of an English caricaturist; the last reference image only shows the art style. Draw a NEW scene, keeping each character exactly as in its sheet (same face, hair, body, clothes, colours): an English caricaturist at a wooden desk by candlelight in a London print shop, drawing with a quill, mischievous grin",
+   "refs": [
+    "CAR"
+   ]
+  },
+  "s02": {
+   "prompt": "The reference image only shows the art style. Draw a NEW scene: close-up of an ink sketch on cream paper of a tiny cartoon man in a bicorne hat stamping his feet, quill and inkwell beside it, candlelight, no text",
+   "refs": []
+  },
+  "s03": {
+   "prompt": "The reference image only shows the art style. Draw a NEW scene: a crowd of 1800s English people in top hats and bonnets laughing in front of a print shop window on a London street",
+   "refs": []
+  },
+  "s04": {
+   "prompt": "Reference images: image 1 is the character sheet of Napoleon Bonaparte; the last reference image only shows the art style. Draw a NEW scene, keeping each character exactly as in its sheet (same face, hair, body, clothes, colours): Napoleon Bonaparte standing alone on a green hill at sunset, hands behind his back, wind in his coat, looking far away",
+   "refs": [
+    "NAP"
+   ]
+  },
+  "s05": {
+   "prompt": "Reference images: image 1 is the character sheet of Napoleon Bonaparte; the last reference image only shows the art style. Draw a NEW scene, keeping each character exactly as in its sheet (same face, hair, body, clothes, colours): Napoleon Bonaparte close-up, raising one eyebrow, slightly offended, looking at the viewer",
+   "refs": [
+    "NAP"
+   ]
+  },
+  "s06": {
+   "prompt": "Reference images: image 1 is the character sheet of Napoleon Bonaparte; the last reference image only shows the art style. Draw a NEW scene, keeping each character exactly as in its sheet (same face, hair, body, clothes, colours): an old tailor measuring Napoleon Bonaparte with a long yellow measuring tape, Napoleon standing very straight, palace room",
+   "refs": [
+    "NAP"
+   ]
+  },
+  "s07": {
+   "prompt": "The reference image only shows the art style. Draw a NEW scene: close-up of an old leather notebook, a yellow measuring tape and a quill on a wooden table, golden light, no text",
+   "refs": []
+  },
+  "s08": {
+   "prompt": "The reference image only shows the art style. Draw a NEW scene: two old wooden rulers side by side on a table, one clearly longer than the other, candlelight, no text",
+   "refs": []
+  },
+  "s09": {
+   "prompt": "Reference images: image 1 is the character sheet of an English caricaturist; the last reference image only shows the art style. Draw a NEW scene, keeping each character exactly as in its sheet (same face, hair, body, clothes, colours): an English caricaturist at his desk scratching his head, then laughing, holding a small paper",
+   "refs": [
+    "CAR"
+   ]
+  },
+  "s10": {
+   "prompt": "Reference images: image 1 is the character sheet of Napoleon Bonaparte; the last reference image only shows the art style. Draw a NEW scene, keeping each character exactly as in its sheet (same face, hair, body, clothes, colours): Napoleon Bonaparte standing next to an ordinary Parisian man in a brown coat, both exactly the same height, Paris street 1800s",
+   "refs": [
+    "NAP"
+   ]
+  },
+  "s11": {
+   "prompt": "Reference images: image 1 is the character sheet of Napoleon Bonaparte; the last reference image only shows the art style. Draw a NEW scene, keeping each character exactly as in its sheet (same face, hair, body, clothes, colours): Napoleon Bonaparte walking confidently in the courtyard of a Paris palace, morning light",
+   "refs": [
+    "NAP"
+   ]
+  },
+  "s12": {
+   "prompt": "Reference images: image 1 is the character sheet of Napoleon Bonaparte; the last reference image only shows the art style. Draw a NEW scene, keeping each character exactly as in its sheet (same face, hair, body, clothes, colours): Napoleon Bonaparte in a busy 1800s Paris market street among ordinary men of the same average height, blending in",
+   "refs": [
+    "NAP"
+   ]
+  },
+  "s13": {
+   "prompt": "Reference images: image 1 is the character sheet of Napoleon Bonaparte; image 2 is the character sheet of very tall Imperial Guard grenadiers; the last reference image only shows the art style. Draw a NEW scene, keeping each character exactly as in its sheet (same face, hair, body, clothes, colours): Napoleon Bonaparte surrounded by very tall Imperial Guard grenadiers on a parade ground, he looks small among them",
+   "refs": [
+    "NAP",
+    "GRE"
+   ]
+  },
+  "s14": {
+   "prompt": "Reference images: image 1 is the character sheet of very tall Imperial Guard grenadiers; the last reference image only shows the art style. Draw a NEW scene, keeping each character exactly as in its sheet (same face, hair, body, clothes, colours): low angle on the tall black bearskin hats of very tall Imperial Guard grenadiers towering against a blue sky",
+   "refs": [
+    "GRE"
+   ]
+  },
+  "s15": {
+   "prompt": "Reference images: image 1 is the character sheet of Napoleon Bonaparte; image 2 is the character sheet of very tall Imperial Guard grenadiers; the last reference image only shows the art style. Draw a NEW scene, keeping each character exactly as in its sheet (same face, hair, body, clothes, colours): wide shot of Napoleon Bonaparte between two very tall Imperial Guard grenadiers, he looks up at them with a comic sigh",
+   "refs": [
+    "NAP",
+    "GRE"
+   ]
+  },
+  "s16": {
+   "prompt": "Reference images: image 1 is the character sheet of Napoleon Bonaparte; the last reference image only shows the art style. Draw a NEW scene, keeping each character exactly as in its sheet (same face, hair, body, clothes, colours): young soldiers around a campfire at night smiling and toasting with tin cups, Napoleon Bonaparte sitting with them, warm firelight",
+   "refs": [
+    "NAP"
+   ]
+  },
+  "s17": {
+   "prompt": "Reference images: image 1 is the character sheet of Napoleon Bonaparte; the last reference image only shows the art style. Draw a NEW scene, keeping each character exactly as in its sheet (same face, hair, body, clothes, colours): a young soldier saluting Napoleon Bonaparte with a warm smile, Napoleon smiling back",
+   "refs": [
+    "NAP"
+   ]
+  },
+  "s18": {
+   "prompt": "Reference images: image 1 is the character sheet of Napoleon Bonaparte; the last reference image only shows the art style. Draw a NEW scene, keeping each character exactly as in its sheet (same face, hair, body, clothes, colours): Napoleon Bonaparte holding a small caricature drawing and looking at it unimpressed, arms crossed",
+   "refs": [
+    "NAP"
+   ]
+  },
+  "s19": {
+   "prompt": "Reference images: image 1 is the character sheet of Napoleon Bonaparte; the last reference image only shows the art style. Draw a NEW scene, keeping each character exactly as in its sheet (same face, hair, body, clothes, colours): Napoleon Bonaparte walking away toward the sunset putting on his bicorne hat, golden light",
+   "refs": [
+    "NAP"
+   ]
+  },
+  "s20": {
+   "prompt": "Reference images: image 1 is the character sheet of Napoleon Bonaparte; the last reference image only shows the art style. Draw a NEW scene, keeping each character exactly as in its sheet (same face, hair, body, clothes, colours): Napoleon Bonaparte portrait in a golden palace room, confident, looking at the viewer with a slight smile",
+   "refs": [
+    "NAP"
+   ]
+  }
  },
  "videos": {
   "s01": {
    "image": "images/hf01/s01.jpg",
-   "prompt": "the caricaturist draws quickly and chuckles, slow push-in. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "the caricaturist draws quickly and chuckles, slow push-in. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s02": {
    "image": "images/hf01/s02.jpg",
-   "prompt": "the candle flame flickers, the quill moves slightly, slow push-in. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "the candle flame flickers, the quill moves slightly, slow push-in. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s03": {
    "image": "images/hf01/s03.jpg",
-   "prompt": "the people laugh and point at the window, slight camera pan. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "the people laugh and point at the window, slight camera pan. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s04": {
    "image": "images/hf01/s04.jpg",
-   "prompt": "wind moves his coat, slow push-in. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "wind moves his coat, slow push-in. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s05": {
    "image": "images/hf01/s05.jpg",
-   "prompt": "he raises an eyebrow and crosses his arms, subtle. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "he raises an eyebrow and crosses his arms, subtle. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s06": {
    "image": "images/hf01/s06.jpg",
-   "prompt": "the tailor pulls the tape up, Napoleon stands proudly. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "the tailor pulls the tape up, Napoleon stands proudly. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s07": {
    "image": "images/hf01/s07.jpg",
-   "prompt": "the tape slowly unrolls, light shafts move, slow push-in. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "the tape slowly unrolls, light shafts move, slow push-in. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s08": {
    "image": "images/hf01/s08.jpg",
-   "prompt": "slow camera slide along the two rulers. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "slow camera slide along the two rulers. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s09": {
    "image": "images/hf01/s09.jpg",
-   "prompt": "he scratches his head then bursts out laughing. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "he scratches his head then bursts out laughing. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s10": {
    "image": "images/hf01/s10.jpg",
-   "prompt": "both men turn their heads to each other, slow push-in. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "both men turn their heads to each other, slow push-in. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s11": {
    "image": "images/hf01/s11.jpg",
-   "prompt": "he walks forward confidently, tracking shot. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "he walks forward confidently, tracking shot. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s12": {
    "image": "images/hf01/s12.jpg",
-   "prompt": "people pass by, Napoleon looks around, slight pan. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "people pass by, Napoleon looks around, slight pan. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s13": {
    "image": "images/hf01/s13.jpg",
-   "prompt": "the grenadiers stand still, Napoleon looks up at them, slow tilt up. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "the grenadiers stand still, Napoleon looks up at them, slow tilt up. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s14": {
    "image": "images/hf01/s14.jpg",
-   "prompt": "slow tilt up along the tall hats. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "slow tilt up along the tall hats. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s15": {
    "image": "images/hf01/s15.jpg",
-   "prompt": "Napoleon sighs and adjusts his hat, comic. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "Napoleon sighs and adjusts his hat, comic. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s16": {
    "image": "images/hf01/s16.jpg",
-   "prompt": "the fire flickers, the soldiers laugh and raise their cups. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "the fire flickers, the soldiers laugh and raise their cups. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s17": {
    "image": "images/hf01/s17.jpg",
-   "prompt": "the soldier salutes, Napoleon nods with a smile. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "the soldier salutes, Napoleon nods with a smile. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s18": {
    "image": "images/hf01/s18.jpg",
-   "prompt": "he looks at the drawing and shrugs. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "he looks at the drawing and shrugs. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s19": {
    "image": "images/hf01/s19.jpg",
-   "prompt": "he walks away and puts on his hat, slow pull-back. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "he walks away and puts on his hat, slow pull-back. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s20": {
    "image": "images/hf01/s20.jpg",
-   "prompt": "he smiles slightly, slow push-in. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "he smiles slightly, slow push-in. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   }
  }
 }

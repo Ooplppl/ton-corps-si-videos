@@ -2,8 +2,13 @@
 import json, os, glob, time, urllib.request, urllib.parse, random
 
 import base64
-def agnes(prompt, w, h, key, model):
-    body = json.dumps({"model": model, "prompt": prompt, "size": f"{w}x{h}", "n": 1}).encode()
+def agnes(prompt, w, h, key, model, refs=None):
+    b0 = {"model": model, "prompt": prompt, "size": f"{w}x{h}", "n": 1}
+    if refs:  # reference images (characters + style key) -> consistent characters
+        b0 = {"model": model, "prompt": prompt, "size": "2K", "ratio": "9:16", "n": 1,
+              "extra_body": {"image": ['data:image/jpeg;base64,' + base64.b64encode(open(r, 'rb').read()).decode() for r in refs],
+                             "response_format": "b64_json"}}
+    body = json.dumps(b0).encode()
     req = urllib.request.Request('https://apihub.agnes-ai.com/v1/images/generations', data=body,
                                  headers={'Authorization': 'Bearer ' + key, 'Content-Type': 'application/json', 'User-Agent': 'Mozilla/5.0'})
     r = json.loads(urllib.request.urlopen(req, timeout=300).read())
@@ -25,11 +30,38 @@ for pf in sorted(glob.glob('prompts/*.json')):
     style = J.get('style', '')
     w, h = J.get('size', [768, 1344])
     os.makedirs(f'images/{b}', exist_ok=True)
+    # v2: character sheets + a style key image, then every shot is drawn FROM those reference images
+    jobs = []
+    if J.get('style_key'):
+        jobs.append(('images/_style/key.jpg', J['style_key'], []))
+    for k, cp in J.get('chars', {}).items():
+        jobs.append((f'images/{b}/ref_{k}.jpg', cp, ['images/_style/key.jpg'] if J.get('style_key') else []))
     for name, pr in J.get('images', {}).items():
-        out = f'images/{b}/{name}.jpg'
-        if os.path.exists(out):
+        if isinstance(pr, dict):
+            jobs.append((f'images/{b}/{name}.jpg', pr['prompt'], [f'images/{b}/ref_{k}.jpg' for k in pr.get('refs', [])] + (['images/_style/key.jpg'] if J.get('style_key') else [])))
+        else:
+            jobs.append((f'images/{b}/{name}.jpg', pr, None))
+    for out, pr, refs in jobs:
+        name = os.path.basename(out)[:-4]
+        os.makedirs(os.path.dirname(out), exist_ok=True)
+        if os.path.exists(out) and (refs is None or os.path.exists(out + '.v2')):
             continue
         full = (pr + ', ' + style).strip(', ')
+        if refs is not None and AK:
+            refs = [r for r in refs if os.path.exists(r)]
+            try:
+                data = agnes(full, w, h, AK, J.get('agnes_model', 'agnes-image-2.5-flash'), refs)
+                open(out, 'wb').write(data); open(out + '.v2', 'w').write(str(len(refs)))
+                print('ok agnes-ref', out, len(refs), len(data), file=log, flush=True)
+            except SystemExit as e:
+                print(str(e), file=log, flush=True); log.close(); print(open('logs/last.txt').read()); raise SystemExit(0)
+            except Exception as e:
+                body = ''
+                try: body = e.read().decode('utf8', 'ignore')[:300]
+                except Exception: pass
+                print('err agnes-ref', out, repr(e)[:200], body, file=log, flush=True)
+            time.sleep(3)
+            continue
         seed = J.get('seed', 7)
         tok = os.environ.get('POLLINATIONS_TOKEN', '').strip()
         base = 'https://gen.pollinations.ai/image/' if tok else 'https://image.pollinations.ai/prompt/'

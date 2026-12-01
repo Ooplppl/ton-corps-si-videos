@@ -9,109 +9,193 @@
  "model": "Wan-AI/Wan2.2-TI2V-5B-Diffusers",
  "steps": 12,
  "cfg": 3.0,
- "style": "flat 2D illustration in the style of a modern European graphic novel and indie animated short film, thin precise black ink outlines, fine stippled dots and small hatching ticks for texture on skin, stubble and clothes, characters with warm salmon-beige skin, soft pink cheeks, natural noses exactly the same skin colour as the face (never a red nose, never a pink nose tip), well-drawn faces with small calm eyes, caricatured proportions, every person clearly separate, muted pastel palette of dusty periwinkle blue, coral pink, mustard yellow, olive green and cream, cool periwinkle-blue shadows and warm coral golden-hour sunlight with hard diagonal light shafts, soft haze and subtle film grain, cinematic composition, vertical 9:16, no text, no watermark",
+ "style": "bold modern European animated-film illustration, thick clean black ink outlines, flat cel shading with hard-edged shadow shapes, gritty ink hatching and halftone texture on clothes and hair, exaggerated graphic-novel proportions (big expressive hands, strong jaws, distinctive silhouettes), warm pink-salmon skin with a soft natural flush on cheeks and nose (a gradient, never a round red clown nose), well-drawn expressive faces, saturated complementary palette: deep indigo and periwinkle-blue shadows against hot coral, pink and golden-yellow light, dramatic cinematic lighting with sun shafts, rim light and long shadows, simple painterly backgrounds with depth haze, only a few characters per image, each clearly separate, cinematic camera angle, vertical 9:16, no text, no letters, no watermark",
+ "style_key": "style reference frame: a burly old fisherman with a grey moustache in a yellow raincoat standing on a wooden dock at sunset, seagulls, boats behind him, low camera angle, sun shafts",
+ "chars": {
+  "RIQ": "character sheet of Pierre-Paul Riquet (man around sixty, long curly grey wig, kind wrinkled face, brown 17th-century coat with a lace collar): one full-body view standing and one big close-up of the face, side by side, plain cream background, neutral pose"
+ },
  "images": {
-  "s01": "Pierre-Paul Riquet (man around sixty, long curly grey wig, kind wrinkled face, brown 17th-century coat with a lace collar) standing on a green hill in southern France at golden hour, looking at the valley, wind in his coat",
-  "s02": "Pierre-Paul Riquet (man around sixty, long curly grey wig, kind wrinkled face, brown 17th-century coat with a lace collar) close-up with a dreamy, determined look",
-  "s03": "Pierre-Paul Riquet (man around sixty, long curly grey wig, kind wrinkled face, brown 17th-century coat with a lace collar) at a wooden table drawing a long line on a map with a quill, candlelight",
-  "s04": "a painted parchment map with the sea on one side and the ocean on the other and a dotted line across the land, little ships, no text",
-  "s05": "sailing ships on a stormy sea going around a rocky coast far away",
-  "s06": "noblemen in wigs laughing and shaking their heads at Pierre-Paul Riquet (man around sixty, long curly grey wig, kind wrinkled face, brown 17th-century coat with a lace collar), who stays calm",
-  "s07": "Pierre-Paul Riquet (man around sixty, long curly grey wig, kind wrinkled face, brown 17th-century coat with a lace collar) at the foot of a hill pointing up, puzzled workers holding a bucket of water",
-  "s08": "a small stream of water running downhill among stones, sunlight",
-  "s09": "Pierre-Paul Riquet (man around sixty, long curly grey wig, kind wrinkled face, brown 17th-century coat with a lace collar) walking in a dark green mountain forest with small mountain streams",
-  "s10": "workers building a stone dam, a big reservoir lake filling with water behind it",
-  "s11": "hundreds of workers, men and women, digging a long trench with shovels and wheelbarrows, sunny countryside",
-  "s12": "Pierre-Paul Riquet (man around sixty, long curly grey wig, kind wrinkled face, brown 17th-century coat with a lace collar) handing coins to smiling workers under the rain",
-  "s13": "Pierre-Paul Riquet (man around sixty, long curly grey wig, kind wrinkled face, brown 17th-century coat with a lace collar) opening an empty wooden chest, sad but determined",
-  "s14": "a stone canal lock with wooden gates, water flowing in, a barge entering",
-  "s15": "a stone bridge carrying a canal over a river, workers finishing it",
-  "s16": "Pierre-Paul Riquet (man around sixty, long curly grey wig, kind wrinkled face, brown 17th-century coat with a lace collar) sitting tired in an armchair by a window, canal plans on his lap, sunset, gentle",
-  "s17": "the first decorated barge with flags sailing on a new canal, crowds cheering on the banks",
-  "s18": "a young man in a brown coat standing on the first barge, looking up at the sky with emotion",
-  "s19": "a peaceful canal lined with tall plane trees, a barge gliding, dappled light",
-  "s20": "Pierre-Paul Riquet (man around sixty, long curly grey wig, kind wrinkled face, brown 17th-century coat with a lace collar) smiling at the viewer on a canal bank, golden light"
+  "s01": {
+   "prompt": "Reference images: image 1 is the character sheet of Pierre-Paul Riquet; the last reference image only shows the art style. Draw a NEW scene, keeping each character exactly as in its sheet (same face, hair, body, clothes, colours): Pierre-Paul Riquet standing on a green hill in southern France at golden hour, looking at the valley, wind in his coat",
+   "refs": [
+    "RIQ"
+   ]
+  },
+  "s02": {
+   "prompt": "Reference images: image 1 is the character sheet of Pierre-Paul Riquet; the last reference image only shows the art style. Draw a NEW scene, keeping each character exactly as in its sheet (same face, hair, body, clothes, colours): Pierre-Paul Riquet close-up with a dreamy, determined look",
+   "refs": [
+    "RIQ"
+   ]
+  },
+  "s03": {
+   "prompt": "Reference images: image 1 is the character sheet of Pierre-Paul Riquet; the last reference image only shows the art style. Draw a NEW scene, keeping each character exactly as in its sheet (same face, hair, body, clothes, colours): Pierre-Paul Riquet at a wooden table drawing a long line on a map with a quill, candlelight",
+   "refs": [
+    "RIQ"
+   ]
+  },
+  "s04": {
+   "prompt": "The reference image only shows the art style. Draw a NEW scene: a painted parchment map with the sea on one side and the ocean on the other and a dotted line across the land, little ships, no text",
+   "refs": []
+  },
+  "s05": {
+   "prompt": "The reference image only shows the art style. Draw a NEW scene: sailing ships on a stormy sea going around a rocky coast far away",
+   "refs": []
+  },
+  "s06": {
+   "prompt": "Reference images: image 1 is the character sheet of Pierre-Paul Riquet; the last reference image only shows the art style. Draw a NEW scene, keeping each character exactly as in its sheet (same face, hair, body, clothes, colours): noblemen in wigs laughing and shaking their heads at Pierre-Paul Riquet, who stays calm",
+   "refs": [
+    "RIQ"
+   ]
+  },
+  "s07": {
+   "prompt": "Reference images: image 1 is the character sheet of Pierre-Paul Riquet; the last reference image only shows the art style. Draw a NEW scene, keeping each character exactly as in its sheet (same face, hair, body, clothes, colours): Pierre-Paul Riquet at the foot of a hill pointing up, puzzled workers holding a bucket of water",
+   "refs": [
+    "RIQ"
+   ]
+  },
+  "s08": {
+   "prompt": "The reference image only shows the art style. Draw a NEW scene: a small stream of water running downhill among stones, sunlight",
+   "refs": []
+  },
+  "s09": {
+   "prompt": "Reference images: image 1 is the character sheet of Pierre-Paul Riquet; the last reference image only shows the art style. Draw a NEW scene, keeping each character exactly as in its sheet (same face, hair, body, clothes, colours): Pierre-Paul Riquet walking in a dark green mountain forest with small mountain streams",
+   "refs": [
+    "RIQ"
+   ]
+  },
+  "s10": {
+   "prompt": "The reference image only shows the art style. Draw a NEW scene: workers building a stone dam, a big reservoir lake filling with water behind it",
+   "refs": []
+  },
+  "s11": {
+   "prompt": "The reference image only shows the art style. Draw a NEW scene: hundreds of workers, men and women, digging a long trench with shovels and wheelbarrows, sunny countryside",
+   "refs": []
+  },
+  "s12": {
+   "prompt": "Reference images: image 1 is the character sheet of Pierre-Paul Riquet; the last reference image only shows the art style. Draw a NEW scene, keeping each character exactly as in its sheet (same face, hair, body, clothes, colours): Pierre-Paul Riquet handing coins to smiling workers under the rain",
+   "refs": [
+    "RIQ"
+   ]
+  },
+  "s13": {
+   "prompt": "Reference images: image 1 is the character sheet of Pierre-Paul Riquet; the last reference image only shows the art style. Draw a NEW scene, keeping each character exactly as in its sheet (same face, hair, body, clothes, colours): Pierre-Paul Riquet opening an empty wooden chest, sad but determined",
+   "refs": [
+    "RIQ"
+   ]
+  },
+  "s14": {
+   "prompt": "The reference image only shows the art style. Draw a NEW scene: a stone canal lock with wooden gates, water flowing in, a barge entering",
+   "refs": []
+  },
+  "s15": {
+   "prompt": "The reference image only shows the art style. Draw a NEW scene: a stone bridge carrying a canal over a river, workers finishing it",
+   "refs": []
+  },
+  "s16": {
+   "prompt": "Reference images: image 1 is the character sheet of Pierre-Paul Riquet; the last reference image only shows the art style. Draw a NEW scene, keeping each character exactly as in its sheet (same face, hair, body, clothes, colours): Pierre-Paul Riquet sitting tired in an armchair by a window, canal plans on his lap, sunset, gentle",
+   "refs": [
+    "RIQ"
+   ]
+  },
+  "s17": {
+   "prompt": "The reference image only shows the art style. Draw a NEW scene: the first decorated barge with flags sailing on a new canal, crowds cheering on the banks",
+   "refs": []
+  },
+  "s18": {
+   "prompt": "The reference image only shows the art style. Draw a NEW scene: a young man in a brown coat standing on the first barge, looking up at the sky with emotion",
+   "refs": []
+  },
+  "s19": {
+   "prompt": "The reference image only shows the art style. Draw a NEW scene: a peaceful canal lined with tall plane trees, a barge gliding, dappled light",
+   "refs": []
+  },
+  "s20": {
+   "prompt": "Reference images: image 1 is the character sheet of Pierre-Paul Riquet; the last reference image only shows the art style. Draw a NEW scene, keeping each character exactly as in its sheet (same face, hair, body, clothes, colours): Pierre-Paul Riquet smiling at the viewer on a canal bank, golden light",
+   "refs": [
+    "RIQ"
+   ]
+  }
  },
  "videos": {
   "s01": {
    "image": "images/hf10/s01.jpg",
-   "prompt": "the wind moves his coat, slow push-in. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "the wind moves his coat, slow push-in. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s02": {
    "image": "images/hf10/s02.jpg",
-   "prompt": "he narrows his eyes and smiles. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "he narrows his eyes and smiles. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s03": {
    "image": "images/hf10/s03.jpg",
-   "prompt": "the quill draws, the candle flickers. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "the quill draws, the candle flickers. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s04": {
    "image": "images/hf10/s04.jpg",
-   "prompt": "slow push-in along the dotted line. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "slow push-in along the dotted line. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s05": {
    "image": "images/hf10/s05.jpg",
-   "prompt": "the ships rock on the waves. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "the ships rock on the waves. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s06": {
    "image": "images/hf10/s06.jpg",
-   "prompt": "the noblemen laugh, Riquet stays calm. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "the noblemen laugh, Riquet stays calm. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s07": {
    "image": "images/hf10/s07.jpg",
-   "prompt": "he points up, the workers scratch their heads. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "he points up, the workers scratch their heads. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s08": {
    "image": "images/hf10/s08.jpg",
-   "prompt": "the water flows, light sparkles. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "the water flows, light sparkles. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s09": {
    "image": "images/hf10/s09.jpg",
-   "prompt": "he walks forward, the streams flow. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "he walks forward, the streams flow. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s10": {
    "image": "images/hf10/s10.jpg",
-   "prompt": "the water rises, workers lift stones. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "the water rises, workers lift stones. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s11": {
    "image": "images/hf10/s11.jpg",
-   "prompt": "the workers dig, wheelbarrows roll. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "the workers dig, wheelbarrows roll. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s12": {
    "image": "images/hf10/s12.jpg",
-   "prompt": "rain falls, workers smile and take the coins. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "rain falls, workers smile and take the coins. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s13": {
    "image": "images/hf10/s13.jpg",
-   "prompt": "he opens the empty chest and sighs. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "he opens the empty chest and sighs. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s14": {
    "image": "images/hf10/s14.jpg",
-   "prompt": "the gates open, water flows. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "the gates open, water flows. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s15": {
    "image": "images/hf10/s15.jpg",
-   "prompt": "slow pan along the bridge. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "slow pan along the bridge. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s16": {
    "image": "images/hf10/s16.jpg",
-   "prompt": "he closes his eyes peacefully, sunset light. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "he closes his eyes peacefully, sunset light. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s17": {
    "image": "images/hf10/s17.jpg",
-   "prompt": "the barge glides, people cheer. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "the barge glides, people cheer. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s18": {
    "image": "images/hf10/s18.jpg",
-   "prompt": "he looks up, the flags wave. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "he looks up, the flags wave. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s19": {
    "image": "images/hf10/s19.jpg",
-   "prompt": "the barge glides, leaves move. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "the barge glides, leaves move. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s20": {
    "image": "images/hf10/s20.jpg",
-   "prompt": "he smiles and tips his head. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "he smiles and tips his head. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   }
  }
 }

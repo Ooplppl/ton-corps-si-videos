@@ -9,109 +9,197 @@
  "model": "Wan-AI/Wan2.2-TI2V-5B-Diffusers",
  "steps": 12,
  "cfg": 3.0,
- "style": "flat 2D illustration in the style of a modern European graphic novel and indie animated short film, thin precise black ink outlines, fine stippled dots and small hatching ticks for texture on skin, stubble and clothes, characters with warm salmon-beige skin, soft pink cheeks, natural noses exactly the same skin colour as the face (never a red nose, never a pink nose tip), well-drawn faces with small calm eyes, caricatured proportions, every person clearly separate, muted pastel palette of dusty periwinkle blue, coral pink, mustard yellow, olive green and cream, cool periwinkle-blue shadows and warm coral golden-hour sunlight with hard diagonal light shafts, soft haze and subtle film grain, cinematic composition, vertical 9:16, no text, no watermark",
+ "style": "bold modern European animated-film illustration, thick clean black ink outlines, flat cel shading with hard-edged shadow shapes, gritty ink hatching and halftone texture on clothes and hair, exaggerated graphic-novel proportions (big expressive hands, strong jaws, distinctive silhouettes), warm pink-salmon skin with a soft natural flush on cheeks and nose (a gradient, never a round red clown nose), well-drawn expressive faces, saturated complementary palette: deep indigo and periwinkle-blue shadows against hot coral, pink and golden-yellow light, dramatic cinematic lighting with sun shafts, rim light and long shadows, simple painterly backgrounds with depth haze, only a few characters per image, each clearly separate, cinematic camera angle, vertical 9:16, no text, no letters, no watermark",
+ "style_key": "style reference frame: a burly old fisherman with a grey moustache in a yellow raincoat standing on a wooden dock at sunset, seagulls, boats behind him, low camera angle, sun shafts",
+ "chars": {
+  "LOU": "character sheet of King Louis XIV (tall man, very long curly black wig, rich golden embroidered coat, red heels): one full-body view standing and one big close-up of the face, side by side, plain cream background, neutral pose",
+  "DOC": "character sheet of the court doctor (old man in a black robe, tall black hat, round glasses): one full-body view standing and one big close-up of the face, side by side, plain cream background, neutral pose",
+  "MAR": "character sheet of a court lady (young woman, tall powdered white hair, pink silk dress): one full-body view standing and one big close-up of the face, side by side, plain cream background, neutral pose"
+ },
  "images": {
-  "s01": "King Louis XIV (tall man, very long curly black wig, rich golden embroidered coat, red heels) waking up in a huge gilded bedroom at Versailles, servants around the bed, morning light",
-  "s02": "King Louis XIV (tall man, very long curly black wig, rich golden embroidered coat, red heels) looking at an empty marble bathtub and shaking his head with a frown",
-  "s03": "a servant gently wiping the face of King Louis XIV (tall man, very long curly black wig, rich golden embroidered coat, red heels) with a white cloth, the king's eyes closed",
-  "s04": "the court doctor (old man in a black robe, tall black hat, round glasses) lecturing seriously with a raised finger, old books around him",
-  "s05": "the court doctor (old man in a black robe, tall black hat, round glasses) holding a magnifying glass over a bucket of water, suspicious face",
-  "s06": "courtiers in wigs stepping back away from a fountain, frightened, comic, palace garden",
-  "s07": "servants bringing a tall stack of clean white linen shirts to King Louis XIV (tall man, very long curly black wig, rich golden embroidered coat, red heels)",
-  "s08": "King Louis XIV (tall man, very long curly black wig, rich golden embroidered coat, red heels) putting on a fresh white linen shirt, satisfied",
-  "s09": "a court lady (young woman, tall powdered white hair, pink silk dress) spraying perfume from a crystal bottle, a soft pink mist around her",
-  "s10": "a perfumer's table full of crystal bottles, flowers and powder puffs, golden light",
-  "s11": "close-up of perfumed gloves and a powdered wig on a stand, small flower petals floating",
-  "s12": "the Hall of Mirrors crowded with courtiers in wigs and silk dresses, chandeliers",
-  "s13": "courtiers fanning themselves in a hot palace corridor, summer sunlight",
-  "s14": "a court lady (young woman, tall powdered white hair, pink silk dress) holding a lace handkerchief to her nose, eyes wide, comic",
-  "s15": "a luxurious octagonal marble bath room with golden decorations, empty, light from high windows",
-  "s16": "King Louis XIV (tall man, very long curly black wig, rich golden embroidered coat, red heels) showing the marble bath room to impressed foreign visitors, proud gesture",
-  "s17": "an hourglass on a stone balustrade with sand falling, the palace garden at sunset behind",
-  "s18": "a cheerful gentleman in a white bath shirt sitting in a copper bathtub full of bubbles, 18th-century room",
-  "s19": "the palace of Versailles wide view at sunset, golden, majestic",
-  "s20": "King Louis XIV (tall man, very long curly black wig, rich golden embroidered coat, red heels) sniffing his perfumed sleeve then smiling at the viewer, comic"
+  "s01": {
+   "prompt": "Reference images: image 1 is the character sheet of King Louis XIV; the last reference image only shows the art style. Draw a NEW scene, keeping each character exactly as in its sheet (same face, hair, body, clothes, colours): King Louis XIV waking up in a huge gilded bedroom at Versailles, servants around the bed, morning light",
+   "refs": [
+    "LOU"
+   ]
+  },
+  "s02": {
+   "prompt": "Reference images: image 1 is the character sheet of King Louis XIV; the last reference image only shows the art style. Draw a NEW scene, keeping each character exactly as in its sheet (same face, hair, body, clothes, colours): King Louis XIV looking at an empty marble bathtub and shaking his head with a frown",
+   "refs": [
+    "LOU"
+   ]
+  },
+  "s03": {
+   "prompt": "Reference images: image 1 is the character sheet of King Louis XIV; the last reference image only shows the art style. Draw a NEW scene, keeping each character exactly as in its sheet (same face, hair, body, clothes, colours): a servant gently wiping the face of King Louis XIV with a white cloth, the king's eyes closed",
+   "refs": [
+    "LOU"
+   ]
+  },
+  "s04": {
+   "prompt": "Reference images: image 1 is the character sheet of the court doctor; the last reference image only shows the art style. Draw a NEW scene, keeping each character exactly as in its sheet (same face, hair, body, clothes, colours): the court doctor lecturing seriously with a raised finger, old books around him",
+   "refs": [
+    "DOC"
+   ]
+  },
+  "s05": {
+   "prompt": "Reference images: image 1 is the character sheet of the court doctor; the last reference image only shows the art style. Draw a NEW scene, keeping each character exactly as in its sheet (same face, hair, body, clothes, colours): the court doctor holding a magnifying glass over a bucket of water, suspicious face",
+   "refs": [
+    "DOC"
+   ]
+  },
+  "s06": {
+   "prompt": "The reference image only shows the art style. Draw a NEW scene: courtiers in wigs stepping back away from a fountain, frightened, comic, palace garden",
+   "refs": []
+  },
+  "s07": {
+   "prompt": "Reference images: image 1 is the character sheet of King Louis XIV; the last reference image only shows the art style. Draw a NEW scene, keeping each character exactly as in its sheet (same face, hair, body, clothes, colours): servants bringing a tall stack of clean white linen shirts to King Louis XIV",
+   "refs": [
+    "LOU"
+   ]
+  },
+  "s08": {
+   "prompt": "Reference images: image 1 is the character sheet of King Louis XIV; the last reference image only shows the art style. Draw a NEW scene, keeping each character exactly as in its sheet (same face, hair, body, clothes, colours): King Louis XIV putting on a fresh white linen shirt, satisfied",
+   "refs": [
+    "LOU"
+   ]
+  },
+  "s09": {
+   "prompt": "Reference images: image 1 is the character sheet of a court lady; the last reference image only shows the art style. Draw a NEW scene, keeping each character exactly as in its sheet (same face, hair, body, clothes, colours): a court lady spraying perfume from a crystal bottle, a soft pink mist around her",
+   "refs": [
+    "MAR"
+   ]
+  },
+  "s10": {
+   "prompt": "The reference image only shows the art style. Draw a NEW scene: a perfumer's table full of crystal bottles, flowers and powder puffs, golden light",
+   "refs": []
+  },
+  "s11": {
+   "prompt": "The reference image only shows the art style. Draw a NEW scene: close-up of perfumed gloves and a powdered wig on a stand, small flower petals floating",
+   "refs": []
+  },
+  "s12": {
+   "prompt": "The reference image only shows the art style. Draw a NEW scene: the Hall of Mirrors crowded with courtiers in wigs and silk dresses, chandeliers",
+   "refs": []
+  },
+  "s13": {
+   "prompt": "The reference image only shows the art style. Draw a NEW scene: courtiers fanning themselves in a hot palace corridor, summer sunlight",
+   "refs": []
+  },
+  "s14": {
+   "prompt": "Reference images: image 1 is the character sheet of a court lady; the last reference image only shows the art style. Draw a NEW scene, keeping each character exactly as in its sheet (same face, hair, body, clothes, colours): a court lady holding a lace handkerchief to her nose, eyes wide, comic",
+   "refs": [
+    "MAR"
+   ]
+  },
+  "s15": {
+   "prompt": "The reference image only shows the art style. Draw a NEW scene: a luxurious octagonal marble bath room with golden decorations, empty, light from high windows",
+   "refs": []
+  },
+  "s16": {
+   "prompt": "Reference images: image 1 is the character sheet of King Louis XIV; the last reference image only shows the art style. Draw a NEW scene, keeping each character exactly as in its sheet (same face, hair, body, clothes, colours): King Louis XIV showing the marble bath room to impressed foreign visitors, proud gesture",
+   "refs": [
+    "LOU"
+   ]
+  },
+  "s17": {
+   "prompt": "The reference image only shows the art style. Draw a NEW scene: an hourglass on a stone balustrade with sand falling, the palace garden at sunset behind",
+   "refs": []
+  },
+  "s18": {
+   "prompt": "The reference image only shows the art style. Draw a NEW scene: a cheerful gentleman in a white bath shirt sitting in a copper bathtub full of bubbles, 18th-century room",
+   "refs": []
+  },
+  "s19": {
+   "prompt": "The reference image only shows the art style. Draw a NEW scene: the palace of Versailles wide view at sunset, golden, majestic",
+   "refs": []
+  },
+  "s20": {
+   "prompt": "Reference images: image 1 is the character sheet of King Louis XIV; the last reference image only shows the art style. Draw a NEW scene, keeping each character exactly as in its sheet (same face, hair, body, clothes, colours): King Louis XIV sniffing his perfumed sleeve then smiling at the viewer, comic",
+   "refs": [
+    "LOU"
+   ]
+  }
  },
  "videos": {
   "s01": {
    "image": "images/hf04/s01.jpg",
-   "prompt": "the king stretches and yawns, servants bow. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "the king stretches and yawns, servants bow. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s02": {
    "image": "images/hf04/s02.jpg",
-   "prompt": "he shakes his head and turns away. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "he shakes his head and turns away. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s03": {
    "image": "images/hf04/s03.jpg",
-   "prompt": "the cloth wipes gently, the king relaxes. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "the cloth wipes gently, the king relaxes. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s04": {
    "image": "images/hf04/s04.jpg",
-   "prompt": "he raises his finger and talks seriously. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "he raises his finger and talks seriously. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s05": {
    "image": "images/hf04/s05.jpg",
-   "prompt": "he leans closer to the water, suspicious. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "he leans closer to the water, suspicious. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s06": {
    "image": "images/hf04/s06.jpg",
-   "prompt": "the courtiers jump back from the water, comic. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "the courtiers jump back from the water, comic. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s07": {
    "image": "images/hf04/s07.jpg",
-   "prompt": "the servants walk in carrying the shirts. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "the servants walk in carrying the shirts. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s08": {
    "image": "images/hf04/s08.jpg",
-   "prompt": "he pulls on the shirt and smiles. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "he pulls on the shirt and smiles. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s09": {
    "image": "images/hf04/s09.jpg",
-   "prompt": "pink mist floats, she sprays again. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "pink mist floats, she sprays again. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s10": {
    "image": "images/hf04/s10.jpg",
-   "prompt": "slow slide along the bottles, light sparkles. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "slow slide along the bottles, light sparkles. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s11": {
    "image": "images/hf04/s11.jpg",
-   "prompt": "petals float slowly, slow push-in. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "petals float slowly, slow push-in. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s12": {
    "image": "images/hf04/s12.jpg",
-   "prompt": "the courtiers walk and bow, slow pan. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "the courtiers walk and bow, slow pan. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s13": {
    "image": "images/hf04/s13.jpg",
-   "prompt": "fans flutter, heat haze. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "fans flutter, heat haze. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s14": {
    "image": "images/hf04/s14.jpg",
-   "prompt": "she presses the handkerchief to her nose, eyes widen. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "she presses the handkerchief to her nose, eyes widen. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s15": {
    "image": "images/hf04/s15.jpg",
-   "prompt": "slow push-in, light shafts move. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "slow push-in, light shafts move. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s16": {
    "image": "images/hf04/s16.jpg",
-   "prompt": "the king gestures proudly, visitors gasp. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "the king gestures proudly, visitors gasp. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s17": {
    "image": "images/hf04/s17.jpg",
-   "prompt": "the sand falls, clouds move. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "the sand falls, clouds move. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s18": {
    "image": "images/hf04/s18.jpg",
-   "prompt": "bubbles float, he splashes happily. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "bubbles float, he splashes happily. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s19": {
    "image": "images/hf04/s19.jpg",
-   "prompt": "slow push-in, birds fly. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "slow push-in, birds fly. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s20": {
    "image": "images/hf04/s20.jpg",
-   "prompt": "he sniffs his sleeve and smiles. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "he sniffs his sleeve and smiles. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   }
  }
 }

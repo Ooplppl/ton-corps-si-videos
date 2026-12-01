@@ -9,109 +9,203 @@
  "model": "Wan-AI/Wan2.2-TI2V-5B-Diffusers",
  "steps": 12,
  "cfg": 3.0,
- "style": "flat 2D illustration in the style of a modern European graphic novel and indie animated short film, thin precise black ink outlines, fine stippled dots and small hatching ticks for texture on skin, stubble and clothes, characters with warm salmon-beige skin, soft pink cheeks, natural noses exactly the same skin colour as the face (never a red nose, never a pink nose tip), well-drawn faces with small calm eyes, caricatured proportions, every person clearly separate, muted pastel palette of dusty periwinkle blue, coral pink, mustard yellow, olive green and cream, cool periwinkle-blue shadows and warm coral golden-hour sunlight with hard diagonal light shafts, soft haze and subtle film grain, cinematic composition, vertical 9:16, no text, no watermark",
+ "style": "bold modern European animated-film illustration, thick clean black ink outlines, flat cel shading with hard-edged shadow shapes, gritty ink hatching and halftone texture on clothes and hair, exaggerated graphic-novel proportions (big expressive hands, strong jaws, distinctive silhouettes), warm pink-salmon skin with a soft natural flush on cheeks and nose (a gradient, never a round red clown nose), well-drawn expressive faces, saturated complementary palette: deep indigo and periwinkle-blue shadows against hot coral, pink and golden-yellow light, dramatic cinematic lighting with sun shafts, rim light and long shadows, simple painterly backgrounds with depth haze, only a few characters per image, each clearly separate, cinematic camera angle, vertical 9:16, no text, no letters, no watermark",
+ "style_key": "style reference frame: a burly old fisherman with a grey moustache in a yellow raincoat standing on a wooden dock at sunset, seagulls, boats behind him, low camera angle, sun shafts",
+ "chars": {
+  "PER": "character sheet of Vincenzo Peruggia (short man in his thirties, thick black moustache, short black hair, white painter's smock): one full-body view standing and one big close-up of the face, side by side, plain cream background, neutral pose",
+  "GAR": "character sheet of a museum guard (plump man, grey moustache, dark blue uniform with a kepi cap): one full-body view standing and one big close-up of the face, side by side, plain cream background, neutral pose",
+  "POR": "character sheet of the famous Renaissance portrait of a calm smiling woman with folded hands in a wooden frame: one full-body view standing and one big close-up of the face, side by side, plain cream background, neutral pose"
+ },
  "images": {
-  "s01": "an empty spot on a museum wall with four small iron hooks, between other gold-framed paintings, morning light, grand gallery",
-  "s02": "a museum guard (plump man, grey moustache, dark blue uniform with a kepi cap) staring at an empty museum wall, mouth open, dropping his keys",
-  "s03": "close-up of four small iron hooks on an empty wall, dramatic light shaft",
-  "s04": "policemen in 1911 uniforms searching a museum gallery with lamps, looking behind paintings",
-  "s05": "newspaper sellers shouting on a Paris street in 1911, people grabbing papers, no readable text",
-  "s06": "a long line of curious Parisians in hats staring at an empty spot on a museum wall",
-  "s07": "Vincenzo Peruggia (short man in his thirties, thick black moustache, short black hair, white painter's smock) walking in a Paris street, hands in pockets, nervous glance over his shoulder",
-  "s08": "Vincenzo Peruggia (short man in his thirties, thick black moustache, short black hair, white painter's smock) close-up, sly look, small smile under his moustache",
-  "s09": "Vincenzo Peruggia (short man in his thirties, thick black moustache, short black hair, white painter's smock) peeking out of a small storage closet door in a dark museum corridor",
-  "s10": "Vincenzo Peruggia (short man in his thirties, thick black moustache, short black hair, white painter's smock) walking calmly out of a museum with a flat package hidden under his white smock, morning",
-  "s11": "a small modest bedroom with a wooden trunk, Vincenzo Peruggia (short man in his thirties, thick black moustache, short black hair, white painter's smock) closing the lid carefully",
-  "s12": "close-up inside an open wooden trunk: the famous Renaissance portrait of a calm smiling woman with folded hands in a wooden frame wrapped in cloth, candlelight",
-  "s13": "an old street of Florence with Renaissance buildings, Vincenzo Peruggia (short man in his thirties, thick black moustache, short black hair, white painter's smock) carrying a wrapped package",
-  "s14": "Vincenzo Peruggia (short man in his thirties, thick black moustache, short black hair, white painter's smock) unwrapping the famous Renaissance portrait of a calm smiling woman with folded hands in a wooden frame on a table in front of an art dealer (bald man with round glasses, brown suit)",
-  "s15": "the bald art dealer with round glasses staring at a painting with huge eyes, hands on his cheeks",
-  "s16": "museum staff carefully carrying the famous Renaissance portrait of a calm smiling woman with folded hands in a wooden frame back into the museum, crowd cheering",
-  "s17": "the famous Renaissance portrait of a calm smiling woman with folded hands in a wooden frame back on the museum wall, crowd of visitors admiring, camera flashes",
-  "s18": "close-up of the famous Renaissance portrait of a calm smiling woman with folded hands in a wooden frame hanging on the wall, soft golden light",
-  "s19": "an enormous comic crowd of people squeezing to see one small portrait on a wall",
-  "s20": "a museum guard (plump man, grey moustache, dark blue uniform with a kepi cap) standing proudly next to the famous Renaissance portrait of a calm smiling woman with folded hands in a wooden frame, smiling at the viewer"
+  "s01": {
+   "prompt": "The reference image only shows the art style. Draw a NEW scene: an empty spot on a museum wall with four small iron hooks, between other gold-framed paintings, morning light, grand gallery",
+   "refs": []
+  },
+  "s02": {
+   "prompt": "Reference images: image 1 is the character sheet of a museum guard; the last reference image only shows the art style. Draw a NEW scene, keeping each character exactly as in its sheet (same face, hair, body, clothes, colours): a museum guard staring at an empty museum wall, mouth open, dropping his keys",
+   "refs": [
+    "GAR"
+   ]
+  },
+  "s03": {
+   "prompt": "The reference image only shows the art style. Draw a NEW scene: close-up of four small iron hooks on an empty wall, dramatic light shaft",
+   "refs": []
+  },
+  "s04": {
+   "prompt": "The reference image only shows the art style. Draw a NEW scene: policemen in 1911 uniforms searching a museum gallery with lamps, looking behind paintings",
+   "refs": []
+  },
+  "s05": {
+   "prompt": "The reference image only shows the art style. Draw a NEW scene: newspaper sellers shouting on a Paris street in 1911, people grabbing papers, no readable text",
+   "refs": []
+  },
+  "s06": {
+   "prompt": "The reference image only shows the art style. Draw a NEW scene: a long line of curious Parisians in hats staring at an empty spot on a museum wall",
+   "refs": []
+  },
+  "s07": {
+   "prompt": "Reference images: image 1 is the character sheet of Vincenzo Peruggia; the last reference image only shows the art style. Draw a NEW scene, keeping each character exactly as in its sheet (same face, hair, body, clothes, colours): Vincenzo Peruggia walking in a Paris street, hands in pockets, nervous glance over his shoulder",
+   "refs": [
+    "PER"
+   ]
+  },
+  "s08": {
+   "prompt": "Reference images: image 1 is the character sheet of Vincenzo Peruggia; the last reference image only shows the art style. Draw a NEW scene, keeping each character exactly as in its sheet (same face, hair, body, clothes, colours): Vincenzo Peruggia close-up, sly look, small smile under his moustache",
+   "refs": [
+    "PER"
+   ]
+  },
+  "s09": {
+   "prompt": "Reference images: image 1 is the character sheet of Vincenzo Peruggia; the last reference image only shows the art style. Draw a NEW scene, keeping each character exactly as in its sheet (same face, hair, body, clothes, colours): Vincenzo Peruggia peeking out of a small storage closet door in a dark museum corridor",
+   "refs": [
+    "PER"
+   ]
+  },
+  "s10": {
+   "prompt": "Reference images: image 1 is the character sheet of Vincenzo Peruggia; the last reference image only shows the art style. Draw a NEW scene, keeping each character exactly as in its sheet (same face, hair, body, clothes, colours): Vincenzo Peruggia walking calmly out of a museum with a flat package hidden under his white smock, morning",
+   "refs": [
+    "PER"
+   ]
+  },
+  "s11": {
+   "prompt": "Reference images: image 1 is the character sheet of Vincenzo Peruggia; the last reference image only shows the art style. Draw a NEW scene, keeping each character exactly as in its sheet (same face, hair, body, clothes, colours): a small modest bedroom with a wooden trunk, Vincenzo Peruggia closing the lid carefully",
+   "refs": [
+    "PER"
+   ]
+  },
+  "s12": {
+   "prompt": "Reference images: image 1 is the character sheet of the famous Renaissance portrait of a calm smiling woman with folded hands in a wooden frame; the last reference image only shows the art style. Draw a NEW scene, keeping each character exactly as in its sheet (same face, hair, body, clothes, colours): close-up inside an open wooden trunk: the famous Renaissance portrait of a calm smiling woman with folded hands in a wooden frame wrapped in cloth, candlelight",
+   "refs": [
+    "POR"
+   ]
+  },
+  "s13": {
+   "prompt": "Reference images: image 1 is the character sheet of Vincenzo Peruggia; the last reference image only shows the art style. Draw a NEW scene, keeping each character exactly as in its sheet (same face, hair, body, clothes, colours): an old street of Florence with Renaissance buildings, Vincenzo Peruggia carrying a wrapped package",
+   "refs": [
+    "PER"
+   ]
+  },
+  "s14": {
+   "prompt": "Reference images: image 1 is the character sheet of Vincenzo Peruggia; image 2 is the character sheet of the famous Renaissance portrait of a calm smiling woman with folded hands in a wooden frame; the last reference image only shows the art style. Draw a NEW scene, keeping each character exactly as in its sheet (same face, hair, body, clothes, colours): Vincenzo Peruggia unwrapping the famous Renaissance portrait of a calm smiling woman with folded hands in a wooden frame on a table in front of an art dealer (bald man with round glasses, brown suit)",
+   "refs": [
+    "PER",
+    "POR"
+   ]
+  },
+  "s15": {
+   "prompt": "The reference image only shows the art style. Draw a NEW scene: the bald art dealer with round glasses staring at a painting with huge eyes, hands on his cheeks",
+   "refs": []
+  },
+  "s16": {
+   "prompt": "Reference images: image 1 is the character sheet of the famous Renaissance portrait of a calm smiling woman with folded hands in a wooden frame; the last reference image only shows the art style. Draw a NEW scene, keeping each character exactly as in its sheet (same face, hair, body, clothes, colours): museum staff carefully carrying the famous Renaissance portrait of a calm smiling woman with folded hands in a wooden frame back into the museum, crowd cheering",
+   "refs": [
+    "POR"
+   ]
+  },
+  "s17": {
+   "prompt": "Reference images: image 1 is the character sheet of the famous Renaissance portrait of a calm smiling woman with folded hands in a wooden frame; the last reference image only shows the art style. Draw a NEW scene, keeping each character exactly as in its sheet (same face, hair, body, clothes, colours): the famous Renaissance portrait of a calm smiling woman with folded hands in a wooden frame back on the museum wall, crowd of visitors admiring, camera flashes",
+   "refs": [
+    "POR"
+   ]
+  },
+  "s18": {
+   "prompt": "Reference images: image 1 is the character sheet of the famous Renaissance portrait of a calm smiling woman with folded hands in a wooden frame; the last reference image only shows the art style. Draw a NEW scene, keeping each character exactly as in its sheet (same face, hair, body, clothes, colours): close-up of the famous Renaissance portrait of a calm smiling woman with folded hands in a wooden frame hanging on the wall, soft golden light",
+   "refs": [
+    "POR"
+   ]
+  },
+  "s19": {
+   "prompt": "The reference image only shows the art style. Draw a NEW scene: an enormous comic crowd of people squeezing to see one small portrait on a wall",
+   "refs": []
+  },
+  "s20": {
+   "prompt": "Reference images: image 1 is the character sheet of a museum guard; image 2 is the character sheet of the famous Renaissance portrait of a calm smiling woman with folded hands in a wooden frame; the last reference image only shows the art style. Draw a NEW scene, keeping each character exactly as in its sheet (same face, hair, body, clothes, colours): a museum guard standing proudly next to the famous Renaissance portrait of a calm smiling woman with folded hands in a wooden frame, smiling at the viewer",
+   "refs": [
+    "GAR",
+    "POR"
+   ]
+  }
  },
  "videos": {
   "s01": {
    "image": "images/hf03/s01.jpg",
-   "prompt": "slow push-in on the empty spot, dust floats in the light. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "slow push-in on the empty spot, dust floats in the light. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s02": {
    "image": "images/hf03/s02.jpg",
-   "prompt": "his keys fall, he opens his mouth in shock. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "his keys fall, he opens his mouth in shock. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s03": {
    "image": "images/hf03/s03.jpg",
-   "prompt": "the light shaft slowly moves, slow push-in. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "the light shaft slowly moves, slow push-in. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s04": {
    "image": "images/hf03/s04.jpg",
-   "prompt": "the policemen search, lamps swing. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "the policemen search, lamps swing. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s05": {
    "image": "images/hf03/s05.jpg",
-   "prompt": "people grab newspapers, slight pan. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "people grab newspapers, slight pan. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s06": {
    "image": "images/hf03/s06.jpg",
-   "prompt": "the visitors lean forward and whisper. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "the visitors lean forward and whisper. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s07": {
    "image": "images/hf03/s07.jpg",
-   "prompt": "he walks and glances back nervously, tracking shot. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "he walks and glances back nervously, tracking shot. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s08": {
    "image": "images/hf03/s08.jpg",
-   "prompt": "he smiles slyly. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "he smiles slyly. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s09": {
    "image": "images/hf03/s09.jpg",
-   "prompt": "the door opens slowly, he peeks out. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "the door opens slowly, he peeks out. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s10": {
    "image": "images/hf03/s10.jpg",
-   "prompt": "he walks out calmly, slow pan. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "he walks out calmly, slow pan. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s11": {
    "image": "images/hf03/s11.jpg",
-   "prompt": "he closes the trunk lid slowly. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "he closes the trunk lid slowly. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s12": {
    "image": "images/hf03/s12.jpg",
-   "prompt": "candlelight flickers on the portrait, slow push-in. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "candlelight flickers on the portrait, slow push-in. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s13": {
    "image": "images/hf03/s13.jpg",
-   "prompt": "he walks forward, tracking shot. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "he walks forward, tracking shot. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s14": {
    "image": "images/hf03/s14.jpg",
-   "prompt": "he removes the cloth slowly. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "he removes the cloth slowly. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s15": {
    "image": "images/hf03/s15.jpg",
-   "prompt": "the dealer's eyes widen, comic. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "the dealer's eyes widen, comic. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s16": {
    "image": "images/hf03/s16.jpg",
-   "prompt": "the staff walk carefully, the crowd claps. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "the staff walk carefully, the crowd claps. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s17": {
    "image": "images/hf03/s17.jpg",
-   "prompt": "flashes pop, the crowd leans in. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "flashes pop, the crowd leans in. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s18": {
    "image": "images/hf03/s18.jpg",
-   "prompt": "very slow push-in. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "very slow push-in. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s19": {
    "image": "images/hf03/s19.jpg",
-   "prompt": "the crowd pushes and stretches their necks. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "the crowd pushes and stretches their necks. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s20": {
    "image": "images/hf03/s20.jpg",
-   "prompt": "he puffs out his chest and smiles. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "he puffs out his chest and smiles. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   }
  }
 }

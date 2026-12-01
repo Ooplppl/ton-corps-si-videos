@@ -9,109 +9,190 @@
  "model": "Wan-AI/Wan2.2-TI2V-5B-Diffusers",
  "steps": 12,
  "cfg": 3.0,
- "style": "flat 2D illustration in the style of a modern European graphic novel and indie animated short film, thin precise black ink outlines, fine stippled dots and small hatching ticks for texture on skin, stubble and clothes, characters with warm salmon-beige skin, soft pink cheeks, natural noses exactly the same skin colour as the face (never a red nose, never a pink nose tip), well-drawn faces with small calm eyes, caricatured proportions, every person clearly separate, muted pastel palette of dusty periwinkle blue, coral pink, mustard yellow, olive green and cream, cool periwinkle-blue shadows and warm coral golden-hour sunlight with hard diagonal light shafts, soft haze and subtle film grain, cinematic composition, vertical 9:16, no text, no watermark",
+ "style": "bold modern European animated-film illustration, thick clean black ink outlines, flat cel shading with hard-edged shadow shapes, gritty ink hatching and halftone texture on clothes and hair, exaggerated graphic-novel proportions (big expressive hands, strong jaws, distinctive silhouettes), warm pink-salmon skin with a soft natural flush on cheeks and nose (a gradient, never a round red clown nose), well-drawn expressive faces, saturated complementary palette: deep indigo and periwinkle-blue shadows against hot coral, pink and golden-yellow light, dramatic cinematic lighting with sun shafts, rim light and long shadows, simple painterly backgrounds with depth haze, only a few characters per image, each clearly separate, cinematic camera angle, vertical 9:16, no text, no letters, no watermark",
+ "style_key": "style reference frame: a burly old fisherman with a grey moustache in a yellow raincoat standing on a wooden dock at sunset, seagulls, boats behind him, low camera angle, sun shafts",
+ "chars": {
+  "EIF": "character sheet of Gustave Eiffel (stocky man in his fifties, short grey hair, full trimmed grey beard, dark grey frock coat, black bowler hat): one full-body view standing and one big close-up of the face, side by side, plain cream background, neutral pose",
+  "ART": "character sheet of an angry Parisian artist (thin man, long black hair, black cape, wide black hat): one full-body view standing and one big close-up of the face, side by side, plain cream background, neutral pose"
+ },
  "images": {
-  "s01": "a group of angry 1880s Parisian artists in a café shaking their fists, an angry Parisian artist (thin man, long black hair, black cape, wide black hat) in front writing a letter with a quill",
-  "s02": "a newspaper on a café table, angry artists pointing at it, no readable text",
-  "s03": "an angry Parisian artist (thin man, long black hair, black cape, wide black hat) on a Paris street pointing dramatically at a half-built iron tower in the distance, disgusted face",
-  "s04": "Gustave Eiffel (stocky man in his fifties, short grey hair, full trimmed grey beard, dark grey frock coat, black bowler hat) in his office surrounded by blueprints of a tall iron tower, proud smile",
-  "s05": "Gustave Eiffel (stocky man in his fifties, short grey hair, full trimmed grey beard, dark grey frock coat, black bowler hat) close-up adjusting his bowler hat, determined",
-  "s06": "low angle of an iron tower under construction, criss-crossing iron beams against a blue sky, small cranes",
-  "s07": "wide view of 1880s Paris rooftops with a huge iron tower rising above everything",
-  "s08": "a worried Parisian family looking out of their window at the giant iron tower, mother holding a child",
-  "s09": "iron workers in caps assembling beams high on the tower, hammering rivets, small sparks, Paris far below",
-  "s10": "close-up of workers' hands placing a big iron piece with rivets, like a giant construction kit",
-  "s11": "the finished iron tower glowing at golden hour above Paris, triumphant",
-  "s12": "a long joyful queue of 1889 visitors in hats and long dresses at the foot of the iron tower",
-  "s13": "visitors at the top of the iron tower looking at the view of Paris, amazed",
-  "s14": "Gustave Eiffel (stocky man in his fifties, short grey hair, full trimmed grey beard, dark grey frock coat, black bowler hat) alone at his desk looking at a calendar on the wall, worried, no text",
-  "s15": "workers installing a radio antenna wire at the very top of the iron tower, blue sky",
-  "s16": "Gustave Eiffel (stocky man in his fifties, short grey hair, full trimmed grey beard, dark grey frock coat, black bowler hat) wearing headphones listening to a telegraph machine, smiling, small electric sparks",
-  "s17": "Parisians in a park looking up at the iron tower, smiling and pointing proudly",
-  "s18": "the iron tower at sunset over Paris with the river Seine in front, glowing",
-  "s19": "an angry Parisian artist (thin man, long black hair, black cape, wide black hat) older, looking at the tower with a reluctant small smile, shrugging",
-  "s20": "Gustave Eiffel (stocky man in his fifties, short grey hair, full trimmed grey beard, dark grey frock coat, black bowler hat) on a platform of the tower waving his bowler hat at the viewer, Paris behind"
+  "s01": {
+   "prompt": "Reference images: image 1 is the character sheet of an angry Parisian artist; the last reference image only shows the art style. Draw a NEW scene, keeping each character exactly as in its sheet (same face, hair, body, clothes, colours): a group of angry 1880s Parisian artists in a café shaking their fists, an angry Parisian artist in front writing a letter with a quill",
+   "refs": [
+    "ART"
+   ]
+  },
+  "s02": {
+   "prompt": "The reference image only shows the art style. Draw a NEW scene: a newspaper on a café table, angry artists pointing at it, no readable text",
+   "refs": []
+  },
+  "s03": {
+   "prompt": "Reference images: image 1 is the character sheet of an angry Parisian artist; the last reference image only shows the art style. Draw a NEW scene, keeping each character exactly as in its sheet (same face, hair, body, clothes, colours): an angry Parisian artist on a Paris street pointing dramatically at a half-built iron tower in the distance, disgusted face",
+   "refs": [
+    "ART"
+   ]
+  },
+  "s04": {
+   "prompt": "Reference images: image 1 is the character sheet of Gustave Eiffel; the last reference image only shows the art style. Draw a NEW scene, keeping each character exactly as in its sheet (same face, hair, body, clothes, colours): Gustave Eiffel in his office surrounded by blueprints of a tall iron tower, proud smile",
+   "refs": [
+    "EIF"
+   ]
+  },
+  "s05": {
+   "prompt": "Reference images: image 1 is the character sheet of Gustave Eiffel; the last reference image only shows the art style. Draw a NEW scene, keeping each character exactly as in its sheet (same face, hair, body, clothes, colours): Gustave Eiffel close-up adjusting his bowler hat, determined",
+   "refs": [
+    "EIF"
+   ]
+  },
+  "s06": {
+   "prompt": "The reference image only shows the art style. Draw a NEW scene: low angle of an iron tower under construction, criss-crossing iron beams against a blue sky, small cranes",
+   "refs": []
+  },
+  "s07": {
+   "prompt": "The reference image only shows the art style. Draw a NEW scene: wide view of 1880s Paris rooftops with a huge iron tower rising above everything",
+   "refs": []
+  },
+  "s08": {
+   "prompt": "The reference image only shows the art style. Draw a NEW scene: a worried Parisian family looking out of their window at the giant iron tower, mother holding a child",
+   "refs": []
+  },
+  "s09": {
+   "prompt": "The reference image only shows the art style. Draw a NEW scene: iron workers in caps assembling beams high on the tower, hammering rivets, small sparks, Paris far below",
+   "refs": []
+  },
+  "s10": {
+   "prompt": "The reference image only shows the art style. Draw a NEW scene: close-up of workers' hands placing a big iron piece with rivets, like a giant construction kit",
+   "refs": []
+  },
+  "s11": {
+   "prompt": "The reference image only shows the art style. Draw a NEW scene: the finished iron tower glowing at golden hour above Paris, triumphant",
+   "refs": []
+  },
+  "s12": {
+   "prompt": "The reference image only shows the art style. Draw a NEW scene: a long joyful queue of 1889 visitors in hats and long dresses at the foot of the iron tower",
+   "refs": []
+  },
+  "s13": {
+   "prompt": "The reference image only shows the art style. Draw a NEW scene: visitors at the top of the iron tower looking at the view of Paris, amazed",
+   "refs": []
+  },
+  "s14": {
+   "prompt": "Reference images: image 1 is the character sheet of Gustave Eiffel; the last reference image only shows the art style. Draw a NEW scene, keeping each character exactly as in its sheet (same face, hair, body, clothes, colours): Gustave Eiffel alone at his desk looking at a calendar on the wall, worried, no text",
+   "refs": [
+    "EIF"
+   ]
+  },
+  "s15": {
+   "prompt": "The reference image only shows the art style. Draw a NEW scene: workers installing a radio antenna wire at the very top of the iron tower, blue sky",
+   "refs": []
+  },
+  "s16": {
+   "prompt": "Reference images: image 1 is the character sheet of Gustave Eiffel; the last reference image only shows the art style. Draw a NEW scene, keeping each character exactly as in its sheet (same face, hair, body, clothes, colours): Gustave Eiffel wearing headphones listening to a telegraph machine, smiling, small electric sparks",
+   "refs": [
+    "EIF"
+   ]
+  },
+  "s17": {
+   "prompt": "The reference image only shows the art style. Draw a NEW scene: Parisians in a park looking up at the iron tower, smiling and pointing proudly",
+   "refs": []
+  },
+  "s18": {
+   "prompt": "The reference image only shows the art style. Draw a NEW scene: the iron tower at sunset over Paris with the river Seine in front, glowing",
+   "refs": []
+  },
+  "s19": {
+   "prompt": "Reference images: image 1 is the character sheet of an angry Parisian artist; the last reference image only shows the art style. Draw a NEW scene, keeping each character exactly as in its sheet (same face, hair, body, clothes, colours): an angry Parisian artist older, looking at the tower with a reluctant small smile, shrugging",
+   "refs": [
+    "ART"
+   ]
+  },
+  "s20": {
+   "prompt": "Reference images: image 1 is the character sheet of Gustave Eiffel; the last reference image only shows the art style. Draw a NEW scene, keeping each character exactly as in its sheet (same face, hair, body, clothes, colours): Gustave Eiffel on a platform of the tower waving his bowler hat at the viewer, Paris behind",
+   "refs": [
+    "EIF"
+   ]
+  }
  },
  "videos": {
   "s01": {
    "image": "images/hf02/s01.jpg",
-   "prompt": "the artists shake their fists, the artist writes fast. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "the artists shake their fists, the artist writes fast. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s02": {
    "image": "images/hf02/s02.jpg",
-   "prompt": "fingers point at the paper, slow push-in. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "fingers point at the paper, slow push-in. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s03": {
    "image": "images/hf02/s03.jpg",
-   "prompt": "he points and grimaces, slow push-in. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "he points and grimaces, slow push-in. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s04": {
    "image": "images/hf02/s04.jpg",
-   "prompt": "he unrolls a blueprint and smiles. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "he unrolls a blueprint and smiles. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s05": {
    "image": "images/hf02/s05.jpg",
-   "prompt": "he adjusts his hat and nods. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "he adjusts his hat and nods. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s06": {
    "image": "images/hf02/s06.jpg",
-   "prompt": "slow tilt up along the iron beams. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "slow tilt up along the iron beams. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s07": {
    "image": "images/hf02/s07.jpg",
-   "prompt": "slow push-in on the tower, clouds drift. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "slow push-in on the tower, clouds drift. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s08": {
    "image": "images/hf02/s08.jpg",
-   "prompt": "the family looks up worried, curtains move. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "the family looks up worried, curtains move. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s09": {
    "image": "images/hf02/s09.jpg",
-   "prompt": "the workers hammer, sparks fly, slight camera sway. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "the workers hammer, sparks fly, slight camera sway. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s10": {
    "image": "images/hf02/s10.jpg",
-   "prompt": "the piece is lowered into place. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "the piece is lowered into place. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s11": {
    "image": "images/hf02/s11.jpg",
-   "prompt": "slow tilt up to the top, light shafts move. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "slow tilt up to the top, light shafts move. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s12": {
    "image": "images/hf02/s12.jpg",
-   "prompt": "the queue moves forward, people chat happily. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "the queue moves forward, people chat happily. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s13": {
    "image": "images/hf02/s13.jpg",
-   "prompt": "the visitors point at the view, wind in their clothes. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "the visitors point at the view, wind in their clothes. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s14": {
    "image": "images/hf02/s14.jpg",
-   "prompt": "he frowns and rubs his beard. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "he frowns and rubs his beard. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s15": {
    "image": "images/hf02/s15.jpg",
-   "prompt": "the workers pull the wire, slow tilt up. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "the workers pull the wire, slow tilt up. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s16": {
    "image": "images/hf02/s16.jpg",
-   "prompt": "small sparks flicker, Eiffel smiles widely. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "small sparks flicker, Eiffel smiles widely. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s17": {
    "image": "images/hf02/s17.jpg",
-   "prompt": "the people smile and point, slow pan. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "the people smile and point, slow pan. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s18": {
    "image": "images/hf02/s18.jpg",
-   "prompt": "slow push-in, the river shimmers. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "slow push-in, the river shimmers. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s19": {
    "image": "images/hf02/s19.jpg",
-   "prompt": "he shrugs and smiles slightly. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "he shrugs and smiles slightly. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s20": {
    "image": "images/hf02/s20.jpg",
-   "prompt": "he waves his hat, slow pull-back. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "he waves his hat, slow pull-back. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   }
  }
 }

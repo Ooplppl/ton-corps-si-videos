@@ -9,109 +9,202 @@
  "model": "Wan-AI/Wan2.2-TI2V-5B-Diffusers",
  "steps": 12,
  "cfg": 3.0,
- "style": "flat 2D illustration in the style of a modern European graphic novel and indie animated short film, thin precise black ink outlines, fine stippled dots and small hatching ticks for texture on skin, stubble and clothes, characters with warm salmon-beige skin, soft pink cheeks, natural noses exactly the same skin colour as the face (never a red nose, never a pink nose tip), well-drawn faces with small calm eyes, caricatured proportions, every person clearly separate, muted pastel palette of dusty periwinkle blue, coral pink, mustard yellow, olive green and cream, cool periwinkle-blue shadows and warm coral golden-hour sunlight with hard diagonal light shafts, soft haze and subtle film grain, cinematic composition, vertical 9:16, no text, no watermark",
+ "style": "bold modern European animated-film illustration, thick clean black ink outlines, flat cel shading with hard-edged shadow shapes, gritty ink hatching and halftone texture on clothes and hair, exaggerated graphic-novel proportions (big expressive hands, strong jaws, distinctive silhouettes), warm pink-salmon skin with a soft natural flush on cheeks and nose (a gradient, never a round red clown nose), well-drawn expressive faces, saturated complementary palette: deep indigo and periwinkle-blue shadows against hot coral, pink and golden-yellow light, dramatic cinematic lighting with sun shafts, rim light and long shadows, simple painterly backgrounds with depth haze, only a few characters per image, each clearly separate, cinematic camera angle, vertical 9:16, no text, no letters, no watermark",
+ "style_key": "style reference frame: a burly old fisherman with a grey moustache in a yellow raincoat standing on a wooden dock at sunset, seagulls, boats behind him, low camera angle, sun shafts",
+ "chars": {
+  "CHA": "character sheet of Emperor Charlemagne (tall strong man, long grey moustache, short grey beard, golden crown, blue and red robe, fur cape): one full-body view standing and one big close-up of the face, side by side, plain cream background, neutral pose",
+  "ALC": "character sheet of the monk Alcuin (thin man, brown robe, tonsured hair, kind face): one full-body view standing and one big close-up of the face, side by side, plain cream background, neutral pose"
+ },
  "images": {
-  "s01": "Emperor Charlemagne (tall strong man, long grey moustache, short grey beard, golden crown, blue and red robe, fur cape) in a stone bedroom at night sliding small wax tablets under his pillow, candlelight",
-  "s02": "close-up of small wax tablets and a stylus on a pillow, candlelight",
-  "s03": "Emperor Charlemagne (tall strong man, long grey moustache, short grey beard, golden crown, blue and red robe, fur cape) sitting on his bed, tongue out, concentrating hard, scratching letters on a wax tablet",
-  "s04": "Emperor Charlemagne (tall strong man, long grey moustache, short grey beard, golden crown, blue and red robe, fur cape) on his throne in a great medieval hall, courtiers bowing",
-  "s05": "a big medieval map of Europe painted on parchment with small castles, no text",
-  "s06": "Emperor Charlemagne (tall strong man, long grey moustache, short grey beard, golden crown, blue and red robe, fur cape) listening with closed eyes and a smile while the monk Alcuin (thin man, brown robe, tonsured hair, kind face) reads a large book aloud by the fire",
-  "s07": "Emperor Charlemagne (tall strong man, long grey moustache, short grey beard, golden crown, blue and red robe, fur cape) holding a quill awkwardly over parchment, ink blots everywhere, frustrated",
-  "s08": "close-up of shaky messy ink marks on parchment and an ink blot, no readable words",
-  "s09": "Emperor Charlemagne (tall strong man, long grey moustache, short grey beard, golden crown, blue and red robe, fur cape) sighing, putting the quill down, looking at his big rough hands",
-  "s10": "Emperor Charlemagne (tall strong man, long grey moustache, short grey beard, golden crown, blue and red robe, fur cape) standing up with a raised finger, sudden idea expression, determined",
-  "s11": "Emperor Charlemagne (tall strong man, long grey moustache, short grey beard, golden crown, blue and red robe, fur cape) looking out of a palace window at the countryside at sunrise",
-  "s12": "scholars in robes arriving on horses and on foot at a palace gate, welcome",
-  "s13": "the monk Alcuin (thin man, brown robe, tonsured hair, kind face) close-up smiling kindly, holding a stack of books",
-  "s14": "a monastery classroom with children and young monks on wooden benches writing on tablets, the monk Alcuin (thin man, brown robe, tonsured hair, kind face) teaching",
-  "s15": "monks in a scriptorium copying books by candlelight, rows of wooden desks",
-  "s16": "close-up of a monk's hand writing elegant round small letters with a quill on parchment, gold initial, no readable words",
-  "s17": "a beautiful open illuminated manuscript with decorated golden letters glowing, no readable words",
-  "s18": "Emperor Charlemagne (tall strong man, long grey moustache, short grey beard, golden crown, blue and red robe, fur cape) holding up a finished book proudly, smiling",
-  "s19": "Emperor Charlemagne (tall strong man, long grey moustache, short grey beard, golden crown, blue and red robe, fur cape) and the monk Alcuin (thin man, brown robe, tonsured hair, kind face) walking in a stone cloister at sunset, laughing",
-  "s20": "Emperor Charlemagne (tall strong man, long grey moustache, short grey beard, golden crown, blue and red robe, fur cape) winking at the viewer, holding a quill"
+  "s01": {
+   "prompt": "Reference images: image 1 is the character sheet of Emperor Charlemagne; the last reference image only shows the art style. Draw a NEW scene, keeping each character exactly as in its sheet (same face, hair, body, clothes, colours): Emperor Charlemagne in a stone bedroom at night sliding small wax tablets under his pillow, candlelight",
+   "refs": [
+    "CHA"
+   ]
+  },
+  "s02": {
+   "prompt": "The reference image only shows the art style. Draw a NEW scene: close-up of small wax tablets and a stylus on a pillow, candlelight",
+   "refs": []
+  },
+  "s03": {
+   "prompt": "Reference images: image 1 is the character sheet of Emperor Charlemagne; the last reference image only shows the art style. Draw a NEW scene, keeping each character exactly as in its sheet (same face, hair, body, clothes, colours): Emperor Charlemagne sitting on his bed, tongue out, concentrating hard, scratching letters on a wax tablet",
+   "refs": [
+    "CHA"
+   ]
+  },
+  "s04": {
+   "prompt": "Reference images: image 1 is the character sheet of Emperor Charlemagne; the last reference image only shows the art style. Draw a NEW scene, keeping each character exactly as in its sheet (same face, hair, body, clothes, colours): Emperor Charlemagne on his throne in a great medieval hall, courtiers bowing",
+   "refs": [
+    "CHA"
+   ]
+  },
+  "s05": {
+   "prompt": "The reference image only shows the art style. Draw a NEW scene: a big medieval map of Europe painted on parchment with small castles, no text",
+   "refs": []
+  },
+  "s06": {
+   "prompt": "Reference images: image 1 is the character sheet of Emperor Charlemagne; image 2 is the character sheet of the monk Alcuin; the last reference image only shows the art style. Draw a NEW scene, keeping each character exactly as in its sheet (same face, hair, body, clothes, colours): Emperor Charlemagne listening with closed eyes and a smile while the monk Alcuin reads a large book aloud by the fire",
+   "refs": [
+    "CHA",
+    "ALC"
+   ]
+  },
+  "s07": {
+   "prompt": "Reference images: image 1 is the character sheet of Emperor Charlemagne; the last reference image only shows the art style. Draw a NEW scene, keeping each character exactly as in its sheet (same face, hair, body, clothes, colours): Emperor Charlemagne holding a quill awkwardly over parchment, ink blots everywhere, frustrated",
+   "refs": [
+    "CHA"
+   ]
+  },
+  "s08": {
+   "prompt": "The reference image only shows the art style. Draw a NEW scene: close-up of shaky messy ink marks on parchment and an ink blot, no readable words",
+   "refs": []
+  },
+  "s09": {
+   "prompt": "Reference images: image 1 is the character sheet of Emperor Charlemagne; the last reference image only shows the art style. Draw a NEW scene, keeping each character exactly as in its sheet (same face, hair, body, clothes, colours): Emperor Charlemagne sighing, putting the quill down, looking at his big rough hands",
+   "refs": [
+    "CHA"
+   ]
+  },
+  "s10": {
+   "prompt": "Reference images: image 1 is the character sheet of Emperor Charlemagne; the last reference image only shows the art style. Draw a NEW scene, keeping each character exactly as in its sheet (same face, hair, body, clothes, colours): Emperor Charlemagne standing up with a raised finger, sudden idea expression, determined",
+   "refs": [
+    "CHA"
+   ]
+  },
+  "s11": {
+   "prompt": "Reference images: image 1 is the character sheet of Emperor Charlemagne; the last reference image only shows the art style. Draw a NEW scene, keeping each character exactly as in its sheet (same face, hair, body, clothes, colours): Emperor Charlemagne looking out of a palace window at the countryside at sunrise",
+   "refs": [
+    "CHA"
+   ]
+  },
+  "s12": {
+   "prompt": "The reference image only shows the art style. Draw a NEW scene: scholars in robes arriving on horses and on foot at a palace gate, welcome",
+   "refs": []
+  },
+  "s13": {
+   "prompt": "Reference images: image 1 is the character sheet of the monk Alcuin; the last reference image only shows the art style. Draw a NEW scene, keeping each character exactly as in its sheet (same face, hair, body, clothes, colours): the monk Alcuin close-up smiling kindly, holding a stack of books",
+   "refs": [
+    "ALC"
+   ]
+  },
+  "s14": {
+   "prompt": "Reference images: image 1 is the character sheet of the monk Alcuin; the last reference image only shows the art style. Draw a NEW scene, keeping each character exactly as in its sheet (same face, hair, body, clothes, colours): a monastery classroom with children and young monks on wooden benches writing on tablets, the monk Alcuin teaching",
+   "refs": [
+    "ALC"
+   ]
+  },
+  "s15": {
+   "prompt": "The reference image only shows the art style. Draw a NEW scene: monks in a scriptorium copying books by candlelight, rows of wooden desks",
+   "refs": []
+  },
+  "s16": {
+   "prompt": "The reference image only shows the art style. Draw a NEW scene: close-up of a monk's hand writing elegant round small letters with a quill on parchment, gold initial, no readable words",
+   "refs": []
+  },
+  "s17": {
+   "prompt": "The reference image only shows the art style. Draw a NEW scene: a beautiful open illuminated manuscript with decorated golden letters glowing, no readable words",
+   "refs": []
+  },
+  "s18": {
+   "prompt": "Reference images: image 1 is the character sheet of Emperor Charlemagne; the last reference image only shows the art style. Draw a NEW scene, keeping each character exactly as in its sheet (same face, hair, body, clothes, colours): Emperor Charlemagne holding up a finished book proudly, smiling",
+   "refs": [
+    "CHA"
+   ]
+  },
+  "s19": {
+   "prompt": "Reference images: image 1 is the character sheet of Emperor Charlemagne; image 2 is the character sheet of the monk Alcuin; the last reference image only shows the art style. Draw a NEW scene, keeping each character exactly as in its sheet (same face, hair, body, clothes, colours): Emperor Charlemagne and the monk Alcuin walking in a stone cloister at sunset, laughing",
+   "refs": [
+    "CHA",
+    "ALC"
+   ]
+  },
+  "s20": {
+   "prompt": "Reference images: image 1 is the character sheet of Emperor Charlemagne; the last reference image only shows the art style. Draw a NEW scene, keeping each character exactly as in its sheet (same face, hair, body, clothes, colours): Emperor Charlemagne winking at the viewer, holding a quill",
+   "refs": [
+    "CHA"
+   ]
+  }
  },
  "videos": {
   "s01": {
    "image": "images/hf07/s01.jpg",
-   "prompt": "he slides the tablets under the pillow, the candle flickers. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "he slides the tablets under the pillow, the candle flickers. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s02": {
    "image": "images/hf07/s02.jpg",
-   "prompt": "the candle flickers, slow push-in. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "the candle flickers, slow push-in. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s03": {
    "image": "images/hf07/s03.jpg",
-   "prompt": "he concentrates and scratches slowly. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "he concentrates and scratches slowly. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s04": {
    "image": "images/hf07/s04.jpg",
-   "prompt": "the courtiers bow, slow push-in. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "the courtiers bow, slow push-in. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s05": {
    "image": "images/hf07/s05.jpg",
-   "prompt": "slow drift over the map. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "slow drift over the map. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s06": {
    "image": "images/hf07/s06.jpg",
-   "prompt": "the monk turns a page, the fire flickers. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "the monk turns a page, the fire flickers. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s07": {
    "image": "images/hf07/s07.jpg",
-   "prompt": "the quill wobbles, an ink drop falls. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "the quill wobbles, an ink drop falls. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s08": {
    "image": "images/hf07/s08.jpg",
-   "prompt": "the ink blot spreads slowly. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "the ink blot spreads slowly. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s09": {
    "image": "images/hf07/s09.jpg",
-   "prompt": "he sighs and looks at his hands. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "he sighs and looks at his hands. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s10": {
    "image": "images/hf07/s10.jpg",
-   "prompt": "he stands up and raises his finger. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "he stands up and raises his finger. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s11": {
    "image": "images/hf07/s11.jpg",
-   "prompt": "the wind moves his cape, slow push-in. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "the wind moves his cape, slow push-in. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s12": {
    "image": "images/hf07/s12.jpg",
-   "prompt": "the scholars walk in, horses move. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "the scholars walk in, horses move. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s13": {
    "image": "images/hf07/s13.jpg",
-   "prompt": "he smiles and adjusts the books. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "he smiles and adjusts the books. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s14": {
    "image": "images/hf07/s14.jpg",
-   "prompt": "the children write, the monk points. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "the children write, the monk points. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s15": {
    "image": "images/hf07/s15.jpg",
-   "prompt": "the monks write, candles flicker, slow pan. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "the monks write, candles flicker, slow pan. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s16": {
    "image": "images/hf07/s16.jpg",
-   "prompt": "the quill moves smoothly. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "the quill moves smoothly. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s17": {
    "image": "images/hf07/s17.jpg",
-   "prompt": "the gold shimmers, slow push-in. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "the gold shimmers, slow push-in. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s18": {
    "image": "images/hf07/s18.jpg",
-   "prompt": "he lifts the book proudly. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "he lifts the book proudly. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s19": {
    "image": "images/hf07/s19.jpg",
-   "prompt": "they walk and laugh, tracking shot. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "they walk and laugh, tracking shot. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s20": {
    "image": "images/hf07/s20.jpg",
-   "prompt": "he winks and smiles. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "he winks and smiles. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   }
  }
 }
