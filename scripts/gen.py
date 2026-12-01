@@ -1,5 +1,5 @@
 """For each prompts/<batch>.json ({"style": str, "images": {name: prompt}}), make images/<batch>/<name>.jpg once."""
-import json, os, glob, time, urllib.request, urllib.parse, random
+import json, os, glob, time, urllib.request, urllib.parse, urllib.error, random
 
 import base64
 def agnes(prompt, w, h, key, model, refs=None):
@@ -53,7 +53,12 @@ for pf in sorted(glob.glob('prompts/*.json')):
         if refs is not None and AK:
             refs = [r for r in refs if os.path.exists(r)]
             try:
-                data = agnes(full, w, h, AK, J.get('agnes_model', 'agnes-image-2.5-flash'), refs)
+                for _try in range(8):  # free tier rate limit (429): wait and retry, never pay
+                    try:
+                        data = agnes(full, w, h, AK, J.get('agnes_model', 'agnes-image-2.5-flash'), refs); break
+                    except urllib.error.HTTPError as he:
+                        if he.code != 429 or _try == 7: raise
+                        print('429 wait', out, file=log, flush=True); time.sleep(90 * (_try + 1))
                 open(out, 'wb').write(data); open(out + VER, 'w').write(str(len(refs)))
                 print('ok agnes-ref', out, len(refs), len(data), file=log, flush=True)
             except SystemExit as e:
@@ -63,7 +68,7 @@ for pf in sorted(glob.glob('prompts/*.json')):
                 try: body = e.read().decode('utf8', 'ignore')[:300]
                 except Exception: pass
                 print('err agnes-ref', out, repr(e)[:200], body, file=log, flush=True)
-            time.sleep(3)
+            time.sleep(int(J.get('pause', 3)))
             continue
         seed = J.get('seed', 7)
         tok = os.environ.get('POLLINATIONS_TOKEN', '').strip()
