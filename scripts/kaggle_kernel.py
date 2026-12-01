@@ -28,3 +28,4 @@ for j in JOBS:
         L('ok', j['out'], round(time.time() - t), 's')
     except Exception as e:
         L('err', j['out'], repr(e)[:300])
+# r2
