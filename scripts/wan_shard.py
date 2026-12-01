@@ -12,7 +12,7 @@ batch, names = sys.argv[1], sys.argv[2].split(',')
 sh = lambda c: subprocess.run(c, shell=True)
 # Priority mode: if prompts/priority.txt exists, ignore the assigned shots and claim the next missing shots
 # of the most urgent video (claims/<batch>_<shot> files pushed to git, so two runners never take the same shot).
-if os.path.exists('prompts/priority.txt'):
+if os.path.exists('prompts/priority.txt') and not os.environ.get('NOPRI'):
     sh('git config user.email "actions@github.com"; git config user.name "anim-bot"')
     for attempt in range(12):
         sh('git fetch -q origin main && git reset -q --hard origin/main')
@@ -85,6 +85,6 @@ for n in names:
         L('err', n, repr(e)[:300])
 # go
 # priority mode: one shot per claim, then claim the next one while the job still has time
-if os.path.exists('prompts/priority.txt') and time.time() - START < 4 * 3600:
+if os.path.exists('prompts/priority.txt') and not os.environ.get('NOPRI') and time.time() - START < 4 * 3600:
     os.execv(sys.executable, [sys.executable] + sys.argv)
 # run 2026-12-01T17:37:59

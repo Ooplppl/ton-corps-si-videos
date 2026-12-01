@@ -1,0 +1,20 @@
+{
+ "model": "FastVideo/FastWan2.2-TI2V-5B-FullAttn-Diffusers",
+ "steps": 3,
+ "cfg": 1.0,
+ "upscale": "lanczos",
+ "videos": {
+  "s01": {
+   "image": "images/hf06/s01.jpg",
+   "prompt": "the paper bag slowly rises, the brothers follow it with their eyes, slow push-in. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+  },
+  "s04": {
+   "image": "images/hf06/s04.jpg",
+   "prompt": "the animals look around nervously, the rooster turns its head, slow push-in. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+  },
+  "s11": {
+   "image": "images/hf06/s11.jpg",
+   "prompt": "they wave goodbye, slow push-in. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+  }
+ }
+}

@@ -1,0 +1,38 @@
+name: fastwan-test
+on:
+  push:
+    paths: ['.github/workflows/fwtest.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    timeout-minutes: 200
+    strategy:
+      fail-fast: false
+      matrix:
+        shot: [s01, s04, s11]
+    steps:
+      - uses: actions/checkout@v4
+      - name: setup
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL
+          sudo swapoff -a; sudo fallocate -l 24G /swapx && sudo chmod 600 /swapx && sudo mkswap /swapx && sudo swapon /swapx
+          curl -sL -o /tmp/av3.pth https://github.com/xinntao/Real-ESRGAN/releases/download/v0.2.5.0/realesr-animevideov3.pth
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: animate
+        env:
+          NOPRI: '1'
+        run: |
+          pip install -q torch torchvision --index-url https://download.pytorch.org/whl/cpu
+          pip install -q diffusers transformers accelerate sentencepiece protobuf tiktoken ftfy spandrel imageio imageio-ffmpeg
+          start=$(date +%s); python3 scripts/wan_shard.py fw06 ${{ matrix.shot }} || true; echo "TIME $(( $(date +%s) - start ))s" | tee -a logs/fw06_time_${{ matrix.shot }}.txt
+      - name: commit
+        run: |
+          git config user.email "actions@github.com"; git config user.name "anim-bot"
+          git add videos logs || true
+          git commit -m "fastwan test ${{ matrix.shot }}" || exit 0
+          for i in 1 2 3 4 5 6 7 8; do git pull --rebase -q && git push -q && break; sleep $((RANDOM % 20 + 5)); done
