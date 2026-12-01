@@ -86,3 +86,5 @@ Durées : la majorité sont des **coupes sèches** (1 image) calées sur un mot 
 9. **Fondu avec flou** court (changement de lieu calme).
 10. **Étirement vertical / horizontal** de l'image (effet élastique) pour les gags.
 11. **Le fond change de couleur derrière le sujet** qui reste en place.
+
+**Appliqué dans le moteur (render_v4)** : un décor par phrase ; entre deux phrases une transition choisie pour relier les idées — iris qui part d'un objet, plongée dans un objet (zoom à travers), glissement vers le haut, flash, personnage qui traverse l'écran comme un rideau, coupe sèche sur le mot ; souffle sonore seulement sur les transitions animées.
