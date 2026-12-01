@@ -1,11 +1,17 @@
-ok agnes-ref images/tcs01/_key.jpg 0 1042496
-ok agnes-ref images/tcs01/ref_DROP.jpg 1 2209843
-ok agnes-ref images/tcs01/bg_ocean.jpg 1 2036308
-err agnes-ref images/tcs01/bg_river.jpg <HTTPError 429: 'Too Many Requests'> {"error":{"message":"You’ve reached the API rate limit for free users. Upgrade to an Agent Plan to unlock higher limits and continue using the API without interruption. (request id: 20261201213425806818736iyVmcHzh)","type":"AgnesAI_error","param":"","code":"rate_limit_exceeded"}}
-err agnes-ref images/tcs01/bg_brain.jpg <HTTPError 429: 'Too Many Requests'> {"error":{"message":"You’ve reached the API rate limit for free users. Upgrade to an Agent Plan to unlock higher limits and continue using the API without interruption. (request id: 202612012134297473265380t3ioZ4J)","type":"AgnesAI_error","param":"","code":"rate_limit_exceeded"}}
-ok agnes-ref images/tcs01/drop_happy.jpg 2 2262085
-err agnes-ref images/tcs01/drop_blink.jpg <HTTPError 429: 'Too Many Requests'> {"error":{"message":"You’ve reached the API rate limit for free users. Upgrade to an Agent Plan to unlock higher limits and continue using the API without interruption. (request id: 20261201213452221559624HaOuE2DA)","type":"AgnesAI_error","param":"","code":"rate_limit_exceeded"}}
-ok agnes-ref images/tcs01/drop_worried.jpg 2 2264078
-ok agnes-ref images/tcs01/drop_run.jpg 2 2264207
-ok agnes-ref images/tcs01/drop_cargo.jpg 2 2183002
-err agnes-ref images/tcs01/brain_char.jpg <HTTPError 429: 'Too Many Requests'> {"error":{"message":"You’ve reached the API rate limit for free users. Upgrade to an Agent Plan to unlock higher limits and continue using the API without interruption. (request id: 20261201213553363455078tCf8WTRE)","type":"AgnesAI_error","param":"","code":"rate_limit_exceeded"}}
+ok agnes-ref images/tcs01/ref_HERO.jpg 1 2353435
+ok agnes-ref images/tcs01/bg_river.jpg 1 3037701
+ok agnes-ref images/tcs01/bg_brain.jpg 1 3258133
+ok agnes-ref images/tcs01/drop_blink.jpg 2 2270049
+ok agnes-ref images/tcs01/brain_char.jpg 1 2322970
+ok agnes-ref images/tcs01/hero_thirsty.jpg 2 2428920
+ok agnes-ref images/tcs01/hero_drink.jpg 2 2416396
+ok agnes-ref images/tcs01/kidneys.jpg 1 2482774
+err agnes-ref images/tcs01/heart.jpg <HTTPError 500: 'Internal Server Error'> {"error":{"message":"Failed to reach upstream, please retry later (request id: 20261201215757587954466fjpdOcSB)","type":"do_request_failed","param":"","code":"do_request_failed"}}
+ok agnes-ref images/tcs01/thermo.jpg 1 2396260
+429 wait images/tcs01/sun.jpg
+ok agnes-ref images/tcs01/sun.jpg 1 2314892
+ok agnes-ref images/tcs01/glass.jpg 1 2256795
+ok agnes-ref images/tcs01/cells.jpg 1 2300709
+ok agnes-ref images/tcs01/plate.jpg 1 2221291
+ok agnes-ref images/tcs01/bg_factory.jpg 1 3110830
+ok agnes-ref images/tcs01/bg_heat.jpg 1 2214662
