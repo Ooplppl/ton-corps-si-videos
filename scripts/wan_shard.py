@@ -6,6 +6,31 @@ import imageio_ffmpeg
 FF = imageio_ffmpeg.get_ffmpeg_exe()
 torch.set_num_threads(os.cpu_count())
 batch, names = sys.argv[1], sys.argv[2].split(',')
+sh = lambda c: subprocess.run(c, shell=True)
+# Priority mode: if prompts/priority.txt exists, ignore the assigned shots and claim the next missing shots
+# of the most urgent video (claims/<batch>_<shot> files pushed to git, so two runners never take the same shot).
+if os.path.exists('prompts/priority.txt'):
+    sh('git config user.email "actions@github.com"; git config user.name "anim-bot"')
+    for attempt in range(12):
+        sh('git fetch -q origin main && git reset -q --hard origin/main')
+        pri = [b.strip() for b in open('prompts/priority.txt') if b.strip()]
+        now = time.time(); pick = []
+        for b in pri:
+            Jb = json.load(open(f'prompts/{b}.json'))
+            for n in sorted(Jb.get('videos', {})):
+                c = f'claims/{b}_{n}'
+                fresh = os.path.exists(c) and now - float(open(c).read().strip() or 0) < 7 * 3600
+                if not os.path.exists(f'videos/{b}/{n}.mp4') and os.path.exists(f'images/{b}/{n}.jpg') and not fresh:
+                    pick.append((b, n))
+            if pick: pick = [p for p in pick if p[0] == pick[0][0]][:3]; break
+        if not pick: print('nothing left to animate'); sys.exit(0)
+        os.makedirs('claims', exist_ok=True)
+        for b, n in pick: open(f'claims/{b}_{n}', 'w').write(str(now))
+        sh('git add claims && git commit -qm "claim ' + ' '.join(f'{b}/{n}' for b, n in pick) + '"')
+        if sh('git push -q').returncode == 0: break
+        time.sleep(3 + attempt * 2)
+    batch, names = pick[0][0], [n for _, n in pick]
+    print('claimed', batch, names, flush=True)
 J = json.load(open(f'prompts/{batch}.json'))
 os.makedirs('logs', exist_ok=True); os.makedirs(f'videos/{batch}', exist_ok=True)
 log = open(f'logs/wan_{batch}_{names[0]}.txt', 'w')
@@ -43,7 +68,6 @@ for n in names:
         subprocess.run([FF, '-y', '-loglevel', 'error', '-framerate', '24', '-i', f'{d}/%04d.png', '-c:v', 'libx264', '-crf', '16', '-pix_fmt', 'yuv420p', f'videos/{batch}/{n}.mp4'], check=True)
         L('ok', n, round(time.time() - t), 's')
         # save each clip right away, so a job timeout never loses finished clips
-        sh = lambda c: subprocess.run(c, shell=True)
         sh('git config user.email "actions@github.com"; git config user.name "anim-bot"')
         sh(f'git add videos/{batch}/{n}.mp4 && git commit -qm "anim {batch} {n}"')
         for _ in range(8):
