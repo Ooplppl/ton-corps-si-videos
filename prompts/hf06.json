@@ -1,6 +1,6 @@
 {
  "engine": "agnes",
- "try": 3,
+ "try": 4,
  "size": [
   768,
   1344
@@ -13,17 +13,17 @@
  "images": {
   "s01": "Etienne Montgolfier (slim man in his thirties, long face, dark brown hair tied in a short ponytail, dark brown 18th-century coat, white cravat) and Joseph Montgolfier (stocky older man, round face, grey hair, dark green 18th-century coat) in their workshop watching grey smoke from a small fire lift a paper bag into the air, amazed",
   "s02": "the Montgolfier balloon (a huge egg-shaped hot air balloon of royal blue cloth covered with golden ornaments: gold suns, gold fleurs-de-lis and gold garlands, an open round neck at the bottom, no face, not striped, not multicolored) being inflated in the courtyard of the palace of Versailles, workers holding ropes",
-  "s03": "worried scientists in powdered wigs looking up at the sky with a telescope",
-  "s04": "close-up of a white fluffy sheep, a white duck with a yellow beak and a red and orange rooster sitting together inside a small round wicker cage, looking worried",
-  "s05": "King Louis XVI and a crowd of nobles watching in the courtyard of Versailles",
+  "s03": "three worried 18th-century scientists in powdered wigs looking up at the sky through a brass telescope, normal noses",
+  "s04": "close-up of three separate animals clearly apart from each other: a white fluffy sheep, a white duck with a yellow beak, and a red and orange rooster with its red comb on its own head, normal animal anatomy, no clothes sitting together inside a small round wicker cage, looking worried",
+  "s05": "King Louis XVI (plump young man, white powdered wig, royal blue coat with gold embroidery, light blue sash) and elegant courtiers watching in the courtyard of the palace of Versailles, a huge crowd behind, normal noses",
   "s06": "the Montgolfier balloon (a huge egg-shaped hot air balloon of royal blue cloth covered with golden ornaments: gold suns, gold fleurs-de-lis and gold garlands, an open round neck at the bottom, no face, not striped, not multicolored) lifting off from a wooden platform in the courtyard of Versailles, a small round wicker cage hanging under it, crowd below",
-  "s07": "the sheep, duck and rooster in the basket high in the sky above clouds",
+  "s07": "a small round wicker cage hanging from ropes high in the sky above the clouds, with three separate animals clearly apart from each other: a white fluffy sheep, a white duck with a yellow beak, and a red and orange rooster with its red comb on its own head, normal animal anatomy, no clothes inside, looking surprised",
   "s08": "the Montgolfier balloon (a huge egg-shaped hot air balloon of royal blue cloth covered with golden ornaments: gold suns, gold fleurs-de-lis and gold garlands, an open round neck at the bottom, no face, not striped, not multicolored) flying high above green fields and a small village, seen from above, a small round wicker cage hanging under it, the cage holds only the sheep, the duck and the rooster, no person, no human face anywhere",
-  "s09": "the basket landing in a field and farmers running towards it",
-  "s10": "the sheep happily eating grass next to the landed basket",
-  "s11": "two brave men in 18th-century coats stepping into a balloon basket",
+  "s09": "18th-century French farmers in straw hats running across a green meadow towards a small round wicker cage lying in the grass at the edge of a forest, normal noses",
+  "s10": "a white fluffy sheep calmly eating grass next to a small round wicker cage in a forest clearing, sunny, the duck and the rooster nearby",
+  "s11": "two brave men in 18th-century coats and tricorn hats standing on the round wooden gallery of a blue and gold balloon, holding the rails, ready to take off, no modern equipment, normal noses",
   "s12": "another blue and gold egg-shaped hot air balloon with two men in 18th-century coats waving from its gallery, flying above the rooftops of Paris in 1783",
-  "s13": "Parisians on the rooftops cheering and throwing hats",
+  "s13": "a joyful crowd of 18th-century Parisians cheering and throwing their tricorn hats in the air in a Paris street, normal noses",
   "s14": "Etienne Montgolfier (slim man in his thirties, long face, dark brown hair tied in a short ponytail, dark brown 18th-century coat, white cravat) and Joseph Montgolfier (stocky older man, round face, grey hair, dark green 18th-century coat) shaking hands proudly, the Montgolfier balloon (a huge egg-shaped hot air balloon of royal blue cloth covered with golden ornaments: gold suns, gold fleurs-de-lis and gold garlands, an open round neck at the bottom, no face, not striped, not multicolored) in the background",
   "s15": "the Montgolfier balloon (a huge egg-shaped hot air balloon of royal blue cloth covered with golden ornaments: gold suns, gold fleurs-de-lis and gold garlands, an open round neck at the bottom, no face, not striped, not multicolored) drifting in a pastel sunset sky above Paris, small and far away",
   "s16": "close-up of a red and orange rooster inside a small round wicker cage high in the sky, looking down nervously at the clouds below",

@@ -1,7 +1,7 @@
 name: voices
 on:
   push:
-    paths: ['scripts/voice_test.py']
+    paths: ['scripts/voice_test.py', 'voice_jobs/*.json']
   workflow_dispatch:
 permissions:
   contents: write
@@ -12,7 +12,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: '3.11'}
-      - run: pip install -q edge-tts piper-tts && python3 scripts/voice_test.py
+      - run: pip install -q edge-tts && python3 scripts/voice_make.py
       - run: |
           git config user.email "actions@github.com"; git config user.name "voice-bot"
           git add voices; git commit -m "voice samples" || exit 0
