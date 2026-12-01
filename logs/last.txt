@@ -1,6 +1,6 @@
-ok agnes-ref images/tcs01/avatar_1.jpg 1 2743633
-ok agnes-ref images/tcs01/avatar_2.jpg 1 2239144
-ok agnes-ref images/tcs01/avatar_3.jpg 1 3003923
-ok agnes-ref images/tcs01/avatar_4.jpg 1 3153157
-ok agnes-ref images/tcs01/avatar_5.jpg 1 2336635
-ok agnes-ref images/tcs01/avatar_6.jpg 1 2957743
+ok agnes-ref images/tcs01/avatar_b1.jpg 1 1871363
+ok agnes-ref images/tcs01/avatar_b2.jpg 1 1554655
+ok agnes-ref images/tcs01/avatar_b3.jpg 1 2626319
+ok agnes-ref images/tcs01/avatar_b4.jpg 1 2709111
+ok agnes-ref images/tcs01/avatar_b5.jpg 1 3142373
+ok agnes-ref images/tcs01/avatar_b6.jpg 1 1616631
