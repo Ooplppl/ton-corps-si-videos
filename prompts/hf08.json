@@ -1,92 +1,117 @@
 {
  "engine": "agnes",
- "try": 1,
+ "try": 4,
  "size": [
   768,
   1344
  ],
- "style": "flat 2D illustration in the style of a modern European graphic novel and indie animated short film, thin precise black ink outlines, fine stippled dots and small hatching ticks for texture on skin, stubble and clothes, characters with salmon-pink skin, rosy red cheeks and red nose tip, small heavy-lidded eyes, caricatured proportions, muted pastel palette of dusty periwinkle blue, coral pink, mustard yellow, olive green and cream, cool periwinkle-blue shadows and warm coral golden-hour sunlight with hard diagonal light shafts, soft haze and subtle film grain, cinematic composition, vertical 9:16, no text, no watermark",
  "upscale": "lanczos",
  "model": "Wan-AI/Wan2.2-TI2V-5B-Diffusers",
  "steps": 12,
  "cfg": 3.0,
+ "style": "flat 2D illustration in the style of a modern European graphic novel and indie animated short film, thin precise black ink outlines, fine stippled dots and small hatching ticks for texture on skin, stubble and clothes, characters with warm salmon-beige skin, soft pink cheeks, natural noses exactly the same skin colour as the face (never a red nose, never a pink nose tip), well-drawn faces with small calm eyes, caricatured proportions, every person clearly separate, muted pastel palette of dusty periwinkle blue, coral pink, mustard yellow, olive green and cream, cool periwinkle-blue shadows and warm coral golden-hour sunlight with hard diagonal light shafts, soft haze and subtle film grain, cinematic composition, vertical 9:16, no text, no watermark",
  "images": {
-  "s01": "the Statue of Liberty in New York harbour at sunrise",
-  "s02": "a Paris workshop in 1880 with a giant copper head of the statue and workers around it",
-  "s03": "Auguste Bartholdi, a man with a moustache and a bowler hat, sculpting a small clay model",
-  "s04": "Gustave Eiffel with a beard studying an iron skeleton drawing",
-  "s05": "the iron skeleton of the statue standing in a Paris street above the rooftops",
-  "s06": "Parisians in hats amazed in front of the giant statue in the street",
-  "s07": "workers taking apart copper pieces and putting them into wooden crates",
-  "s08": "a pile of wooden numbered crates on a harbour dock in France",
-  "s09": "a steam ship crossing the Atlantic ocean with waves",
-  "s10": "workers in New York assembling copper pieces on the pedestal",
-  "s11": "a ceremony in 1886 with French and American flags and fireworks",
-  "s12": "a small Statue of Liberty on an island in the Seine in Paris with the Eiffel tower behind",
-  "s13": "Bartholdi and Eiffel shaking hands proudly",
-  "s14": "the face of the Statue of Liberty close-up in golden light",
-  "s15": "New York harbour at sunset with the statue"
+  "s01": "a steamship arriving in a harbour at dawn, its deck stacked with wooden crates, seagulls",
+  "s02": "close-up of a giant copper statue face peeking out of an open wooden crate on a ship deck, surprised workers",
+  "s03": "dock workers unloading many wooden crates with painted numbers, harbour",
+  "s04": "the sculptor Auguste Bartholdi (man in his forties, dark hair, short dark beard, upturned moustache, black frock coat, bow tie) in his Paris workshop sketching at a big drawing table, plaster models around",
+  "s05": "the sculptor Auguste Bartholdi (man in his forties, dark hair, short dark beard, upturned moustache, black frock coat, bow tie) close-up looking up with dreamy eyes, chin in hand",
+  "s06": "a pencil sketch on paper of a tall robed statue raising a torch, on a drawing table, no text",
+  "s07": "a big plaster model of a robed statue raising a torch in a workshop, the sculptor Auguste Bartholdi (man in his forties, dark hair, short dark beard, upturned moustache, black frock coat, bow tie) stepping back to admire it",
+  "s08": "the sculptor Auguste Bartholdi (man in his forties, dark hair, short dark beard, upturned moustache, black frock coat, bow tie) shaking hands with the engineer Gustave Eiffel (stocky man in his fifties, short grey hair, full trimmed grey beard, dark grey frock coat) in the workshop",
+  "s09": "the engineer Gustave Eiffel (stocky man in his fifties, short grey hair, full trimmed grey beard, dark grey frock coat) pointing at blueprints of an iron framework",
+  "s10": "workers fixing a tall criss-cross iron framework inside a workshop, like the inside of a tower",
+  "s11": "a tall copper statue raising a torch standing above 1880s Paris rooftops, scaffolding, amazed crowd below",
+  "s12": "workers taking copper pieces apart and packing them in wooden crates",
+  "s13": "a steamship crossing a stormy Atlantic ocean at sunset, big waves",
+  "s14": "the sculptor Auguste Bartholdi (man in his forties, dark hair, short dark beard, upturned moustache, black frock coat, bow tie) on a ship deck holding his hat in the wind, looking at the sea",
+  "s15": "workers on a small island in a harbour rebuilding the copper statue on a tall stone pedestal, scaffolding",
+  "s16": "the finished copper statue with its torch on its pedestal, festive boats and crowds celebrating",
+  "s17": "a French flag and an American flag waving together over a cheering crowd",
+  "s18": "a small copy of the statue with a torch on a narrow tree-lined island in the Seine in Paris, sunset",
+  "s19": "the sculptor Auguste Bartholdi (man in his forties, dark hair, short dark beard, upturned moustache, black frock coat, bow tie) older, smiling, looking at the small statue by the Seine",
+  "s20": "close-up of the copper statue's face and torch in golden light"
  },
  "videos": {
   "s01": {
    "image": "images/hf08/s01.jpg",
-   "prompt": "seagulls fly, slow push-in. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+   "prompt": "the ship glides forward, seagulls fly. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s02": {
    "image": "images/hf08/s02.jpg",
-   "prompt": "workers hammer copper, slow pull-back reveals the head. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+   "prompt": "the workers lean closer in surprise. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s03": {
    "image": "images/hf08/s03.jpg",
-   "prompt": "he shapes the clay, slow push-in. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+   "prompt": "the workers lift crates, a crane swings. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s04": {
    "image": "images/hf08/s04.jpg",
-   "prompt": "he traces the drawing, slow push-in. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+   "prompt": "he sketches quickly, dust floats in light. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s05": {
    "image": "images/hf08/s05.jpg",
-   "prompt": "workers climb it, slow tilt up. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+   "prompt": "he looks up dreamily. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s06": {
    "image": "images/hf08/s06.jpg",
-   "prompt": "they point and gasp, slow pull-back. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+   "prompt": "slow push-in on the sketch. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s07": {
    "image": "images/hf08/s07.jpg",
-   "prompt": "they lift pieces into crates, slow pan. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+   "prompt": "he steps back and admires it. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s08": {
    "image": "images/hf08/s08.jpg",
-   "prompt": "a crane lifts a crate, slow tilt up. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+   "prompt": "they shake hands warmly. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s09": {
    "image": "images/hf08/s09.jpg",
-   "prompt": "the ship rocks on waves, slow track. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+   "prompt": "he points at the blueprint and explains. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s10": {
    "image": "images/hf08/s10.jpg",
-   "prompt": "they bolt the pieces, slow tilt up. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+   "prompt": "the workers bolt the beams, slow tilt up. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s11": {
    "image": "images/hf08/s11.jpg",
-   "prompt": "flags wave, slow pull-back. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+   "prompt": "the crowd points up, slow tilt up. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s12": {
    "image": "images/hf08/s12.jpg",
-   "prompt": "boats pass, slow push-in. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+   "prompt": "the workers lift a copper piece into a crate. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s13": {
    "image": "images/hf08/s13.jpg",
-   "prompt": "they shake hands, slow push-in. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+   "prompt": "the waves roll, the ship rocks. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s14": {
    "image": "images/hf08/s14.jpg",
-   "prompt": "clouds pass behind, slow pull-back. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+   "prompt": "the wind blows, he holds his hat. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s15": {
    "image": "images/hf08/s15.jpg",
-   "prompt": "slow pull-back. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+   "prompt": "the workers climb, slow tilt up. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+  },
+  "s16": {
+   "image": "images/hf08/s16.jpg",
+   "prompt": "the boats move, people wave. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+  },
+  "s17": {
+   "image": "images/hf08/s17.jpg",
+   "prompt": "the flags wave, people cheer. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+  },
+  "s18": {
+   "image": "images/hf08/s18.jpg",
+   "prompt": "slow push-in, the river shimmers. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+  },
+  "s19": {
+   "image": "images/hf08/s19.jpg",
+   "prompt": "he smiles and nods. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+  },
+  "s20": {
+   "image": "images/hf08/s20.jpg",
+   "prompt": "slow push-in, the light glows. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   }
  }
 }

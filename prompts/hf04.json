@@ -1,92 +1,117 @@
 {
  "engine": "agnes",
- "try": 1,
+ "try": 4,
  "size": [
   768,
   1344
  ],
- "style": "flat 2D illustration in the style of a modern European graphic novel and indie animated short film, thin precise black ink outlines, fine stippled dots and small hatching ticks for texture on skin, stubble and clothes, characters with salmon-pink skin, rosy red cheeks and red nose tip, small heavy-lidded eyes, caricatured proportions, muted pastel palette of dusty periwinkle blue, coral pink, mustard yellow, olive green and cream, cool periwinkle-blue shadows and warm coral golden-hour sunlight with hard diagonal light shafts, soft haze and subtle film grain, cinematic composition, vertical 9:16, no text, no watermark",
  "upscale": "lanczos",
  "model": "Wan-AI/Wan2.2-TI2V-5B-Diffusers",
  "steps": 12,
  "cfg": 3.0,
+ "style": "flat 2D illustration in the style of a modern European graphic novel and indie animated short film, thin precise black ink outlines, fine stippled dots and small hatching ticks for texture on skin, stubble and clothes, characters with warm salmon-beige skin, soft pink cheeks, natural noses exactly the same skin colour as the face (never a red nose, never a pink nose tip), well-drawn faces with small calm eyes, caricatured proportions, every person clearly separate, muted pastel palette of dusty periwinkle blue, coral pink, mustard yellow, olive green and cream, cool periwinkle-blue shadows and warm coral golden-hour sunlight with hard diagonal light shafts, soft haze and subtle film grain, cinematic composition, vertical 9:16, no text, no watermark",
  "images": {
-  "s01": "the palace of Versailles with its golden gates at sunrise, gardens and fountains",
-  "s02": "the Hall of Mirrors filled with nobles in wigs and long coats chatting, chandeliers",
-  "s03": "a 17th-century doctor with a big black hat and a long robe warning a noble about a bathtub",
-  "s04": "a noble nervously looking at a bowl of hot steaming water",
-  "s05": "a servant rubbing a noble's arm with a dry white linen cloth in a bedroom",
-  "s06": "a noble spraying perfume from a crystal bottle on his wig",
-  "s07": "King Louis XIV with a huge curly wig being dressed in a fresh white shirt by servants",
-  "s08": "a wardrobe room full of white shirts and lace in Versailles",
-  "s09": "a crowded palace corridor with many courtiers waiting in line in front of a small door",
-  "s10": "a perfumer's shop with hundreds of glass bottles and a proud perfumer",
-  "s11": "courtiers sniffing perfumed handkerchiefs in the gardens, funny faces",
-  "s12": "a luxurious marble bathroom with an octagonal marble bath and golden decorations, empty",
-  "s13": "King Louis XIV showing the marble bathroom to impressed foreign ambassadors",
-  "s14": "Louis XIV fully dressed and smiling with his cane in the gardens of Versailles",
-  "s15": "sunset over the gardens of Versailles with the palace in the background"
+  "s01": "King Louis XIV (tall man, very long curly black wig, rich golden embroidered coat, red heels) waking up in a huge gilded bedroom at Versailles, servants around the bed, morning light",
+  "s02": "King Louis XIV (tall man, very long curly black wig, rich golden embroidered coat, red heels) looking at an empty marble bathtub and shaking his head with a frown",
+  "s03": "a servant gently wiping the face of King Louis XIV (tall man, very long curly black wig, rich golden embroidered coat, red heels) with a white cloth, the king's eyes closed",
+  "s04": "the court doctor (old man in a black robe, tall black hat, round glasses) lecturing seriously with a raised finger, old books around him",
+  "s05": "the court doctor (old man in a black robe, tall black hat, round glasses) holding a magnifying glass over a bucket of water, suspicious face",
+  "s06": "courtiers in wigs stepping back away from a fountain, frightened, comic, palace garden",
+  "s07": "servants bringing a tall stack of clean white linen shirts to King Louis XIV (tall man, very long curly black wig, rich golden embroidered coat, red heels)",
+  "s08": "King Louis XIV (tall man, very long curly black wig, rich golden embroidered coat, red heels) putting on a fresh white linen shirt, satisfied",
+  "s09": "a court lady (young woman, tall powdered white hair, pink silk dress) spraying perfume from a crystal bottle, a soft pink mist around her",
+  "s10": "a perfumer's table full of crystal bottles, flowers and powder puffs, golden light",
+  "s11": "close-up of perfumed gloves and a powdered wig on a stand, small flower petals floating",
+  "s12": "the Hall of Mirrors crowded with courtiers in wigs and silk dresses, chandeliers",
+  "s13": "courtiers fanning themselves in a hot palace corridor, summer sunlight",
+  "s14": "a court lady (young woman, tall powdered white hair, pink silk dress) holding a lace handkerchief to her nose, eyes wide, comic",
+  "s15": "a luxurious octagonal marble bath room with golden decorations, empty, light from high windows",
+  "s16": "King Louis XIV (tall man, very long curly black wig, rich golden embroidered coat, red heels) showing the marble bath room to impressed foreign visitors, proud gesture",
+  "s17": "an hourglass on a stone balustrade with sand falling, the palace garden at sunset behind",
+  "s18": "a cheerful gentleman in a white bath shirt sitting in a copper bathtub full of bubbles, 18th-century room",
+  "s19": "the palace of Versailles wide view at sunset, golden, majestic",
+  "s20": "King Louis XIV (tall man, very long curly black wig, rich golden embroidered coat, red heels) sniffing his perfumed sleeve then smiling at the viewer, comic"
  },
  "videos": {
   "s01": {
    "image": "images/hf04/s01.jpg",
-   "prompt": "fountains spray, slow push-in towards the palace. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+   "prompt": "the king stretches and yawns, servants bow. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s02": {
    "image": "images/hf04/s02.jpg",
-   "prompt": "nobles bow and fan themselves, slow track along the hall. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+   "prompt": "he shakes his head and turns away. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s03": {
    "image": "images/hf04/s03.jpg",
-   "prompt": "he wags his finger, slow push-in. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+   "prompt": "the cloth wipes gently, the king relaxes. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s04": {
    "image": "images/hf04/s04.jpg",
-   "prompt": "steam rises, he leans back worried, gentle push-in. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+   "prompt": "he raises his finger and talks seriously. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s05": {
    "image": "images/hf04/s05.jpg",
-   "prompt": "the cloth moves, the noble looks satisfied, slow push-in. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+   "prompt": "he leans closer to the water, suspicious. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s06": {
    "image": "images/hf04/s06.jpg",
-   "prompt": "perfume mist sparkles, slow push-in. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+   "prompt": "the courtiers jump back from the water, comic. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s07": {
    "image": "images/hf04/s07.jpg",
-   "prompt": "servants hold up the shirt, the king raises his arms, slow pull-back. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+   "prompt": "the servants walk in carrying the shirts. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s08": {
    "image": "images/hf04/s08.jpg",
-   "prompt": "shirts sway slightly, slow pan. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+   "prompt": "he pulls on the shirt and smiles. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s09": {
    "image": "images/hf04/s09.jpg",
-   "prompt": "they tap their feet impatiently, slow pull-back. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+   "prompt": "pink mist floats, she sprays again. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s10": {
    "image": "images/hf04/s10.jpg",
-   "prompt": "he holds up a bottle proudly, slow push-in. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+   "prompt": "slow slide along the bottles, light sparkles. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s11": {
    "image": "images/hf04/s11.jpg",
-   "prompt": "they sniff and smile, slow pan. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+   "prompt": "petals float slowly, slow push-in. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s12": {
    "image": "images/hf04/s12.jpg",
-   "prompt": "light shafts move, slow push-in. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+   "prompt": "the courtiers walk and bow, slow pan. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s13": {
    "image": "images/hf04/s13.jpg",
-   "prompt": "ambassadors gasp, the king smiles, slow pull-back. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+   "prompt": "fans flutter, heat haze. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s14": {
    "image": "images/hf04/s14.jpg",
-   "prompt": "he walks a few steps, slow track. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+   "prompt": "she presses the handkerchief to her nose, eyes widen. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   },
   "s15": {
    "image": "images/hf04/s15.jpg",
-   "prompt": "birds fly, slow pull-back. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+   "prompt": "slow push-in, light shafts move. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+  },
+  "s16": {
+   "image": "images/hf04/s16.jpg",
+   "prompt": "the king gestures proudly, visitors gasp. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+  },
+  "s17": {
+   "image": "images/hf04/s17.jpg",
+   "prompt": "the sand falls, clouds move. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+  },
+  "s18": {
+   "image": "images/hf04/s18.jpg",
+   "prompt": "bubbles float, he splashes happily. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+  },
+  "s19": {
+   "image": "images/hf04/s19.jpg",
+   "prompt": "slow push-in, birds fly. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+  },
+  "s20": {
+   "image": "images/hf04/s20.jpg",
+   "prompt": "he sniffs his sleeve and smiles. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, warm skin with natural-coloured noses, pastel periwinkle-blue shadows, coral sunlight shafts. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
   }
  }
 }
