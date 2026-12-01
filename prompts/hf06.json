@@ -1,40 +1,50 @@
 {
  "engine": "agnes",
- "try": 1,
+ "try": 2,
  "size": [
   768,
   1344
  ],
- "style": "flat 2D illustration in the style of a modern European graphic novel and indie animated short film, thin precise black ink outlines, fine stippled dots and small hatching ticks for texture on skin, stubble and clothes, characters with salmon-pink skin, rosy red cheeks and red nose tip, small heavy-lidded eyes, caricatured proportions, muted pastel palette of dusty periwinkle blue, coral pink, mustard yellow, olive green and cream, cool periwinkle-blue shadows and warm coral golden-hour sunlight with hard diagonal light shafts, soft haze and subtle film grain, cinematic composition, vertical 9:16, no text, no watermark",
+ "style": "flat 2D illustration in the style of a modern European graphic novel and indie animated short film, thin precise black ink outlines, fine stippled dots and small hatching ticks for texture on skin, stubble and clothes, characters with salmon-pink skin, a light pink flush on the cheeks and the tip of a normal-sized nose (never a round red clown nose), small heavy-lidded eyes, caricatured proportions, muted pastel palette of dusty periwinkle blue, coral pink, mustard yellow, olive green and cream, cool periwinkle-blue shadows and warm coral golden-hour sunlight with hard diagonal light shafts, soft haze and subtle film grain, cinematic composition, vertical 9:16, no text, no watermark",
  "upscale": "lanczos",
  "model": "Wan-AI/Wan2.2-TI2V-5B-Diffusers",
  "steps": 12,
  "cfg": 3.0,
  "images": {
-  "s01": "two brothers in 18th-century clothes watching smoke rise from a fire into a paper bag in their workshop",
-  "s02": "a giant blue and gold decorated hot air balloon being inflated in a courtyard",
+  "s01": "Etienne Montgolfier (slim man in his thirties, long face, dark brown hair tied in a short ponytail, dark brown 18th-century coat, white cravat) and Joseph Montgolfier (stocky older man, round face, grey hair, dark green 18th-century coat) in their workshop watching grey smoke from a small fire lift a paper bag into the air, amazed",
+  "s02": "the Montgolfier balloon (a huge egg-shaped hot air balloon of royal blue cloth covered with golden ornaments: gold suns, gold fleurs-de-lis and gold garlands, an open round neck at the bottom, no face, not striped, not multicolored) being inflated in the courtyard of the palace of Versailles, workers holding ropes",
   "s03": "worried scientists in powdered wigs looking up at the sky with a telescope",
-  "s04": "a sheep, a duck and a rooster standing in a wicker basket looking confused",
+  "s04": "close-up of a white fluffy sheep, a white duck with a yellow beak and a red and orange rooster sitting together inside a small round wicker cage, looking worried",
   "s05": "King Louis XVI and a crowd of nobles watching in the courtyard of Versailles",
-  "s06": "the hot air balloon lifting off above the crowd at Versailles",
+  "s06": "the Montgolfier balloon (a huge egg-shaped hot air balloon of royal blue cloth covered with golden ornaments: gold suns, gold fleurs-de-lis and gold garlands, an open round neck at the bottom, no face, not striped, not multicolored) lifting off from a wooden platform in the courtyard of Versailles, a small round wicker cage hanging under it, crowd below",
   "s07": "the sheep, duck and rooster in the basket high in the sky above clouds",
-  "s08": "the balloon flying over fields and a small village, aerial view",
+  "s08": "the Montgolfier balloon (a huge egg-shaped hot air balloon of royal blue cloth covered with golden ornaments: gold suns, gold fleurs-de-lis and gold garlands, an open round neck at the bottom, no face, not striped, not multicolored) flying high above green fields and a small village, seen from above, a small round wicker cage hanging under it",
   "s09": "the basket landing in a field and farmers running towards it",
   "s10": "the sheep happily eating grass next to the landed basket",
   "s11": "two brave men in 18th-century coats stepping into a balloon basket",
-  "s12": "the balloon with two men flying over the rooftops of Paris in 1783",
+  "s12": "another blue and gold egg-shaped hot air balloon with two men in 18th-century coats waving from its gallery, flying above the rooftops of Paris in 1783",
   "s13": "Parisians on the rooftops cheering and throwing hats",
-  "s14": "the Montgolfier brothers shaking hands proudly in front of their balloon",
-  "s15": "a colorful hot air balloon drifting in a pastel sunset sky"
+  "s14": "Etienne Montgolfier (slim man in his thirties, long face, dark brown hair tied in a short ponytail, dark brown 18th-century coat, white cravat) and Joseph Montgolfier (stocky older man, round face, grey hair, dark green 18th-century coat) shaking hands proudly, the Montgolfier balloon (a huge egg-shaped hot air balloon of royal blue cloth covered with golden ornaments: gold suns, gold fleurs-de-lis and gold garlands, an open round neck at the bottom, no face, not striped, not multicolored) in the background",
+  "s15": "the Montgolfier balloon (a huge egg-shaped hot air balloon of royal blue cloth covered with golden ornaments: gold suns, gold fleurs-de-lis and gold garlands, an open round neck at the bottom, no face, not striped, not multicolored) drifting in a pastel sunset sky above Paris, small and far away",
+  "s16": "close-up of a red and orange rooster inside a small round wicker cage high in the sky, looking down nervously at the clouds below",
+  "s17": "close-up of a white duck with a yellow beak flapping its wings inside a small round wicker cage in the sky, clouds around",
+  "s18": "close-up of the face of a white fluffy sheep inside a small round wicker cage, looking up at the sky with wide eyes",
+  "s19": "close-up of Etienne Montgolfier (slim man in his thirties, long face, dark brown hair tied in a short ponytail, dark brown 18th-century coat, white cravat)'s hands feeding straw and wool into a brazier under the open neck of the Montgolfier balloon (a huge egg-shaped hot air balloon of royal blue cloth covered with golden ornaments: gold suns, gold fleurs-de-lis and gold garlands, an open round neck at the bottom, no face, not striped, not multicolored), thick smoke rising",
+  "s20": "close-up of the face of King Louis XVI (plump young man, white powdered wig, royal blue coat with gold embroidery, light blue sash) looking up at the sky in wonder, palace of Versailles behind him",
+  "s21": "low angle shot of a crowd of 18th-century Parisians and courtiers pointing up at the sky, amazed",
+  "s22": "the Montgolfier balloon (a huge egg-shaped hot air balloon of royal blue cloth covered with golden ornaments: gold suns, gold fleurs-de-lis and gold garlands, an open round neck at the bottom, no face, not striped, not multicolored) rising high above the palace of Versailles, seen from the ground, the crowd small below",
+  "s23": "a small round wicker cage landing between the trees of a forest, branches bending, leaves flying",
+  "s24": "close-up of a kind farmer in a straw hat gently lifting a red and orange rooster out of a small round wicker cage in a forest clearing",
+  "s25": "close-up of the face of Etienne Montgolfier (slim man in his thirties, long face, dark brown hair tied in a short ponytail, dark brown 18th-century coat, white cravat) smiling with relief, golden sunset light"
  },
  "videos": {
   "s01": {
    "image": "images/hf06/s01.jpg",
-   "prompt": "the bag inflates and rises, slow push-in. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+   "prompt": "the paper bag slowly rises, the brothers follow it with their eyes, slow push-in. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
   },
   "s02": {
    "image": "images/hf06/s02.jpg",
-   "prompt": "the balloon swells, slow tilt up. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+   "prompt": "the balloon slowly swells, workers pull the ropes, slow tilt up. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
   },
   "s03": {
    "image": "images/hf06/s03.jpg",
@@ -42,7 +52,7 @@
   },
   "s04": {
    "image": "images/hf06/s04.jpg",
-   "prompt": "the animals look around, the duck flaps its wings, slow push-in. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+   "prompt": "the animals look around nervously, the rooster turns its head, slow push-in. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
   },
   "s05": {
    "image": "images/hf06/s05.jpg",
@@ -50,7 +60,7 @@
   },
   "s06": {
    "image": "images/hf06/s06.jpg",
-   "prompt": "the balloon rises, slow tilt up following it. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+   "prompt": "the balloon rises off the platform, the crowd raises their arms, slow tilt up following it. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
   },
   "s07": {
    "image": "images/hf06/s07.jpg",
@@ -58,7 +68,7 @@
   },
   "s08": {
    "image": "images/hf06/s08.jpg",
-   "prompt": "the balloon drifts, slow track. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+   "prompt": "the balloon drifts slowly over the fields, slow lateral track. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
   },
   "s09": {
    "image": "images/hf06/s09.jpg",
@@ -74,7 +84,7 @@
   },
   "s12": {
    "image": "images/hf06/s12.jpg",
-   "prompt": "they wave at people below, slow aerial track. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+   "prompt": "the balloon glides over the rooftops, the men wave, slow lateral track. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
   },
   "s13": {
    "image": "images/hf06/s13.jpg",
@@ -82,11 +92,51 @@
   },
   "s14": {
    "image": "images/hf06/s14.jpg",
-   "prompt": "they shake hands and smile, slow pull-back. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+   "prompt": "they shake hands and smile, slow push-in. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
   },
   "s15": {
    "image": "images/hf06/s15.jpg",
-   "prompt": "slow pull-back. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+   "prompt": "the balloon drifts slowly, clouds move, slow pull-back. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+  },
+  "s16": {
+   "image": "images/hf06/s16.jpg",
+   "prompt": "the rooster leans and looks down, feathers ruffle in the wind, slow push-in. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+  },
+  "s17": {
+   "image": "images/hf06/s17.jpg",
+   "prompt": "the duck flaps its wings, wind blows, slow push-in. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+  },
+  "s18": {
+   "image": "images/hf06/s18.jpg",
+   "prompt": "the sheep blinks and looks up, wool moves in the wind, slow push-in. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+  },
+  "s19": {
+   "image": "images/hf06/s19.jpg",
+   "prompt": "flames flicker and smoke rises, hands push straw, slow tilt up. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+  },
+  "s20": {
+   "image": "images/hf06/s20.jpg",
+   "prompt": "the king slowly raises his eyes and opens his mouth in wonder, slow push-in. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+  },
+  "s21": {
+   "image": "images/hf06/s21.jpg",
+   "prompt": "people point and lean back, slow pan. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+  },
+  "s22": {
+   "image": "images/hf06/s22.jpg",
+   "prompt": "the balloon rises higher, slow tilt up. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+  },
+  "s23": {
+   "image": "images/hf06/s23.jpg",
+   "prompt": "branches bend and leaves fall as the cage touches down, slow push-in. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+  },
+  "s24": {
+   "image": "images/hf06/s24.jpg",
+   "prompt": "the farmer lifts the rooster gently, the rooster flaps once, slow push-in. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+  },
+  "s25": {
+   "image": "images/hf06/s25.jpg",
+   "prompt": "he breathes out and smiles, golden light flickers, slow push-in. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
   }
  }
 }
