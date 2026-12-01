@@ -1,17 +1,1 @@
-ok agnes-ref images/tcs01/ref_HERO.jpg 1 2353435
-ok agnes-ref images/tcs01/bg_river.jpg 1 3037701
-ok agnes-ref images/tcs01/bg_brain.jpg 1 3258133
-ok agnes-ref images/tcs01/drop_blink.jpg 2 2270049
-ok agnes-ref images/tcs01/brain_char.jpg 1 2322970
-ok agnes-ref images/tcs01/hero_thirsty.jpg 2 2428920
-ok agnes-ref images/tcs01/hero_drink.jpg 2 2416396
-ok agnes-ref images/tcs01/kidneys.jpg 1 2482774
-err agnes-ref images/tcs01/heart.jpg <HTTPError 500: 'Internal Server Error'> {"error":{"message":"Failed to reach upstream, please retry later (request id: 20261201215757587954466fjpdOcSB)","type":"do_request_failed","param":"","code":"do_request_failed"}}
-ok agnes-ref images/tcs01/thermo.jpg 1 2396260
-429 wait images/tcs01/sun.jpg
-ok agnes-ref images/tcs01/sun.jpg 1 2314892
-ok agnes-ref images/tcs01/glass.jpg 1 2256795
-ok agnes-ref images/tcs01/cells.jpg 1 2300709
-ok agnes-ref images/tcs01/plate.jpg 1 2221291
-ok agnes-ref images/tcs01/bg_factory.jpg 1 3110830
-ok agnes-ref images/tcs01/bg_heat.jpg 1 2214662
+ok agnes-ref images/tcs01/heart.jpg 1 2415275
