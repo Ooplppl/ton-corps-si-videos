@@ -1,7 +1,0 @@
-ok agnes images/hf06/s03.jpg 1787678
-ok agnes images/hf06/s05.jpg 2058481
-ok agnes images/hf06/s07.jpg 1583751
-ok agnes images/hf06/s09.jpg 2071777
-ok agnes images/hf06/s10.jpg 1904688
-ok agnes images/hf06/s11.jpg 1926654
-ok agnes images/hf06/s13.jpg 1987221
