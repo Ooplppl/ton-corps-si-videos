@@ -74,3 +74,4 @@ pending 20
 push Kernel version 1 successfully pushed.  Please check progress at https://www.kaggle.com/code/tktpas4/tcs-wan5b
  
 status TKTPAS4/TCS-WAN5B HAS STATUS "KERNELWORKERSTATUS.QUEUED"
+running TKTPAS4/TCS-WAN5B HAS STATUS "KERNELWORKERSTATUS.QUEUED"
