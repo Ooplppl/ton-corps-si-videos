@@ -40,103 +40,104 @@
  "videos": {
   "s01": {
    "image": "images/hf06/s01.jpg",
-   "prompt": "the paper bag slowly rises, the brothers follow it with their eyes, slow push-in. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+   "prompt": "the paper bag slowly rises, the brothers follow it with their eyes, slow push-in. Mostly a camera move, gentle movement. Mouths stay closed, nobody talks, faces stay perfectly stable and sharp. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, soft natural skin tones, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
   },
   "s02": {
    "image": "images/hf06/s02.jpg",
-   "prompt": "the balloon slowly swells, workers pull the ropes, slow tilt up. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+   "prompt": "the balloon slowly swells, workers pull the ropes, slow tilt up. Mostly a camera move, gentle movement. Mouths stay closed, nobody talks, faces stay perfectly stable and sharp. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, soft natural skin tones, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
   },
   "s03": {
    "image": "images/hf06/s03.jpg",
-   "prompt": "they point upward, slow push-in. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+   "prompt": "they point upward, slow push-in. Mostly a camera move, gentle movement. Mouths stay closed, nobody talks, faces stay perfectly stable and sharp. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, soft natural skin tones, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
   },
   "s04": {
    "image": "images/hf06/s04.jpg",
-   "prompt": "the animals look around nervously, the rooster turns its head, slow push-in. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+   "prompt": "the animals look around nervously, the rooster turns its head, slow push-in. Mostly a camera move, gentle movement. Mouths stay closed, nobody talks, faces stay perfectly stable and sharp. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, soft natural skin tones, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
   },
   "s05": {
    "image": "images/hf06/s05.jpg",
-   "prompt": "the crowd leans forward, slow pan. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+   "prompt": "the crowd leans forward, slow pan. Mostly a camera move, gentle movement. Mouths stay closed, nobody talks, faces stay perfectly stable and sharp. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, soft natural skin tones, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
   },
   "s06": {
    "image": "images/hf06/s06.jpg",
-   "prompt": "the balloon rises off the platform, the crowd raises their arms, slow tilt up following it. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+   "prompt": "the balloon rises off the platform, the crowd raises their arms, slow tilt up following it. Mostly a camera move, gentle movement. Mouths stay closed, nobody talks, faces stay perfectly stable and sharp. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, soft natural skin tones, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
   },
   "s07": {
    "image": "images/hf06/s07.jpg",
-   "prompt": "the rooster crows, clouds pass, slow orbit. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+   "prompt": "the rooster crows, clouds pass, slow orbit. Mostly a camera move, gentle movement. Mouths stay closed, nobody talks, faces stay perfectly stable and sharp. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, soft natural skin tones, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
   },
   "s08": {
    "image": "images/hf06/s08.jpg",
-   "prompt": "the balloon drifts slowly over the fields, slow lateral track. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+   "prompt": "the balloon drifts slowly over the fields, slow lateral track. Mostly a camera move, gentle movement. Mouths stay closed, nobody talks, faces stay perfectly stable and sharp. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, soft natural skin tones, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
   },
   "s09": {
    "image": "images/hf06/s09.jpg",
-   "prompt": "farmers run and wave, slow pull-back. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+   "prompt": "farmers run and wave, slow pull-back. Mostly a camera move, gentle movement. Mouths stay closed, nobody talks, faces stay perfectly stable and sharp. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, soft natural skin tones, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
   },
   "s10": {
    "image": "images/hf06/s10.jpg",
-   "prompt": "the sheep chews, slow push-in. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+   "prompt": "the sheep chews, slow push-in. Mostly a camera move, gentle movement. Mouths stay closed, nobody talks, faces stay perfectly stable and sharp. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, soft natural skin tones, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
   },
   "s11": {
    "image": "images/hf06/s11.jpg",
-   "prompt": "they wave goodbye, slow push-in. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+   "prompt": "they wave goodbye, slow push-in. Mostly a camera move, gentle movement. Mouths stay closed, nobody talks, faces stay perfectly stable and sharp. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, soft natural skin tones, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
   },
   "s12": {
    "image": "images/hf06/s12.jpg",
-   "prompt": "the balloon glides over the rooftops, the men wave, slow lateral track. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+   "prompt": "the balloon glides over the rooftops, the men wave, slow lateral track. Mostly a camera move, gentle movement. Mouths stay closed, nobody talks, faces stay perfectly stable and sharp. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, soft natural skin tones, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
   },
   "s13": {
    "image": "images/hf06/s13.jpg",
-   "prompt": "hats fly, slow pan. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+   "prompt": "hats fly, slow pan. Mostly a camera move, gentle movement. Mouths stay closed, nobody talks, faces stay perfectly stable and sharp. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, soft natural skin tones, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
   },
   "s14": {
    "image": "images/hf06/s14.jpg",
-   "prompt": "they shake hands and smile, slow push-in. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+   "prompt": "they shake hands and smile, slow push-in. Mostly a camera move, gentle movement. Mouths stay closed, nobody talks, faces stay perfectly stable and sharp. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, soft natural skin tones, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
   },
   "s15": {
    "image": "images/hf06/s15.jpg",
-   "prompt": "the balloon drifts slowly, clouds move, slow pull-back. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+   "prompt": "the balloon drifts slowly, clouds move, slow pull-back. Mostly a camera move, gentle movement. Mouths stay closed, nobody talks, faces stay perfectly stable and sharp. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, soft natural skin tones, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
   },
   "s16": {
    "image": "images/hf06/s16.jpg",
-   "prompt": "the rooster leans and looks down, feathers ruffle in the wind, slow push-in. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+   "prompt": "the rooster leans and looks down, feathers ruffle in the wind, slow push-in. Mostly a camera move, gentle movement. Mouths stay closed, nobody talks, faces stay perfectly stable and sharp. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, soft natural skin tones, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
   },
   "s17": {
    "image": "images/hf06/s17.jpg",
-   "prompt": "the duck flaps its wings, wind blows, slow push-in. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+   "prompt": "the duck flaps its wings, wind blows, slow push-in. Mostly a camera move, gentle movement. Mouths stay closed, nobody talks, faces stay perfectly stable and sharp. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, soft natural skin tones, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
   },
   "s18": {
    "image": "images/hf06/s18.jpg",
-   "prompt": "the sheep blinks and looks up, wool moves in the wind, slow push-in. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+   "prompt": "the sheep blinks and looks up, wool moves in the wind, slow push-in. Mostly a camera move, gentle movement. Mouths stay closed, nobody talks, faces stay perfectly stable and sharp. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, soft natural skin tones, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
   },
   "s19": {
    "image": "images/hf06/s19.jpg",
-   "prompt": "flames flicker and smoke rises, hands push straw, slow tilt up. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+   "prompt": "flames flicker and smoke rises, hands push straw, slow tilt up. Mostly a camera move, gentle movement. Mouths stay closed, nobody talks, faces stay perfectly stable and sharp. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, soft natural skin tones, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
   },
   "s20": {
    "image": "images/hf06/s20.jpg",
-   "prompt": "the king slowly raises his eyes and opens his mouth in wonder, slow push-in. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+   "prompt": "the king slowly raises his eyes and opens his mouth in wonder, slow push-in. Mostly a camera move, gentle movement. Mouths stay closed, nobody talks, faces stay perfectly stable and sharp. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, soft natural skin tones, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
   },
   "s21": {
    "image": "images/hf06/s21.jpg",
-   "prompt": "people point and lean back, slow pan. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+   "prompt": "people point and lean back, slow pan. Mostly a camera move, gentle movement. Mouths stay closed, nobody talks, faces stay perfectly stable and sharp. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, soft natural skin tones, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
   },
   "s22": {
    "image": "images/hf06/s22.jpg",
-   "prompt": "the balloon rises higher, slow tilt up. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+   "prompt": "the balloon rises higher, slow tilt up. Mostly a camera move, gentle movement. Mouths stay closed, nobody talks, faces stay perfectly stable and sharp. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, soft natural skin tones, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
   },
   "s23": {
    "image": "images/hf06/s23.jpg",
-   "prompt": "branches bend and leaves fall as the cage touches down, slow push-in. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+   "prompt": "branches bend and leaves fall as the cage touches down, slow push-in. Mostly a camera move, gentle movement. Mouths stay closed, nobody talks, faces stay perfectly stable and sharp. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, soft natural skin tones, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
   },
   "s24": {
    "image": "images/hf06/s24.jpg",
-   "prompt": "the farmer lifts the rooster gently, the rooster flaps once, slow push-in. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+   "prompt": "the farmer lifts the rooster gently, the rooster flaps once, slow push-in. Mostly a camera move, gentle movement. Mouths stay closed, nobody talks, faces stay perfectly stable and sharp. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, soft natural skin tones, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
   },
   "s25": {
    "image": "images/hf06/s25.jpg",
-   "prompt": "he breathes out and smiles, golden light flickers, slow push-in. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, rosy cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
+   "prompt": "he breathes out and smiles, golden light flickers, slow push-in. Mostly a camera move, gentle movement. Mouths stay closed, nobody talks, faces stay perfectly stable and sharp. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture, salmon-pink skin, soft natural skin tones, pastel periwinkle-blue shadows, coral sunlight shafts. The character's face, proportions and colors never change. No text."
   }
- }
+ },
+ "neg": "talking, open mouth, mouth moving, lip sync, grimace, deformed face, distorted face, melting face, warped eyes, asymmetric eyes, extra teeth, morphing, face changing, blurry face, extra fingers, color shift, flicker, 3D render, photorealistic, text"
 }

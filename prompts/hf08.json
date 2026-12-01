@@ -9,6 +9,7 @@
  "model": "Wan-AI/Wan2.2-TI2V-5B-Diffusers",
  "steps": 12,
  "cfg": 3.0,
+ "neg": "talking, open mouth, mouth moving, lip sync, grimace, deformed face, distorted face, melting face, warped eyes, asymmetric eyes, extra teeth, morphing, face changing, blurry face, extra fingers, color shift, flicker, 3D render, photorealistic, text",
  "style": "bold modern European animated-film illustration, thick clean black ink outlines, flat cel shading with hard-edged shadow shapes, gritty ink hatching and halftone texture on clothes and hair, exaggerated graphic-novel proportions (big expressive hands, strong jaws, distinctive silhouettes), warm pink-salmon skin with a soft natural flush on cheeks and nose (a gradient, never a round red clown nose), well-drawn expressive faces, saturated complementary palette: deep indigo and periwinkle-blue shadows against hot coral, pink and golden-yellow light, dramatic cinematic lighting with sun shafts, rim light and long shadows, simple painterly backgrounds with depth haze, only a few characters per image, each clearly separate, cinematic camera angle, vertical 9:16, no text, no letters, no watermark",
  "style_key": "style reference frame: a burly old fisherman with a grey moustache in a yellow raincoat standing on a wooden dock at sunset, seagulls, boats behind him, low camera angle, sun shafts",
  "chars": {
@@ -115,83 +116,83 @@
  "videos": {
   "s01": {
    "image": "images/hf08/s01.jpg",
-   "prompt": "the ship glides forward, seagulls fly. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "the ship glides forward, seagulls fly. Mostly a camera move; characters move gently (breathing, blinking, small head turn, wind in clothes). Mouths stay closed, nobody talks, no lip movement, no facial expression change. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading. Faces stay perfectly stable, sharp and well drawn; eyes, nose and mouth never change shape. No text."
   },
   "s02": {
    "image": "images/hf08/s02.jpg",
-   "prompt": "the workers lean closer in surprise. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "the workers lean closer in surprise. Mostly a camera move; characters move gently (breathing, blinking, small head turn, wind in clothes). Mouths stay closed, nobody talks, no lip movement, no facial expression change. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading. Faces stay perfectly stable, sharp and well drawn; eyes, nose and mouth never change shape. No text."
   },
   "s03": {
    "image": "images/hf08/s03.jpg",
-   "prompt": "the workers lift crates, a crane swings. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "the workers lift crates, a crane swings. Mostly a camera move; characters move gently (breathing, blinking, small head turn, wind in clothes). Mouths stay closed, nobody talks, no lip movement, no facial expression change. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading. Faces stay perfectly stable, sharp and well drawn; eyes, nose and mouth never change shape. No text."
   },
   "s04": {
    "image": "images/hf08/s04.jpg",
-   "prompt": "he sketches quickly, dust floats in light. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "he sketches quickly, dust floats in light. Mostly a camera move; characters move gently (breathing, blinking, small head turn, wind in clothes). Mouths stay closed, nobody talks, no lip movement, no facial expression change. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading. Faces stay perfectly stable, sharp and well drawn; eyes, nose and mouth never change shape. No text."
   },
   "s05": {
    "image": "images/hf08/s05.jpg",
-   "prompt": "he looks up dreamily. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "he looks up dreamily. Mostly a camera move; characters move gently (breathing, blinking, small head turn, wind in clothes). Mouths stay closed, nobody talks, no lip movement, no facial expression change. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading. Faces stay perfectly stable, sharp and well drawn; eyes, nose and mouth never change shape. No text."
   },
   "s06": {
    "image": "images/hf08/s06.jpg",
-   "prompt": "slow push-in on the sketch. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "slow push-in on the sketch. Mostly a camera move; characters move gently (breathing, blinking, small head turn, wind in clothes). Mouths stay closed, nobody talks, no lip movement, no facial expression change. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading. Faces stay perfectly stable, sharp and well drawn; eyes, nose and mouth never change shape. No text."
   },
   "s07": {
    "image": "images/hf08/s07.jpg",
-   "prompt": "he steps back and admires it. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "he steps back and admires it. Mostly a camera move; characters move gently (breathing, blinking, small head turn, wind in clothes). Mouths stay closed, nobody talks, no lip movement, no facial expression change. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading. Faces stay perfectly stable, sharp and well drawn; eyes, nose and mouth never change shape. No text."
   },
   "s08": {
    "image": "images/hf08/s08.jpg",
-   "prompt": "they shake hands warmly. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "they shake hands warmly. Mostly a camera move; characters move gently (breathing, blinking, small head turn, wind in clothes). Mouths stay closed, nobody talks, no lip movement, no facial expression change. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading. Faces stay perfectly stable, sharp and well drawn; eyes, nose and mouth never change shape. No text."
   },
   "s09": {
    "image": "images/hf08/s09.jpg",
-   "prompt": "he points at the blueprint and explains. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "he points at the blueprint and explains. Mostly a camera move; characters move gently (breathing, blinking, small head turn, wind in clothes). Mouths stay closed, nobody talks, no lip movement, no facial expression change. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading. Faces stay perfectly stable, sharp and well drawn; eyes, nose and mouth never change shape. No text."
   },
   "s10": {
    "image": "images/hf08/s10.jpg",
-   "prompt": "the workers bolt the beams, slow tilt up. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "the workers bolt the beams, slow tilt up. Mostly a camera move; characters move gently (breathing, blinking, small head turn, wind in clothes). Mouths stay closed, nobody talks, no lip movement, no facial expression change. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading. Faces stay perfectly stable, sharp and well drawn; eyes, nose and mouth never change shape. No text."
   },
   "s11": {
    "image": "images/hf08/s11.jpg",
-   "prompt": "the crowd points up, slow tilt up. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "the crowd points up, slow tilt up. Mostly a camera move; characters move gently (breathing, blinking, small head turn, wind in clothes). Mouths stay closed, nobody talks, no lip movement, no facial expression change. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading. Faces stay perfectly stable, sharp and well drawn; eyes, nose and mouth never change shape. No text."
   },
   "s12": {
    "image": "images/hf08/s12.jpg",
-   "prompt": "the workers lift a copper piece into a crate. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "the workers lift a copper piece into a crate. Mostly a camera move; characters move gently (breathing, blinking, small head turn, wind in clothes). Mouths stay closed, nobody talks, no lip movement, no facial expression change. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading. Faces stay perfectly stable, sharp and well drawn; eyes, nose and mouth never change shape. No text."
   },
   "s13": {
    "image": "images/hf08/s13.jpg",
-   "prompt": "the waves roll, the ship rocks. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "the waves roll, the ship rocks. Mostly a camera move; characters move gently (breathing, blinking, small head turn, wind in clothes). Mouths stay closed, nobody talks, no lip movement, no facial expression change. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading. Faces stay perfectly stable, sharp and well drawn; eyes, nose and mouth never change shape. No text."
   },
   "s14": {
    "image": "images/hf08/s14.jpg",
-   "prompt": "the wind blows, he holds his hat. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "the wind blows, he holds his hat. Mostly a camera move; characters move gently (breathing, blinking, small head turn, wind in clothes). Mouths stay closed, nobody talks, no lip movement, no facial expression change. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading. Faces stay perfectly stable, sharp and well drawn; eyes, nose and mouth never change shape. No text."
   },
   "s15": {
    "image": "images/hf08/s15.jpg",
-   "prompt": "the workers climb, slow tilt up. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "the workers climb, slow tilt up. Mostly a camera move; characters move gently (breathing, blinking, small head turn, wind in clothes). Mouths stay closed, nobody talks, no lip movement, no facial expression change. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading. Faces stay perfectly stable, sharp and well drawn; eyes, nose and mouth never change shape. No text."
   },
   "s16": {
    "image": "images/hf08/s16.jpg",
-   "prompt": "the boats move, people wave. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "the boats move, people wave. Mostly a camera move; characters move gently (breathing, blinking, small head turn, wind in clothes). Mouths stay closed, nobody talks, no lip movement, no facial expression change. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading. Faces stay perfectly stable, sharp and well drawn; eyes, nose and mouth never change shape. No text."
   },
   "s17": {
    "image": "images/hf08/s17.jpg",
-   "prompt": "the flags wave, people cheer. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "the flags wave, people cheer. Mostly a camera move; characters move gently (breathing, blinking, small head turn, wind in clothes). Mouths stay closed, nobody talks, no lip movement, no facial expression change. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading. Faces stay perfectly stable, sharp and well drawn; eyes, nose and mouth never change shape. No text."
   },
   "s18": {
    "image": "images/hf08/s18.jpg",
-   "prompt": "slow push-in, the river shimmers. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "slow push-in, the river shimmers. Mostly a camera move; characters move gently (breathing, blinking, small head turn, wind in clothes). Mouths stay closed, nobody talks, no lip movement, no facial expression change. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading. Faces stay perfectly stable, sharp and well drawn; eyes, nose and mouth never change shape. No text."
   },
   "s19": {
    "image": "images/hf08/s19.jpg",
-   "prompt": "he smiles and nods. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "he smiles and nods. Mostly a camera move; characters move gently (breathing, blinking, small head turn, wind in clothes). Mouths stay closed, nobody talks, no lip movement, no facial expression change. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading. Faces stay perfectly stable, sharp and well drawn; eyes, nose and mouth never change shape. No text."
   },
   "s20": {
    "image": "images/hf08/s20.jpg",
-   "prompt": "slow push-in, the light glows. Subtle, natural movement. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading, indigo-blue shadows and coral-golden light. Faces stay perfectly stable and well drawn; the character's face, proportions and colors never change. No text."
+   "prompt": "slow push-in, the light glows. Mostly a camera move; characters move gently (breathing, blinking, small head turn, wind in clothes). Mouths stay closed, nobody talks, no lip movement, no facial expression change. Keep EXACTLY the art style of the input image for every frame: bold animated-film illustration, thick clean black outlines, flat cel shading. Faces stay perfectly stable, sharp and well drawn; eyes, nose and mouth never change shape. No text."
   }
  }
 }
