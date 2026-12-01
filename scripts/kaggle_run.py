@@ -6,11 +6,11 @@ log = open('logs/kaggle.txt', 'a')
 def L(*a):
     print(*a, file=log, flush=True); print(*a, flush=True)
 def status():
-    r = subprocess.run(['kaggle', 'kernels', 'status', f'{user}/tcs-anim3'], capture_output=True, text=True)
+    r = subprocess.run(['kaggle', 'kernels', 'status', f'{user}/tcs-wan5b'], capture_output=True, text=True)
     return (r.stdout + r.stderr).upper()
 def collect():
     od = '/tmp/kout'; shutil.rmtree(od, ignore_errors=True); os.makedirs(od)
-    subprocess.run(['kaggle', 'kernels', 'output', f'{user}/tcs-anim3', '-p', od], capture_output=True, text=True)
+    subprocess.run(['kaggle', 'kernels', 'output', f'{user}/tcs-wan5b', '-p', od], capture_output=True, text=True)
     for f in glob.glob(f'{od}/*.mp4'):
         b, n = os.path.basename(f)[:-4].split('__', 1)
         os.makedirs(f'videos/{b}', exist_ok=True); shutil.copy(f, f'videos/{b}/{n}.mp4'); L('ok', b, n)
@@ -27,7 +27,7 @@ if user:
             L('previous run', st.strip()[:150]); collect()
         L('status raw:', st.strip()[:400]); break
 jobs = []
-for pf in sorted(glob.glob('prompts/*.json')):
+for pf in [f'prompts/{b}.json' for b in os.environ.get('KAGGLE_ONLY', '').split(',') if b] or sorted(glob.glob('prompts/*.json')):
     b = os.path.splitext(os.path.basename(pf))[0]
     J = json.load(open(pf))
     for name, v in J.get('videos', {}).items():
@@ -41,9 +41,9 @@ if not jobs or not user:
 k = '/tmp/kern'; shutil.rmtree(k, ignore_errors=True); os.makedirs(k)
 src = open('scripts/kaggle_kernel.py').read().replace('__JOBS__', json.dumps(jobs))
 open(f'{k}/anim.py', 'w').write(src)
-slug = 'tcs-anim3'
+slug = 'tcs-wan5b'
 json.dump({'id': f'{user}/{slug}', 'title': slug, 'code_file': 'anim.py', 'language': 'python', 'kernel_type': 'script',
-           'is_private': True, 'enable_gpu': True, 'machine_shape': os.environ.get('KAGGLE_GPU', 'NvidiaTeslaP100'), 'enable_internet': True, 'dataset_sources': [], 'competition_sources': [], 'kernel_sources': []},
+           'is_private': True, 'enable_gpu': True, 'machine_shape': os.environ.get('KAGGLE_GPU', 'NvidiaTeslaT4'), 'enable_internet': True, 'dataset_sources': [], 'competition_sources': [], 'kernel_sources': []},
           open(f'{k}/kernel-metadata.json', 'w'))
 r = subprocess.run(['kaggle', 'kernels', 'push', '-p', k], capture_output=True, text=True)
 L('push', r.stdout[-500:], r.stderr[-500:])
@@ -57,7 +57,9 @@ while time.time() - t0 < 5.3 * 3600:
     time.sleep(60)
     st = status()
     if 'COMPLETE' in st or 'ERROR' in st or 'CANCEL' in st:
-        L('status', st.strip()[:200]); break
+        L('status', st.strip()[:200]); collect(); break
+    if int(time.time() - t0) % 900 < 60: L('status', st.strip()[:120]); sync()
     if int(time.time() - t0) % 900 < 60:
         L('running', st.strip()[:200]); sync()
 collect()
+subprocess.run('git add videos logs && git commit -qm "kaggle clips" && (git pull -q --rebase; git push -q)', shell=True)
