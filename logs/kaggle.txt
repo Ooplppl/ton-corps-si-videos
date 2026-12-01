@@ -65,3 +65,7 @@ and supply it to the CLI in one of these ways:
   Option B: API token file
     Save the token to ~/.kaggle/access_token
  
+status raw: 401 - UNAUTHORIZED - UNAUTHENTICATED
+pending 25
+push 401 - Unauthorized - Unauthorized access
+ 
