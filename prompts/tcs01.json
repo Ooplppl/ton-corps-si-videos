@@ -129,8 +129,32 @@
   "avatar_6": {
    "prompt": "Square social media profile picture, centred subject filling most of the frame, bold and readable at small size, simple background. A cute cartoon magnifying glass looking at a tiny happy human figure, the lens glowing cyan, playful science vibe, on a lime green (#8CE65A) background with soft rays. flat vector 2D illustration for an animated science explainer: smooth geometric shapes, bold silhouettes, no outlines, solid colours with one carefully chosen darker shadow colour, soft gradients only in skies and glows, saturated colours against deep dark backgrounds, playful and sophisticated, palette deep navy #09134B, indigo #180A59, royal blue #243CDB, purple #6535A8, cyan #22D7DA, warm orange #FF851D, pink #ED4BA4, yellow #FFD244, light blue #8CAAF7. No photorealism, no anime, no 3D render, no glossy AI look, no text, no letters, no watermark",
    "refs": []
+  },
+  "avatar_b1": {
+   "prompt": "Square social media profile picture, the character large and centred, readable at small size, simple flat background. an ORIGINAL cartoon bird mascot with a pear-shaped body that is narrow at the top and wide at the bottom, a long curved neck flowing into a small head, a teardrop-shaped orange beak, two or three tufted crest feathers on the head, big white oval eyes with small black pupils and heavy half-closed eyelids (bored, smug look), thin long orange legs, small rounded wing, body coloured in 2-3 bold colour blocks: hot pink body with a purple belly block and a yellow beak, three-quarter view, one wing raised as if explaining something, on a bright cyan background. flat vector 2D illustration for an animated science explainer, smooth geometric shapes, bold silhouette, no outlines, solid flat colours with one darker shadow tone, saturated colours, playful, no text, no letters, no watermark",
+   "refs": []
+  },
+  "avatar_b2": {
+   "prompt": "Square social media profile picture, the character large and centred, readable at small size, simple flat background. an ORIGINAL cartoon bird mascot with a pear-shaped body that is narrow at the top and wide at the bottom, a long curved neck flowing into a small head, a teardrop-shaped orange beak, two or three tufted crest feathers on the head, big white oval eyes with small black pupils and heavy half-closed eyelids (bored, smug look), thin long orange legs, small rounded wing, body coloured in 2-3 bold colour blocks: red body with a cyan wing and a blue belly, side profile, holding a tiny test tube, smug look, on a pale yellow background with soft sunburst. flat vector 2D illustration for an animated science explainer, smooth geometric shapes, bold silhouette, no outlines, solid flat colours with one darker shadow tone, saturated colours, playful, no text, no letters, no watermark",
+   "refs": []
+  },
+  "avatar_b3": {
+   "prompt": "Square social media profile picture, the character large and centred, readable at small size, simple flat background. an ORIGINAL cartoon bird mascot with a pear-shaped body that is narrow at the top and wide at the bottom, a long curved neck flowing into a small head, a teardrop-shaped orange beak, two or three tufted crest feathers on the head, big white oval eyes with small black pupils and heavy half-closed eyelids (bored, smug look), thin long orange legs, small rounded wing, body coloured in 2-3 bold colour blocks: orange body with a blue belly, side profile walking, curious look, on a lime green background. flat vector 2D illustration for an animated science explainer, smooth geometric shapes, bold silhouette, no outlines, solid flat colours with one darker shadow tone, saturated colours, playful, no text, no letters, no watermark",
+   "refs": []
+  },
+  "avatar_b4": {
+   "prompt": "Square social media profile picture, the character large and centred, readable at small size, simple flat background. an ORIGINAL cartoon bird mascot with a pear-shaped body that is narrow at the top and wide at the bottom, a long curved neck flowing into a small head, a teardrop-shaped orange beak, two or three tufted crest feathers on the head, big white oval eyes with small black pupils and heavy half-closed eyelids (bored, smug look), thin long orange legs, small rounded wing, body coloured in 2-3 bold colour blocks: purple body with a pink chest and an orange beak, three-quarter view, raising one eyebrow, on a hot pink background. flat vector 2D illustration for an animated science explainer, smooth geometric shapes, bold silhouette, no outlines, solid flat colours with one darker shadow tone, saturated colours, playful, no text, no letters, no watermark",
+   "refs": []
+  },
+  "avatar_b5": {
+   "prompt": "Square social media profile picture, the character large and centred, readable at small size, simple flat background. an ORIGINAL cartoon bird mascot with a pear-shaped body that is narrow at the top and wide at the bottom, a long curved neck flowing into a small head, a teardrop-shaped orange beak, two or three tufted crest feathers on the head, big white oval eyes with small black pupils and heavy half-closed eyelids (bored, smug look), thin long orange legs, small rounded wing, body coloured in 2-3 bold colour blocks: teal body with a yellow belly, wearing tiny round glasses, three-quarter view, finger-wing pointing up, on a violet background. flat vector 2D illustration for an animated science explainer, smooth geometric shapes, bold silhouette, no outlines, solid flat colours with one darker shadow tone, saturated colours, playful, no text, no letters, no watermark",
+   "refs": []
+  },
+  "avatar_b6": {
+   "prompt": "Square social media profile picture, the character large and centred, readable at small size, simple flat background. an ORIGINAL cartoon bird mascot with a pear-shaped body that is narrow at the top and wide at the bottom, a long curved neck flowing into a small head, a teardrop-shaped orange beak, two or three tufted crest feathers on the head, big white oval eyes with small black pupils and heavy half-closed eyelids (bored, smug look), thin long orange legs, small rounded wing, body coloured in 2-3 bold colour blocks: magenta body with an orange crest, peeking from the bottom of the frame with only the head and long neck visible, big bored eyes, on a bright yellow background. flat vector 2D illustration for an animated science explainer, smooth geometric shapes, bold silhouette, no outlines, solid flat colours with one darker shadow tone, saturated colours, playful, no text, no letters, no watermark",
+   "refs": []
   }
  },
  "style_key_path": "images/tcs01/_key.jpg",
- "pause": 26
+ "pause": 27
 }
