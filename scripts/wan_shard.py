@@ -53,6 +53,7 @@ up = ModelLoader().load_from_file('/tmp/av3.pth').eval()
 for n in names:
     t = time.time()
     try:
+        import hashlib; h0 = hashlib.md5(open(J['videos'][n]['image'], 'rb').read()).hexdigest()
         img = Image.open(J['videos'][n]['image']).convert('RGB').resize((W, H), Image.LANCZOS)
         pe, ne = embeds[n]
         fr = pipe(image=img, prompt_embeds=pe, negative_prompt_embeds=ne if CFG > 1 else None, width=W, height=H, num_frames=NF, num_inference_steps=STEPS, guidance_scale=CFG,
@@ -72,6 +73,10 @@ for n in names:
         L('ok', n, round(time.time() - t), 's')
         # save each clip right away, so a job timeout never loses finished clips
         sh('git config user.email "actions@github.com"; git config user.name "anim-bot"')
+        sh('git stash -q -u; git pull --rebase -q; git stash pop -q')
+        ip = J['videos'][n]['image']
+        if not os.path.exists(ip) or hashlib.md5(open(ip, 'rb').read()).hexdigest() != h0:
+            L('image changed since start, clip dropped', n); os.remove(f'videos/{batch}/{n}.mp4'); continue
         sh(f'git add videos/{batch}/{n}.mp4 && git commit -qm "anim {batch} {n}"')
         for _ in range(8):
             if sh('git pull --rebase -q && git push -q').returncode == 0: break
