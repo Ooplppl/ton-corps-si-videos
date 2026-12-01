@@ -3,6 +3,8 @@ on:
   push:
     paths: ['scripts/kaggle_kernel.py']
   workflow_dispatch:
+  schedule:
+    - cron: '23 */3 * * *'
 permissions:
   contents: write
 concurrency: {group: kaggle, cancel-in-progress: false}
@@ -15,12 +17,13 @@ jobs:
       - uses: actions/setup-python@v5
         with: {python-version: '3.11'}
       - run: |
-          pip install -q "kaggle==1.6.17" six
+          pip install -q -U kaggle six
           git config user.email "actions@github.com"; git config user.name "kaggle-bot"
           mkdir -p logs; python3 scripts/kaggle_run.py
         env:
           KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
           KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+          KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
           KAGGLE_OWNER: tktpas4
           KAGGLE_ONLY: hf06
           KAGGLE_MAX: '25'
