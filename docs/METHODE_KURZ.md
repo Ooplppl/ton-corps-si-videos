@@ -88,3 +88,20 @@ Durées : la majorité sont des **coupes sèches** (1 image) calées sur un mot 
 11. **Le fond change de couleur derrière le sujet** qui reste en place.
 
 **Appliqué dans le moteur (render_v4)** : un décor par phrase ; entre deux phrases une transition choisie pour relier les idées — iris qui part d'un objet, plongée dans un objet (zoom à travers), glissement vers le haut, flash, personnage qui traverse l'écran comme un rideau, coupe sèche sur le mot ; souffle sonore seulement sur les transitions animées.
+
+## Personnages et mise en scène (au plus près des vidéos de référence)
+
+**Dessin des personnages** (à mettre dans le bloc « look » des fiches) :
+- Formes très simples et rondes, **aplats sans contour noir**, une ombre franche, couleurs saturées.
+- **La mascotte** : un oiseau / canard de couleur vive (corps rose-rouge ou violet, gros bec orange, petites ailes, pattes orange fines), **grands yeux blancs ovales avec une petite pupille noire, paupières souvent mi-closes** (air blasé, malin ou paniqué). Change de tenue selon le sujet (casque d'astronaute, capuche, blouse).
+- **Objets-personnages** : l'objet garde sa forme exacte (banane, atome, cube, frigo, cœur), on ajoute juste **deux petits yeux** (points noirs ou yeux blancs) et parfois une petite bouche. Pas de bras sauf si nécessaire.
+- **Humains** : têtes rondes, nez en petit bouton, joues roses, traits simples, cheveux en forme pleine, vêtements unis colorés ; beaucoup de diversité.
+- **Foules** : la même figure répétée en rangées (photons, gouttes, atomes), chacune avec une petite variation d'expression.
+
+**Mise en scène** :
+- Le personnage **joue la scène** : il marche, grimpe, regarde la caméra, réagit (sursaut, sueur, yeux écarquillés, « ? » au-dessus de la tête).
+- **Gags visuels** courts : le personnage se fait écraser, rapetisser, éjecter, il porte un costume, il commente dans une bulle.
+- **Plans « réaction »** en gros plan entre deux explications.
+- **Démonstration par l'objet** : on montre le mécanisme avec l'objet-personnage (l'atome qui s'excite, la banane qui émet une particule) plutôt qu'un schéma abstrait.
+- **Échelle et comparaison** : petit personnage à côté d'un objet géant, ou l'inverse.
+- Chaque vidéo a **sa propre troupe** liée au sujet ; un personnage ne revient que si le sujet revient.
