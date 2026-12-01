@@ -17,3 +17,5 @@ for name, q in (('tom', 'medium'), ('gilles', 'low'), ('upmc', 'medium')):
             urllib.request.urlretrieve(f'{base}/{name}/{q}/fr_FR-{name}-{q}.{ext}', f'/tmp/{name}.{ext}')
         subprocess.run(f'echo "{TXT}" | piper -m /tmp/{name}.onnx -f voices/piper_{name}.wav', shell=True, check=True); print('ok piper', name)
     except Exception as e: print('fail piper', name, e)
+
+# run 2
