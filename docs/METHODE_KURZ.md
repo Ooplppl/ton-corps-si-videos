@@ -70,3 +70,19 @@ Ajouts tirés de l'analyse de 3 shorts de référence (~71 s, vertical, ~35 visu
 **Transitions** : on reste dans le même décor pendant la phrase ; entre deux idées : balayage, zoom à travers un objet, rideau, flash blanc, objet qui traverse l'écran.
 
 **Son** (règles halal gardées) : pas d'instrument. Fond = chœurs vocaux qui **changent d'ambiance selon la partie** (mystère, curieux, tension, chaud, joyeux), pulsation vocale « dou-dou » pour les moments joyeux, ambiances naturelles (bulles d'eau, vent, battements de cœur), petits pops sur chaque apparition, souffle seulement aux changements de scène. **Fond très bas sous la voix** (≈ -30 dB par rapport à la voix), remonte légèrement dans les blancs.
+
+## Transitions (analysées image par image sur 4 shorts, ~70 transitions)
+
+Durées : la majorité sont des **coupes sèches** (1 image) calées sur un mot ; les transitions animées durent **0,15 à 0,35 s** (4 à 10 images) ; quelques mouvements de caméra longs (~0,8 s).
+
+1. **Coupe sèche sur le mot** — la plus fréquente.
+2. **Raccord d'objet** : le même objet reste au même endroit d'un plan à l'autre (cercle de l'atome, rayon laser, cube) et seul le décor change autour.
+3. **Transformation d'objet** : un objet se change en un autre sur place (le cube de sucre devient un cube de vitamines, la goutte devient un verre).
+4. **Iris** : un cercle part d'un objet et grandit pour révéler la scène suivante.
+5. **Zoom dans l'objet** : on fonce dans un objet (trou noir, faisceau, bouche) jusqu'à ce qu'il remplisse l'écran, puis nouvelle scène.
+6. **Flash / lumière qui envahit l'écran** (explosion, faisceau) → scène suivante.
+7. **Glissement de caméra** : toute la scène glisse sur le côté ou vers le bas (panoramique) et la suivante arrive, souvent poussée par le personnage.
+8. **Personnage qui traverse l'écran** et sert de rideau.
+9. **Fondu avec flou** court (changement de lieu calme).
+10. **Étirement vertical / horizontal** de l'image (effet élastique) pour les gags.
+11. **Le fond change de couleur derrière le sujet** qui reste en place.
