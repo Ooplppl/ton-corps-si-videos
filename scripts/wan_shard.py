@@ -3,9 +3,7 @@ import os, sys, json, time, gc, glob, subprocess, torch, numpy as np
 from PIL import Image
 from diffusers import WanImageToVideoPipeline
 import imageio_ffmpeg
-_SF = '/tmp/shard_start'
-if not os.path.exists(_SF): open(_SF, 'w').write(str(time.time()))
-START = float(open(_SF).read())
+START = time.time() - float(open('/proc/uptime').read().split()[0])  # runner VM boot = job start
 if time.time() - START > 3.3 * 3600:  # job too old to finish another clip before the 350-min timeout
     print('job too old, stop', flush=True); sys.exit(0)
 FF = imageio_ffmpeg.get_ffmpeg_exe()
