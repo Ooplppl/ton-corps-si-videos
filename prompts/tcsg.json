@@ -1,0 +1,59 @@
+{
+ "engine": "agnes",
+ "size": [
+  768,
+  1344
+ ],
+ "style": "",
+ "img_ver": "g1",
+ "pause": 27,
+ "chars": {},
+ "images": {
+  "c_A": {
+   "prompt": "A ten-year-old boy with dark curly hair, warm brown skin, mustard-yellow sweater, teal trousers, red sneakers, in a lively asymmetric pose: one hand on his chest, the other arm raised, head tilted, surprised face. Character design rules: big head (about one third of the body), large round white eyes with dark pupils and a tiny white highlight, upper eyelids slightly lowered, thick expressive eyebrows, pink blush on the cheeks, a small nose drawn as a slightly darker flat shape, long noodle-like arms and legs, big voluminous hair drawn as soft blobs with a darker underside. Copy ONLY the drawing style of the reference images, never their characters, objects or text: Kurzgesagt-like vector illustration, solid flat colour fills with ONE darker flat cel-shading tone on the shadow side of each shape, no outlines, no texture, very saturated neon-bright colours, smooth rounded geometric shapes, no text, no letters, no watermark. Full body, ALONE, centred, whole, wide margins, on a perfectly plain flat chroma green background (#00B140), no shadow, nothing else.",
+   "refs": [
+    "H1",
+    "H6",
+    "STYF"
+   ]
+  },
+  "c_B": {
+   "prompt": "A ten-year-old girl with a big puffy auburn hair bun, light skin with freckles, bright teal hoodie, purple trousers, white sneakers, in a lively asymmetric pose: hand over her mouth, leaning back, surprised face. Character design rules: big head (about one third of the body), large round white eyes with dark pupils and a tiny white highlight, upper eyelids slightly lowered, thick expressive eyebrows, pink blush on the cheeks, a small nose drawn as a slightly darker flat shape, long noodle-like arms and legs, big voluminous hair drawn as soft blobs with a darker underside. Copy ONLY the drawing style of the reference images, never their characters, objects or text: Kurzgesagt-like vector illustration, solid flat colour fills with ONE darker flat cel-shading tone on the shadow side of each shape, no outlines, no texture, very saturated neon-bright colours, smooth rounded geometric shapes, no text, no letters, no watermark. Full body, ALONE, centred, whole, wide margins, on a perfectly plain flat chroma green background (#00B140), no shadow, nothing else.",
+   "refs": [
+    "H1",
+    "H6",
+    "STYF"
+   ]
+  },
+  "c_C": {
+   "prompt": "A small round cute mascot creature: a chubby lilac duckling with a big orange beak, big round white eyes with dark pupils, tiny wings, standing in a lively pose, one wing on its chest, surprised face. Character design rules: big head (about one third of the body), large round white eyes with dark pupils and a tiny white highlight, upper eyelids slightly lowered, thick expressive eyebrows, pink blush on the cheeks, a small nose drawn as a slightly darker flat shape, long noodle-like legs, big voluminous hair drawn as soft blobs with a darker underside. Copy ONLY the drawing style of the reference images, never their characters, objects or text: Kurzgesagt-like vector illustration, solid flat colour fills with ONE darker flat cel-shading tone on the shadow side of each shape, no outlines, no texture, very saturated neon-bright colours, smooth rounded geometric shapes, no text, no letters, no watermark. Full body, ALONE, centred, whole, wide margins, on a perfectly plain flat chroma green background (#00B140), no shadow, nothing else.",
+   "refs": [
+    "H1",
+    "H6",
+    "STYF"
+   ]
+  },
+  "a_room": {
+   "prompt": "Empty bedroom at night, vertical frame, deep indigo and violet tones, a bed at the bottom with a magenta blanket, a big round window at top right showing a glowing pale yellow moon and tiny stars, a small lamp casting a warm soft glowing halo, lots of empty space in the middle, no person, no character. Copy ONLY the drawing style of the reference images, never their characters, objects or text: Kurzgesagt-like vector illustration, solid flat colour fills with ONE darker flat cel-shading tone on the shadow side of each shape, no outlines, no texture, very saturated neon-bright colours, smooth rounded geometric shapes, no text, no letters, no watermark.",
+   "refs": [
+    "H1",
+    "H6",
+    "STYF"
+   ]
+  },
+  "a_body": {
+   "prompt": "Big dark navy silhouette of a child's head and upper torso in side profile, filling the lower two thirds of a vertical frame, on a deep violet to purple vertical gradient background with tiny glowing stars; the chest area inside the silhouette glows with a soft magenta light; no organs, no face details, no text. Copy ONLY the drawing style of the reference images, never their characters, objects or text: Kurzgesagt-like vector illustration, solid flat colour fills with ONE darker flat cel-shading tone on the shadow side of each shape, no outlines, no texture, very saturated neon-bright colours, smooth rounded geometric shapes, no text, no letters, no watermark.",
+   "refs": [
+    "H2",
+    "H1"
+   ]
+  },
+  "a_space": {
+   "prompt": "Empty deep violet to dark indigo vertical background with a soft magenta glow in the centre, a few four-pointed white sparkle stars and tiny glowing dots, nothing else. Copy ONLY the drawing style of the reference images, never their characters, objects or text: Kurzgesagt-like vector illustration, solid flat colour fills with ONE darker flat cel-shading tone on the shadow side of each shape, no outlines, no texture, very saturated neon-bright colours, smooth rounded geometric shapes, no text, no letters, no watermark.",
+   "refs": [
+    "H1",
+    "H2"
+   ]
+  }
+ }
+}
