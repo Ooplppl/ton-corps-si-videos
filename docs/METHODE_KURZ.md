@@ -277,3 +277,31 @@ Outil : Python. Le perso est un maillage de triangles accroché à un squelette 
    - Les gestes se calent sur des mots de la voix off.
 4. **Vérification avant rendu** (`preflight`) : triangles retournés ou écrasés (< 30 %), angles hors limites, sauts de plus de 25° d'une image à l'autre. Tout doit être à 0 avant de rendre. Ensuite `control_sheet` produit 6 images avec le squelette dessiné, que je regarde avant de montrer la vidéo.
 5. **Dessin du perso pour le rig** : face caméra, bras écartés d'environ 40°, jambes écartées avec un vrai espace entre elles (sinon les jambes ne peuvent pas bouger), et vêtements pas verts (sinon le détourage les mange).
+
+### Animation des persos v3 : CUT-OUT RIG (remplace la déformation de maillage) - scripts/puppet.py
+Retour de l'utilisateur sur le rig v2 : bords déchirés aux manches, aux flancs et au col ; main qui traverse la tête ; bras toujours écartés et jambes figées. Cause : une seule image déformée, donc rien n'existe derrière les bras. Solution retenue, comme chez Kurzgesagt : des morceaux rigides superposés.
+1. **Calques séparés** (`build_layers`) : tête+cou, torse, bassin, bras G/D, avant-bras G/D, mains G/D, cuisses, tibias, pieds.
+   - Chaque morceau est découpé par un polygone (spec par perso, ex. puppet_spec_tt.py).
+   - Les traits fins sont nettoyés (ouverture morphologique 7 px) et les petits bouts isolés supprimés.
+   - Le torse est découpé à l'intérieur de la vraie couture de la manche (pli sombre à x≈182 sur le rig), pour qu'aucun bout de manche ne reste collé dessus.
+   - **Bouts ronds** : les pivots des coudes, poignets, genoux et chevilles sont recentrés automatiquement au milieu du membre, et leur demi-largeur est mesurée. L'enfant reçoit un disque de cette largeur, dessiné sous le parent ; le bout du parent est arrondi autour du même pivot. Résultat : aucune encoche ni aucun trou quand ça plie.
+   - Vérification au repos : l'assemblage doit redonner l'image d'origine (moins de 0,1 % de pixels différents, uniquement sur les bords).
+2. **Animation = rotations pures** des calques autour de leurs pivots (cv2.warpAffine sur la zone du morceau seulement, environ 30 ms par image). Aucun pixel déformé.
+   - Ordre des calques par défaut (de l'arrière vers l'avant) : pieds, tibias, cuisses, bassin, torse, tête, puis main, bras, avant-bras. Les bras sont donc devant la tête. On peut donner un autre ordre pour une pose.
+   - Pour se gratter la tête, la cible IK est sur le CÔTÉ de la tête (pas au milieu du visage).
+3. **Règles gardées** (`Track`) : limites d'angles, easing (sinusoïdal, cubique, back), anticipation automatique, vitesse plafonnée à 14° par image au pic (jamais plus de 25), chevauchement (avant-bras +0,08 s, main +0,13 s, regard -0,12 s), idle (respiration, balancement, bruit de tête), clignements toutes les 2 à 5 s, compensation du torse.
+4. **Tout le corps joue** : jambes en IK à 2 os avec les pieds plantés (genou toujours vers l'extérieur, pied à plat).
+   - Le bassin bouge (canaux rx, ry), donc flexion des genoux, accroupi, poids sur une jambe et sursaut sont automatiques.
+   - Marche : chaque pied se lève (lfy/rfy) et avance pendant que le bassin suit.
+   - Saut : anticipation accroupie, décollage (pieds en l'air, bras levés), réception genoux pliés, retour.
+   - Poses extrêmes (soulever, tomber, courir de profil) : générer une pose dessinée à part et la passer avec `swap`.
+5. **Mise en scène** :
+   - Décor généré SANS personnage, placé dans le même repère que le perso (le tapis sous les pieds, l'échelle se règle par rapport au lit).
+   - Objets posés sur les meubles (réveil sur la table de nuit) avec lesquels le perso interagit (il le montre du doigt, sursaute quand il sonne).
+   - Ombre au sol qui rétrécit pendant le saut.
+   - Cadrages : plan large avec le perso qui ENTRE dans le champ en marchant, plan taille, gros plan, retour au large, et léger travelling avant dans chaque plan.
+6. **Avant de montrer** :
+   - Planche de 6 images aux gestes les plus amples (marche, coucou, pointer, se gratter la tête, saut, « je sais pas ») avec le squelette dessiné.
+   - Contrôle des sauts d'angle (0 au-dessus de 25°/image).
+   - Aucun bord déchiré, aucun trou, aucune main dans le corps.
+7. **Dessin du perso pour le rig** : face caméra, bras écartés d'environ 40°, jambes séparées, vêtements pas verts. Placer à la main les pivots et les polygones des morceaux, sur une grille agrandie (environ 10 min par perso).
