@@ -121,3 +121,10 @@ Durées : la majorité sont des **coupes sèches** (1 image) calées sur un mot 
 - Visage minimal : **grands yeux blancs**, petite pupille, paupières lourdes ; bec / bouche simple.
 - Poses exagérées et un peu ridicules (penché en arrière, bras croisés, en pleine course avec traits de vitesse).
 - Nos personnages restent **originaux** : on reprend ce langage graphique et ces couleurs, pas les personnages de la chaîne de référence.
+
+## Correction DA personnages (comparaison nuit du 2/12)
+
+Nos premiers personnages faisaient « mascotte 3D brillante » (dégradés, reflets, grands sourires avec dents, joues roses). Ceux des références sont **totalement plats** :
+aplats de couleur + une seule ombre franche, **pas de 3D, pas de brillance, pas de contour, pas de joues roses, pas de dents** ; **visage minimal** (deux petits yeux, petite bouche ou rien, souvent des yeux mi-clos) ;
+silhouettes géométriques un peu allongées ; humains simplifiés (tête ronde, petites mains, vêtements unis) ; couleurs de joyau saturées un peu profondes.
+→ Le bloc « look » des personnages (plans.py → SPR) impose maintenant ces règles. **Pas d'image de style avec un personnage dedans** comme référence : l'IA recopiait ce personnage partout.

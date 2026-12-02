@@ -1,10 +1,12 @@
 """Builds plans/tcsNN.json (render plan) + prompts/tcsNN.json (Agnes assets) + voice_jobs/tcsNN.json for the daily videos."""
 import json, os, unicodedata, sys
 R = '/home/claude/ton-corps-si-videos'
-SPR = ("original cute character in modern vector motion-design style. The character IS the named object or creature itself, keeping its real recognisable shape (a real bed, a real broom, real lungs, a real hand...), with a face added on it; it is NOT a bean or blob creature holding the object. Simple rounded shapes, thin rubber-hose limbs only if needed, overlapping flat colour shapes, "
-       "absolutely no outlines, very subtle soft gradient shading and a faint glow, large white eyes with small black pupils, minimal face, expressive silly pose, "
-       "saturated jewel colours (sky cyan #36C2F7, candy pink #F789A8, hot pink #E53494, violet #6513AB, lilac #A066ED, sunflower yellow #F4C50A, teal #15A7A8, orange #E55325), "
-       "isolated on a perfectly plain flat chroma green background (#00B140), whole character visible and centred with wide margins, nothing else, no text, no letters")
+SPR = ("flat 2D vector character illustration in the style of a modern animated science short: completely flat colour fills, one hard-edged darker shadow shape at most, "
+       "NO 3D, NO gloss, NO shiny highlights, NO soft airbrushed shading, NO outlines, NO blush, NO teeth. The character IS the named object or creature itself with its real recognisable shape, "
+       "a minimal face added: two small simple eyes (dots or small ovals, sometimes half-closed lines) and a tiny mouth or none. Simple geometric silhouette, slightly elongated stylised proportions, "
+       "small simple hands and feet, solid-colour clothes for humans with round heads and simplified features, skin in flat warm tones. "
+       "Colours: saturated but slightly deep jewel tones (violet #6513AB, lilac #A066ED, sky cyan #36C2F7, candy pink #F789A8, hot pink #E53494, sunflower yellow #F4C50A, teal #15A7A8, orange-red #E55325, mint #2FD3A8). "
+       "Isolated on a perfectly plain flat chroma green background (#00B140), whole character visible and centred with wide margins, nothing else, no text, no letters")
 PLATE = ("background painting with no characters for a modern vector science explainer: smooth layered shapes, no outlines, soft gradients and glow, "
          "deep dark violet-navy base (#11052E, #371066) with saturated neon accents, simple uncluttered composition with depth, vertical 9:16, no text, no letters")
 KEY = ("style reference: a cute original bean-shaped character with rubber-hose arms waving in a dark violet glowing laboratory with neon tubes. " + PLATE)
