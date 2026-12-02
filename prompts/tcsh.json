@@ -1,0 +1,61 @@
+{
+ "engine": "agnes",
+ "size": [
+  768,
+  1344
+ ],
+ "style": "",
+ "img_ver": "h1",
+ "pause": 27,
+ "chars": {},
+ "images": {
+  "k1": {
+   "prompt": "Night bedroom from the room reference, the boy from the character reference (dark curly hair, brown skin, mustard-yellow sweater, teal trousers, red sneakers, big round eyes, pink blush) sitting on the edge of the magenta bed in the lower half of the frame, big in the frame, hiccuping: shoulders jolted up, eyes squeezed, one hand on his chest; the lamp glows warm, moon and stars through the round window. Kurzgesagt-like vertical 9:16 science-explainer illustration in exactly the drawing style of the reference images (style only, never copy their subjects or any text): flat vector colour fills with one darker cel-shading tone, soft glows and light halos around important elements, gentle gradients in the background, tiny glowing dots and four-pointed sparkle stars, deep navy and violet backgrounds (never pure black), neon accents (coral pink, orange, pale yellow, mint), no outlines, no text, no letters, no numbers, no watermark.",
+   "refs": [
+    "A",
+    "AH",
+    "ROOM",
+    "H1"
+   ]
+  },
+  "k2": {
+   "prompt": "Close side view of the boy from the character reference (dark curly hair, brown skin, mustard-yellow sweater, teal trousers, red sneakers, big round eyes, pink blush)'s upper body turned into a dark navy translucent silhouette, inside his chest a pair of glowing coral-pink lungs from the lungs reference shine with a soft pink halo, deep violet starry background. Kurzgesagt-like vertical 9:16 science-explainer illustration in exactly the drawing style of the reference images (style only, never copy their subjects or any text): flat vector colour fills with one darker cel-shading tone, soft glows and light halos around important elements, gentle gradients in the background, tiny glowing dots and four-pointed sparkle stars, deep navy and violet backgrounds (never pure black), neon accents (coral pink, orange, pale yellow, mint), no outlines, no text, no letters, no numbers, no watermark.",
+   "refs": [
+    "LU",
+    "A",
+    "H2"
+   ]
+  },
+  "k3": {
+   "prompt": "Inside a dark navy translucent chest silhouette: the glowing pink lungs from the lungs reference at the top and, just under them, the orange dome-shaped muscle with a cute face from the dome reference, big, with a warm orange glow; deep violet background with sparkles. Kurzgesagt-like vertical 9:16 science-explainer illustration in exactly the drawing style of the reference images (style only, never copy their subjects or any text): flat vector colour fills with one darker cel-shading tone, soft glows and light halos around important elements, gentle gradients in the background, tiny glowing dots and four-pointed sparkle stars, deep navy and violet backgrounds (never pure black), neon accents (coral pink, orange, pale yellow, mint), no outlines, no text, no letters, no numbers, no watermark.",
+   "refs": [
+    "DF",
+    "LU",
+    "H2"
+   ]
+  },
+  "k4": {
+   "prompt": "Inside a dark navy chest silhouette: the orange dome-shaped muscle with a cute face (dome reference) pulled down and flatter, the pink lungs above it inflated big and glowing, streams of small cyan air particles flowing down the trachea into the lungs; violet background. Kurzgesagt-like vertical 9:16 science-explainer illustration in exactly the drawing style of the reference images (style only, never copy their subjects or any text): flat vector colour fills with one darker cel-shading tone, soft glows and light halos around important elements, gentle gradients in the background, tiny glowing dots and four-pointed sparkle stars, deep navy and violet backgrounds (never pure black), neon accents (coral pink, orange, pale yellow, mint), no outlines, no text, no letters, no numbers, no watermark.",
+   "refs": [
+    "DF",
+    "LU",
+    "H2"
+   ]
+  },
+  "k5": {
+   "prompt": "Big close-up of the orange dome-shaped muscle with a cute face from the dome reference filling the lower half of the frame, eyebrows worried, trembling lines around it, on a deep violet to indigo gradient with a magenta glow and sparkle stars; the pink lungs glow at the top edge. Kurzgesagt-like vertical 9:16 science-explainer illustration in exactly the drawing style of the reference images (style only, never copy their subjects or any text): flat vector colour fills with one darker cel-shading tone, soft glows and light halos around important elements, gentle gradients in the background, tiny glowing dots and four-pointed sparkle stars, deep navy and violet backgrounds (never pure black), neon accents (coral pink, orange, pale yellow, mint), no outlines, no text, no letters, no numbers, no watermark.",
+   "refs": [
+    "DF",
+    "LU",
+    "H1"
+   ]
+  },
+  "k6": {
+   "prompt": "The orange dome-shaped muscle with a face from the dome reference suddenly squashed flat like a trampoline, eyes popping in shock, a round glowing cyan air bubble bouncing high up from it towards the top of the frame with motion lines and a yellow starburst; deep violet background with sparkles. Kurzgesagt-like vertical 9:16 science-explainer illustration in exactly the drawing style of the reference images (style only, never copy their subjects or any text): flat vector colour fills with one darker cel-shading tone, soft glows and light halos around important elements, gentle gradients in the background, tiny glowing dots and four-pointed sparkle stars, deep navy and violet backgrounds (never pure black), neon accents (coral pink, orange, pale yellow, mint), no outlines, no text, no letters, no numbers, no watermark.",
+   "refs": [
+    "DF",
+    "H1"
+   ]
+  }
+ }
+}
