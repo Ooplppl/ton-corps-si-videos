@@ -51,14 +51,6 @@
     "STYF"
    ]
   },
-  "fp_dark": {
-   "prompt": "Plain deep violet vertical background with a slightly lighter centre and a few tiny glowing yellow dots, flat vector, totally empty, nothing else. In the exact visual style of the reference images (copy the STYLE only, never their subjects, never any text): Kurzgesagt-like flat vector illustration, SOLID FLAT FILLS ONLY, no shading, no soft gradients on objects, no texture, no painterly look, crisp clean geometric rounded shapes, no outlines, strongly saturated colours, simple dot eyes, no text, no letters, no numbers, no watermark.",
-   "refs": [
-    "STYD",
-    "STYE",
-    "STYF"
-   ]
-  },
   "f_lungs": {
    "prompt": "Pair of human lungs with a ringed trachea, flat vector, solid pink and coral fills with a few simple lighter flat shapes for lobes, no face. In the exact visual style of the reference images (copy the STYLE only, never their subjects, never any text): Kurzgesagt-like flat vector illustration, SOLID FLAT FILLS ONLY, no shading, no soft gradients on objects, no texture, no painterly look, crisp clean geometric rounded shapes, no outlines, strongly saturated colours, simple dot eyes, no text, no letters, no numbers, no watermark. The subject is ALONE, centred, whole, with wide margins, on a perfectly plain flat chroma green background (#00B140), no shadow, nothing else.",
    "refs": [
@@ -68,29 +60,21 @@
    ]
   },
   "ref_DOME": {
-   "prompt": "A thick orange-red dome-shaped muscle sheet (the diaphragm) seen from the front, simple flat arch shape, solid fills, a few flat lighter stripes for muscle fibres, no face, no person. In the exact visual style of the reference images (copy the STYLE only, never their subjects, never any text): Kurzgesagt-like flat vector illustration, SOLID FLAT FILLS ONLY, no shading, no soft gradients on objects, no texture, no painterly look, crisp clean geometric rounded shapes, no outlines, strongly saturated colours, simple dot eyes, no text, no letters, no numbers, no watermark. The subject is ALONE, centred, whole, with wide margins, on a perfectly plain flat chroma green background (#00B140), no shadow, nothing else.",
+   "prompt": "A thick orange-red dome-shaped muscle sheet (the diaphragm) seen from the front, simple flat arch shape, solid fills, a few flat lighter stripes for muscle fibres, no face, no person. It is an ORGAN ILLUSTRATION ONLY: absolutely no person, no human, no boy, no hair, no body, no clothes. In the exact visual style of the reference images (copy the STYLE only, never their subjects, never any text): Kurzgesagt-like flat vector illustration, SOLID FLAT FILLS ONLY, no shading, no soft gradients on objects, no texture, no painterly look, crisp clean geometric rounded shapes, no outlines, strongly saturated colours, simple dot eyes, no text, no letters, no numbers, no watermark. The subject is ALONE, centred, whole, with wide margins, on a perfectly plain flat chroma green background (#00B140), no shadow, nothing else.",
    "refs": [
-    "STYD",
-    "STYE",
-    "STYF"
+    "STYD"
    ]
   },
   "f_dome_face": {
-   "prompt": "The same orange dome, same shape and colours, now with a cute simple face: two round white eyes with black dots, a small smile. In the exact visual style of the reference images (copy the STYLE only, never their subjects, never any text): Kurzgesagt-like flat vector illustration, SOLID FLAT FILLS ONLY, no shading, no soft gradients on objects, no texture, no painterly look, crisp clean geometric rounded shapes, no outlines, strongly saturated colours, simple dot eyes, no text, no letters, no numbers, no watermark. The subject is ALONE, centred, whole, with wide margins, on a perfectly plain flat chroma green background (#00B140), no shadow, nothing else.",
+   "prompt": "The same orange dome-shaped muscle (a simple arch like a half-moon blob), same shape and colours, now with a cute simple face: two round white eyes with black dots, a small smile. In the exact visual style of the reference images (copy the STYLE only, never their subjects, never any text): Kurzgesagt-like flat vector illustration, SOLID FLAT FILLS ONLY, no shading, no soft gradients on objects, no texture, no painterly look, crisp clean geometric rounded shapes, no outlines, strongly saturated colours, simple dot eyes, no text, no letters, no numbers, no watermark. The subject is ALONE, centred, whole, with wide margins, on a perfectly plain flat chroma green background (#00B140), no shadow, nothing else. It is an ORGAN ILLUSTRATION ONLY: absolutely no person, no human, no boy, no hair, no body, no clothes.",
    "refs": [
-    "DOME",
-    "STYD",
-    "STYE",
-    "STYF"
+    "DOME"
    ]
   },
   "f_dome_squash": {
-   "prompt": "The same orange dome with a face, squashed flat and wide like a pancake, eyes wide open in shock as big white circles, small round open mouth. In the exact visual style of the reference images (copy the STYLE only, never their subjects, never any text): Kurzgesagt-like flat vector illustration, SOLID FLAT FILLS ONLY, no shading, no soft gradients on objects, no texture, no painterly look, crisp clean geometric rounded shapes, no outlines, strongly saturated colours, simple dot eyes, no text, no letters, no numbers, no watermark. The subject is ALONE, centred, whole, with wide margins, on a perfectly plain flat chroma green background (#00B140), no shadow, nothing else.",
+   "prompt": "The same orange dome-shaped muscle (a simple arch like a half-moon blob) with a face, squashed flat and wide like a pancake, eyes wide open in shock as big white circles, small round open mouth. In the exact visual style of the reference images (copy the STYLE only, never their subjects, never any text): Kurzgesagt-like flat vector illustration, SOLID FLAT FILLS ONLY, no shading, no soft gradients on objects, no texture, no painterly look, crisp clean geometric rounded shapes, no outlines, strongly saturated colours, simple dot eyes, no text, no letters, no numbers, no watermark. The subject is ALONE, centred, whole, with wide margins, on a perfectly plain flat chroma green background (#00B140), no shadow, nothing else. It is an ORGAN ILLUSTRATION ONLY: absolutely no person, no human, no boy, no hair, no body, no clothes.",
    "refs": [
-    "DOME",
-    "STYD",
-    "STYE",
-    "STYF"
+    "DOME"
    ]
   }
  }
