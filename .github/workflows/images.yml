@@ -1,7 +1,7 @@
 name: images
 on:
   push:
-    paths: ['prompts/*.json']
+    paths: ['prompts/*.json', '!prompts/tcs*.json']
   workflow_dispatch:
   schedule:
     - cron: '17 2 * * *'

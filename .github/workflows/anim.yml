@@ -4,7 +4,7 @@ on:
     workflows: [images]
     types: [completed]
   push:
-    paths: ['prompts/*.json', 'scripts/wan_shard.py']
+    paths: ['prompts/*.json', '!prompts/tcs*.json', 'scripts/wan_shard.py']
   workflow_dispatch:
   schedule:
     - cron: '47 2 * * *'
