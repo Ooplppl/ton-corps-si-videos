@@ -9,6 +9,20 @@
  "pause": 27,
  "chars": {},
  "images": {
+  "ref_BOY": {
+   "prompt": "A simple stylised flat cartoon teenage boy, bust from the waist up, front view: round head, small black dot eyes, small nose, short brown hair block with one light facet, lilac hoodie with a darker hood collar, calm neutral face, arms relaxed along the body. In the exact visual style of the reference images (copy the STYLE only, never their subjects, never any text): vertical science-explainer illustration like a Kurzgesagt short, bold flat vector shapes with very soft subtle gradients and a gentle glow, strongly saturated colours, simple geometric rounded forms, no outlines, high contrast, clean, no text, no letters, no numbers, no watermark. The subject is ALONE, centred, whole, with wide margins, on a perfectly plain flat chroma green background (#00B140), no shadow on the background, nothing else.",
+   "refs": [
+    "STYB",
+    "STYC"
+   ]
+  },
+  "ref_DOME": {
+   "prompt": "A wide glowing orange dome-shaped muscle (the diaphragm), front view, like a wide upside-down bowl, wider than tall, no face. In the exact visual style of the reference images (copy the STYLE only, never their subjects, never any text): vertical science-explainer illustration like a Kurzgesagt short, bold flat vector shapes with very soft subtle gradients and a gentle glow, strongly saturated colours, simple geometric rounded forms, no outlines, high contrast, clean, no text, no letters, no numbers, no watermark. The subject is ALONE, centred, whole, with wide margins, on a perfectly plain flat chroma green background (#00B140), no shadow on the background, nothing else.",
+   "refs": [
+    "STYB",
+    "STYC"
+   ]
+  },
   "k_hook": {
    "prompt": "A teenage boy hiccuping in his bedroom: big close shot from the chest up, he jolts with surprise, eyes wide, one hand on his chest, small motion lines around his shoulders, a warm orange-yellow bedroom behind him with a window. The boy is a simple stylised flat character (round head, small dot eyes, short brown hair block, lilac hoodie). In the exact visual style of the reference images (copy the STYLE only, never their subjects, never any text): vertical science-explainer illustration like a Kurzgesagt short, bold flat vector shapes with very soft subtle gradients and a gentle glow, strongly saturated colours: deep royal-blue / violet background, hot orange, sunflower yellow, candy pink, cyan accents, simple geometric rounded forms, no outlines, high contrast, the main subject is HUGE and fills about 60 % of the frame, centred bold composition, few but clean details, no text, no letters, no numbers, no watermark.",
    "refs": [
@@ -39,6 +53,54 @@
     "STYA",
     "STYB",
     "STYC"
+   ]
+  },
+  "kp_room": {
+   "prompt": "An EMPTY warm teenager bedroom seen from the front, NO people: a window with a soft sunset, a bed corner, a shelf, a poster, warm orange and sunflower-yellow walls with a soft glow, simple shapes, the centre of the image is an empty wall area. In the exact visual style of the reference images (copy the STYLE only, never their subjects, never any text): vertical science-explainer illustration like a Kurzgesagt short, bold flat vector shapes with very soft subtle gradients and a gentle glow, strongly saturated colours, simple geometric rounded forms, no outlines, high contrast, clean, no text, no letters, no numbers, no watermark.",
+   "refs": [
+    "STYB",
+    "STYC"
+   ]
+  },
+  "kp_body": {
+   "prompt": "An EMPTY inside-the-chest background: deep violet and royal-blue backdrop with a soft pink glow in the middle and a simplified rib cage made of thin glowing light-violet arcs on both sides and a spine in the middle, NO lungs, NO organs, NO muscle, the centre is empty. In the exact visual style of the reference images (copy the STYLE only, never their subjects, never any text): vertical science-explainer illustration like a Kurzgesagt short, bold flat vector shapes with very soft subtle gradients and a gentle glow, strongly saturated colours, simple geometric rounded forms, no outlines, high contrast, clean, no text, no letters, no numbers, no watermark.",
+   "refs": [
+    "STYB",
+    "STYC"
+   ]
+  },
+  "kp_blue": {
+   "prompt": "An EMPTY deep royal-blue background with a soft violet radial glow in the lower middle and a few small floating glowing particles, nothing else. In the exact visual style of the reference images (copy the STYLE only, never their subjects, never any text): vertical science-explainer illustration like a Kurzgesagt short, bold flat vector shapes with very soft subtle gradients and a gentle glow, strongly saturated colours, simple geometric rounded forms, no outlines, high contrast, clean, no text, no letters, no numbers, no watermark.",
+   "refs": [
+    "STYB",
+    "STYC"
+   ]
+  },
+  "ks_boy_hic": {
+   "prompt": "The same boy as in reference image 1, hiccuping: shoulders jumping up, one hand on his chest, eyes wide open with surprise, small round open mouth. Bust from the waist up, front view. In the exact visual style of the reference images (copy the STYLE only, never their subjects, never any text): vertical science-explainer illustration like a Kurzgesagt short, bold flat vector shapes with very soft subtle gradients and a gentle glow, strongly saturated colours, simple geometric rounded forms, no outlines, high contrast, clean, no text, no letters, no numbers, no watermark. The subject is ALONE, centred, whole, with wide margins, on a perfectly plain flat chroma green background (#00B140), no shadow on the background, nothing else.",
+   "refs": [
+    "BOY",
+    "STYB",
+    "STYC"
+   ]
+  },
+  "ks_lungs": {
+   "prompt": "Two big pink human lungs with a pale pink ringed trachea on top, front view, glowing softly. In the exact visual style of the reference images (copy the STYLE only, never their subjects, never any text): vertical science-explainer illustration like a Kurzgesagt short, bold flat vector shapes with very soft subtle gradients and a gentle glow, strongly saturated colours, simple geometric rounded forms, no outlines, high contrast, clean, no text, no letters, no numbers, no watermark. The subject is ALONE, centred, whole, with wide margins, on a perfectly plain flat chroma green background (#00B140), no shadow on the background, nothing else.",
+   "refs": [
+    "STYB",
+    "STYC"
+   ]
+  },
+  "ks_dome_eyes": {
+   "prompt": "The same wide glowing orange dome-shaped muscle as in reference image 1, now a cute character: two small white eyes with black pupils and a tiny calm mouth, front view. In the exact visual style of the reference images (copy the STYLE only, never their subjects, never any text): vertical science-explainer illustration like a Kurzgesagt short, bold flat vector shapes with very soft subtle gradients and a gentle glow, strongly saturated colours, simple geometric rounded forms, no outlines, high contrast, clean, no text, no letters, no numbers, no watermark. The subject is ALONE, centred, whole, with wide margins, on a perfectly plain flat chroma green background (#00B140), no shadow on the background, nothing else.",
+   "refs": [
+    "DOME"
+   ]
+  },
+  "ks_dome_squash": {
+   "prompt": "The same orange dome-shaped muscle character as in reference image 1, suddenly squashed flat and wide, huge surprised round eyes, small open round mouth, front view. In the exact visual style of the reference images (copy the STYLE only, never their subjects, never any text): vertical science-explainer illustration like a Kurzgesagt short, bold flat vector shapes with very soft subtle gradients and a gentle glow, strongly saturated colours, simple geometric rounded forms, no outlines, high contrast, clean, no text, no letters, no numbers, no watermark. The subject is ALONE, centred, whole, with wide margins, on a perfectly plain flat chroma green background (#00B140), no shadow on the background, nothing else.",
+   "refs": [
+    "DOME"
    ]
   }
  }
