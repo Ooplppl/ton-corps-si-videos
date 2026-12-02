@@ -1,0 +1,97 @@
+{
+ "engine": "agnes",
+ "size": [
+  768,
+  1344
+ ],
+ "style": "",
+ "img_ver": "f1",
+ "pause": 27,
+ "chars": {},
+ "images": {
+  "ref_BOY": {
+   "prompt": "Bust of a simple stylised boy seen from the front, round head, short brown hair, peach skin, small black dot eyes, small neutral mouth, lilac hoodie, arms down, shoulders cut at the bottom of the image. In the exact visual style of the reference images (copy the STYLE only, never their subjects, never any text): Kurzgesagt-like flat vector illustration, SOLID FLAT FILLS ONLY, no shading, no soft gradients on objects, no texture, no painterly look, crisp clean geometric rounded shapes, no outlines, strongly saturated colours, simple dot eyes, no text, no letters, no numbers, no watermark. The subject is ALONE, centred, whole, with wide margins, on a perfectly plain flat chroma green background (#00B140), no shadow, nothing else.",
+   "refs": [
+    "STYD",
+    "STYE",
+    "STYF"
+   ]
+  },
+  "f_boy_hic": {
+   "prompt": "The same boy, same design and colours, hiccuping in surprise: eyes wide open as white circles with black dots, small round open mouth, one hand pressed flat on his chest, shoulders raised. In the exact visual style of the reference images (copy the STYLE only, never their subjects, never any text): Kurzgesagt-like flat vector illustration, SOLID FLAT FILLS ONLY, no shading, no soft gradients on objects, no texture, no painterly look, crisp clean geometric rounded shapes, no outlines, strongly saturated colours, simple dot eyes, no text, no letters, no numbers, no watermark. The subject is ALONE, centred, whole, with wide margins, on a perfectly plain flat chroma green background (#00B140), no shadow, nothing else.",
+   "refs": [
+    "BOY",
+    "STYD",
+    "STYE",
+    "STYF"
+   ]
+  },
+  "f_boy_blink": {
+   "prompt": "The same boy, same pose, design and colours, eyes closed (two short curved lines), calm mouth. In the exact visual style of the reference images (copy the STYLE only, never their subjects, never any text): Kurzgesagt-like flat vector illustration, SOLID FLAT FILLS ONLY, no shading, no soft gradients on objects, no texture, no painterly look, crisp clean geometric rounded shapes, no outlines, strongly saturated colours, simple dot eyes, no text, no letters, no numbers, no watermark. The subject is ALONE, centred, whole, with wide margins, on a perfectly plain flat chroma green background (#00B140), no shadow, nothing else.",
+   "refs": [
+    "BOY",
+    "STYD",
+    "STYE",
+    "STYF"
+   ]
+  },
+  "fp_room": {
+   "prompt": "Empty cosy bedroom at night seen from the front, flat vector, deep violet walls, teal sofa-bed at the bottom, a window with a pale moon at the top right, a small lamp glowing warm yellow, no person, no character, lots of empty space in the middle. In the exact visual style of the reference images (copy the STYLE only, never their subjects, never any text): Kurzgesagt-like flat vector illustration, SOLID FLAT FILLS ONLY, no shading, no soft gradients on objects, no texture, no painterly look, crisp clean geometric rounded shapes, no outlines, strongly saturated colours, simple dot eyes, no text, no letters, no numbers, no watermark.",
+   "refs": [
+    "STYD",
+    "STYE",
+    "STYF"
+   ]
+  },
+  "fp_body": {
+   "prompt": "Large front view of a human torso cross-section filling the frame, flat vector like an anatomy infographic, dark blue body silhouette on a bright cyan background, simple orange-red ribs arcs on both sides, a pink spine in the middle, the chest cavity left EMPTY in the centre, no lungs, no organs, no head, no person face. In the exact visual style of the reference images (copy the STYLE only, never their subjects, never any text): Kurzgesagt-like flat vector illustration, SOLID FLAT FILLS ONLY, no shading, no soft gradients on objects, no texture, no painterly look, crisp clean geometric rounded shapes, no outlines, strongly saturated colours, simple dot eyes, no text, no letters, no numbers, no watermark.",
+   "refs": [
+    "STYD",
+    "STYE",
+    "STYF"
+   ]
+  },
+  "fp_dark": {
+   "prompt": "Plain deep violet vertical background with a slightly lighter centre and a few tiny glowing yellow dots, flat vector, totally empty, nothing else. In the exact visual style of the reference images (copy the STYLE only, never their subjects, never any text): Kurzgesagt-like flat vector illustration, SOLID FLAT FILLS ONLY, no shading, no soft gradients on objects, no texture, no painterly look, crisp clean geometric rounded shapes, no outlines, strongly saturated colours, simple dot eyes, no text, no letters, no numbers, no watermark.",
+   "refs": [
+    "STYD",
+    "STYE",
+    "STYF"
+   ]
+  },
+  "f_lungs": {
+   "prompt": "Pair of human lungs with a ringed trachea, flat vector, solid pink and coral fills with a few simple lighter flat shapes for lobes, no face. In the exact visual style of the reference images (copy the STYLE only, never their subjects, never any text): Kurzgesagt-like flat vector illustration, SOLID FLAT FILLS ONLY, no shading, no soft gradients on objects, no texture, no painterly look, crisp clean geometric rounded shapes, no outlines, strongly saturated colours, simple dot eyes, no text, no letters, no numbers, no watermark. The subject is ALONE, centred, whole, with wide margins, on a perfectly plain flat chroma green background (#00B140), no shadow, nothing else.",
+   "refs": [
+    "STYD",
+    "STYE",
+    "STYF"
+   ]
+  },
+  "ref_DOME": {
+   "prompt": "A thick orange-red dome-shaped muscle sheet (the diaphragm) seen from the front, simple flat arch shape, solid fills, a few flat lighter stripes for muscle fibres, no face, no person. In the exact visual style of the reference images (copy the STYLE only, never their subjects, never any text): Kurzgesagt-like flat vector illustration, SOLID FLAT FILLS ONLY, no shading, no soft gradients on objects, no texture, no painterly look, crisp clean geometric rounded shapes, no outlines, strongly saturated colours, simple dot eyes, no text, no letters, no numbers, no watermark. The subject is ALONE, centred, whole, with wide margins, on a perfectly plain flat chroma green background (#00B140), no shadow, nothing else.",
+   "refs": [
+    "STYD",
+    "STYE",
+    "STYF"
+   ]
+  },
+  "f_dome_face": {
+   "prompt": "The same orange dome, same shape and colours, now with a cute simple face: two round white eyes with black dots, a small smile. In the exact visual style of the reference images (copy the STYLE only, never their subjects, never any text): Kurzgesagt-like flat vector illustration, SOLID FLAT FILLS ONLY, no shading, no soft gradients on objects, no texture, no painterly look, crisp clean geometric rounded shapes, no outlines, strongly saturated colours, simple dot eyes, no text, no letters, no numbers, no watermark. The subject is ALONE, centred, whole, with wide margins, on a perfectly plain flat chroma green background (#00B140), no shadow, nothing else.",
+   "refs": [
+    "DOME",
+    "STYD",
+    "STYE",
+    "STYF"
+   ]
+  },
+  "f_dome_squash": {
+   "prompt": "The same orange dome with a face, squashed flat and wide like a pancake, eyes wide open in shock as big white circles, small round open mouth. In the exact visual style of the reference images (copy the STYLE only, never their subjects, never any text): Kurzgesagt-like flat vector illustration, SOLID FLAT FILLS ONLY, no shading, no soft gradients on objects, no texture, no painterly look, crisp clean geometric rounded shapes, no outlines, strongly saturated colours, simple dot eyes, no text, no letters, no numbers, no watermark. The subject is ALONE, centred, whole, with wide margins, on a perfectly plain flat chroma green background (#00B140), no shadow, nothing else.",
+   "refs": [
+    "DOME",
+    "STYD",
+    "STYE",
+    "STYF"
+   ]
+  }
+ }
+}
