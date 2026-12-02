@@ -305,3 +305,37 @@ Retour de l'utilisateur sur le rig v2 : bords déchirés aux manches, aux flancs
    - Contrôle des sauts d'angle (0 au-dessus de 25°/image).
    - Aucun bord déchiré, aucun trou, aucune main dans le corps.
 7. **Dessin du perso pour le rig** : face caméra, bras écartés d'environ 40°, jambes séparées, vêtements pas verts. Placer à la main les pivots et les polygones des morceaux, sur une grille agrandie (environ 10 min par perso).
+
+### Cut-out rig v4 : corrections (retours utilisateur du 2 déc., 14 h 37)
+1. **Pieds** : IK des jambes EXACTE, sans décalage de repos (le pivot de la hanche gauche est corrigé pour que le genou soit dans l'axe). Les pieds ne glissent jamais, sauf pendant un vrai saut. L'ombre est calculée à partir des chevilles réelles, au niveau du sol, et rétrécit quand les pieds décollent.
+2. **Genoux et hanches** :
+   - jamais tendus : bassin abaissé en permanence de 4 à 8 px ;
+   - transfert du poids d'une jambe à l'autre toutes les 5 s environ (le bassin bascule, le genou plié change de côté, le torse compense) ;
+   - `bounce()` = petit rebond des genoux sur chaque geste fort ;
+   - accroupi avant les sauts et les sursauts.
+3. **Un geste par idée, calé sur le mot** : `gesture(..., on=temps_du_mot)` atteint la pose PILE sur le mot, d'après les temps de whisper sur la voix finale. Jamais deux fois le même geste à la suite. Exemples (tcs05) :
+   - regarde sa main ouverte (« doigts ») ;
+   - « je sais pas » (« croit ») ;
+   - non du doigt + tête qui dit non (« Faux ») ;
+   - sursaut mains en l'air (« nerveux ») ;
+   - compte 5 doigts (« 5 minutes ») ;
+   - tape sa tempe (« envoie un ordre ») ;
+   - ordonne en pointant (« Rétrécissez ») ;
+   - loupe sur le bout de ses doigts (« bout de tes doigts ») ;
+   - montre le ballon (« comme un ballon »).
+   Les mains spéciales (pointer, 5 doigts, 2 doigts…) sont des dessins séparés (`make_hand`), alignés sur l'avant-bras, qui remplacent la main pendant le geste. Les accessoires (loupe) sont attachés à la main (`props`).
+4. **Montrer le sujet** :
+   - on alterne plans perso et plans d'illustration (réseau de nerfs avec le nerf qui apparaît, vaisseaux qui se resserrent avec le héros en petit qui donne l'ordre, ballon qui se dégonfle à côté de lui) ;
+   - le décor colle au sujet (salle de bain avec baignoire pour les doigts fripés) et il est généré SANS personnage.
+5. **Cadrage auto** : pour chaque image, la tête et les deux mains (bout des doigts, poignets, coudes) doivent tenir dans le cadre avec 7 % de marge. Sinon la caméra recule et se recentre, avec un lissage sur ±0,5 s dans le plan.
+6. **Expressions** (`Face`) :
+   - sourcils et bouche effacés par inpainting, puis redessinés à chaque image en suréchantillonnage x4 (pas d'escalier) ;
+   - émotions : neutre, curieux, surpris, inquiet, content, fâché, fier ;
+   - bouche synchronisée sur l'énergie de la voix ;
+   - paupières (clignements toutes les 2 à 5 s, yeux plissés) prises dans une version inpaintée de la peau, sans rectangle visible.
+7. **Articulations invisibles** :
+   - plus aucun disque de couleur unie : le haut de l'avant-bras (et du tibia, de la main) porte un disque de VRAIE texture de manche ou de pantalon autour du pivot, dessiné SOUS le parent ;
+   - le bout du parent est arrondi autour du même pivot, centré au milieu du membre ;
+   - le contour sombre venait du mélange avec le noir des pixels transparents pendant la rotation : `bleed()` recopie les couleurs du bord dans la zone transparente de chaque calque, et le trait a disparu ;
+   - contrôle au zoom x2 des épaules et coudes sur les 6 poses les plus amples (Planche_controle_v4).
+8. **Coude** : en vue de face, le pli peut apparaître d'un côté ou de l'autre selon la rotation de l'épaule. Les angles du coude sont donc interpolés linéairement : ils passent par le bras tendu, jamais par le « grand tour », et ne s'inversent jamais d'une image à l'autre (sauts limités à 14° par image au pic, contrôlés à 0 au-dessus de 25°).
