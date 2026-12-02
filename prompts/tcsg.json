@@ -54,6 +54,56 @@
     "H1",
     "H2"
    ]
+  },
+  "A_calm": {
+   "prompt": "Exactly the same boy as the first reference image (same curly dark hair, brown skin, mustard-yellow sweater, teal trousers, red sneakers, same proportions), standing relaxed with weight on one leg, one hand scratching the back of his head, head tilted, sleepy half-closed eyes, small smile. Character design rules: big head (about one third of the body), large round white eyes with dark pupils and a tiny white highlight, upper eyelids slightly lowered, thick expressive eyebrows, pink blush on the cheeks, a small nose drawn as a slightly darker flat shape, long noodle-like arms and legs, big voluminous hair drawn as soft blobs with a darker underside. Copy ONLY the drawing style of the reference images, never their characters, objects or text: Kurzgesagt-like vector illustration, solid flat colour fills with ONE darker flat cel-shading tone on the shadow side of each shape, no outlines, no texture, very saturated neon-bright colours, smooth rounded geometric shapes, no text, no letters, no watermark. Full body, ALONE, centred, whole, wide margins, on a perfectly plain flat chroma green background (#00B140), no shadow, nothing else.",
+   "refs": [
+    "A",
+    "H1",
+    "H6"
+   ]
+  },
+  "A_hic2": {
+   "prompt": "Exactly the same boy as the first reference image (same curly dark hair, brown skin, mustard-yellow sweater, teal trousers, red sneakers, same proportions), jolting up mid-hiccup: shoulders shot up to his ears, both arms stiff down and spread a little, one foot lifted, eyes squeezed shut, cheeks puffed. Character design rules: big head (about one third of the body), large round white eyes with dark pupils and a tiny white highlight, upper eyelids slightly lowered, thick expressive eyebrows, pink blush on the cheeks, a small nose drawn as a slightly darker flat shape, long noodle-like arms and legs, big voluminous hair drawn as soft blobs with a darker underside. Copy ONLY the drawing style of the reference images, never their characters, objects or text: Kurzgesagt-like vector illustration, solid flat colour fills with ONE darker flat cel-shading tone on the shadow side of each shape, no outlines, no texture, very saturated neon-bright colours, smooth rounded geometric shapes, no text, no letters, no watermark. Full body, ALONE, centred, whole, wide margins, on a perfectly plain flat chroma green background (#00B140), no shadow, nothing else.",
+   "refs": [
+    "A",
+    "H1",
+    "H6"
+   ]
+  },
+  "A_worry": {
+   "prompt": "Exactly the same boy as the first reference image (same curly dark hair, brown skin, mustard-yellow sweater, teal trousers, red sneakers, same proportions), leaning forward, both hands pressed on his belly, eyebrows worried, eyes wide looking down at his chest. Character design rules: big head (about one third of the body), large round white eyes with dark pupils and a tiny white highlight, upper eyelids slightly lowered, thick expressive eyebrows, pink blush on the cheeks, a small nose drawn as a slightly darker flat shape, long noodle-like arms and legs, big voluminous hair drawn as soft blobs with a darker underside. Copy ONLY the drawing style of the reference images, never their characters, objects or text: Kurzgesagt-like vector illustration, solid flat colour fills with ONE darker flat cel-shading tone on the shadow side of each shape, no outlines, no texture, very saturated neon-bright colours, smooth rounded geometric shapes, no text, no letters, no watermark. Full body, ALONE, centred, whole, wide margins, on a perfectly plain flat chroma green background (#00B140), no shadow, nothing else.",
+   "refs": [
+    "A",
+    "H1",
+    "H6"
+   ]
+  },
+  "g_lungs": {
+   "prompt": "Pair of human lungs with a ringed trachea, front view, glowing coral-pink with a lighter rim light and one darker flat shadow tone, soft pink glow halo around them. ORGAN ILLUSTRATION ONLY: absolutely no person, no human, no boy, no hair, no clothes, no limbs. Copy ONLY the drawing style of the reference images, never their characters, objects or text: Kurzgesagt-like vector illustration, solid flat colour fills with ONE darker flat cel-shading tone on the shadow side of each shape, no outlines, no texture, very saturated neon-bright colours, smooth rounded geometric shapes, no text, no letters, no watermark. ALONE, centred, whole, wide margins, on a perfectly plain flat chroma green background (#00B140), no shadow, nothing else.",
+   "refs": [
+    "H2"
+   ]
+  },
+  "ref_DG": {
+   "prompt": "A thick dome-shaped orange-red muscle sheet (the diaphragm) seen from the front, a wide soft arch like a half-moon jelly, flat orange with one darker flat shadow tone underneath and a few lighter fibre stripes, faint warm glow. ORGAN ILLUSTRATION ONLY: absolutely no person, no human, no boy, no hair, no clothes, no limbs. Copy ONLY the drawing style of the reference images, never their characters, objects or text: Kurzgesagt-like vector illustration, solid flat colour fills with ONE darker flat cel-shading tone on the shadow side of each shape, no outlines, no texture, very saturated neon-bright colours, smooth rounded geometric shapes, no text, no letters, no watermark. ALONE, centred, whole, wide margins, on a perfectly plain flat chroma green background (#00B140), no shadow, nothing else.",
+   "refs": [
+    "H2"
+   ]
+  },
+  "g_dome_face": {
+   "prompt": "The same orange dome-shaped muscle as the first reference image, same shape and colours, now with a cute face: two big round white eyes with dark pupils and a white highlight, slightly lowered eyelids, pink blush, small smile. ORGAN ILLUSTRATION ONLY: absolutely no person, no human, no boy, no hair, no clothes, no limbs. Copy ONLY the drawing style of the reference images, never their characters, objects or text: Kurzgesagt-like vector illustration, solid flat colour fills with ONE darker flat cel-shading tone on the shadow side of each shape, no outlines, no texture, very saturated neon-bright colours, smooth rounded geometric shapes, no text, no letters, no watermark. ALONE, centred, whole, wide margins, on a perfectly plain flat chroma green background (#00B140), no shadow, nothing else.",
+   "refs": [
+    "DG",
+    "H2"
+   ]
+  },
+  "g_dome_squash": {
+   "prompt": "The same orange dome-shaped muscle with a face as the first reference image, now squashed flat and wide like a pancake, eyes popping wide open in shock, small round open mouth. ORGAN ILLUSTRATION ONLY: absolutely no person, no human, no boy, no hair, no clothes, no limbs. Copy ONLY the drawing style of the reference images, never their characters, objects or text: Kurzgesagt-like vector illustration, solid flat colour fills with ONE darker flat cel-shading tone on the shadow side of each shape, no outlines, no texture, very saturated neon-bright colours, smooth rounded geometric shapes, no text, no letters, no watermark. ALONE, centred, whole, wide margins, on a perfectly plain flat chroma green background (#00B140), no shadow, nothing else.",
+   "refs": [
+    "DG",
+    "H2"
+   ]
   }
  }
 }
