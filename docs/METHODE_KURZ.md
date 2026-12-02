@@ -339,3 +339,15 @@ Retour de l'utilisateur sur le rig v2 : bords déchirés aux manches, aux flancs
    - le contour sombre venait du mélange avec le noir des pixels transparents pendant la rotation : `bleed()` recopie les couleurs du bord dans la zone transparente de chaque calque, et le trait a disparu ;
    - contrôle au zoom x2 des épaules et coudes sur les 6 poses les plus amples (Planche_controle_v4).
 8. **Coude** : en vue de face, le pli peut apparaître d'un côté ou de l'autre selon la rotation de l'épaule. Les angles du coude sont donc interpolés linéairement : ils passent par le bras tendu, jamais par le « grand tour », et ne s'inversent jamais d'une image à l'autre (sauts limités à 14° par image au pic, contrôlés à 0 au-dessus de 25°).
+
+## Analyse v5 (02/12, après le test « IA par calques » jugé insatisfaisant)
+Planches à 5 i/s sur 48585, 48586, 48587, 48562, comparées au test Hoquet_test_Kurz.
+1. **Rendu 100 % aplat** : zéro ombrage peint, zéro texture, zéro dégradé sur les objets (seulement le fond en dégradé vertical sombre). Nos images IA ont un ombrage doux « livre pour enfants » → à bannir dans le prompt (« flat vector, solid fills only, no shading, no gradient on objects, no texture »).
+2. **Icônes simples** : petits objets plats dans des cercles cernés de couleur, reliés par des pointillés, qui apparaissent un par un autour du sujet (stagger ~0,2 s).
+3. **Caméra jamais immobile** : lent zoom avant/arrière continu sur tout le plan, avec parallaxe (premier plan plus rapide que le fond).
+4. **Transitions en « zoom à travers »** : la caméra plonge dans une loupe/un cercle et le contenu devient la scène suivante ; ou le sujet rétrécit en icône ; ou glissement latéral (téléphone qui sort, page qui entre). Presque jamais de coupe sèche entre deux idées.
+5. **Un micro-événement toutes les ~0,5 s** : clignement, curseur qui clique, étincelles, bulle « Dope! », câbles qui arrivent, éléments qui ondulent en boucle (queues, flammes).
+6. **Le perso bouge peu** : surtout expressions (yeux qui se ferment, sourire), tête qui penche, mains qui tiennent un objet. Le mouvement vient des objets, des effets et de la caméra.
+7. **Personnification** : les objets reçoivent un visage simple (yeux ronds, bouche) au moment où on en parle.
+8. **Cadrage** : sujet très gros, souvent coupé par le cadre (main + téléphone plein écran, buste coupé, coupe anatomique plein cadre).
+9. **Textes** : étiquette en pastille arrondie au-dessus du sujet ; sous-titres petits, blancs, au milieu-bas, 1 à 3 mots.
