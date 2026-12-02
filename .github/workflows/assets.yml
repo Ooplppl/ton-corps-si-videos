@@ -22,9 +22,9 @@ jobs:
       - name: commit images
         run: |
           git config user.email "actions@github.com"; git config user.name "images-bot"
-          git add images || true
+          git add images logs || true
           git commit -m "images" || true
-          for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
+          git stash -u || true; for i in 1 2 3 4 5; do git pull --rebase && git push && break; sleep 7; done
       - name: commit videos
         run: |
           git add videos logs || true
