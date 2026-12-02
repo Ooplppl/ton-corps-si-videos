@@ -207,3 +207,33 @@ silhouettes géométriques un peu allongées ; humains simplifiés (tête ronde,
 - Pour chaque héros : **2 ou 3 poses d'action** en boucle (A/B/C) et une version **gros plan visage** pour le hook. Alternance des poses à 3 ou 4 images/s pendant les actions.
 - 2 ou 3 **scènes-décors** par vidéo (lieu de l'histoire) avec le héros dedans, plus 1 ou 2 **vues intérieures** en grand format.
 - Moins de plans (12 à 16) mais chacun évolue : étiquettes, flèches, particules, compteurs.
+
+## Analyse n°3 : les 13 shorts de référence image par image (1 image toutes les 1,5 s, et 8 images/s sur les actions)
+
+### Personnages humains : le bon modèle
+- **Proportions réalistes d'ado ou d'adulte** : tête environ 1/6 du corps, bras et jambes longs, grandes mains et grands pieds simples. **Pas chibi, pas de grosse tête, pas de mascotte mignonne.** Le style « grosse tête + gros yeux » ressemble à du dessin animé YouTube type Trash/Wankil, ce n'est PAS leur DA.
+- Visage : forme ronde douce avec un menton un peu fin, peau saumon-pêche (#F3A27F) avec une seule ombre plus foncée (sous la mâchoire, sur le cou). Petits yeux en amande (petit blanc, iris coloré, pupille noire), sourcils épais de la couleur des cheveux, nez = petite forme saumon foncé, petite bouche rouge foncé.
+- Cheveux : une grande forme pleine avec UNE facette plus claire, aucune mèche dessinée.
+- Vêtements pastel saturés (lilas, violet, teal, menthe, corail) avec des formes d'ombre plates. Aucun contour.
+- Animaux et mascottes (oiseau, pingouin) : mêmes règles, silhouettes simples, petits yeux.
+
+### Animation des personnages (ce qui manquait le plus)
+- Les persos sont **vraiment animés**, comme des marionnettes découpées en membres : sur un soulevé de terre, environ 8 poses différentes en 2 s ; le joueur bouge les mains sur la manette, la tête bouge, les yeux clignent.
+- Équivalent gratuit chez nous : **animation par poses** (« limited animation ») :
+  - 4 ou 5 poses de la même action générées avec le même perso en référence (ex. bâille → lève les bras → s'étire → se frotte l'œil) ;
+  - enchaînées toutes les 0,3 à 0,5 s, avec un petit écrasement/étirement à chaque changement ;
+  - entre deux actions : respiration et tête qui bouge.
+- Le décor et la caméra bougent aussi : recul lent de la caméra, lumière qui scintille (écran de téléphone), objets qui tombent ou s'envolent.
+
+### Mise en scène
+- Chaque passage est **un monde illustré qui remplit l'écran**, jamais un perso seul sur un fond :
+  - un lieu (chambre la nuit, salle de sport, cuisine, salle de classe, ville) ;
+  - un « monde-schéma » (coupe d'os, synapse géante, réseau de neurones, planète en cube) ;
+  - une infographie (cartes, chiffres, drapeaux, courbes).
+- Les objets sont **énormes** et souvent coupés par le cadre. Le héros est dans le décor, à la bonne échelle, avec son accessoire (téléphone, manette, barre).
+- Le hook : gros plan du visage + titre énorme, puis on recule et on découvre le héros dans son lieu.
+
+### Essais réalisés (prompts/tcstest.json)
+- Nouveau héros avec ces règles (ado en sweat lilas), 4 poses d'action cohérentes (bâillement et étirement), gros plan pour le hook, scène complète (au lit, la nuit, avec son téléphone), plus 2 autres humains (fille, jeune homme).
+- Vidéo de comparaison côte à côte avec une référence : Essai_mouvement_vs_ref.mp4.
+- Si validé, c'est ce style et cette méthode qui remplacent les héros actuels et le prompt HUMAN.
