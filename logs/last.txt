@@ -1,8 +1,0 @@
-ok agnes-ref images/tcs01/dk_1.jpg 1 2612218
-ok agnes-ref images/tcs01/dk_2.jpg 1 2561565
-ok agnes-ref images/tcs01/dk_3.jpg 1 2460216
-ok agnes-ref images/tcs01/dk_4.jpg 1 2585982
-ok agnes-ref images/tcs01/dk_5.jpg 1 2786201
-ok agnes-ref images/tcs01/dk_6.jpg 1 2698145
-ok agnes-ref images/tcs01/dk_7.jpg 1 2746652
-ok agnes-ref images/tcs01/dk_8.jpg 1 2625163
