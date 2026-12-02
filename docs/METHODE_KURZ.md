@@ -237,3 +237,19 @@ silhouettes géométriques un peu allongées ; humains simplifiés (tête ronde,
 - Nouveau héros avec ces règles (ado en sweat lilas), 4 poses d'action cohérentes (bâillement et étirement), gros plan pour le hook, scène complète (au lit, la nuit, avec son téléphone), plus 2 autres humains (fille, jeune homme).
 - Vidéo de comparaison côte à côte avec une référence : Essai_mouvement_vs_ref.mp4.
 - Si validé, c'est ce style et cette méthode qui remplacent les héros actuels et le prompt HUMAN.
+
+### Vrai mouvement des persos : animation « marionnette » (scripts/rig.py)
+- Retour de l'utilisateur : enchaîner des images de poses ou secouer la caméra, ce n'est PAS du mouvement. Dans les références, le perso bouge vraiment (bras, tête, buste) de façon fluide et le décor grandit (vraie caméra qui avance).
+- Méthode retenue (gratuite, locale) :
+  1. Générer chaque héros en **pose de rig** : face caméra, bras écartés d'environ 40° du corps, jambes écartées, symétrique.
+  2. Placer les articulations (tête, cou, bassin, épaules, coudes, poignets, hanches, genoux, chevilles) sur une grille.
+  3. `Rig` découpe le perso en maillage triangulé (environ 2 000 triangles) et attache chaque sommet à son os (skinning 2D).
+  4. Animer par **images-clés d'angles** avec ease in/out, à 30 images/s : fluide, comme After Effects.
+  5. Toujours ajouter respiration (buste ±1,2°) et tête (±1,5°) en continu, une anticipation (petit accroupi) avant les grands gestes, et un écrasement/étirement du corps entier sur les sauts.
+- Bibliothèque de gestes (angles en degrés, positif = sens horaire à l'écran ; le bras gauche de l'écran se lève avec +, le droit avec -) :
+  - coucou : r_up -112, r_lo alterne -45 / -5 toutes les 0,3 s ;
+  - étirement : l_up 122, r_up -122 avec anticipation ;
+  - main sur la poitrine / réfléchit : l_up -18, l_lo -150, tête -10 ;
+  - « je sais pas » : l_lo -60, r_lo 60, bassin monté de 6 px.
+- Caméra : vrai travelling avant (le cadre passe du plan large au plan taille), pas de tremblement.
+- Démo : Essai_animation_marionnette.mp4 (côte à côte avec une référence).
