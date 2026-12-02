@@ -18,7 +18,7 @@ jobs:
         env:
           POLLINATIONS_TOKEN: ${{ secrets.POLLINATIONS_TOKEN }}
           AGNES_API_KEY: ${{ secrets.AGNES_API_KEY }}
-        run: ONLY=tcs01 python3 scripts/gen.py
+        run: for f in prompts/tcs*.json; do ONLY=$(basename $f .json) python3 scripts/gen.py; done
       - name: commit images
         run: |
           git config user.email "actions@github.com"; git config user.name "images-bot"
