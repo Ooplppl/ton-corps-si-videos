@@ -1,2 +1,3 @@
-ok agnes-ref images/tcs06/burger.jpg 0 859044
-ok agnes-ref images/tcs06/laugh.jpg 0 898026
+ok agnes-ref images/tcs06/ref_MAN.jpg 0 970087
+ok agnes-ref images/tcs06/man_think.jpg 1 2398448
+ok agnes-ref images/tcs06/man_wow.jpg 1 2399470
