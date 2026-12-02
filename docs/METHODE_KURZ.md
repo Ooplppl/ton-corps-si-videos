@@ -253,3 +253,27 @@ silhouettes géométriques un peu allongées ; humains simplifiés (tête ronde,
   - « je sais pas » : l_lo -60, r_lo 60, bassin monté de 6 px.
 - Caméra : vrai travelling avant (le cadre passe du plan large au plan taille), pas de tremblement.
 - Démo : Essai_animation_marionnette.mp4 (côte à côte avec une référence).
+
+### Règles d'animation des persos (à appliquer à TOUTES les vidéos), version Python (scripts/rig.py)
+Outil : Python. Le perso est un maillage de triangles accroché à un squelette 2D, déformé image par image avec NumPy/OpenCV, puis assemblé par ffmpeg à 30 i/s.
+
+1. **Découpage et skinning**
+   - Chaque triangle appartient à UN seul os, en pièce rigide : il tourne sans aucun étirement ni mise à l'échelle.
+   - Les pièces sont séparées par des **lignes de coupe** (`cuts` : couture d'épaule jusque dans le creux de l'aisselle, coude, cou, hanches, genoux, séparation des jambes), puis remplies depuis le milieu de chaque os sans jamais traverser une coupe. Les morceaux isolés vont à la pièce voisine (`_clean_pieces`).
+   - Les coupes doivent dépasser la silhouette, sinon le remplissage fuit (vécu : la tête avait avalé le torse).
+   - Articulations : **disque d'articulation** (épaules, coudes, genoux) peint uniquement avec les pixels de la pièce enfant et dessiné sous elle. Son rayon vient de la largeur réelle du membre (distance transform), sinon il recouvre le torse.
+   - Pas de skinning linéaire mélangé : il donne des triangles retournés au pli du coude (testé et rejeté).
+2. **Squelette** : hanches > torse > (cou > tête) et (épaule > bras > avant-bras + main) ; hanches > cuisse > tibia + pied. Chaque pivot est placé à la main sur une grille agrandie de l'image du rig.
+   - Limites : coude 0 à 150 dans un seul sens (bras gauche de l'écran +, droit -), épaule -60 à +170, genou 0 à 140, tête ±30, torse ±25.
+   - IK à 2 os (`ik_arm`) avec un sens du coude fixe pour pointer ou attraper.
+   - Interpolation des ANGLES par le plus court chemin.
+3. **Mouvement**
+   - Easing sinusoïdal ou cubique, et ease-out-back pour les gestes vifs.
+   - Anticipation automatique (0,13 s, environ 4 images, à l'intérieur des limites).
+   - Chevauchement : l'avant-bras suit avec 0,08 s de retard ; la tête part 0,12 s en avance (le regard précède le corps).
+   - Vitesse plafonnée : la durée d'un geste s'allonge toute seule pour rester sous 16° par image au pic.
+   - Idle permanent : respiration (cycle de 3,5 s), balancement du poids, bruit lissé de la tête, clignements toutes les 2 à 5 s (texture « yeux fermés »).
+   - Compensation torse et hanches pour les gestes asymétriques.
+   - Les gestes se calent sur des mots de la voix off.
+4. **Vérification avant rendu** (`preflight`) : triangles retournés ou écrasés (< 30 %), angles hors limites, sauts de plus de 25° d'une image à l'autre. Tout doit être à 0 avant de rendre. Ensuite `control_sheet` produit 6 images avec le squelette dessiné, que je regarde avant de montrer la vidéo.
+5. **Dessin du perso pour le rig** : face caméra, bras écartés d'environ 40°, jambes écartées avec un vrai espace entre elles (sinon les jambes ne peuvent pas bouger), et vêtements pas verts (sinon le détourage les mange).
