@@ -1,0 +1,330 @@
+{
+ "lines": [
+  "Et si tu ne dormais pas pendant trois jours ?",
+  "Pendant que tu dors, ton cerveau fait le ménage : il évacue les déchets de la journée. Comme une équipe de nettoyage de nuit.",
+  "Mais cette nuit, tu restes éveillé. L'équipe ne passe pas.",
+  "Après vingt-quatre heures, tes réflexes ralentissent et ta mémoire flanche. Tu relis trois fois la même phrase.",
+  "Ton cerveau émotionnel s'emballe : un rien t'énerve, un rien te fait rire.",
+  "Après trente-six heures, des micro-sommeils apparaissent : ton cerveau s'éteint quelques secondes… sans te prévenir.",
+  "Le deuxième jour, ta vue te joue des tours : des ombres bougent toutes seules.",
+  "Le troisième jour, tu perds le fil au milieu de tes phrases.",
+  "Le record ? Un lycéen américain est resté onze jours éveillé, en 1964, pour une expérience. À ne pas refaire.",
+  "Bonne nouvelle : une bonne nuit, et l'équipe de nettoyage revient. Alors va dormir. Oui, toi, à cette heure-ci."
+ ],
+ "moods": [
+  [
+   "mystere",
+   null
+  ],
+  [
+   "curieux",
+   null
+  ],
+  [
+   "mystere",
+   null
+  ],
+  [
+   "curieux",
+   null
+  ],
+  [
+   "tension",
+   null
+  ],
+  [
+   "tension",
+   null
+  ],
+  [
+   "mystere",
+   "vent"
+  ],
+  [
+   "tension",
+   null
+  ],
+  [
+   "curieux",
+   null
+  ],
+  [
+   "joyeux",
+   null
+  ]
+ ],
+ "transitions": {
+  "1": "iris",
+  "2": "slide",
+  "3": "zoomin",
+  "4": "flash",
+  "5": "curtain",
+  "6": "iris",
+  "7": "slide",
+  "8": "flash",
+  "9": "iris"
+ },
+ "curtain": "clock",
+ "sprites": {
+  "teen": 1150,
+  "teen_zombie": 1150,
+  "cleaners": 600,
+  "brain_tired": 560,
+  "brain_mad": 560,
+  "lamp": 640,
+  "shadow": 700,
+  "clock": 560,
+  "bed": 620
+ },
+ "shots": [
+  {
+   "line": 0,
+   "type": "title",
+   "char": "teen",
+   "title": [
+    "ET SI TU NE",
+    "DORMAIS PAS",
+    "3 JOURS ?"
+   ],
+   "bg": "rays",
+   "pal": 5,
+   "w": 0
+  },
+  {
+   "line": 1,
+   "type": "plate",
+   "plate": "bg_room",
+   "char": null,
+   "w": 0
+  },
+  {
+   "line": 1,
+   "type": "char",
+   "char": "brain_tired",
+   "scale": 1.2,
+   "pill": "cerveau",
+   "pill_col": "purple",
+   "bg": "stars",
+   "pal": 0,
+   "w": 5
+  },
+  {
+   "line": 1,
+   "type": "many",
+   "char": "cleaners",
+   "n": 3,
+   "scale": 0.8,
+   "pill": "nettoyage de nuit",
+   "pill_col": "cyan",
+   "w": 11
+  },
+  {
+   "line": 2,
+   "type": "char",
+   "char": "teen",
+   "scale": 0.8,
+   "y": 0.92,
+   "bub": "Encore une vidéo…",
+   "bg": "dots",
+   "pal": 8,
+   "w": 0
+  },
+  {
+   "line": 2,
+   "type": "char",
+   "char": "cleaners",
+   "scale": 1.1,
+   "bub": "On rentre ?",
+   "pill": "ménage annulé",
+   "pill_col": "red",
+   "w": 6
+  },
+  {
+   "line": 3,
+   "type": "stat",
+   "value": "24 h",
+   "label": "sans dormir",
+   "char": "clock",
+   "scale": 0.7,
+   "bg": "grid",
+   "pal": 1,
+   "w": 0
+  },
+  {
+   "line": 3,
+   "type": "char",
+   "char": "teen_zombie",
+   "scale": 0.8,
+   "y": 0.92,
+   "pill": "réflexes au ralenti",
+   "pill_col": "orange",
+   "w": 4
+  },
+  {
+   "line": 3,
+   "type": "char",
+   "char": "brain_tired",
+   "scale": 1.3,
+   "bub": "…quoi ?",
+   "w": 11
+  },
+  {
+   "line": 4,
+   "type": "plate",
+   "plate": "bg_brain",
+   "w": 0
+  },
+  {
+   "line": 4,
+   "type": "char",
+   "char": "brain_mad",
+   "scale": 1.4,
+   "wob": 8,
+   "alarm": true,
+   "bg": "rays",
+   "pal": 7,
+   "shake": 14,
+   "w": 7
+  },
+  {
+   "line": 4,
+   "type": "char",
+   "char": "brain_mad",
+   "scale": 1.2,
+   "bub": "HAHA",
+   "pill": "montagnes russes",
+   "pill_col": "pink",
+   "w": 12
+  },
+  {
+   "line": 5,
+   "type": "stat",
+   "to": 36,
+   "suffix": " h",
+   "label": "sans dormir",
+   "bg": "stars",
+   "pal": 0,
+   "w": 0,
+   "from": 0
+  },
+  {
+   "line": 5,
+   "type": "char",
+   "char": "lamp",
+   "scale": 1.2,
+   "pill": "micro-sommeil",
+   "pill_col": "purple",
+   "w": 4
+  },
+  {
+   "line": 5,
+   "type": "char",
+   "char": "teen_zombie",
+   "scale": 0.8,
+   "y": 0.92,
+   "bub": "zzz…",
+   "shake": 6,
+   "w": 14
+  },
+  {
+   "line": 6,
+   "type": "stat",
+   "value": "Jour 2",
+   "label": "",
+   "bg": "waves",
+   "pal": 1,
+   "w": 0
+  },
+  {
+   "line": 6,
+   "type": "char",
+   "char": "shadow",
+   "scale": 1.2,
+   "wob": 6,
+   "bub": "Coucou",
+   "bg": "stars",
+   "pal": 8,
+   "w": 11
+  },
+  {
+   "line": 7,
+   "type": "stat",
+   "value": "Jour 3",
+   "label": "",
+   "bg": "zigzag",
+   "pal": 5,
+   "w": 0
+  },
+  {
+   "line": 7,
+   "type": "char",
+   "char": "teen_zombie",
+   "scale": 0.8,
+   "y": 0.92,
+   "bub": "Je disais quoi ?",
+   "shake": 8,
+   "w": 4
+  },
+  {
+   "line": 8,
+   "type": "stat",
+   "value": "11 jours",
+   "label": "le record (1964)",
+   "bg": "rays",
+   "pal": 4,
+   "flash": 1,
+   "w": 0
+  },
+  {
+   "line": 8,
+   "type": "char",
+   "char": "clock",
+   "scale": 1.2,
+   "pill": "expérience",
+   "pill_col": "blue",
+   "w": 15
+  },
+  {
+   "line": 8,
+   "type": "char",
+   "char": "brain_tired",
+   "scale": 1.3,
+   "pill": "À NE PAS REFAIRE",
+   "pill_col": "red",
+   "shake": 10,
+   "w": 19
+  },
+  {
+   "line": 9,
+   "type": "char",
+   "char": "cleaners",
+   "scale": 1.1,
+   "pill": "l'équipe revient",
+   "pill_col": "cyan",
+   "bg": "blobs",
+   "pal": 2,
+   "w": 0
+  },
+  {
+   "line": 9,
+   "type": "char",
+   "char": "bed",
+   "scale": 1.2,
+   "w": 12
+  },
+  {
+   "line": 9,
+   "type": "end",
+   "char": "teen",
+   "title": [
+    "VA DORMIR."
+   ],
+   "scale": 0.8,
+   "w": 14
+  }
+ ],
+ "plates": [
+  "bg_room",
+  "bg_brain"
+ ]
+}

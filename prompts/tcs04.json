@@ -1,0 +1,59 @@
+{
+ "engine": "agnes",
+ "size": [
+  768,
+  1344
+ ],
+ "style": "",
+ "img_ver": "v1",
+ "pause": 27,
+ "style_key": "style reference: a cute original bean-shaped character with rubber-hose arms waving in a dark violet glowing laboratory with neon tubes. background painting with no characters for a modern vector science explainer: smooth layered shapes, no outlines, soft gradients and glow, deep dark violet-navy base (#11052E, #371066) with saturated neon accents, simple uncluttered composition with depth, vertical 9:16, no text, no letters",
+ "style_key_path": "images/_kurz/key.jpg",
+ "chars": {
+  "BOY": "a boy with short red hair, a teal t-shirt, cheeks puffed full of air, holding his breath, full body. original cute character in modern vector motion-design style: smooth bean and teardrop shapes, rubber-hose noodle limbs, overlapping flat colour shapes, absolutely no outlines, very subtle soft gradient shading and a faint glow, large white eyes with small black pupils, minimal face, expressive silly pose, saturated jewel colours (sky cyan #36C2F7, candy pink #F789A8, hot pink #E53494, violet #6513AB, lilac #A066ED, sunflower yellow #F4C50A, teal #15A7A8, orange #E55325), isolated on a perfectly plain flat chroma green background (#00B140), whole character visible and centred with wide margins, nothing else, no text, no letters"
+ },
+ "images": {
+  "boy_red": {
+   "prompt": "Reference image 1 shows the character to keep identical (same face, colours, clothes). the same boy as in reference image 1, face turning purple, eyes bulging, still holding his breath, full body. original cute character in modern vector motion-design style: smooth bean and teardrop shapes, rubber-hose noodle limbs, overlapping flat colour shapes, absolutely no outlines, very subtle soft gradient shading and a faint glow, large white eyes with small black pupils, minimal face, expressive silly pose, saturated jewel colours (sky cyan #36C2F7, candy pink #F789A8, hot pink #E53494, violet #6513AB, lilac #A066ED, sunflower yellow #F4C50A, teal #15A7A8, orange #E55325), isolated on a perfectly plain flat chroma green background (#00B140), whole character visible and centred with wide margins, nothing else, no text, no letters",
+   "refs": [
+    "BOY"
+   ]
+  },
+  "lungs": {
+   "prompt": "a pair of pink lungs characters, puffed up, holding hands, nervous smile. original cute character in modern vector motion-design style: smooth bean and teardrop shapes, rubber-hose noodle limbs, overlapping flat colour shapes, absolutely no outlines, very subtle soft gradient shading and a faint glow, large white eyes with small black pupils, minimal face, expressive silly pose, saturated jewel colours (sky cyan #36C2F7, candy pink #F789A8, hot pink #E53494, violet #6513AB, lilac #A066ED, sunflower yellow #F4C50A, teal #15A7A8, orange #E55325), isolated on a perfectly plain flat chroma green background (#00B140), whole character visible and centred with wide margins, nothing else, no text, no letters",
+   "refs": []
+  },
+  "o2": {
+   "prompt": "a cute round blue oxygen molecule character with two bubbles, happy. original cute character in modern vector motion-design style: smooth bean and teardrop shapes, rubber-hose noodle limbs, overlapping flat colour shapes, absolutely no outlines, very subtle soft gradient shading and a faint glow, large white eyes with small black pupils, minimal face, expressive silly pose, saturated jewel colours (sky cyan #36C2F7, candy pink #F789A8, hot pink #E53494, violet #6513AB, lilac #A066ED, sunflower yellow #F4C50A, teal #15A7A8, orange #E55325), isolated on a perfectly plain flat chroma green background (#00B140), whole character visible and centred with wide margins, nothing else, no text, no letters",
+   "refs": []
+  },
+  "co2": {
+   "prompt": "a grumpy dark grey carbon dioxide molecule character, three bubbles, sneaky look. original cute character in modern vector motion-design style: smooth bean and teardrop shapes, rubber-hose noodle limbs, overlapping flat colour shapes, absolutely no outlines, very subtle soft gradient shading and a faint glow, large white eyes with small black pupils, minimal face, expressive silly pose, saturated jewel colours (sky cyan #36C2F7, candy pink #F789A8, hot pink #E53494, violet #6513AB, lilac #A066ED, sunflower yellow #F4C50A, teal #15A7A8, orange #E55325), isolated on a perfectly plain flat chroma green background (#00B140), whole character visible and centred with wide margins, nothing else, no text, no letters",
+   "refs": []
+  },
+  "sensor": {
+   "prompt": "a tiny round radar sensor character with an antenna and a flashing red light, alarmed. original cute character in modern vector motion-design style: smooth bean and teardrop shapes, rubber-hose noodle limbs, overlapping flat colour shapes, absolutely no outlines, very subtle soft gradient shading and a faint glow, large white eyes with small black pupils, minimal face, expressive silly pose, saturated jewel colours (sky cyan #36C2F7, candy pink #F789A8, hot pink #E53494, violet #6513AB, lilac #A066ED, sunflower yellow #F4C50A, teal #15A7A8, orange #E55325), isolated on a perfectly plain flat chroma green background (#00B140), whole character visible and centred with wide margins, nothing else, no text, no letters",
+   "refs": []
+  },
+  "diaphragm": {
+   "prompt": "a dome-shaped pink muscle character like a trampoline, jumping and knocking with a tiny fist. original cute character in modern vector motion-design style: smooth bean and teardrop shapes, rubber-hose noodle limbs, overlapping flat colour shapes, absolutely no outlines, very subtle soft gradient shading and a faint glow, large white eyes with small black pupils, minimal face, expressive silly pose, saturated jewel colours (sky cyan #36C2F7, candy pink #F789A8, hot pink #E53494, violet #6513AB, lilac #A066ED, sunflower yellow #F4C50A, teal #15A7A8, orange #E55325), isolated on a perfectly plain flat chroma green background (#00B140), whole character visible and centred with wide margins, nothing else, no text, no letters",
+   "refs": []
+  },
+  "diver": {
+   "prompt": "a calm free diver character in a sleek teal wetsuit and mask, floating peacefully, eyes closed. original cute character in modern vector motion-design style: smooth bean and teardrop shapes, rubber-hose noodle limbs, overlapping flat colour shapes, absolutely no outlines, very subtle soft gradient shading and a faint glow, large white eyes with small black pupils, minimal face, expressive silly pose, saturated jewel colours (sky cyan #36C2F7, candy pink #F789A8, hot pink #E53494, violet #6513AB, lilac #A066ED, sunflower yellow #F4C50A, teal #15A7A8, orange #E55325), isolated on a perfectly plain flat chroma green background (#00B140), whole character visible and centred with wide margins, nothing else, no text, no letters",
+   "refs": []
+  },
+  "brain": {
+   "prompt": "a pink brain character as a strict boss with a whistle, pointing. original cute character in modern vector motion-design style: smooth bean and teardrop shapes, rubber-hose noodle limbs, overlapping flat colour shapes, absolutely no outlines, very subtle soft gradient shading and a faint glow, large white eyes with small black pupils, minimal face, expressive silly pose, saturated jewel colours (sky cyan #36C2F7, candy pink #F789A8, hot pink #E53494, violet #6513AB, lilac #A066ED, sunflower yellow #F4C50A, teal #15A7A8, orange #E55325), isolated on a perfectly plain flat chroma green background (#00B140), whole character visible and centred with wide margins, nothing else, no text, no letters",
+   "refs": []
+  },
+  "bg_lungs": {
+   "prompt": "inside the chest: two giant glowing lungs like pink trees in a dark violet space, soft particles. background painting with no characters for a modern vector science explainer: smooth layered shapes, no outlines, soft gradients and glow, deep dark violet-navy base (#11052E, #371066) with saturated neon accents, simple uncluttered composition with depth, vertical 9:16, no text, no letters",
+   "refs": []
+  },
+  "bg_sea": {
+   "prompt": "deep blue underwater scene with light rays from the surface, calm, simple shapes. background painting with no characters for a modern vector science explainer: smooth layered shapes, no outlines, soft gradients and glow, deep dark violet-navy base (#11052E, #371066) with saturated neon accents, simple uncluttered composition with depth, vertical 9:16, no text, no letters",
+   "refs": []
+  }
+ }
+}

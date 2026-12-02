@@ -1,0 +1,63 @@
+{
+ "engine": "agnes",
+ "size": [
+  768,
+  1344
+ ],
+ "style": "",
+ "img_ver": "v1",
+ "pause": 27,
+ "style_key": "style reference: a cute original bean-shaped character with rubber-hose arms waving in a dark violet glowing laboratory with neon tubes. background painting with no characters for a modern vector science explainer: smooth layered shapes, no outlines, soft gradients and glow, deep dark violet-navy base (#11052E, #371066) with saturated neon accents, simple uncluttered composition with depth, vertical 9:16, no text, no letters",
+ "style_key_path": "images/_kurz/key.jpg",
+ "chars": {},
+ "images": {
+  "girl": {
+   "prompt": "a teenage girl with a high puffy bun, a yellow sweater, purple trousers, round head, standing, holding her belly, embarrassed, full body. original cute character in modern vector motion-design style: smooth bean and teardrop shapes, rubber-hose noodle limbs, overlapping flat colour shapes, absolutely no outlines, very subtle soft gradient shading and a faint glow, large white eyes with small black pupils, minimal face, expressive silly pose, saturated jewel colours (sky cyan #36C2F7, candy pink #F789A8, hot pink #E53494, violet #6513AB, lilac #A066ED, sunflower yellow #F4C50A, teal #15A7A8, orange #E55325), isolated on a perfectly plain flat chroma green background (#00B140), whole character visible and centred with wide margins, nothing else, no text, no letters",
+   "refs": []
+  },
+  "stomach": {
+   "prompt": "a pink stomach character, bean-shaped, with a tiny worried face, rumbling vibration lines. original cute character in modern vector motion-design style: smooth bean and teardrop shapes, rubber-hose noodle limbs, overlapping flat colour shapes, absolutely no outlines, very subtle soft gradient shading and a faint glow, large white eyes with small black pupils, minimal face, expressive silly pose, saturated jewel colours (sky cyan #36C2F7, candy pink #F789A8, hot pink #E53494, violet #6513AB, lilac #A066ED, sunflower yellow #F4C50A, teal #15A7A8, orange #E55325), isolated on a perfectly plain flat chroma green background (#00B140), whole character visible and centred with wide margins, nothing else, no text, no letters",
+   "refs": []
+  },
+  "wave": {
+   "prompt": "a cute blue wave character with a determined face, rolling forward. original cute character in modern vector motion-design style: smooth bean and teardrop shapes, rubber-hose noodle limbs, overlapping flat colour shapes, absolutely no outlines, very subtle soft gradient shading and a faint glow, large white eyes with small black pupils, minimal face, expressive silly pose, saturated jewel colours (sky cyan #36C2F7, candy pink #F789A8, hot pink #E53494, violet #6513AB, lilac #A066ED, sunflower yellow #F4C50A, teal #15A7A8, orange #E55325), isolated on a perfectly plain flat chroma green background (#00B140), whole character visible and centred with wide margins, nothing else, no text, no letters",
+   "refs": []
+  },
+  "broom": {
+   "prompt": "a giant broom character with a cheerful face, sweeping, dust puffs. original cute character in modern vector motion-design style: smooth bean and teardrop shapes, rubber-hose noodle limbs, overlapping flat colour shapes, absolutely no outlines, very subtle soft gradient shading and a faint glow, large white eyes with small black pupils, minimal face, expressive silly pose, saturated jewel colours (sky cyan #36C2F7, candy pink #F789A8, hot pink #E53494, violet #6513AB, lilac #A066ED, sunflower yellow #F4C50A, teal #15A7A8, orange #E55325), isolated on a perfectly plain flat chroma green background (#00B140), whole character visible and centred with wide margins, nothing else, no text, no letters",
+   "refs": []
+  },
+  "bubble": {
+   "prompt": "a round air bubble character, transparent cyan, with a cheeky face. original cute character in modern vector motion-design style: smooth bean and teardrop shapes, rubber-hose noodle limbs, overlapping flat colour shapes, absolutely no outlines, very subtle soft gradient shading and a faint glow, large white eyes with small black pupils, minimal face, expressive silly pose, saturated jewel colours (sky cyan #36C2F7, candy pink #F789A8, hot pink #E53494, violet #6513AB, lilac #A066ED, sunflower yellow #F4C50A, teal #15A7A8, orange #E55325), isolated on a perfectly plain flat chroma green background (#00B140), whole character visible and centred with wide margins, nothing else, no text, no letters",
+   "refs": []
+  },
+  "bottle": {
+   "prompt": "an empty glass bottle character with a surprised face, sound waves coming out of its neck. original cute character in modern vector motion-design style: smooth bean and teardrop shapes, rubber-hose noodle limbs, overlapping flat colour shapes, absolutely no outlines, very subtle soft gradient shading and a faint glow, large white eyes with small black pupils, minimal face, expressive silly pose, saturated jewel colours (sky cyan #36C2F7, candy pink #F789A8, hot pink #E53494, violet #6513AB, lilac #A066ED, sunflower yellow #F4C50A, teal #15A7A8, orange #E55325), isolated on a perfectly plain flat chroma green background (#00B140), whole character visible and centred with wide margins, nothing else, no text, no letters",
+   "refs": []
+  },
+  "sandwich": {
+   "prompt": "a happy sandwich character with lettuce and cheese, giving a thumbs up. original cute character in modern vector motion-design style: smooth bean and teardrop shapes, rubber-hose noodle limbs, overlapping flat colour shapes, absolutely no outlines, very subtle soft gradient shading and a faint glow, large white eyes with small black pupils, minimal face, expressive silly pose, saturated jewel colours (sky cyan #36C2F7, candy pink #F789A8, hot pink #E53494, violet #6513AB, lilac #A066ED, sunflower yellow #F4C50A, teal #15A7A8, orange #E55325), isolated on a perfectly plain flat chroma green background (#00B140), whole character visible and centred with wide margins, nothing else, no text, no letters",
+   "refs": []
+  },
+  "ghrelin": {
+   "prompt": "a tiny messenger molecule character shaped like a little orange star with wings, carrying an envelope. original cute character in modern vector motion-design style: smooth bean and teardrop shapes, rubber-hose noodle limbs, overlapping flat colour shapes, absolutely no outlines, very subtle soft gradient shading and a faint glow, large white eyes with small black pupils, minimal face, expressive silly pose, saturated jewel colours (sky cyan #36C2F7, candy pink #F789A8, hot pink #E53494, violet #6513AB, lilac #A066ED, sunflower yellow #F4C50A, teal #15A7A8, orange #E55325), isolated on a perfectly plain flat chroma green background (#00B140), whole character visible and centred with wide margins, nothing else, no text, no letters",
+   "refs": []
+  },
+  "brain": {
+   "prompt": "a pink brain character reading a letter, hungry face, drooling. original cute character in modern vector motion-design style: smooth bean and teardrop shapes, rubber-hose noodle limbs, overlapping flat colour shapes, absolutely no outlines, very subtle soft gradient shading and a faint glow, large white eyes with small black pupils, minimal face, expressive silly pose, saturated jewel colours (sky cyan #36C2F7, candy pink #F789A8, hot pink #E53494, violet #6513AB, lilac #A066ED, sunflower yellow #F4C50A, teal #15A7A8, orange #E55325), isolated on a perfectly plain flat chroma green background (#00B140), whole character visible and centred with wide margins, nothing else, no text, no letters",
+   "refs": []
+  },
+  "tube": {
+   "prompt": "a long curly pink intestine tube character coiled like a spring, with a small happy face at one end. original cute character in modern vector motion-design style: smooth bean and teardrop shapes, rubber-hose noodle limbs, overlapping flat colour shapes, absolutely no outlines, very subtle soft gradient shading and a faint glow, large white eyes with small black pupils, minimal face, expressive silly pose, saturated jewel colours (sky cyan #36C2F7, candy pink #F789A8, hot pink #E53494, violet #6513AB, lilac #A066ED, sunflower yellow #F4C50A, teal #15A7A8, orange #E55325), isolated on a perfectly plain flat chroma green background (#00B140), whole character visible and centred with wide margins, nothing else, no text, no letters",
+   "refs": []
+  },
+  "bg_belly": {
+   "prompt": "inside a human belly: soft pink and violet curved tunnels of the intestine with gentle glow. background painting with no characters for a modern vector science explainer: smooth layered shapes, no outlines, soft gradients and glow, deep dark violet-navy base (#11052E, #371066) with saturated neon accents, simple uncluttered composition with depth, vertical 9:16, no text, no letters",
+   "refs": []
+  },
+  "bg_class": {
+   "prompt": "a classroom in daylight seen from the back, rows of desks, big window, violet and yellow tones. background painting with no characters for a modern vector science explainer: smooth layered shapes, no outlines, soft gradients and glow, deep dark violet-navy base (#11052E, #371066) with saturated neon accents, simple uncluttered composition with depth, vertical 9:16, no text, no letters",
+   "refs": []
+  }
+ }
+}

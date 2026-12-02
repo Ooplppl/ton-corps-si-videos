@@ -10,9 +10,9 @@ PLATE = ("background painting with no characters for a modern vector science exp
 KEY = ("style reference: a cute original bean-shaped character with rubber-hose arms waving in a dark violet glowing laboratory with neon tubes. " + PLATE)
 def norm(w): return ''.join(c for c in unicodedata.normalize('NFD', w.lower()) if c.isalnum())
 def kw(line, word):
-    ws = [norm(x) for x in line.replace('…', '… ').split()]; t = norm(word)
-    for i, w in enumerate(ws):
-        if w.startswith(t): return i
+    raw = line.replace('…', '… ').split(); t = norm(word)
+    for i, w in enumerate(raw):
+        if norm(w).startswith(t) or norm(w.split("'")[-1]).startswith(t) or norm(w.split("’")[-1]).startswith(t): return i
     raise SystemExit(f'keyword {word!r} not in {line!r}')
 
 V = {}

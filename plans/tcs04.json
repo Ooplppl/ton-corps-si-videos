@@ -1,0 +1,290 @@
+{
+ "lines": [
+  "Que se passe-t-il quand tu retiens ta respiration ?",
+  "Inspire… et bloque.",
+  "Les premières secondes, tout va bien. Ton sang est encore plein d'oxygène.",
+  "Mais un autre gaz monte : le CO₂, le déchet de tes cellules.",
+  "Ce n'est pas le manque d'oxygène qui te fait suffoquer. C'est ce CO₂. Des capteurs dans ton cerveau le repèrent et déclenchent l'alarme.",
+  "Ton diaphragme commence à se contracter tout seul, comme s'il frappait à la porte.",
+  "La plupart des gens tiennent entre trente secondes et une minute et demie.",
+  "Des apnéistes entraînés tiennent plus de onze minutes, sans bouger.",
+  "Et si tu veux aller jusqu'au bout ? Impossible. Ton corps reprend le contrôle et te force à respirer.",
+  "Tu peux mentir à beaucoup de monde… mais pas à ton cerveau. Allez, tu peux respirer."
+ ],
+ "moods": [
+  [
+   "mystere",
+   null
+  ],
+  [
+   "tension",
+   null
+  ],
+  [
+   "curieux",
+   null
+  ],
+  [
+   "mystere",
+   null
+  ],
+  [
+   "tension",
+   null
+  ],
+  [
+   "tension",
+   null
+  ],
+  [
+   "curieux",
+   null
+  ],
+  [
+   "mystere",
+   "eau"
+  ],
+  [
+   "tension",
+   null
+  ],
+  [
+   "joyeux",
+   null
+  ]
+ ],
+ "transitions": {
+  "1": "zoomin",
+  "2": "iris",
+  "3": "slide",
+  "4": "flash",
+  "5": "iris",
+  "6": "slide",
+  "7": "zoomin",
+  "8": "flash",
+  "9": "iris"
+ },
+ "curtain": "co2",
+ "sprites": {
+  "boy": 1150,
+  "boy_red": 1150,
+  "lungs": 620,
+  "o2": 380,
+  "co2": 420,
+  "sensor": 520,
+  "diaphragm": 600,
+  "diver": 760,
+  "brain": 520
+ },
+ "shots": [
+  {
+   "line": 0,
+   "type": "title",
+   "char": "boy",
+   "title": [
+    "ET SI TU",
+    "RETIENS TA",
+    "RESPIRATION ?"
+   ],
+   "bg": "rays",
+   "pal": 2,
+   "w": 0
+  },
+  {
+   "line": 1,
+   "type": "char",
+   "char": "lungs",
+   "scale": 1.3,
+   "pill": "inspire…",
+   "pill_col": "cyan",
+   "bg": "blobs",
+   "pal": 2,
+   "w": 0
+  },
+  {
+   "line": 1,
+   "type": "char",
+   "char": "boy",
+   "scale": 0.85,
+   "y": 0.92,
+   "pill": "STOP",
+   "pill_col": "red",
+   "shake": 8,
+   "w": 2
+  },
+  {
+   "line": 2,
+   "type": "plate",
+   "plate": "bg_lungs",
+   "w": 0
+  },
+  {
+   "line": 2,
+   "type": "many",
+   "char": "o2",
+   "n": 5,
+   "scale": 0.7,
+   "pill": "plein d'oxygène",
+   "pill_col": "blue",
+   "w": 7
+  },
+  {
+   "line": 3,
+   "type": "char",
+   "char": "co2",
+   "scale": 1.2,
+   "bg": "stars",
+   "pal": 0,
+   "w": 0
+  },
+  {
+   "line": 3,
+   "type": "many",
+   "char": "co2",
+   "n": 4,
+   "scale": 0.7,
+   "pill": "CO₂ qui monte",
+   "pill_col": "orange",
+   "w": 7
+  },
+  {
+   "line": 4,
+   "type": "duo",
+   "chars": [
+    "o2",
+    "co2"
+   ],
+   "scale": 0.9,
+   "bg": "split",
+   "pal": 5,
+   "w": 0
+  },
+  {
+   "line": 4,
+   "type": "char",
+   "char": "co2",
+   "scale": 1.4,
+   "bub": "Coupable !",
+   "w": 10
+  },
+  {
+   "line": 4,
+   "type": "char",
+   "char": "sensor",
+   "scale": 1.3,
+   "alarm": true,
+   "pill": "ALARME",
+   "pill_col": "red",
+   "shake": 12,
+   "w": 14
+  },
+  {
+   "line": 5,
+   "type": "char",
+   "char": "diaphragm",
+   "scale": 1.2,
+   "bg": "zigzag",
+   "pal": 7,
+   "w": 0
+  },
+  {
+   "line": 5,
+   "type": "char",
+   "char": "diaphragm",
+   "scale": 1.4,
+   "wob": 10,
+   "bub": "TOC TOC",
+   "shake": 12,
+   "w": 10
+  },
+  {
+   "line": 6,
+   "type": "char",
+   "char": "boy_red",
+   "scale": 0.85,
+   "y": 0.92,
+   "bg": "dots",
+   "pal": 4,
+   "w": 0
+  },
+  {
+   "line": 6,
+   "type": "stat",
+   "value": "30 s – 1 min 30",
+   "label": "pour la plupart des gens",
+   "w": 6
+  },
+  {
+   "line": 7,
+   "type": "plate",
+   "plate": "bg_sea",
+   "w": 0
+  },
+  {
+   "line": 7,
+   "type": "stat",
+   "to": 11,
+   "suffix": " min",
+   "label": "apnéistes entraînés",
+   "char": "diver",
+   "scale": 0.6,
+   "w": 6,
+   "from": 0
+  },
+  {
+   "line": 8,
+   "type": "char",
+   "char": "boy_red",
+   "scale": 0.85,
+   "y": 0.92,
+   "bg": "rays",
+   "pal": 7,
+   "w": 0
+  },
+  {
+   "line": 8,
+   "type": "char",
+   "char": "brain",
+   "scale": 1.4,
+   "pill": "IMPOSSIBLE",
+   "pill_col": "red",
+   "flash": 1,
+   "w": 8
+  },
+  {
+   "line": 8,
+   "type": "char",
+   "char": "lungs",
+   "scale": 1.4,
+   "bub": "AAAH",
+   "pill": "respiration forcée",
+   "pill_col": "cyan",
+   "w": 16
+  },
+  {
+   "line": 9,
+   "type": "char",
+   "char": "brain",
+   "scale": 1.2,
+   "bub": "Je vois tout.",
+   "bg": "stars",
+   "pal": 0,
+   "w": 0
+  },
+  {
+   "line": 9,
+   "type": "end",
+   "char": "boy",
+   "title": [
+    "TU PEUX",
+    "RESPIRER."
+   ],
+   "scale": 0.8,
+   "w": 12
+  }
+ ],
+ "plates": [
+  "bg_lungs",
+  "bg_sea"
+ ]
+}

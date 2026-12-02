@@ -1,0 +1,306 @@
+{
+ "lines": [
+  "Pourquoi ton ventre gargouille ?",
+  "Ce bruit, ce n'est pas ton estomac qui a faim. C'est un grand ménage.",
+  "Quand ton ventre est vide, toutes les une à deux heures environ, une vague de contractions traverse ton estomac et ton intestin.",
+  "Elle balaie les restes du dernier repas, comme un balai géant.",
+  "Mais le tuyau est presque vide : il ne reste que de l'air et un peu de liquide.",
+  "Alors quand la vague les pousse… ça résonne. Comme quand tu souffles dans une bouteille vide.",
+  "Après un repas, ton ventre fait aussi ces bruits… mais la nourriture les étouffe.",
+  "En même temps, ton estomac envoie une hormone à ton cerveau : la ghréline. Le message est simple : nourris-moi.",
+  "Et ton intestin grêle mesure environ six mètres. De quoi faire de l'écho.",
+  "Donc la prochaine fois que ton ventre gargouille en plein cours, dis simplement : c'est le ménage."
+ ],
+ "moods": [
+  [
+   "curieux",
+   null
+  ],
+  [
+   "curieux",
+   null
+  ],
+  [
+   "mystere",
+   null
+  ],
+  [
+   "joyeux",
+   null
+  ],
+  [
+   "mystere",
+   "vent"
+  ],
+  [
+   "curieux",
+   null
+  ],
+  [
+   "curieux",
+   null
+  ],
+  [
+   "tension",
+   null
+  ],
+  [
+   "curieux",
+   null
+  ],
+  [
+   "joyeux",
+   null
+  ]
+ ],
+ "transitions": {
+  "1": "iris",
+  "2": "zoomin",
+  "3": "slide",
+  "4": "iris",
+  "5": "flash",
+  "6": "slide",
+  "7": "curtain",
+  "8": "iris",
+  "9": "flash"
+ },
+ "curtain": "broom",
+ "sprites": {
+  "girl": 1150,
+  "stomach": 600,
+  "wave": 520,
+  "broom": 640,
+  "bubble": 420,
+  "bottle": 620,
+  "sandwich": 520,
+  "ghrelin": 460,
+  "brain": 520,
+  "tube": 700
+ },
+ "shots": [
+  {
+   "line": 0,
+   "type": "title",
+   "char": "girl",
+   "title": [
+    "POURQUOI TON",
+    "VENTRE",
+    "GARGOUILLE ?"
+   ],
+   "bg": "rays",
+   "pal": 3,
+   "w": 0
+  },
+  {
+   "line": 1,
+   "type": "char",
+   "char": "stomach",
+   "scale": 1.3,
+   "wob": 6,
+   "bub": "GRRR",
+   "bg": "dots",
+   "pal": 7,
+   "w": 0
+  },
+  {
+   "line": 1,
+   "type": "char",
+   "char": "broom",
+   "scale": 1.2,
+   "pill": "grand ménage",
+   "pill_col": "purple",
+   "w": 13
+  },
+  {
+   "line": 2,
+   "type": "plate",
+   "plate": "bg_belly",
+   "w": 0
+  },
+  {
+   "line": 2,
+   "type": "stat",
+   "value": "1 à 2 h",
+   "label": "entre deux vagues",
+   "bg": "grid",
+   "pal": 1,
+   "w": 7
+  },
+  {
+   "line": 2,
+   "type": "many",
+   "char": "wave",
+   "n": 3,
+   "scale": 0.8,
+   "pill": "vague de contractions",
+   "pill_col": "cyan",
+   "w": 13
+  },
+  {
+   "line": 3,
+   "type": "char",
+   "char": "broom",
+   "scale": 1.3,
+   "wob": 5,
+   "bg": "zigzag",
+   "pal": 6,
+   "w": 0
+  },
+  {
+   "line": 3,
+   "type": "char",
+   "char": "broom",
+   "scale": 1.7,
+   "bub": "Place !",
+   "w": 10
+  },
+  {
+   "line": 4,
+   "type": "char",
+   "char": "tube",
+   "scale": 1.1,
+   "pill": "presque vide",
+   "pill_col": "orange",
+   "bg": "stars",
+   "pal": 0,
+   "w": 0
+  },
+  {
+   "line": 4,
+   "type": "many",
+   "char": "bubble",
+   "n": 4,
+   "scale": 0.7,
+   "pill": "air + liquide",
+   "pill_col": "blue",
+   "w": 12
+  },
+  {
+   "line": 5,
+   "type": "char",
+   "char": "wave",
+   "scale": 1.2,
+   "shake": 10,
+   "bg": "rays",
+   "pal": 2,
+   "w": 0
+  },
+  {
+   "line": 5,
+   "type": "char",
+   "char": "stomach",
+   "scale": 1.4,
+   "wob": 10,
+   "bub": "GLOUGLOU",
+   "shake": 12,
+   "w": 7
+  },
+  {
+   "line": 5,
+   "type": "char",
+   "char": "bottle",
+   "scale": 1.2,
+   "pill": "effet bouteille",
+   "pill_col": "purple",
+   "w": 8
+  },
+  {
+   "line": 6,
+   "type": "char",
+   "char": "sandwich",
+   "scale": 1.2,
+   "bg": "blobs",
+   "pal": 4,
+   "w": 0
+  },
+  {
+   "line": 6,
+   "type": "duo",
+   "chars": [
+    "sandwich",
+    "bubble"
+   ],
+   "scale": 0.75,
+   "bub": "chut…",
+   "w": 13
+  },
+  {
+   "line": 7,
+   "type": "char",
+   "char": "stomach",
+   "scale": 1.1,
+   "bg": "waves",
+   "pal": 5,
+   "w": 0
+  },
+  {
+   "line": 7,
+   "type": "char",
+   "char": "ghrelin",
+   "scale": 1.3,
+   "pill": "ghréline",
+   "pill_col": "orange",
+   "w": 13
+  },
+  {
+   "line": 7,
+   "type": "char",
+   "char": "brain",
+   "scale": 1.3,
+   "bub": "Nourris-moi !",
+   "w": 19
+  },
+  {
+   "line": 8,
+   "type": "char",
+   "char": "tube",
+   "scale": 1.2,
+   "bg": "stars",
+   "pal": 8,
+   "w": 0
+  },
+  {
+   "line": 8,
+   "type": "stat",
+   "to": 6,
+   "suffix": " m",
+   "label": "intestin grêle",
+   "char": "tube",
+   "scale": 0.5,
+   "w": 6,
+   "from": 0
+  },
+  {
+   "line": 9,
+   "type": "plate",
+   "plate": "bg_class",
+   "w": 0
+  },
+  {
+   "line": 9,
+   "type": "char",
+   "char": "girl",
+   "scale": 0.8,
+   "y": 0.92,
+   "bub": "…",
+   "bg": "dots",
+   "pal": 3,
+   "w": 7
+  },
+  {
+   "line": 9,
+   "type": "end",
+   "char": "broom",
+   "title": [
+    "C'EST LE",
+    "MÉNAGE."
+   ],
+   "scale": 1.0,
+   "w": 11
+  }
+ ],
+ "plates": [
+  "bg_belly",
+  "bg_class"
+ ]
+}

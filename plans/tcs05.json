@@ -1,0 +1,288 @@
+{
+ "lines": [
+  "Pourquoi tes doigts fripent dans l'eau ?",
+  "On croit que la peau gonfle parce qu'elle boit l'eau. Faux.",
+  "Le vrai responsable… c'est ton système nerveux.",
+  "Après environ cinq minutes dans l'eau, tes nerfs envoient un ordre aux petits vaisseaux sous ta peau : rétrécissez !",
+  "Le bout de tes doigts perd un peu de volume… mais la peau ne rétrécit pas. Elle se plisse, comme un ballon qui se dégonfle.",
+  "La preuve : chez les personnes dont les nerfs des doigts sont abîmés, les doigts ne fripent pas.",
+  "Et ça ne se passe que sur les mains et les pieds.",
+  "À quoi ça sert ? Une étude a montré qu'avec des doigts fripés, on attrape mieux les objets mouillés. Comme des pneus pluie.",
+  "Dès que tu sors de l'eau, tout revient en place en quelques minutes.",
+  "Donc tes doigts ne vieillissent pas… ils mettent juste leurs pneus pluie."
+ ],
+ "moods": [
+  [
+   "curieux",
+   "eau"
+  ],
+  [
+   "curieux",
+   "eau"
+  ],
+  [
+   "mystere",
+   null
+  ],
+  [
+   "tension",
+   null
+  ],
+  [
+   "curieux",
+   null
+  ],
+  [
+   "mystere",
+   null
+  ],
+  [
+   "curieux",
+   null
+  ],
+  [
+   "joyeux",
+   null
+  ],
+  [
+   "curieux",
+   "eau"
+  ],
+  [
+   "joyeux",
+   null
+  ]
+ ],
+ "transitions": {
+  "1": "iris",
+  "2": "flash",
+  "3": "zoomin",
+  "4": "slide",
+  "5": "iris",
+  "6": "slide",
+  "7": "curtain",
+  "8": "iris",
+  "9": "flash"
+ },
+ "curtain": "tire",
+ "sprites": {
+  "kid": 1150,
+  "hand": 640,
+  "hand_wrinkly": 640,
+  "nerve": 640,
+  "vessels": 560,
+  "balloon": 600,
+  "foot": 520,
+  "tire": 600,
+  "soap": 460
+ },
+ "shots": [
+  {
+   "line": 0,
+   "type": "title",
+   "char": "kid",
+   "title": [
+    "POURQUOI TES",
+    "DOIGTS",
+    "FRIPENT ?"
+   ],
+   "bg": "rays",
+   "pal": 6,
+   "w": 0
+  },
+  {
+   "line": 1,
+   "type": "plate",
+   "plate": "bg_bath",
+   "w": 0
+  },
+  {
+   "line": 1,
+   "type": "char",
+   "char": "hand",
+   "scale": 1.2,
+   "bub": "Je bois l'eau ?",
+   "bg": "dots",
+   "pal": 2,
+   "w": 5
+  },
+  {
+   "line": 1,
+   "type": "char",
+   "char": "hand",
+   "scale": 1.3,
+   "pill": "FAUX",
+   "pill_col": "red",
+   "shake": 10,
+   "flash": 1,
+   "w": 10
+  },
+  {
+   "line": 2,
+   "type": "char",
+   "char": "nerve",
+   "scale": 1.2,
+   "pill": "système nerveux",
+   "pill_col": "purple",
+   "bg": "stars",
+   "pal": 0,
+   "w": 0
+  },
+  {
+   "line": 3,
+   "type": "stat",
+   "to": 5,
+   "suffix": " min",
+   "label": "dans l'eau",
+   "bg": "waves",
+   "pal": 2,
+   "w": 0,
+   "from": 0
+  },
+  {
+   "line": 3,
+   "type": "plate",
+   "plate": "bg_nerves",
+   "w": 7
+  },
+  {
+   "line": 3,
+   "type": "char",
+   "char": "nerve",
+   "scale": 1.3,
+   "bub": "Rétrécissez !",
+   "shake": 6,
+   "w": 18
+  },
+  {
+   "line": 4,
+   "type": "char",
+   "char": "vessels",
+   "scale": 1.2,
+   "pill": "moins de volume",
+   "pill_col": "orange",
+   "bg": "grid",
+   "pal": 1,
+   "w": 0
+  },
+  {
+   "line": 4,
+   "type": "char",
+   "char": "hand_wrinkly",
+   "scale": 1.3,
+   "w": 18
+  },
+  {
+   "line": 4,
+   "type": "char",
+   "char": "balloon",
+   "scale": 1.2,
+   "bub": "pfff…",
+   "w": 21
+  },
+  {
+   "line": 5,
+   "type": "char",
+   "char": "nerve",
+   "scale": 1.1,
+   "pill": "la preuve",
+   "pill_col": "blue",
+   "bg": "split",
+   "pal": 5,
+   "w": 0
+  },
+  {
+   "line": 5,
+   "type": "char",
+   "char": "hand",
+   "scale": 1.3,
+   "bub": "Toujours lisse !",
+   "w": 16
+  },
+  {
+   "line": 6,
+   "type": "duo",
+   "chars": [
+    "hand_wrinkly",
+    "foot"
+   ],
+   "scale": 0.8,
+   "pill": "mains + pieds",
+   "pill_col": "pink",
+   "bg": "blobs",
+   "pal": 3,
+   "w": 0
+  },
+  {
+   "line": 7,
+   "type": "char",
+   "char": "soap",
+   "scale": 1.2,
+   "wob": 8,
+   "bg": "rays",
+   "pal": 4,
+   "w": 0
+  },
+  {
+   "line": 7,
+   "type": "char",
+   "char": "hand_wrinkly",
+   "scale": 1.3,
+   "pill": "meilleure prise",
+   "pill_col": "cyan",
+   "w": 14
+  },
+  {
+   "line": 7,
+   "type": "char",
+   "char": "tire",
+   "scale": 1.3,
+   "pill": "pneus pluie",
+   "pill_col": "purple",
+   "flash": 1,
+   "w": 21
+  },
+  {
+   "line": 8,
+   "type": "char",
+   "char": "kid",
+   "scale": 0.85,
+   "y": 0.92,
+   "bg": "dots",
+   "pal": 6,
+   "w": 0
+  },
+  {
+   "line": 8,
+   "type": "char",
+   "char": "hand",
+   "scale": 1.2,
+   "bub": "Me revoilà !",
+   "w": 12
+  },
+  {
+   "line": 9,
+   "type": "char",
+   "char": "hand_wrinkly",
+   "scale": 1.2,
+   "bg": "zigzag",
+   "pal": 7,
+   "w": 0
+  },
+  {
+   "line": 9,
+   "type": "end",
+   "char": "tire",
+   "title": [
+    "PNEUS",
+    "PLUIE."
+   ],
+   "scale": 1.0,
+   "w": 10
+  }
+ ],
+ "plates": [
+  "bg_bath",
+  "bg_nerves"
+ ]
+}

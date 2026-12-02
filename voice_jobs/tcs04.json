@@ -1,0 +1,16 @@
+{
+ "voice": "fr-FR-RemyMultilingualNeural",
+ "rate": "-2%",
+ "lines": [
+  "Que se passe-t-il quand tu retiens ta respiration ?",
+  "Inspire… et bloque.",
+  "Les premières secondes, tout va bien. Ton sang est encore plein d'oxygène.",
+  "Mais un autre gaz monte : le CO₂, le déchet de tes cellules.",
+  "Ce n'est pas le manque d'oxygène qui te fait suffoquer. C'est ce CO₂. Des capteurs dans ton cerveau le repèrent et déclenchent l'alarme.",
+  "Ton diaphragme commence à se contracter tout seul, comme s'il frappait à la porte.",
+  "La plupart des gens tiennent entre trente secondes et une minute et demie.",
+  "Des apnéistes entraînés tiennent plus de onze minutes, sans bouger.",
+  "Et si tu veux aller jusqu'au bout ? Impossible. Ton corps reprend le contrôle et te force à respirer.",
+  "Tu peux mentir à beaucoup de monde… mais pas à ton cerveau. Allez, tu peux respirer."
+ ]
+}

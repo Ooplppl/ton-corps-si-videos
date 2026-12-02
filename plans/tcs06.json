@@ -1,0 +1,293 @@
+{
+ "lines": [
+  "Pourquoi tu as le hoquet ?",
+  "Sous tes poumons, il y a un grand muscle en forme de dôme : ton diaphragme. C'est lui qui te fait respirer.",
+  "Parfois, il se contracte tout seul, d'un coup. Comme un trampoline qui saute sans prévenir.",
+  "L'air rentre brusquement… et une petite porte dans ta gorge se referme aussitôt.",
+  "L'air tape contre la porte fermée : hic !",
+  "Qu'est-ce qui l'énerve ? Manger trop vite, une boisson gazeuse, un fou rire… tout ce qui gonfle ou irrite le haut du ventre.",
+  "Le plus souvent, ça s'arrête tout seul en quelques minutes.",
+  "Sauf pour un Américain, Charles Osborne : il a eu le hoquet pendant soixante-huit ans.",
+  "Les remèdes de grand-mère, comme retenir sa respiration ou boire de l'eau, aident certaines personnes… mais aucun n'est garanti.",
+  "Et faire peur à quelqu'un ? Ça marche surtout… pour se venger."
+ ],
+ "moods": [
+  [
+   "curieux",
+   null
+  ],
+  [
+   "curieux",
+   null
+  ],
+  [
+   "joyeux",
+   null
+  ],
+  [
+   "tension",
+   null
+  ],
+  [
+   "joyeux",
+   null
+  ],
+  [
+   "curieux",
+   null
+  ],
+  [
+   "curieux",
+   null
+  ],
+  [
+   "mystere",
+   null
+  ],
+  [
+   "curieux",
+   null
+  ],
+  [
+   "joyeux",
+   null
+  ]
+ ],
+ "transitions": {
+  "1": "iris",
+  "2": "slide",
+  "3": "zoomin",
+  "4": "flash",
+  "5": "iris",
+  "6": "slide",
+  "7": "flash",
+  "8": "curtain",
+  "9": "iris"
+ },
+ "curtain": "soda",
+ "sprites": {
+  "man": 1150,
+  "diaphragm": 620,
+  "door": 620,
+  "air": 420,
+  "soda": 600,
+  "burger": 520,
+  "laugh": 560,
+  "old": 1100,
+  "glass": 520,
+  "ghost": 760
+ },
+ "shots": [
+  {
+   "line": 0,
+   "type": "title",
+   "char": "man",
+   "title": [
+    "POURQUOI TU",
+    "AS LE",
+    "HOQUET ?"
+   ],
+   "bg": "rays",
+   "pal": 4,
+   "w": 0
+  },
+  {
+   "line": 1,
+   "type": "plate",
+   "plate": "bg_chest",
+   "w": 0
+  },
+  {
+   "line": 1,
+   "type": "char",
+   "char": "diaphragm",
+   "scale": 1.2,
+   "pill": "diaphragme",
+   "pill_col": "pink",
+   "bg": "stars",
+   "pal": 0,
+   "w": 15
+  },
+  {
+   "line": 2,
+   "type": "char",
+   "char": "diaphragm",
+   "scale": 1.3,
+   "wob": 10,
+   "shake": 12,
+   "bg": "zigzag",
+   "pal": 3,
+   "w": 0
+  },
+  {
+   "line": 2,
+   "type": "char",
+   "char": "diaphragm",
+   "scale": 1.5,
+   "bub": "BOING",
+   "w": 10
+  },
+  {
+   "line": 3,
+   "type": "char",
+   "char": "air",
+   "scale": 1.3,
+   "bg": "rays",
+   "pal": 2,
+   "w": 0
+  },
+  {
+   "line": 3,
+   "type": "char",
+   "char": "door",
+   "scale": 1.3,
+   "pill": "la glotte",
+   "pill_col": "purple",
+   "w": 6
+  },
+  {
+   "line": 4,
+   "type": "duo",
+   "chars": [
+    "air",
+    "door"
+   ],
+   "scale": 0.9,
+   "bg": "dots",
+   "pal": 7,
+   "w": 0
+  },
+  {
+   "line": 4,
+   "type": "char",
+   "char": "man",
+   "scale": 0.9,
+   "y": 0.92,
+   "bub": "HIC !",
+   "shake": 16,
+   "flash": 1,
+   "w": 7
+  },
+  {
+   "line": 5,
+   "type": "plate",
+   "plate": "bg_kitchen",
+   "w": 0
+  },
+  {
+   "line": 5,
+   "type": "char",
+   "char": "burger",
+   "scale": 1.2,
+   "pill": "trop vite",
+   "pill_col": "orange",
+   "bg": "blobs",
+   "pal": 4,
+   "w": 4
+  },
+  {
+   "line": 5,
+   "type": "char",
+   "char": "soda",
+   "scale": 1.3,
+   "wob": 6,
+   "pill": "gazeux",
+   "pill_col": "cyan",
+   "w": 9
+  },
+  {
+   "line": 5,
+   "type": "char",
+   "char": "laugh",
+   "scale": 1.3,
+   "pill": "fou rire",
+   "pill_col": "pink",
+   "w": 12
+  },
+  {
+   "line": 6,
+   "type": "char",
+   "char": "man",
+   "scale": 0.85,
+   "y": 0.92,
+   "bub": "Ouf.",
+   "bg": "waves",
+   "pal": 6,
+   "w": 0
+  },
+  {
+   "line": 6,
+   "type": "stat",
+   "value": "quelques min",
+   "label": "en général",
+   "w": 9
+  },
+  {
+   "line": 7,
+   "type": "char",
+   "char": "old",
+   "scale": 0.85,
+   "y": 0.92,
+   "bg": "rays",
+   "pal": 5,
+   "w": 0
+  },
+  {
+   "line": 7,
+   "type": "stat",
+   "to": 68,
+   "suffix": " ans",
+   "label": "de hoquet (record)",
+   "char": "old",
+   "scale": 0.5,
+   "flash": 1,
+   "w": 13,
+   "from": 0
+  },
+  {
+   "line": 8,
+   "type": "char",
+   "char": "glass",
+   "scale": 1.2,
+   "bg": "dots",
+   "pal": 2,
+   "w": 0
+  },
+  {
+   "line": 8,
+   "type": "char",
+   "char": "man",
+   "scale": 0.85,
+   "y": 0.92,
+   "pill": "pas garanti",
+   "pill_col": "red",
+   "w": 18
+  },
+  {
+   "line": 9,
+   "type": "char",
+   "char": "ghost",
+   "scale": 1.2,
+   "bub": "BOUH !",
+   "shake": 14,
+   "bg": "stars",
+   "pal": 0,
+   "w": 0
+  },
+  {
+   "line": 9,
+   "type": "end",
+   "char": "man",
+   "title": [
+    "POUR SE",
+    "VENGER."
+   ],
+   "scale": 0.85,
+   "w": 11
+  }
+ ],
+ "plates": [
+  "bg_chest",
+  "bg_kitchen"
+ ]
+}
