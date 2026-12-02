@@ -105,3 +105,19 @@ Durées : la majorité sont des **coupes sèches** (1 image) calées sur un mot 
 - **Démonstration par l'objet** : on montre le mécanisme avec l'objet-personnage (l'atome qui s'excite, la banane qui émet une particule) plutôt qu'un schéma abstrait.
 - **Échelle et comparaison** : petit personnage à côté d'un objet géant, ou l'inverse.
 - Chaque vidéo a **sa propre troupe** liée au sujet ; un personnage ne revient que si le sujet revient.
+
+## Colorimétrie mesurée (10 shorts de référence, ~1,6 million de pixels)
+
+- **Saturation très haute** : médiane 82 % ; 70 % des pixels sont très saturés. **Luminosité médiane 67 %**.
+- **Presque pas de blanc pur** (2 %) : les « blancs » sont teintés lavande (#E7E7F5). **Noirs = violet-marine très foncé**, jamais noir pur.
+- **Fonds dominants** : violet-marine profond **#11052E** (20 %) et violet profond **#371066** (18 %) → beaucoup de scènes sur fond sombre violet, d'où les couleurs qui « brillent ».
+- **Couleurs d'accent** (par ordre d'importance) : cyan ciel **#36C2F7**, rose bonbon **#F789A8**, violet **#6513AB**, cyan pâle **#84E3EE**, jaune tournesol **#F4C50A**, lilas **#A066ED**, bleu canard foncé **#0F5675**, turquoise **#15A7A8**, framboise **#9C0F5E**, rose vif **#E53494**, citron pâle **#E1EC85**, orange-rouge **#E55325**.
+- Règle : **fond sombre violet + 2-3 couleurs néon** pour les scènes « science », **aplats clairs saturés** (cyan, jaune, rose) pour les scènes du quotidien. Lueurs douces autour des objets importants.
+
+## Langage graphique des personnages (style, pas les personnages eux-mêmes)
+
+- Formes **en haricot / goutte**, membres **« tuyau » souples** (style rubber-hose), formes de couleur qui se superposent (aile, ventre) **sans aucun contour**.
+- Ombrage **très léger en dégradé** + petit reflet brillant, légère lueur sur les bords.
+- Visage minimal : **grands yeux blancs**, petite pupille, paupières lourdes ; bec / bouche simple.
+- Poses exagérées et un peu ridicules (penché en arrière, bras croisés, en pleine course avec traits de vitesse).
+- Nos personnages restent **originaux** : on reprend ce langage graphique et ces couleurs, pas les personnages de la chaîne de référence.
