@@ -1,2 +1,1 @@
-ok agnes-ref images/tcstest/tt_rig.jpg 1 2392620
-ok agnes-ref images/tcstest/tg_rig.jpg 0 1156119
+ok agnes-ref images/tcstest/room_empty.jpg 0 1099575
