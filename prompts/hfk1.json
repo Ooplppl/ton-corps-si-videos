@@ -1,27 +1,27 @@
 {
  "videos": {
   "k1": {
-   "image": "images/tcsh/k1.jpg",
+   "image": "images/hfk1/k1.jpg",
    "prompt": "The boy hiccups: his shoulders jolt up quickly and drop back, his body bounces once, the lamp light flickers softly. Keep EXACTLY the flat vector art style, colours and shapes of the input image in every frame; smooth gentle animation, slow camera push-in, glows pulse softly, sparkles twinkle. No new objects, no text, no morphing, faces stay stable."
   },
   "k2": {
-   "image": "images/tcsh/k2.jpg",
+   "image": "images/hfk1/k2.jpg",
    "prompt": "The glowing pink lungs inside the silhouette slowly inflate and deflate like breathing, the pink glow pulses, the camera slowly pushes in to the chest. Keep EXACTLY the flat vector art style, colours and shapes of the input image in every frame; smooth gentle animation, slow camera push-in, glows pulse softly, sparkles twinkle. No new objects, no text, no morphing, faces stay stable."
   },
   "k3": {
-   "image": "images/tcsh/k3.jpg",
+   "image": "images/hfk1/k3.jpg",
    "prompt": "The orange dome muscle with a face blinks and wobbles softly like jelly under the breathing pink lungs, the glow pulses. Keep EXACTLY the flat vector art style, colours and shapes of the input image in every frame; smooth gentle animation, slow camera push-in, glows pulse softly, sparkles twinkle. No new objects, no text, no morphing, faces stay stable."
   },
   "k4": {
-   "image": "images/tcsh/k4.jpg",
+   "image": "images/hfk1/k4.jpg",
    "prompt": "The cyan air particles stream down into the lungs, the lungs inflate, the orange dome muscle moves down and flattens a little, then rises back. Keep EXACTLY the flat vector art style, colours and shapes of the input image in every frame; smooth gentle animation, slow camera push-in, glows pulse softly, sparkles twinkle. No new objects, no text, no morphing, faces stay stable."
   },
   "k5": {
-   "image": "images/tcsh/k5.jpg",
+   "image": "images/hfk1/k5.jpg",
    "prompt": "The orange dome muscle with a worried face trembles and shivers faster and faster, the lungs above glow, sparkles twinkle. Keep EXACTLY the flat vector art style, colours and shapes of the input image in every frame; smooth gentle animation, slow camera push-in, glows pulse softly, sparkles twinkle. No new objects, no text, no morphing, faces stay stable."
   },
   "k6": {
-   "image": "images/tcsh/k6.jpg",
+   "image": "images/hfk1/k6.jpg",
    "prompt": "The glowing cyan bubble bounces up high and the orange dome wobbles like a trampoline after the bounce, the star sparkles. Keep EXACTLY the flat vector art style, colours and shapes of the input image in every frame; smooth gentle animation, slow camera push-in, glows pulse softly, sparkles twinkle. No new objects, no text, no morphing, faces stay stable."
   }
  }
