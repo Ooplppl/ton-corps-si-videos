@@ -9,6 +9,7 @@ W, H, FPS = 1080, 1920, 30
 FONT = '/root/.fonts/baloo.ttf'
 rng = np.random.default_rng(5)
 def F(s): return ImageFont.truetype(FONT, max(1, int(s)))
+_SUB = str.maketrans('₀₁₂₃₄₅₆₇₈₉', '0123456789')  # Baloo has no subscript digits
 def dur(f): return float(subprocess.check_output(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f]))
 def ease(x): x = min(max(x, 0), 1); return x * x * (3 - 2 * x)
 def spring(x, k=7, d=4.5): x = max(x, 0); return 1 - math.exp(-d * x) * math.cos(k * x)
@@ -68,6 +69,7 @@ def particles(c, t, n=30, col=(140, 220, 255), seed=1, up=60, size=(3, 9)):
         s = r.uniform(*size); a = int(140 + 90 * math.sin(t * 2 + i)); d.ellipse((x - s, y - s, x + s, y + s), fill=col + (max(30, a),))
 
 def pill(c, text, x, y, col, pop, size=46):
+    text = text.translate(_SUB)
     if pop <= 0: return
     s = spring(pop * 3.2); f = F(size * s); d = ImageDraw.Draw(c)
     w = d.textlength(text, font=f); h = size * s * 1.25; pad = size * .55 * s
@@ -79,6 +81,7 @@ def arrow(c, x0, y0, x1, y1, col=(255, 255, 255), k=1.0):
     d.line((x0, y0, x1, y1), fill=col, width=10); a = math.atan2(y1 - y0, x1 - x0)
     d.polygon([(x1, y1), (x1 - 34 * math.cos(a - .5), y1 - 34 * math.sin(a - .5)), (x1 - 34 * math.cos(a + .5), y1 - 34 * math.sin(a + .5))], fill=col)
 def bubble(c, text, x, y, pop):
+    text = text.translate(_SUB)
     if pop <= 0: return
     s = spring(pop * 3); f = F(56 * s); d = ImageDraw.Draw(c); w = d.textlength(text, font=f); h = 90 * s
     d.rounded_rectangle((x - w / 2 - 34 * s, y - h, x + w / 2 + 34 * s, y), radius=30 * s, fill=(255, 255, 255))
@@ -98,6 +101,7 @@ def hook_title(c, lines_, pop, alpha, size=150):
         sc = spring((pop - i * .1) * 2.8)
         if sc <= .02: continue
         f = F(size * sc * (1.18 if i == len(lines_) - 1 else 1)); w = d.textlength(ln, font=f)
+        if w > W - 80: f = F(size * sc * (1.18 if i == len(lines_) - 1 else 1) * (W - 80) / w); w = d.textlength(ln, font=f)
         x = (W - w) / 2; jx = 7 * math.sin(pop * 37 + i) if pop < 2.4 else 0
         d.text((x - 9 + jx, y), ln, font=f, fill=(0, 230, 255, 170), stroke_width=int(18 * sc), stroke_fill=(0, 230, 255, 120))
         d.text((x + 9 - jx, y), ln, font=f, fill=(255, 40, 160, 170), stroke_width=int(18 * sc), stroke_fill=(255, 40, 160, 120))
@@ -130,6 +134,7 @@ def chart(c, t, v_to, alarm_from=2.0):
         d.line(pts, fill=(237, 75, 164), width=14, joint='curve'); px, py = pts[-1]; d.ellipse((px - 22, py - 22, px + 22, py + 22), fill=(255, 133, 29))
 
 def caption(c, text, pop):
+    text = text.translate(_SUB)
     if not text: return
     d = ImageDraw.Draw(c); f = F(62); w = d.textlength(text, font=f)
     d.text(((W - w) / 2, H - 520), text, font=f, fill=(255, 255, 255), stroke_width=5, stroke_fill=(9, 19, 75))
@@ -295,9 +300,15 @@ def make_shot(sh):
         else:
             # refs: varied framing - wide / medium / close-up cropped by the frame edge
             fr = sh.get('frame', ['wide', 'medium', 'close'][PL['shots'].index(sh) % 3] if not sh.get('extra') and not sh.get('with') else 'wide')
-            fz, fy = {'wide': (1.0, 0), 'medium': (1.35, .16), 'close': (1.8, .4)}[fr]
-            for i, kk in enumerate([sh.get('char')] + sh.get('extra', [])):
-                put_char(c, kk, t, u - i * .2, sh.get('scale', 1.0) * (fz if i == 0 else .6), x=W / 2 if i == 0 else W * (.2 + .6 * (i % 2)), y=sh.get('y', .82) + fy if i == 0 else .5, wob=sh.get('wob', 0))
+            HERO = next((s2.get('char') for s2 in PL['shots'] if s2.get('type') == 'title'), None)
+            k0 = sh.get('char'); sp0 = spr(k0); hero = sp0 is not None and HERO and (k0 == HERO or k0.startswith(HERO + '_'))
+            if not hero and fr == 'close': fr = 'medium'
+            fz = {'wide': 1.0, 'medium': 1.3, 'close': 1.9}[fr]; z0 = sh.get('scale', 1.0) * fz
+            if sp0 is not None and fr != 'wide':  # keep the head (hero) / the middle (object) inside the frame
+                hpx = z0 * sp0.height; y0 = ((.24 * H + hpx) if hero else (.62 * H + hpx / 2)) / H
+            else: y0 = sh.get('y', .82)
+            for i, kk in enumerate([k0] + sh.get('extra', [])):
+                put_char(c, kk, t, u - i * .2, z0 if i == 0 else sh.get('scale', 1.0) * .6, x=W / 2 if i == 0 else W * (.2 + .6 * (i % 2)), y=y0 if i == 0 else .5, wob=sh.get('wob', 0))
         if sh.get('with'):  # hero slides in from the left and reacts beside the object
             e = ease(min(1, max(0, (u - .15) * 2.2)))
             put_char(c, sh['with'], t, max(u - .15, 0), .5, x=lerp(-200, W * .2, e), y=.93, ph=1.3)
