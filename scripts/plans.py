@@ -292,7 +292,7 @@ if __name__ == '__main__':
             else: imgs[k] = {'prompt': p + ". " + SPR, 'refs': []}
         for k, p in d['plates'].items(): imgs[k] = {'prompt': p + ". " + PLATE, 'refs': []}
         # refs are resolved by gen.py as images/<batch>/ref_<KEY>.jpg -> make the base chars available as ref_ files too
-        P = {'engine': 'agnes', 'size': [768, 1344], 'style': '', 'img_ver': 'v1', 'pause': 27, 
+        P = {'engine': 'agnes', 'size': [768, 1344], 'style': '', 'img_ver': 'v2', 'pause': 27, 
              'chars': {k.upper(): d['chars'][k] + ". " + SPR for k in set(x for v in d.get('refs', {}).values() for x in v)}, 'images': imgs}
         for k, v in imgs.items():
             if v['refs']: v['refs'] = [x.upper() for x in v['refs']]
