@@ -1,0 +1,9 @@
+ok agnes-ref images/tcstest/ref_TT.jpg 0 939254
+ok agnes-ref images/tcstest/tt_p1.jpg 1 2443741
+ok agnes-ref images/tcstest/tt_p2.jpg 1 2396624
+ok agnes-ref images/tcstest/tt_p3.jpg 1 2420372
+ok agnes-ref images/tcstest/tt_p4.jpg 1 2396983
+ok agnes-ref images/tcstest/tt_close.jpg 1 2797899
+ok agnes-ref images/tcstest/tt_scene.jpg 1 3117222
+ok agnes-ref images/tcstest/tg.jpg 0 1007253
+ok agnes-ref images/tcstest/tm.jpg 0 1000231
