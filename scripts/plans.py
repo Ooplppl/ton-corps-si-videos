@@ -193,7 +193,7 @@ V['tcs05'] = dict(
  chars={'kid': "a kid with short braids, wearing a pink swimsuit and orange swim ring, standing, full body",
   'hand': "a smooth cartoon hand character with a happy face on the palm, fingers spread",
   'hand_wrinkly': "the same cartoon hand as in reference image 1 but with very wrinkly pruney fingertips, surprised face",
-  'nerve': "a long electric yellow nerve character like a lightning cable, with a commander face and a megaphone",
+  'nerve': "a long electric yellow nerve shaped like a zigzag lightning cable, with a small commander face (two eyes, tiny mouth) at its top end, no human body, no clothes, no legs",
   'vessels': "a group of tiny red blood vessel tube characters squeezing themselves thinner, obeying",
   'balloon': "a deflating pink balloon character with wrinkles, sighing",
   'foot': "a cartoon foot character with wrinkly toes, wiggling, cheeky",
@@ -277,7 +277,7 @@ V['tcs06'] = dict(
 # ------------------------------------------------------------------ casting (measured on the 10 reference shorts)
 SPR_OBJ = SPR.replace("The character IS the named object or creature itself with its real recognisable shape, "
     "a minimal face added: two small simple eyes (dots or small ovals, sometimes half-closed lines) and a tiny mouth or none.",
-    "A plain OBJECT illustration with its real recognisable shape: NO face, NO eyes, NO mouth, NO arms, NO legs, it is not a character.").replace('character illustration', 'object illustration').replace('whole character visible', 'whole object visible')
+    "A single plain OBJECT alone, drawn with its real recognisable shape: NO person, NO human, NO human body, NO head, NO clothes, NO arms, NO legs, NO hands, NO face, NO eyes, NO mouth. It is an inanimate thing, not a character, nobody holds it.").replace('character illustration', 'object illustration').replace('whole character visible', 'whole object visible')
 CAST = {
  'tcs02': dict(hero='teen', faces=['brain_tired', 'brain_mad', 'cleaners', 'shadow'],
    poses={'teen_think': "the same teenage boy as in reference image 1, thinking, one finger on his chin, looking up, full body",

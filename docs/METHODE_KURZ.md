@@ -153,3 +153,9 @@ silhouettes géométriques un peu allongées ; humains simplifiés (tête ronde,
 - Actions simples en boucle : marche sur place, flèches qui tournent autour de l'objet, particules, dégradé de fond qui glisse doucement (ex. ciel violet → rouge).
 - Entrées : objets qui « poppent » (échelle avec rebond), héros qui entre par le côté, paquets d'objets qui traversent l'écran comme transition (factures volantes), éclair en diagonale.
 - Appliqué dans render_gen.py : push-in global de 5 %, respiration à la place du rebond, héros qui glisse depuis la gauche.
+
+### Contrôle des objets générés (retour d'expérience)
+- Agnes transforme souvent un objet en « humain avec une tête-objet » (lampe, bulle, savon, pneu, poumons avec un short et des jambes). C'est hors DA.
+- Le prompt objet impose maintenant : objet seul, sans personne, sans corps, sans vêtements, sans bras ni jambes, personne ne le tient.
+- Un perso secondaire « avec visage » reste l'objet lui-même avec juste des yeux et une bouche, jamais un corps humain habillé.
+- À chaque lot : planche de contrôle et suppression des ratés avant le montage.
