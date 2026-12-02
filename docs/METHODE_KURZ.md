@@ -128,3 +128,28 @@ Nos premiers personnages faisaient « mascotte 3D brillante » (dégradés, refl
 aplats de couleur + une seule ombre franche, **pas de 3D, pas de brillance, pas de contour, pas de joues roses, pas de dents** ; **visage minimal** (deux petits yeux, petite bouche ou rien, souvent des yeux mi-clos) ;
 silhouettes géométriques un peu allongées ; humains simplifiés (tête ronde, petites mains, vêtements unis) ; couleurs de joyau saturées un peu profondes.
 → Le bloc « look » des personnages (plans.py → SPR) impose maintenant ces règles. **Pas d'image de style avec un personnage dedans** comme référence : l'IA recopiait ce personnage partout.
+
+## Casting et mouvements (mesuré sur les 10 shorts de référence)
+
+### Nombre de personnages par vidéo
+- **1 personnage principal** par vidéo : un humain simplifié ou la mascotte. Il porte l'histoire : intro, au moins un retour au milieu, et souvent la fin.
+- **2 à 4 personnages secondaires avec visage**, uniquement les « acteurs » de l'explication (molécule, organe, thermomètre, éclair, banane…). Chacun apparaît sur 1 à 3 plans d'affilée, puis disparaît.
+- **Tout le reste n'a PAS de visage** : objets, organes en coupe, schémas, loupes, graphiques, compteurs. Environ 40 à 50 % des plans ne contiennent aucun personnage.
+- Erreur à éviter : mettre des yeux sur chaque objet. Ça brouille l'histoire et ce n'est pas leur DA.
+
+### Récurrence du héros
+- Le héros est présent sur environ **35 à 50 % des plans**, toujours avec le même look (mêmes vêtements, mêmes couleurs).
+- Il change d'expression et de pose : **3 à 5 variantes** par vidéo (neutre, réfléchit, choqué, épuisé…).
+- Il est souvent **à côté de l'objet expliqué et réagit** (le pingouin près du frigo, le canard à côté de la planète).
+- Appliqué :
+  - 2 poses supplémentaires générées par référence (`<hero>_think`, `<hero>_wow`), ce qui donne 3 ou 4 variantes ;
+  - le héros est ajouté automatiquement (`with`) sur les plans d'objets, de chiffres et de décors jusqu'à environ 42 % des plans ;
+  - prompt « objet sans visage » (SPR_OBJ) pour tout ce qui n'est pas héros ni secondaire.
+
+### Mouvements
+- Image en mouvement environ 60 à 85 % du temps, toujours de **faible amplitude**. Environ 15 à 38 % d'images totalement fixes (dans les pauses).
+- **Push-in lent et continu** sur presque chaque plan (le cadre entier se rapproche d'environ 5 % en 2 s).
+- Personnages : **respiration légère** (étirement d'environ 1,5 %, petite montée et descente), pas de rebond permanent. Les gros sauts ou tremblements sont réservés aux moments forts (alarme, choc, « BOING »).
+- Actions simples en boucle : marche sur place, flèches qui tournent autour de l'objet, particules, dégradé de fond qui glisse doucement (ex. ciel violet → rouge).
+- Entrées : objets qui « poppent » (échelle avec rebond), héros qui entre par le côté, paquets d'objets qui traversent l'écran comme transition (factures volantes), éclair en diagonale.
+- Appliqué dans render_gen.py : push-in global de 5 %, respiration à la place du rebond, héros qui glisse depuis la gauche.

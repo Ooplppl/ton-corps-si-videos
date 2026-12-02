@@ -218,8 +218,10 @@ def spr(key): return S.get(key)
 def put_char(c, key, t, u, sc=1.0, x=W / 2, y=.82, wob=0, ph=0):
     sp = spr(key)
     if sp is None: return
-    z = sc * (.6 + .4 * spring(u * 2.6)); b = math.sin(t * 3 + ph)
-    place(c, sp, x + wob * math.sin(t * 22), H * y - 25 * abs(math.sin(t * 2.5 + ph)), z * (1 + .02 * b), z * (1 - .02 * b), rot=2 * b)
+    # refs: subtle breathing (squash 1.5%, rise 6 px) + small sway; big hops only on 'wob' shots
+    z = sc * (.6 + .4 * spring(u * 2.6)); b = math.sin(t * 2.2 + ph)
+    hop = 25 * abs(math.sin(t * 2.5 + ph)) if wob else 6 * (1 + b) / 2
+    place(c, sp, x + wob * math.sin(t * 22), H * y - hop, z * (1 + .015 * b), z * (1 - .015 * b), rot=1.2 * b)
 def deco(c, sh, u):
     if sh.get('pill'): pill(c, sh['pill'], W / 2, sh.get('pill_y', 520), COL.get(sh.get('pill_col', 'orange'), ORANGE), u - .25, 58)
     if sh.get('bub'): bubble(c, sh['bub'], W * sh.get('bub_x', .62), sh.get('bub_y', 700), u - .35)
@@ -263,7 +265,15 @@ def make_shot(sh):
         else:
             for i, kk in enumerate([sh.get('char')] + sh.get('extra', [])):
                 put_char(c, kk, t, u - i * .2, sh.get('scale', 1.0) * (1 if i == 0 else .6), x=W / 2 if i == 0 else W * (.2 + .6 * (i % 2)), y=sh.get('y', .82) if i == 0 else .5, wob=sh.get('wob', 0))
+        if sh.get('with'):  # hero slides in from the left and reacts beside the object
+            e = ease(min(1, max(0, (u - .15) * 2.2)))
+            put_char(c, sh['with'], t, max(u - .15, 0), .5, x=lerp(-200, W * .2, e), y=.97, ph=1.3)
         deco(c, sh, u)
+        if typ != 'plate':  # refs: slow continuous push-in on every shot (+5% over ~2 s)
+            zf = 1 + .05 * min(1, u / 2.2)
+            if zf > 1.002:
+                cw, ch = int(W / zf), int(H / zf); x0, y0 = (W - cw) // 2, int((H - ch) * .45)
+                c.paste(c.crop((x0, y0, x0 + cw, y0 + ch)).resize((W, H), Image.BILINEAR))
     return fn
 PLAN = [(sh['line'], sh.get('w', 0), make_shot(sh), sh.get('bg', 'rays') if sh.get('type') != 'plate' else '', sh.get('pal', 0), sh.get('shake', 0), sh.get('flash', 0)) for sh in PL['shots']]
 LINEBG = {}

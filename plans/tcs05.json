@@ -74,7 +74,9 @@
   "balloon": 600,
   "foot": 520,
   "tire": 600,
-  "soap": 460
+  "soap": 460,
+  "kid_think": 1150,
+  "kid_wow": 1150
  },
  "shots": [
   {
@@ -94,6 +96,7 @@
    "line": 1,
    "type": "plate",
    "plate": "bg_bath",
+   "with": "kid_think",
    "w": 0
   },
   {
@@ -136,6 +139,7 @@
    "label": "dans l'eau",
    "bg": "waves",
    "pal": 2,
+   "with": "kid_wow",
    "w": 0,
    "from": 0
   },
@@ -143,6 +147,7 @@
    "line": 3,
    "type": "plate",
    "plate": "bg_nerves",
+   "with": "kid_think",
    "w": 7
   },
   {
@@ -163,6 +168,7 @@
    "pill_col": "orange",
    "bg": "grid",
    "pal": 1,
+   "with": "kid_wow",
    "w": 0
   },
   {
@@ -178,6 +184,7 @@
    "char": "balloon",
    "scale": 1.2,
    "bub": "pfff…",
+   "with": "kid_think",
    "w": 21
   },
   {
@@ -221,6 +228,7 @@
    "wob": 8,
    "bg": "rays",
    "pal": 4,
+   "with": "kid_wow",
    "w": 0
   },
   {
@@ -240,6 +248,7 @@
    "pill": "pneus pluie",
    "pill_col": "purple",
    "flash": 1,
+   "with": "kid_think",
    "w": 21
   },
   {

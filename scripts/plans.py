@@ -274,6 +274,54 @@ V['tcs06'] = dict(
   dict(line=9, at='Et', type='char', char='ghost', scale=1.2, bub='BOUH !', shake=14, bg='stars', pal=0),
   dict(line=9, at='venger', type='end', char='man', title=['POUR SE', 'VENGER.'], scale=.85)])
 
+# ------------------------------------------------------------------ casting (measured on the 10 reference shorts)
+SPR_OBJ = SPR.replace("The character IS the named object or creature itself with its real recognisable shape, "
+    "a minimal face added: two small simple eyes (dots or small ovals, sometimes half-closed lines) and a tiny mouth or none.",
+    "A plain OBJECT illustration with its real recognisable shape: NO face, NO eyes, NO mouth, NO arms, NO legs, it is not a character.").replace('character illustration', 'object illustration').replace('whole character visible', 'whole object visible')
+CAST = {
+ 'tcs02': dict(hero='teen', faces=['brain_tired', 'brain_mad', 'cleaners', 'shadow'],
+   poses={'teen_think': "the same teenage boy as in reference image 1, thinking, one finger on his chin, looking up, full body",
+          'teen_wow': "the same teenage boy as in reference image 1, shocked, mouth open, both hands on his cheeks, full body"},
+   obj={'lamp': "a desk lamp switched off, light fading", 'clock': "a round alarm clock with two bells, hands pointing at 3 o'clock",
+        'bed': "a cozy single bed with the blanket open and a puffed pillow"}),
+ 'tcs03': dict(hero='girl', faces=['stomach', 'broom', 'brain'],
+   poses={'girl_think': "the same teenage girl as in reference image 1, thinking, one finger on her chin, looking up, full body",
+          'girl_wow': "the same teenage girl as in reference image 1, surprised, mouth open, hands up, full body"},
+   obj={'wave': "a curling blue water wave", 'bubble': "a round transparent cyan air bubble with a small white reflection",
+        'bottle': "an empty glass bottle with sound wave arcs coming out of its neck", 'sandwich': "a sandwich with lettuce and cheese",
+        'ghrelin': "a little orange star-shaped molecule with small wings carrying an envelope", 'tube': "a long curly pink intestine tube coiled like a spring"}),
+ 'tcs04': dict(hero='boy', faces=['co2', 'diaphragm', 'brain'],
+   poses={'boy_think': "the same boy as in reference image 1, breathing normally, thinking, one finger on his chin, full body",
+          'boy_wow': "the same boy as in reference image 1, gasping for air with his mouth wide open, arms up, full body"},
+   obj={'lungs': "a pair of pink human lungs, puffed up", 'o2': "a blue oxygen molecule made of two round spheres",
+        'sensor': "a small round radar sensor with an antenna and a flashing red light", 'diver': "a free diver in a sleek teal wetsuit, mask and long fins, floating horizontally, seen from the side"}),
+ 'tcs05': dict(hero='kid', faces=['hand', 'hand_wrinkly', 'nerve'],
+   poses={'kid_think': "the same kid as in reference image 1, thinking, one finger on the chin, looking up, full body",
+          'kid_wow': "the same kid as in reference image 1, amazed, looking at her own raised hands, full body"},
+   obj={'vessels': "a bundle of thin red blood vessel tubes squeezed narrow", 'balloon': "a deflating pink balloon with wrinkles",
+        'foot': "a bare cartoon foot with wrinkly toes", 'tire': "a rain tire with deep zigzag treads splashing water", 'soap': "a pink soap bar with a few bubbles"}),
+ 'tcs06': dict(hero='man', faces=['diaphragm', 'door', 'ghost'],
+   poses={'man_think': "the same young man as in reference image 1, thinking, one finger on his chin, looking up, full body",
+          'man_wow': "the same young man as in reference image 1, startled, jumping with arms up, eyes wide, full body"},
+   obj={'air': "a round light blue puff of air with motion lines", 'soda': "a soda can with fizzy bubbles bursting out of the top",
+        'burger': "a burger with crumbs flying", 'laugh': "a big yellow speech burst with laughing sound lines",
+        'glass': "a full glass of water", 'old': "a tiny old-fashioned straw hat and a big white mustache floating"}),
+}
+def apply_cast(vid, d):
+    c = CAST[vid]; hero = c['hero']
+    for k, p in c['obj'].items(): d['chars'][k] = '@OBJ@' + p
+    for k, p in c['poses'].items():
+        d['chars'][k] = p; d['sprites'][k] = d['sprites'][hero]; d.setdefault('refs', {})[k] = [hero]
+    heroes = [hero] + [k for k in d['refs'] if d['refs'][k] == [hero]]
+    sh = d['shots']; has = lambda s: s.get('char') in heroes
+    target = round(.42 * len(sh)); n = sum(has(s) for s in sh); i = 0
+    for s in sh:  # the hero reacts beside faceless objects, stats and plates, cycling poses
+        if n >= target: break
+        if has(s) or s['type'] in ('title', 'end', 'duo', 'trio', 'many') or s.get('char') in c['faces']: continue
+        s['with'] = heroes[1:][i % (len(heroes) - 1)]; i += 1; n += 1
+    d['hero_share'] = n / len(sh)
+for _v, _d in V.items(): apply_cast(_v, _d)
+
 if __name__ == '__main__':
     os.makedirs(f'{R}/plans', exist_ok=True)
     for vid, d in V.items():
@@ -289,6 +337,7 @@ if __name__ == '__main__':
             if k in bases: continue
             refs = d.get('refs', {}).get(k, [])
             if refs: imgs[k] = {'prompt': "Reference image 1 shows the character to keep identical (same face, colours, clothes). " + p + ". " + SPR, 'refs': refs}
+            elif p.startswith('@OBJ@'): imgs[k] = {'prompt': p[5:] + ". " + SPR_OBJ, 'refs': []}
             else: imgs[k] = {'prompt': p + ". " + SPR, 'refs': []}
         for k, p in d['plates'].items(): imgs[k] = {'prompt': p + ". " + PLATE, 'refs': []}
         # refs are resolved by gen.py as images/<batch>/ref_<KEY>.jpg -> make the base chars available as ref_ files too
@@ -299,4 +348,4 @@ if __name__ == '__main__':
         json.dump(P, open(f'{R}/prompts/{vid}.json', 'w'), ensure_ascii=False, indent=1)
         json.dump({'voice': 'fr-FR-RemyMultilingualNeural', 'rate': '-2%', 'lines': d['lines']}, open(f'{R}/voice_jobs/{vid}.json', 'w'), ensure_ascii=False, indent=1)
         json.dump({'title': d['title'], 'tags': d['tags']}, open(f'{R}/plans/{vid}_meta.json', 'w'), ensure_ascii=False, indent=1)
-        print(vid, len(d['shots']), 'shots', len(imgs), 'images')
+        print(vid, len(d['shots']), 'shots', len(imgs), 'images', 'hero %.0f%%' % (100 * d['hero_share']))

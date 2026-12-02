@@ -74,7 +74,9 @@
   "lamp": 640,
   "shadow": 700,
   "clock": 560,
-  "bed": 620
+  "bed": 620,
+  "teen_think": 1150,
+  "teen_wow": 1150
  },
  "shots": [
   {
@@ -95,6 +97,7 @@
    "type": "plate",
    "plate": "bg_room",
    "char": null,
+   "with": "teen_zombie",
    "w": 0
   },
   {
@@ -148,6 +151,7 @@
    "scale": 0.7,
    "bg": "grid",
    "pal": 1,
+   "with": "teen_think",
    "w": 0
   },
   {
@@ -172,6 +176,7 @@
    "line": 4,
    "type": "plate",
    "plate": "bg_brain",
+   "with": "teen_wow",
    "w": 0
   },
   {
@@ -204,6 +209,7 @@
    "label": "sans dormir",
    "bg": "stars",
    "pal": 0,
+   "with": "teen_zombie",
    "w": 0,
    "from": 0
   },

@@ -74,7 +74,9 @@
   "sensor": 520,
   "diaphragm": 600,
   "diver": 760,
-  "brain": 520
+  "brain": 520,
+  "boy_think": 1150,
+  "boy_wow": 1150
  },
  "shots": [
   {
@@ -99,6 +101,7 @@
    "pill_col": "cyan",
    "bg": "blobs",
    "pal": 2,
+   "with": "boy_red",
    "w": 0
   },
   {
@@ -116,6 +119,7 @@
    "line": 2,
    "type": "plate",
    "plate": "bg_lungs",
+   "with": "boy_think",
    "w": 0
   },
   {
@@ -176,6 +180,7 @@
    "pill": "ALARME",
    "pill_col": "red",
    "shake": 12,
+   "with": "boy_wow",
    "w": 14
   },
   {
@@ -212,6 +217,7 @@
    "type": "stat",
    "value": "30 s – 1 min 30",
    "label": "pour la plupart des gens",
+   "with": "boy_red",
    "w": 6
   },
   {
