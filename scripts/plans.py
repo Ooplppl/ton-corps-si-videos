@@ -1,7 +1,7 @@
 """Builds plans/tcsNN.json (render plan) + prompts/tcsNN.json (Agnes assets) + voice_jobs/tcsNN.json for the daily videos."""
 import json, os, unicodedata, sys
 R = '/home/claude/ton-corps-si-videos'
-SPR = ("original cute character in modern vector motion-design style: smooth bean and teardrop shapes, rubber-hose noodle limbs, overlapping flat colour shapes, "
+SPR = ("original cute character in modern vector motion-design style. The character IS the named object or creature itself, keeping its real recognisable shape (a real bed, a real broom, real lungs, a real hand...), with a face added on it; it is NOT a bean or blob creature holding the object. Simple rounded shapes, thin rubber-hose limbs only if needed, overlapping flat colour shapes, "
        "absolutely no outlines, very subtle soft gradient shading and a faint glow, large white eyes with small black pupils, minimal face, expressive silly pose, "
        "saturated jewel colours (sky cyan #36C2F7, candy pink #F789A8, hot pink #E53494, violet #6513AB, lilac #A066ED, sunflower yellow #F4C50A, teal #15A7A8, orange #E55325), "
        "isolated on a perfectly plain flat chroma green background (#00B140), whole character visible and centred with wide margins, nothing else, no text, no letters")
@@ -290,7 +290,7 @@ if __name__ == '__main__':
             else: imgs[k] = {'prompt': p + ". " + SPR, 'refs': []}
         for k, p in d['plates'].items(): imgs[k] = {'prompt': p + ". " + PLATE, 'refs': []}
         # refs are resolved by gen.py as images/<batch>/ref_<KEY>.jpg -> make the base chars available as ref_ files too
-        P = {'engine': 'agnes', 'size': [768, 1344], 'style': '', 'img_ver': 'v1', 'pause': 27, 'style_key': KEY, 'style_key_path': 'images/_kurz/key.jpg',
+        P = {'engine': 'agnes', 'size': [768, 1344], 'style': '', 'img_ver': 'v1', 'pause': 27, 
              'chars': {k.upper(): d['chars'][k] + ". " + SPR for k in set(x for v in d.get('refs', {}).values() for x in v)}, 'images': imgs}
         for k, v in imgs.items():
             if v['refs']: v['refs'] = [x.upper() for x in v['refs']]
