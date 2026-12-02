@@ -351,3 +351,17 @@ Planches à 5 i/s sur 48585, 48586, 48587, 48562, comparées au test Hoquet_test
 7. **Personnification** : les objets reçoivent un visage simple (yeux ronds, bouche) au moment où on en parle.
 8. **Cadrage** : sujet très gros, souvent coupé par le cadre (main + téléphone plein écran, buste coupé, coupe anatomique plein cadre).
 9. **Textes** : étiquette en pastille arrondie au-dessus du sujet ; sous-titres petits, blancs, au milieu-bas, 1 à 3 mots.
+
+## Analyse v6 (02/12) : personnages, ambiance, colorimétrie
+Planches 1 image / 2,5 s sur les 8 vidéos de référence + palette k-means.
+**Personnages**
+- Souvent un animal-mascotte récurrent (oiseau noir, pingouin, petit oiseau) plutôt qu'un humain ; objets personnifiés avec gros yeux (soleil, thermomètre, molécules, trou noir).
+- Humains : grosse tête (~1/3 du corps), grands yeux ronds blancs + pupille + reflet, paupière supérieure à moitié baissée, gros sourcils, joues roses, nez = forme un peu plus foncée, cheveux en gros volumes (dessous plus foncé), bras/jambes « spaghetti ».
+- Ombrage : aplat + UN seul ton plus foncé du côté de l'ombre (cel-shading), jamais de dégradé.
+- Toujours en action et asymétriques : boit, soulève, tombe, tient un objet ; gros plans visage plein cadre pour les émotions.
+- Corps en silhouette sombre avec l'organe qui brille dedans (cerveau rose lumineux dans une tête noire).
+**Ambiance / couleurs**
+- Fonds : 37 % indigo/violet très sombre (#150834, #350873), puis violet #591AB8, cyans (#24C3F4, #7ADBEE), bleu #16549D.
+- Accents néon : jaune pâle #F4EF91, magenta #B31853, menthe #1FB1A0, rose #E18281, mauve #B447E1, orange #F19D14, vert #5DD055.
+- Sujet chaud sur fond froid. Halos lumineux autour des éléments importants, étoiles à 4 branches et points brillants sur les fonds sombres.
+- Chaque vidéo alterne 2-3 ambiances (sombre violet / clair cyan / magenta).
