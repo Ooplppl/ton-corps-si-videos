@@ -365,3 +365,9 @@ Planches 1 image / 2,5 s sur les 8 vidéos de référence + palette k-means.
 - Accents néon : jaune pâle #F4EF91, magenta #B31853, menthe #1FB1A0, rose #E18281, mauve #B447E1, orange #F19D14, vert #5DD055.
 - Sujet chaud sur fond froid. Halos lumineux autour des éléments importants, étoiles à 4 branches et points brillants sur les fonds sombres.
 - Chaque vidéo alterne 2-3 ambiances (sombre violet / clair cyan / magenta).
+
+## Leçons des vidéos YouTube envoyées (02/12)
+**uFk0mgljtns, making-of Kurzgesagt :** storyboard d'abord, avec une métaphore visuelle et une transition pour chaque idée (~1 image nouvelle / 2-3 s) ; chaque scène dessinée exprès puis découpée en pièces ; personnages riggés, tout animé à la main ; musique + couche de bruitages ; relectures fréquentes.
+**CsamWcEX6Ak, Claude qui imite le style :** mesurer au lieu de décrire. Cibles : noir pur < 3 %, l'image change sur ~4 images sur 5, caméra qui dérive > 50 % du temps, nouvel élément ~ toutes les 3 s, coupe sèche ~ toutes les 7 s, ~80 % d'aplats (pas 95-99 % : lueurs, dégradés doux, un peu de texture). Toujours regarder sa propre vidéo, pas seulement des images fixes.
+**Outil :** scripts/mesure.py (noir pur, aplats, image qui change, caméra, coupes, saturation).
+Mesures 02/12, refs (8 vidéos) : noir 0-13 %, aplats 76-84 %, image qui change 83-98 %, caméra 20-62 %, coupe toutes les 5-12 s, saturation 70-83 %. Test v5 : 0 / 76 / 99 / 38 / 5 s / 76 → déjà dans la cible sur ces chiffres. L'écart restant = dessin des personnages, métaphores visuelles, mise en scène.
