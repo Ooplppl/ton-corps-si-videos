@@ -1,0 +1,45 @@
+{
+ "engine": "agnes",
+ "size": [
+  768,
+  1344
+ ],
+ "style": "",
+ "img_ver": "k1",
+ "pause": 27,
+ "chars": {},
+ "images": {
+  "k_hook": {
+   "prompt": "A teenage boy hiccuping in his bedroom: big close shot from the chest up, he jolts with surprise, eyes wide, one hand on his chest, small motion lines around his shoulders, a warm orange-yellow bedroom behind him with a window. The boy is a simple stylised flat character (round head, small dot eyes, short brown hair block, lilac hoodie). In the exact visual style of the reference images (copy the STYLE only, never their subjects, never any text): vertical science-explainer illustration like a Kurzgesagt short, bold flat vector shapes with very soft subtle gradients and a gentle glow, strongly saturated colours: deep royal-blue / violet background, hot orange, sunflower yellow, candy pink, cyan accents, simple geometric rounded forms, no outlines, high contrast, the main subject is HUGE and fills about 60 % of the frame, centred bold composition, few but clean details, no text, no letters, no numbers, no watermark.",
+   "refs": [
+    "STYA",
+    "STYB",
+    "STYC"
+   ]
+  },
+  "k_lungs": {
+   "prompt": "Inside the human chest: a giant cut-away view of two pink lungs with a ringed trachea on top, inside a simplified rib cage of thin glowing arcs, and under the lungs a big orange dome-shaped muscle (the diaphragm). Dark violet background with a pink glow behind the lungs. In the exact visual style of the reference images (copy the STYLE only, never their subjects, never any text): vertical science-explainer illustration like a Kurzgesagt short, bold flat vector shapes with very soft subtle gradients and a gentle glow, strongly saturated colours: deep royal-blue / violet background, hot orange, sunflower yellow, candy pink, cyan accents, simple geometric rounded forms, no outlines, high contrast, the main subject is HUGE and fills about 60 % of the frame, centred bold composition, few but clean details, no text, no letters, no numbers, no watermark.",
+   "refs": [
+    "STYA",
+    "STYB",
+    "STYC"
+   ]
+  },
+  "k_dia": {
+   "prompt": "The diaphragm as a cute character: a huge glowing orange dome-shaped muscle seen from the front with two small eyes and a tiny mouth, sitting under the bottom of two pink lungs that are cut by the top of the frame, deep blue background with soft glowing particles. In the exact visual style of the reference images (copy the STYLE only, never their subjects, never any text): vertical science-explainer illustration like a Kurzgesagt short, bold flat vector shapes with very soft subtle gradients and a gentle glow, strongly saturated colours: deep royal-blue / violet background, hot orange, sunflower yellow, candy pink, cyan accents, simple geometric rounded forms, no outlines, high contrast, the main subject is HUGE and fills about 60 % of the frame, centred bold composition, few but clean details, no text, no letters, no numbers, no watermark.",
+   "refs": [
+    "STYA",
+    "STYB",
+    "STYC"
+   ]
+  },
+  "k_spasm": {
+   "prompt": "The orange dome-shaped diaphragm character suddenly contracting: it is squashed flat with wide surprised eyes, bright yellow shock lines bursting around it, the pink lungs above sucking in air shown by cyan arrows, deep violet background with glow. In the exact visual style of the reference images (copy the STYLE only, never their subjects, never any text): vertical science-explainer illustration like a Kurzgesagt short, bold flat vector shapes with very soft subtle gradients and a gentle glow, strongly saturated colours: deep royal-blue / violet background, hot orange, sunflower yellow, candy pink, cyan accents, simple geometric rounded forms, no outlines, high contrast, the main subject is HUGE and fills about 60 % of the frame, centred bold composition, few but clean details, no text, no letters, no numbers, no watermark.",
+   "refs": [
+    "STYA",
+    "STYB",
+    "STYC"
+   ]
+  }
+ }
+}
