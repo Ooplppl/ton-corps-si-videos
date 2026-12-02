@@ -153,6 +153,30 @@
   "avatar_b6": {
    "prompt": "Square social media profile picture, the character large and centred, readable at small size, simple flat background. an ORIGINAL cartoon bird mascot with a pear-shaped body that is narrow at the top and wide at the bottom, a long curved neck flowing into a small head, a teardrop-shaped orange beak, two or three tufted crest feathers on the head, big white oval eyes with small black pupils and heavy half-closed eyelids (bored, smug look), thin long orange legs, small rounded wing, body coloured in 2-3 bold colour blocks: magenta body with an orange crest, peeking from the bottom of the frame with only the head and long neck visible, big bored eyes, on a bright yellow background. flat vector 2D illustration for an animated science explainer, smooth geometric shapes, bold silhouette, no outlines, solid flat colours with one darker shadow tone, saturated colours, playful, no text, no letters, no watermark",
    "refs": []
+  },
+  "duck_1": {
+   "prompt": "Square social media profile picture, the character large and centred, readable at small size, simple flat background. an ORIGINAL cartoon duck mascot: chunky rounded body with a plump bottom and a short tail flick, short thick neck, round head, a wide flat spoon-shaped bill, big white oval eyes with round black pupils and half-closed eyelids (cool, slightly bored look), short orange webbed feet, small wing, body in two or three bold colour blocks: lime green body with a yellow chest and an orange bill, three-quarter view, one wing raised like a teacher, on a hot pink background. flat vector 2D illustration for an animated science explainer, smooth geometric shapes, bold silhouette, no outlines, solid flat colours with one darker shadow tone, saturated flashy colours, playful, no text, no letters, no watermark",
+   "refs": []
+  },
+  "duck_2": {
+   "prompt": "Square social media profile picture, the character large and centred, readable at small size, simple flat background. an ORIGINAL cartoon duck mascot: chunky rounded body with a plump bottom and a short tail flick, short thick neck, round head, a wide flat spoon-shaped bill, big white oval eyes with round black pupils and half-closed eyelids (cool, slightly bored look), short orange webbed feet, small wing, body in two or three bold colour blocks: bright blue body with a white chest and a yellow bill, side profile, holding a tiny magnifying glass, on a sunny yellow background. flat vector 2D illustration for an animated science explainer, smooth geometric shapes, bold silhouette, no outlines, solid flat colours with one darker shadow tone, saturated flashy colours, playful, no text, no letters, no watermark",
+   "refs": []
+  },
+  "duck_3": {
+   "prompt": "Square social media profile picture, the character large and centred, readable at small size, simple flat background. an ORIGINAL cartoon duck mascot: chunky rounded body with a plump bottom and a short tail flick, short thick neck, round head, a wide flat spoon-shaped bill, big white oval eyes with round black pupils and half-closed eyelids (cool, slightly bored look), short orange webbed feet, small wing, body in two or three bold colour blocks: coral orange body with a teal wing and a yellow bill, three-quarter view, smug smile, on a cyan background. flat vector 2D illustration for an animated science explainer, smooth geometric shapes, bold silhouette, no outlines, solid flat colours with one darker shadow tone, saturated flashy colours, playful, no text, no letters, no watermark",
+   "refs": []
+  },
+  "duck_4": {
+   "prompt": "Square social media profile picture, the character large and centred, readable at small size, simple flat background. an ORIGINAL cartoon duck mascot: chunky rounded body with a plump bottom and a short tail flick, short thick neck, round head, a wide flat spoon-shaped bill, big white oval eyes with round black pupils and half-closed eyelids (cool, slightly bored look), short orange webbed feet, small wing, body in two or three bold colour blocks: violet body with a mint chest and an orange bill, wearing tiny round glasses, on a lime background. flat vector 2D illustration for an animated science explainer, smooth geometric shapes, bold silhouette, no outlines, solid flat colours with one darker shadow tone, saturated flashy colours, playful, no text, no letters, no watermark",
+   "refs": []
+  },
+  "duck_5": {
+   "prompt": "Square social media profile picture, the character large and centred, readable at small size, simple flat background. an ORIGINAL cartoon duck mascot: chunky rounded body with a plump bottom and a short tail flick, short thick neck, round head, a wide flat spoon-shaped bill, big white oval eyes with round black pupils and half-closed eyelids (cool, slightly bored look), short orange webbed feet, small wing, body in two or three bold colour blocks: yellow body with an orange bill and a pink wing, side profile walking proudly, on a deep blue background. flat vector 2D illustration for an animated science explainer, smooth geometric shapes, bold silhouette, no outlines, solid flat colours with one darker shadow tone, saturated flashy colours, playful, no text, no letters, no watermark",
+   "refs": []
+  },
+  "duck_6": {
+   "prompt": "Square social media profile picture, the character large and centred, readable at small size, simple flat background. an ORIGINAL cartoon duck mascot: chunky rounded body with a plump bottom and a short tail flick, short thick neck, round head, a wide flat spoon-shaped bill, big white oval eyes with round black pupils and half-closed eyelids (cool, slightly bored look), short orange webbed feet, small wing, body in two or three bold colour blocks: teal body with a coral chest and an orange bill, wearing a small white lab coat, on a purple background with soft rays. flat vector 2D illustration for an animated science explainer, smooth geometric shapes, bold silhouette, no outlines, solid flat colours with one darker shadow tone, saturated flashy colours, playful, no text, no letters, no watermark",
+   "refs": []
   }
  },
  "style_key_path": "images/tcs01/_key.jpg",
