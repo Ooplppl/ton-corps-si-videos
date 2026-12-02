@@ -90,6 +90,21 @@ def title(c, lines_, pop, y0=330, size=120, col=(255, 210, 68)):
         if s <= 0.02: continue
         f = F(size * s); d = ImageDraw.Draw(c); w = d.textlength(ln, font=f)
         d.text(((W - w) / 2, y0 + i * size * 1.05), ln, font=f, fill=col, stroke_width=int(16 * s), stroke_fill=(9, 19, 75))
+def hook_title(c, lines_, pop, alpha, size=150):
+    # refs: huge stacked title (3-4 lines), lime/yellow fill, thick dark outline, RGB-split jitter, first ~2.5 s
+    if alpha <= .02: return
+    L = Image.new('RGBA', (W, H)); d = ImageDraw.Draw(L); y = 210
+    for i, ln in enumerate(lines_):
+        sc = spring((pop - i * .1) * 2.8)
+        if sc <= .02: continue
+        f = F(size * sc * (1.18 if i == len(lines_) - 1 else 1)); w = d.textlength(ln, font=f)
+        x = (W - w) / 2; jx = 7 * math.sin(pop * 37 + i) if pop < 2.4 else 0
+        d.text((x - 9 + jx, y), ln, font=f, fill=(0, 230, 255, 170), stroke_width=int(18 * sc), stroke_fill=(0, 230, 255, 120))
+        d.text((x + 9 - jx, y), ln, font=f, fill=(255, 40, 160, 170), stroke_width=int(18 * sc), stroke_fill=(255, 40, 160, 120))
+        d.text((x, y), ln, font=f, fill=(214, 255, 60), stroke_width=int(18 * sc), stroke_fill=(16, 8, 40))
+        y += size * sc * 1.02
+    if alpha < 1: L.putalpha(L.getchannel('A').point(lambda v: int(v * alpha)))
+    c.alpha_composite(L)
 def stat(c, x, y, value, label, pop, col=(36, 60, 219)):
     if pop <= 0: return
     s = spring(pop * 3); d = ImageDraw.Draw(c); w, h = 520 * s, 300 * s
@@ -120,8 +135,18 @@ def caption(c, text, pop):
     d.text(((W - w) / 2, H - 520), text, font=f, fill=(255, 255, 255), stroke_width=5, stroke_fill=(9, 19, 75))
 
 
-PAL = [((17, 5, 46), (55, 16, 102)), ((55, 16, 102), (101, 19, 171)), ((54, 194, 247), (132, 227, 238)), ((247, 137, 168), (229, 52, 148)), ((244, 197, 10), (229, 83, 37)), ((101, 19, 171), (160, 102, 237)), ((21, 167, 168), (132, 227, 238)), ((229, 52, 148), (247, 137, 168)), ((17, 5, 46), (15, 86, 117)), ((225, 236, 133), (21, 167, 168))]
+PAL = [((30, 11, 75), (59, 21, 128)), ((59, 21, 128), (90, 31, 168)), ((46, 190, 240), (69, 201, 243)), ((42, 45, 181), (106, 31, 176)), ((95, 216, 232), (54, 194, 247)), ((90, 31, 168), (138, 79, 224)), ((21, 167, 168), (30, 143, 168)), ((106, 16, 120), (156, 30, 142)), ((11, 10, 31), (26, 18, 64)), ((79, 168, 245), (46, 123, 224))]
+REFBG = os.environ.get('REFBG', '1') == '1'  # refs: flat colour / soft gradient backgrounds, no patterns
+_FLATC = {}
+def flatbg(pal):
+    if pal in _FLATC: return _FLATC[pal]
+    c1, c2 = PAL[pal % len(PAL)]; yy = np.linspace(0, 1, H)[:, None, None]
+    a = (np.array(c1)[None, None] * (1 - yy) + np.array(c2)[None, None] * yy) * np.ones((1, W, 1))
+    X, Y = np.meshgrid(np.linspace(-1, 1, W), np.linspace(-1, 1, H)); r = np.sqrt(X ** 2 + ((Y + .1) * .8) ** 2)
+    a = a + 26 * np.clip(1 - r, 0, 1)[..., None] - 18 * np.clip(r - .9, 0, 1)[..., None]  # soft glow behind the subject + light vignette
+    im = Image.fromarray(np.clip(a, 0, 255).astype('uint8')).convert('RGBA'); _FLATC[pal] = im; return im
 def flashy(style, pal, t):
+    if REFBG and style not in ('stars', 'split'): return flatbg(pal % len(PAL)).copy()
     c1, c2 = PAL[pal % len(PAL)]; c = Image.new('RGBA', (W, H), c1 + (255,)); d = ImageDraw.Draw(c)
     lt = tuple(min(255, int(v * 1.12 + 18)) for v in c1)
     if style == 'rays':
@@ -219,9 +244,10 @@ def put_char(c, key, t, u, sc=1.0, x=W / 2, y=.82, wob=0, ph=0):
     sp = spr(key)
     if sp is None: return
     # refs: subtle breathing (squash 1.5%, rise 6 px) + small sway; big hops only on 'wob' shots
-    z = sc * (.6 + .4 * spring(u * 2.6)); b = math.sin(t * 2.2 + ph)
-    hop = 25 * abs(math.sin(t * 2.5 + ph)) if wob else 6 * (1 + b) / 2
-    place(c, sp, x + wob * math.sin(t * 22), H * y - hop, z * (1 + .015 * b), z * (1 - .015 * b), rot=1.2 * b)
+    z = sc * (.6 + .4 * spring(u * 2.6)); b = math.sin(t * 2.2 + ph); b2 = math.sin(t * 5.3 + ph * 2)
+    # refs: characters never freeze - breathing, head tilt, little hop on entry, slow drift, talk bob
+    hop = 25 * abs(math.sin(t * 2.5 + ph)) if wob else 10 * (1 + b) / 2 + 60 * max(0, math.sin(min(u, .5) * 2 * math.pi)) * (u < .5)
+    place(c, sp, x + wob * math.sin(t * 22) + 14 * math.sin(t * .9 + ph), H * y - hop - 4 * b2, z * (1 + .03 * b), z * (1 - .03 * b), rot=3.0 * b + 1.0 * b2)
 def deco(c, sh, u):
     if sh.get('pill'): pill(c, sh['pill'], W / 2, sh.get('pill_y', 520), COL.get(sh.get('pill_col', 'orange'), ORANGE), u - .25, 58)
     if sh.get('bub'): bubble(c, sh['bub'], W * sh.get('bub_x', .62), sh.get('bub_y', 700), u - .35)
@@ -237,8 +263,12 @@ def make_shot(sh):
         else:
             c.paste(BGX(t))
         if typ == 'title':
-            put_char(c, sh.get('char'), t, u, sh.get('scale', .9), y=sh.get('y', .9))
-            title(c, sh['title'], u, y0=300, size=sh.get('size', 120))
+            sp = spr(sh.get('char')); pb = ease((u - 2.3) / 1.0)
+            if sp is not None:
+                hs0, hs1 = 1.55 * H, .55 * H; hs = lerp(hs0, hs1, pb); z = hs / sp.height
+                bot = lerp(.34 * H + hs0, .92 * H, pb); b = math.sin(t * 2.2)
+                place(c, sp, W / 2 + 10 * math.sin(t * 1.3), bot - 8 * (1 + b) / 2, z * (1 + .02 * b), z * (1 - .02 * b), rot=1.5 * b)
+            hook_title(c, sh['title'], u, 1 - ease((u - 2.2) / .6), size=sh.get('size', 150))
         elif typ == 'end':
             put_char(c, sh.get('char'), t, u, sh.get('scale', .9), y=sh.get('y', .92))
             title(c, sh['title'], u - .6, y0=260, size=104)
@@ -263,8 +293,11 @@ def make_shot(sh):
             ks = sh['chars']; n = len(ks)
             for i, kk in enumerate(ks): put_char(c, kk, t, u - i * .15, sh.get('scale', .7), x=W * (i + .5) / n, y=sh.get('y', .8), ph=i)
         else:
+            # refs: varied framing - wide / medium / close-up cropped by the frame edge
+            fr = sh.get('frame', ['wide', 'medium', 'close'][PL['shots'].index(sh) % 3] if not sh.get('extra') and not sh.get('with') else 'wide')
+            fz, fy = {'wide': (1.0, 0), 'medium': (1.35, .16), 'close': (1.8, .4)}[fr]
             for i, kk in enumerate([sh.get('char')] + sh.get('extra', [])):
-                put_char(c, kk, t, u - i * .2, sh.get('scale', 1.0) * (1 if i == 0 else .6), x=W / 2 if i == 0 else W * (.2 + .6 * (i % 2)), y=sh.get('y', .82) if i == 0 else .5, wob=sh.get('wob', 0))
+                put_char(c, kk, t, u - i * .2, sh.get('scale', 1.0) * (fz if i == 0 else .6), x=W / 2 if i == 0 else W * (.2 + .6 * (i % 2)), y=sh.get('y', .82) + fy if i == 0 else .5, wob=sh.get('wob', 0))
         if sh.get('with'):  # hero slides in from the left and reacts beside the object
             e = ease(min(1, max(0, (u - .15) * 2.2)))
             put_char(c, sh['with'], t, max(u - .15, 0), .5, x=lerp(-200, W * .2, e), y=.93, ph=1.3)

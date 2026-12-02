@@ -159,3 +159,51 @@ silhouettes géométriques un peu allongées ; humains simplifiés (tête ronde,
 - Le prompt objet impose maintenant : objet seul, sans personne, sans corps, sans vêtements, sans bras ni jambes, personne ne le tient.
 - Un perso secondaire « avec visage » reste l'objet lui-même avec juste des yeux et une bouche, jamais un corps humain habillé.
 - À chaque lot : planche de contrôle et suppression des ratés avant le montage.
+
+## Analyse comparative n°2 : 4 shorts de référence (48585, 48586, 48587, 48562) contre nos vidéos tcs02 et tcs05
+
+### Mesures
+| | Références | Nous (avant) |
+|---|---|---|
+| Durée | 70 à 72 s | 37 à 48 s |
+| Gros changements d'image/min | 6 à 24 | 51 à 58 (trop haché) |
+| Amplitude du mouvement (médiane) | 1,3 à 1,8 | 0,9 (pas assez de vie) |
+| Images totalement fixes | 17 à 39 % | 6 à 12 % |
+| Luminosité médiane (V) | 108 à 199, plus sombre et profond | 203 à 216, trop clair et chargé |
+| Teintes | bleu/cyan et violet dominants, accents jaune, rose, vert fluo | proche, mais les motifs saturent tout |
+
+### Hook (les 3 premières secondes)
+- **Gros plan extrême du héros** : le visage remplit l'écran et le corps est coupé aux épaules. Souvent un détail bizarre (yeux qui brillent en RVB) ou un objet géant au premier plan (pilulier énorme).
+- **Titre énorme** sur 3 ou 4 lignes empilées, tailles mêlées (mot-clé plus gros), remplissage vert fluo ou jaune, **contour sombre épais**, petit glitch RVB (décalage cyan/magenta), qui tremble légèrement.
+- Le titre reste environ 2,5 s, puis s'efface pendant que **la caméra recule** et révèle la scène : le héros en situation (joue à la console la nuit, soulève une barre).
+- Le premier plan est un héros **en action** dans un vrai décor, pas un perso seul sur un fond.
+
+### Décors
+- **Aucun fond à motifs** : pas de pois, de zigzags ni de rayons. Ce sont nos anciens fonds « flashy », hors DA.
+- Trois familles seulement :
+  1. **aplat ou dégradé doux** (violet profond #1E0B4B→#3B1580, indigo→violet, cyan uni #2EBEF0, noir-bleu pour le microscopique), avec un léger halo derrière le sujet ;
+  2. **vraies scènes en aplats** (chambre, salle de sport, cantine, bureau, salon) où vit le héros ;
+  3. **vues « à l'intérieur »** en grand format : coupe de cerveau, synapse, os en coupe, réseau de neurones.
+- Le fond d'un même passage ne change pas : le contenu évolue dessus (étiquettes qui poppent, particules, flèches).
+
+### Personnages et cadrage
+- Le héros est **grand** : gros plan, plan taille ou plan large. Il est souvent **coupé par le bord du cadre**, jamais minuscule au centre.
+- Il **fait quelque chose** : boit, dort, joue, soulève, tient le téléphone. Le décor et l'accessoire racontent la situation.
+- **Mouvement réel des persos** : animation par poses (2 ou 3 poses alternées : barre en bas puis en haut, squelette qui danse), clignements, bouche qui parle, tête qui tourne, petits gestes. Ils ne sont jamais figés. Chez nous : seulement une légère respiration, d'où l'impression qu'ils ne bougent pas.
+- Les personnages secondaires « explicatifs » sont des schémas animés : cerveau avec étiquettes, molécules qui circulent, cartes d'interface façon appli.
+
+### Infographies
+- **Étiquettes-pilules** nettes reliées à la partie concernée, courbes (ondes du sommeil), cartes façon UI (statistiques, boutons « Activate »), calendrier qui s'effeuille (2026 → 2045), compteurs.
+- Un même schéma **évolue sur 3 à 8 s** au lieu d'enchaîner des images différentes : c'est ce qui donne 6 à 24 coupes/min seulement.
+
+### Appliqué tout de suite (render_gen.py)
+- Fonds à motifs remplacés par des aplats/dégradés doux avec halo et vignette légère (REFBG=1). Nouvelle palette de fonds mesurée (violet profond, indigo, cyan, nuit).
+- Hook : gros plan extrême du héros, titre énorme vert fluo avec contour épais et glitch RVB, puis recul de la caméra.
+- Cadrage alterné large / taille / gros plan pour les plans à un personnage.
+- Persos plus vivants : respiration plus marquée, tête qui penche, petit saut à l'entrée, dérive lente, petit hochement « parole ».
+
+### À faire à partir du prochain lot (plans + génération)
+- Scripts d'environ 70 s (environ 190 à 210 mots, 14 à 16 phrases).
+- Pour chaque héros : **2 ou 3 poses d'action** en boucle (A/B/C) et une version **gros plan visage** pour le hook. Alternance des poses à 3 ou 4 images/s pendant les actions.
+- 2 ou 3 **scènes-décors** par vidéo (lieu de l'histoire) avec le héros dedans, plus 1 ou 2 **vues intérieures** en grand format.
+- Moins de plans (12 à 16) mais chacun évolue : étiquettes, flèches, particules, compteurs.
