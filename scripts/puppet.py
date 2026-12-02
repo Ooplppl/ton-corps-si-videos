@@ -201,7 +201,8 @@ class Puppet:
         return {k: v for k, v in ang.items() if not (LIMITS.get(k, (-999, 999))[0] - .5 <= v <= LIMITS.get(k, (-999, 999))[1] + .5)}
 
 # ---------------------------------------------------------------- animation (angles + root + foot targets)
-CHANNELS = list(TREE) + ['rx', 'ry', 'lfx', 'lfy', 'rfx', 'rfy']
+CHANNELS = list(TREE) + ['rx', 'ry', 'lfx', 'lfy', 'rfx', 'rfy', 'shl', 'shr', 'sqx', 'sqy']
+SPEED_CAP = 14.0
 DELAY = {'l_lo': .08, 'r_lo': .08, 'l_hand': .13, 'r_hand': .13, 'head': -.12, 'torso': .03}   # overlap / gaze leads
 
 def ease(u, kind='inout'):
@@ -216,7 +217,7 @@ class Track:
     """keyframes of all channels; angles interpolated on the shortest path, eased; gestures get automatic anticipation
     and a speed cap (<= 14 deg / frame at peak) ; channels not given in a key keep their previous value"""
     def __init__(self, rest):
-        self.keys = [(0.0, dict(rest), 'inout')]; self.end = 0.0
+        self.keys = [(0.0, {'sqx': 1.0, 'sqy': 1.0, **rest}, 'inout')]; self.end = 0.0
     def at(self, t, pose, kind='inout'):
         full = {**self.sample_raw(t), **pose}; self.keys.append((t, full, kind)); self.keys.sort(key=lambda k: k[0]); return self
     def sample_raw(self, t, ch=None):
@@ -237,7 +238,7 @@ class Track:
         for _ in range(2):
             prev = self.sample_raw(t0 if on is None else max(on - dur - .13, self.end + .03))
             big = max([abs(pose[k] - prev[k]) * (1 + antic) for k in pose if k in TREE] + [0])
-            dur = max(dur, big * peak / (14.0 * 30))
+            dur = max(dur, big * peak / (SPEED_CAP * 30))
             if on is not None: t0 = on - dur - .13
         if t0 < self.end + .03: t0 = self.end + .03      # never start before the previous gesture is finished
         prev = self.sample_raw(t0)
