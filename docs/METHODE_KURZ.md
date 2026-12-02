@@ -93,7 +93,7 @@ Durées : la majorité sont des **coupes sèches** (1 image) calées sur un mot 
 
 **Dessin des personnages** (à mettre dans le bloc « look » des fiches) :
 - Formes très simples et rondes, **aplats sans contour noir**, une ombre franche, couleurs saturées.
-- **La mascotte** : un oiseau / canard de couleur vive (corps rose-rouge ou violet, gros bec orange, petites ailes, pattes orange fines), **grands yeux blancs ovales avec une petite pupille noire, paupières souvent mi-closes** (air blasé, malin ou paniqué). Change de tenue selon le sujet (casque d'astronaute, capuche, blouse).
+- **La mascotte** : un oiseau original au **corps en forme de poire** (étroit en haut, large en bas), **long cou courbé**, petite tête avec **2-3 plumes de crête**, **bec en goutte orange**, petites ailes, **pattes orange longues et fines**, corps en **2-3 blocs de couleurs franches** (ex. rouge + aile cyan + ventre bleu), souvent **de profil ou de trois-quarts**, **grands yeux blancs ovales avec une petite pupille noire, paupières souvent mi-closes** (air blasé, malin ou paniqué). Change de tenue selon le sujet (casque d'astronaute, capuche, blouse).
 - **Objets-personnages** : l'objet garde sa forme exacte (banane, atome, cube, frigo, cœur), on ajoute juste **deux petits yeux** (points noirs ou yeux blancs) et parfois une petite bouche. Pas de bras sauf si nécessaire.
 - **Humains** : têtes rondes, nez en petit bouton, joues roses, traits simples, cheveux en forme pleine, vêtements unis colorés ; beaucoup de diversité.
 - **Foules** : la même figure répétée en rangées (photons, gouttes, atomes), chacune avec une petite variation d'expression.
