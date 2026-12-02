@@ -1,0 +1,13 @@
+ok agnes-ref images/tcs06/man.jpg 1 2407995
+ok agnes-ref images/tcs06/diaphragm.jpg 1 2501561
+429 wait images/tcs06/door.jpg
+ok agnes-ref images/tcs06/door.jpg 1 2220862
+ok agnes-ref images/tcs06/air.jpg 1 2285145
+ok agnes-ref images/tcs06/soda.jpg 1 2519310
+ok agnes-ref images/tcs06/burger.jpg 1 2424203
+ok agnes-ref images/tcs06/laugh.jpg 1 2221811
+ok agnes-ref images/tcs06/old.jpg 1 2419565
+ok agnes-ref images/tcs06/glass.jpg 1 2194165
+ok agnes-ref images/tcs06/ghost.jpg 1 2189229
+ok agnes-ref images/tcs06/bg_chest.jpg 1 2806041
+ok agnes-ref images/tcs06/bg_kitchen.jpg 1 2785177
