@@ -68,6 +68,34 @@
   "room_empty": {
    "prompt": "Empty teenager bedroom interior seen straight from the front at eye level, NO people, NO characters, NO silhouettes: a big window with the night sky and a moon on the left, a bed against the right wall, a small wooden nightstand in the right part, posters on the wall, a plain flat wooden floor occupying the bottom third of the image, a rug on the floor in the centre. Flat 2D vector illustration in the style of a modern animated science YouTube short: completely flat colour fills, no outlines, a few lighter flat facets, dark violet / indigo night palette (#1E0B4B, #3B1580, #6513AB) with cyan and pink accents. Vertical 9:16, no text, no letters.",
    "refs": []
+  },
+  "hand_point": {
+   "prompt": "a single right human HAND only (no arm, no sleeve), skin flat salmon-peach (#F3A27F) with one darker salmon shadow shape, same flat vector style, the wrist cut straight and horizontal at the BOTTOM of the hand, fingers pointing UP, seen from the front, index finger extended pointing straight up, the other fingers folded. Completely flat colour fills, no outlines, no gradients, no texture. Isolated on a perfectly plain flat chroma green background (#00B140), centred with wide margins, nothing else, no text.",
+   "refs": []
+  },
+  "hand_fist": {
+   "prompt": "a single right human HAND only (no arm, no sleeve), skin flat salmon-peach (#F3A27F) with one darker salmon shadow shape, same flat vector style, the wrist cut straight and horizontal at the BOTTOM of the hand, fingers pointing UP, seen from the front, closed fist. Completely flat colour fills, no outlines, no gradients, no texture. Isolated on a perfectly plain flat chroma green background (#00B140), centred with wide margins, nothing else, no text.",
+   "refs": []
+  },
+  "hand_five": {
+   "prompt": "a single right human HAND only (no arm, no sleeve), skin flat salmon-peach (#F3A27F) with one darker salmon shadow shape, same flat vector style, the wrist cut straight and horizontal at the BOTTOM of the hand, fingers pointing UP, seen from the front, open palm facing the viewer, five fingers spread apart. Completely flat colour fills, no outlines, no gradients, no texture. Isolated on a perfectly plain flat chroma green background (#00B140), centred with wide margins, nothing else, no text.",
+   "refs": []
+  },
+  "hand_two": {
+   "prompt": "a single right human HAND only (no arm, no sleeve), skin flat salmon-peach (#F3A27F) with one darker salmon shadow shape, same flat vector style, the wrist cut straight and horizontal at the BOTTOM of the hand, fingers pointing UP, seen from the front, counting two: index and middle fingers up, the others folded. Completely flat colour fills, no outlines, no gradients, no texture. Isolated on a perfectly plain flat chroma green background (#00B140), centred with wide margins, nothing else, no text.",
+   "refs": []
+  },
+  "hand_thumb": {
+   "prompt": "a single right human HAND only (no arm, no sleeve), skin flat salmon-peach (#F3A27F) with one darker salmon shadow shape, same flat vector style, the wrist cut straight and horizontal at the BOTTOM of the hand, fingers pointing UP, seen from the front, thumbs up. Completely flat colour fills, no outlines, no gradients, no texture. Isolated on a perfectly plain flat chroma green background (#00B140), centred with wide margins, nothing else, no text.",
+   "refs": []
+  },
+  "loupe": {
+   "prompt": "a magnifying glass with a round light-cyan glass lens with one white flat reflection, a thick violet rim and a short dark violet handle, flat 2D vector object illustration, completely flat colour fills, no outlines, no face. Isolated on a perfectly plain flat chroma green background (#00B140), centred with wide margins, nothing else, no text.",
+   "refs": []
+  },
+  "bathroom": {
+   "prompt": "Empty bathroom interior seen straight from the front at eye level, NO people, NO characters, NO silhouettes: a white bathtub full of light blue water with a few bubbles along the back-right wall, cyan square wall tiles, a small window, a towel hanging, a rubber duck on the edge of the bathtub, a plain flat tiled floor occupying the bottom third of the image with a round bath mat in the centre. Flat 2D vector illustration in the style of a modern animated science YouTube short: completely flat colour fills, no outlines, a few lighter flat facets, cool palette (cyan #36C2F7, teal #15A7A8, mint, white) with violet accents. Vertical 9:16, no text, no letters.",
+   "refs": []
   }
  }
 }
