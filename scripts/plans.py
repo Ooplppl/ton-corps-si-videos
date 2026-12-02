@@ -49,7 +49,7 @@ V['tcs02'] = dict(
  shots=[dict(line=0, at='Et', type='title', char='teen', title=['ET SI TU NE', 'DORMAIS PAS', '3 JOURS ?'], bg='rays', pal=5),
   dict(line=1, at='Pendant', type='plate', plate='bg_room', char=None),
   dict(line=1, at='cerveau', type='char', char='brain_tired', scale=1.2, pill='cerveau', pill_col='purple', bg='stars', pal=0),
-  dict(line=1, at='évacue', type='many', char='cleaners', n=3, scale=.8, pill='nettoyage de nuit', pill_col='cyan'),
+  dict(line=1, at='évacue', type='char', char='cleaners', scale=1.0, pill='nettoyage de nuit', pill_col='cyan'),
   dict(line=2, at='Mais', type='char', char='teen', scale=.8, y=.92, bub='Encore une vidéo…', bg='dots', pal=8),
   dict(line=2, at="L'équipe", type='char', char='cleaners', scale=1.1, bub='On rentre ?', pill='ménage annulé', pill_col='red'),
   dict(line=3, at='Après', type='stat', value='24 h', label='sans dormir', char='clock', scale=.7, bg='grid', pal=1),

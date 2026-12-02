@@ -267,7 +267,7 @@ def make_shot(sh):
                 put_char(c, kk, t, u - i * .2, sh.get('scale', 1.0) * (1 if i == 0 else .6), x=W / 2 if i == 0 else W * (.2 + .6 * (i % 2)), y=sh.get('y', .82) if i == 0 else .5, wob=sh.get('wob', 0))
         if sh.get('with'):  # hero slides in from the left and reacts beside the object
             e = ease(min(1, max(0, (u - .15) * 2.2)))
-            put_char(c, sh['with'], t, max(u - .15, 0), .5, x=lerp(-200, W * .2, e), y=.97, ph=1.3)
+            put_char(c, sh['with'], t, max(u - .15, 0), .5, x=lerp(-200, W * .2, e), y=.93, ph=1.3)
         deco(c, sh, u)
         if typ != 'plate':  # refs: slow continuous push-in on every shot (+5% over ~2 s)
             zf = 1 + .05 * min(1, u / 2.2)
@@ -279,6 +279,11 @@ PLAN = [(sh['line'], sh.get('w', 0), make_shot(sh), sh.get('bg', 'rays') if sh.g
 LINEBG = {}
 for (li, wi, fn, st, pal, shk, fl) in PLAN:
     if st and li not in LINEBG: LINEBG[li] = (st, pal)
+# refs: dark violet and bright flashy backgrounds alternate -> never two dark lines in a row
+_DARK = {0, 1, 8}; _BRIGHT = [2, 7, 4, 6, 3, 9]; _bi = 0
+for li in sorted(LINEBG):
+    if li - 1 in LINEBG and LINEBG[li][1] in _DARK and LINEBG[li - 1][1] in _DARK:
+        LINEBG[li] = (LINEBG[li][0], _BRIGHT[_bi % len(_BRIGHT)]); _bi += 1
 PLAN = [(li, wi, fn, (LINEBG.get(li, (st, pal))[0] if st else st), (LINEBG.get(li, (st, pal))[1] if st else pal), shk, fl) for (li, wi, fn, st, pal, shk, fl) in PLAN]
 SHOTS = []
 for i, (li, wi, fn, st, pal, shk, fl) in enumerate(PLAN):

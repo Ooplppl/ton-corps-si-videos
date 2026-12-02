@@ -113,10 +113,9 @@
   },
   {
    "line": 1,
-   "type": "many",
+   "type": "char",
    "char": "cleaners",
-   "n": 3,
-   "scale": 0.8,
+   "scale": 1.0,
    "pill": "nettoyage de nuit",
    "pill_col": "cyan",
    "w": 11
