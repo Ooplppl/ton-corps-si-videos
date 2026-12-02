@@ -1,1 +1,7 @@
-ok agnes-ref images/tcstest/room_empty.jpg 0 1099575
+ok agnes-ref images/tcstest/hand_point.jpg 0 885413
+ok agnes-ref images/tcstest/hand_fist.jpg 0 948283
+ok agnes-ref images/tcstest/hand_five.jpg 0 809233
+ok agnes-ref images/tcstest/hand_two.jpg 0 1042232
+ok agnes-ref images/tcstest/hand_thumb.jpg 0 852902
+ok agnes-ref images/tcstest/loupe.jpg 0 850652
+ok agnes-ref images/tcstest/bathroom.jpg 0 1193397
