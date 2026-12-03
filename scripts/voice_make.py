@@ -6,6 +6,6 @@ async def main():
         for i, t in enumerate(J['lines']):
             out = f'voices/{vid}/{i:02d}.mp3'
             if os.path.exists(out) and os.path.exists(f'voices/{vid}/{i:02d}.txt') and open(f'voices/{vid}/{i:02d}.txt').read() == t + J['voice']: continue
-            await edge_tts.Communicate(t, J['voice'], rate=J.get('rate', '+0%')).save(out)
+            await edge_tts.Communicate(t, J['voice'], rate=J.get('rate', '+0%'), pitch=J.get('pitch', '+0Hz')).save(out)
             open(f'voices/{vid}/{i:02d}.txt', 'w').write(t + J['voice']); print('ok', vid, i)
 asyncio.run(main())
