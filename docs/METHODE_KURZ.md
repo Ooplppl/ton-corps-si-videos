@@ -371,3 +371,11 @@ Planches 1 image / 2,5 s sur les 8 vidéos de référence + palette k-means.
 **CsamWcEX6Ak, Claude qui imite le style :** mesurer au lieu de décrire. Cibles : noir pur < 3 %, l'image change sur ~4 images sur 5, caméra qui dérive > 50 % du temps, nouvel élément ~ toutes les 3 s, coupe sèche ~ toutes les 7 s, ~80 % d'aplats (pas 95-99 % : lueurs, dégradés doux, un peu de texture). Toujours regarder sa propre vidéo, pas seulement des images fixes.
 **Outil :** scripts/mesure.py (noir pur, aplats, image qui change, caméra, coupes, saturation).
 Mesures 02/12, refs (8 vidéos) : noir 0-13 %, aplats 76-84 %, image qui change 83-98 %, caméra 20-62 %, coupe toutes les 5-12 s, saturation 70-83 %. Test v5 : 0 / 76 / 99 / 38 / 5 s / 76 → déjà dans la cible sur ces chiffres. L'écart restant = dessin des personnages, métaphores visuelles, mise en scène.
+
+## Analyse v7 de l'animation (03/12, 8 images/s sur 48334, 48585, 48587, 48335)
+- **Entrées** : un élément arrive en glissant depuis le bord de l'écran, ou apparaît en « pop » (échelle 0 → 1,1 → 1), ou est révélé par un cercle (loupe) qui grandit à partir d'un point.
+- **Boucles de vie** : particules qui rebondissent dans une boîte, molécules qui tournent sur place, objets qui ondulent, étoiles qui scintillent, lueurs qui pulsent.
+- **Jeu des personnages** : tout le corps tourne et dérive (chute en spirale), membres qui battent, clignements, yeux qui se ferment, bras qui se lève, bulle de dialogue qui pop.
+- **Changements d'état** : une couleur se répand à l'intérieur d'un objet (cerveau qui devient bleu par zones).
+- **Transitions** : cercle-loupe posé sur un détail, qui grandit jusqu'à remplir l'écran et devient la scène suivante.
+- **Règle** : une action principale claire par plan, mouvement souple avec un léger dépassement, caméra presque fixe pendant l'action.
