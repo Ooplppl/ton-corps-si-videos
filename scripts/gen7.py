@@ -1,0 +1,228 @@
+"""v7 renderer: AI keyframes (Kurzgesagt-like) animated in code: punch-in + camera move per shot, white flash cuts,
+twinkling sparkles, label pills, hook in extreme close-up with big glowing title and a reaction swap, 2-word subtitles,
+voice + ducked vocal pad + SFX. Streams frames straight to ffmpeg (low disk). usage: python3 gen7.py tcs02 [sheet]"""
+import sys, os, json, math, subprocess, numpy as np, cv2
+sys.path.insert(0, '/home/claude/tcs'); sys.path.insert(0, '/home/claude/ton-corps-si-videos/scripts')
+from PIL import Image, ImageDraw, ImageFont, ImageFilter
+R = '/home/claude/ton-corps-si-videos/'; W, H, FPS = 1080, 1920, 30
+V = sys.argv[1]; PL = json.load(open('/home/claude/tcs/plans7.json'))[V]
+LINES = json.load(open(f'{R}voice_jobs/{V}.json'))['lines']
+FONT = '/root/.fonts/baloo.ttf'
+def F(s): return ImageFont.truetype(FONT, max(1, int(s)))
+def clamp01(x): return max(0.0, min(1.0, x))
+def back_out(u, s=1.7): u = clamp01(u) - 1; return u * u * ((s + 1) * u + s) + 1
+def pop(t, t0, n=9): return 0.0 if t < t0 else back_out((t - t0) * FPS / n)
+def sine_io(u): return .5 - .5 * math.cos(math.pi * clamp01(u))
+YEL, WHITE, CY = (247, 228, 119), (255, 255, 255), (166, 239, 240)
+# ---------------------------------------------------------------- voice + word timings
+SR = 16000; GAP = .32
+def dec(f, sr=SR): return np.frombuffer(subprocess.check_output(['ffmpeg', '-v', '0', '-i', f, '-f', 'f32le', '-ac', '1', '-ar', str(sr), '-']), np.float32).copy()
+cache = f'/home/claude/tcs/words_{V}.json'
+if os.path.exists(cache): WT = json.load(open(cache))
+else:
+    from faster_whisper import WhisperModel
+    m = WhisperModel('small', device='cpu', compute_type='int8'); WT = []
+    for i in range(len(LINES)):
+        a = dec(f'{R}voices/{V}/{i:02d}.mp3'); segs, _ = m.transcribe(a, language='fr', word_timestamps=True)
+        WT.append({'dur': len(a) / SR, 'w': [[x.word.strip(), x.start, x.end] for s in segs for x in s.words]})
+    json.dump(WT, open(cache, 'w'))
+T0 = []; t = .15
+for i, wt in enumerate(WT): T0.append(t); t += wt['dur'] + GAP + (.35 if i == 0 else 0)
+T_END = t + .6
+WORDS = []   # script words with times (proportional alignment on whisper tokens)
+for i, wt in enumerate(WT):
+    sw = LINES[i].replace('…', ' ').split(); toks = wt['w'] or [['x', 0, wt['dur']]]
+    ls = np.cumsum([0] + [len(x) + 1 for x in sw]); tl = np.cumsum([0] + [len(x[0]) + 1 for x in toks])
+    for k, x in enumerate(sw):
+        f = ls[k] / ls[-1] * tl[-1]; j = min(len(toks) - 1, int(np.searchsorted(tl, f, 'right') - 1))
+        WORDS.append([i, x, T0[i] + toks[j][1] + (f - tl[j]) / max(1, tl[j + 1] - tl[j]) * (toks[j][2] - toks[j][1])])
+# ---------------------------------------------------------------- shots
+def img(p, z=1.12):
+    im = Image.open(R + 'images/' + p).convert('RGB'); s = max(W / im.width, H / im.height) * z
+    return np.array(im.resize((int(im.width * s), int(im.height * s)), Image.LANCZOS))
+SHOTS = []   # (t0, t1, image path, label, move index)
+for li, row in enumerate(PL['lines'], 1):
+    a, b = T0[li] - GAP / 2, (T0[li + 1] - GAP / 2) if li + 1 < len(T0) else T_END
+    if len(row) == 1: cuts = [a, b]
+    else:   # cut at the word nearest the middle of the line
+        ws = [x[2] for x in WORDS if x[0] == li]; mid = (a + b) / 2; c = min(ws[1:], key=lambda x: abs(x - mid)) - .08 if len(ws) > 1 else mid; cuts = [a, c, b]
+    for k, (p, lab) in enumerate(row): SHOTS.append((cuts[k], cuts[k + 1], p, lab, len(SHOTS)))
+T_HOOK = SHOTS[0][0]
+CACHE = {}
+def get(p):
+    if p not in CACHE:
+        if len(CACHE) > 3: CACHE.pop(next(iter(CACHE)))
+        CACHE[p] = img(p)
+    return CACHE[p]
+
+CLIPS = {}
+def lut_to(src, ref):
+    L = np.zeros((3, 256), np.uint8)
+    for c in range(3):
+        hs = np.bincount(src[..., c].ravel(), minlength=256).cumsum() / src[..., c].size
+        hr = np.bincount(ref[..., c].ravel(), minlength=256).cumsum() / ref[..., c].size
+        L[c] = np.clip(np.searchsorted(hr, hs), 0, 255)
+    return L
+def clip(p):
+    """Wan clip of this keyframe (videos/hfk2/<name>.mp4), colour-locked to the keyframe; None if missing"""
+    n = os.path.basename(p)[:-4]; f = f'{R}videos/hfk2/{n}.mp4'
+    if not os.path.exists(f) or n in BAD: return None
+    if n not in CLIPS:
+        if len(CLIPS) > 1: CLIPS.pop(next(iter(CLIPS)))
+        cap = cv2.VideoCapture(f); fr = []
+        while True:
+            ok, x = cap.read()
+            if not ok: break
+            fr.append(cv2.cvtColor(cv2.resize(x, (W, H)), cv2.COLOR_BGR2RGB))
+        ref = np.array(Image.open(R + 'images/' + p).convert('RGB').resize((W, H)))
+        L = lut_to(fr[0][::4, ::4], ref[::4, ::4]); CLIPS[n] = [np.stack([L[c][x[..., c]] for c in range(3)], -1) for x in fr]
+    return CLIPS[n]
+BAD = set(json.load(open('/home/claude/tcs/bad_clips.json'))) if os.path.exists('/home/claude/tcs/bad_clips.json') else set()
+MOVES = [(1.00, 1.08, 0, 0), (1.10, 1.02, 0, 0), (1.04, 1.06, 0, -70), (1.05, 1.05, 60, 0), (1.04, 1.10, 0, 30), (1.08, 1.03, -50, 0)]
+def cam(arr, z, dx, dy, rot=0.0, cy=.55):
+    M = cv2.getRotationMatrix2D((arr.shape[1] / 2, arr.shape[0] * cy), rot, z)
+    M[0, 2] += (W - arr.shape[1]) / 2 + dx; M[1, 2] += (H - arr.shape[0]) / 2 + dy
+    return cv2.warpAffine(arr, M, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
+# ---------------------------------------------------------------- overlays
+def star(d, x, y, r, col=WHITE):
+    d.polygon([(x, y - r), (x + r * .22, y - r * .22), (x + r, y), (x + r * .22, y + r * .22), (x, y + r), (x - r * .22, y + r * .22), (x - r, y), (x - r * .22, y - r * .22)], fill=col)
+def twinkles(f, t, seed, n=9, ymax=H * .7):
+    d = ImageDraw.Draw(f); rng = np.random.RandomState(seed)
+    for k in range(n):
+        x, y, r0, ph, sp = rng.uniform(50, W - 50), rng.uniform(60, ymax), rng.uniform(12, 30), rng.uniform(0, 6.3), rng.uniform(3, 6)
+        r = r0 * max(0, math.sin(t * sp + ph))
+        if r > 2: star(d, x, y, r)
+def dots(f, t, seed, n=26):
+    d = ImageDraw.Draw(f); rng = np.random.RandomState(seed)
+    for i in range(n):
+        x, y, r, ph = rng.uniform(0, W), rng.uniform(0, H), rng.uniform(2, 5), rng.uniform(0, 6.3); k = .5 + .5 * math.sin(t * 2.2 + ph)
+        yy = (y - 14 * t) % H; d.ellipse((x - r * k, yy - r * k, x + r * k, yy + r * k), fill=YEL if i % 3 == 0 else WHITE)
+def burst(f, x, y, t, t0, r0=150, n=16, col=YEL):
+    u = (t - t0) / .7
+    if not 0 <= u < 1: return
+    d = ImageDraw.Draw(f); e = 1 - (1 - u) ** 3
+    for i in range(n):
+        a = 2 * math.pi * i / n + .3 * (i % 2); r = r0 + 170 * e * (1 + .25 * (i % 3)); s = 9 * (1 - u) + 3
+        for k in range(3):
+            rr = r - k * 26; d.ellipse((x + rr * math.cos(a) - s, y + rr * math.sin(a) - s, x + rr * math.cos(a) + s, y + rr * math.sin(a) + s), fill=col)
+def shock(f, x, y, t, t0, r0, col=YEL, n=12):
+    u = (t - t0) / .45
+    if not 0 <= u < 1: return
+    d = ImageDraw.Draw(f); e = 1 - (1 - u) ** 2
+    for i in range(n):
+        a = 2 * math.pi * i / n + .15; r1 = r0 + 120 * e; L = 80 * (1 - u)
+        d.line((x + r1 * math.cos(a), y + r1 * math.sin(a), x + (r1 + L) * math.cos(a), y + (r1 + L) * math.sin(a)), fill=col, width=12)
+PILLC = [YEL, CY, (255, 170, 200), (180, 255, 170)]
+def pill(f, text, x, y, t0, t, k_i=0):
+    k = pop(t, t0, 9)
+    if k <= 0: return
+    d = ImageDraw.Draw(f); size = 64; ft = F(size * k); tw = d.textlength(text, font=ft); pw, ph = tw + 70 * k, size * 1.55 * k
+    d.rounded_rectangle((x - pw / 2 + 6, y - ph / 2 + 8, x + pw / 2 + 6, y + ph / 2 + 8), radius=ph / 2, fill=(20, 8, 50))
+    d.rounded_rectangle((x - pw / 2, y - ph / 2, x + pw / 2, y + ph / 2), radius=ph / 2, fill=PILLC[k_i % 4]); d.text((x - tw / 2, y - ph / 2 + size * .16 * k), text, font=ft, fill=(40, 14, 60))
+def bubble(f, text, x, y, t0, t, t1=99, size=90):
+    if t < t0 or t > t1: return
+    k = pop(t, t0, 8)
+    d = ImageDraw.Draw(f); ft = F(size * k); tw = d.textlength(text, font=ft); pw, ph = tw + 50 * k, size * 1.6 * k
+    d.rounded_rectangle((x - pw / 2, y - ph / 2, x + pw / 2, y + ph / 2), radius=ph * .4, fill=WHITE)
+    d.polygon([(x - 30 * k, y + ph / 2 - 3), (x - 6 * k, y + ph / 2 - 3), (x - 44 * k, y + ph / 2 + 34 * k)], fill=WHITE)
+    d.text((x - tw / 2, y - ph / 2 + size * .18 * k), text, font=ft, fill=(40, 14, 60))
+def title_lines():
+    ws = LINES[0].replace('…', '').split(); big = ws[-2:] if len(ws[-1]) <= 2 else ws[-1:]
+    rest = ws[:len(ws) - len(big)]; half = (len(rest) + 1) // 2
+    out = [' '.join(rest[:half]), ' '.join(rest[half:]), ' '.join(big)]
+    return [(x.upper(), s, c) for x, s, c in zip(out, (140, 115, 240), ((255, 230, 90), (120, 240, 255), (190, 255, 80))) if x]
+TL = title_lines()
+def big_title(f, t, alpha):
+    if alpha <= .02: return
+    L = Image.new('RGBA', (W, H)); d = ImageDraw.Draw(L); y = 110
+    for i, (txt, sz, col) in enumerate(TL):
+        k = pop(t, .05 + .12 * i, 8); s = sz * k
+        if k <= .02: y += sz; continue
+        ft = F(s); tw = d.textlength(txt, font=ft)
+        if tw > W * .9: ft = F(s * W * .9 / tw); tw = d.textlength(txt, font=ft)
+        x = (W - tw) / 2; wob = 6 * math.sin(t * 7 + i)
+        d.text((x - 14, y + wob), txt, font=ft, fill=(255, 40, 170, 200), stroke_width=int(26 * k), stroke_fill=(255, 40, 170, 140))
+        d.text((x + 14, y + wob), txt, font=ft, fill=(0, 220, 255, 200), stroke_width=int(26 * k), stroke_fill=(0, 220, 255, 140))
+        d.text((x, y + wob), txt, font=ft, fill=col, stroke_width=int(24 * k), stroke_fill=(25, 8, 50)); y += ft.size * .92
+    G = L.filter(ImageFilter.GaussianBlur(26)); f.alpha_composite(Image.fromarray((np.array(G) * [1, 1, 1, .7]).astype(np.uint8)))
+    if alpha < 1: L.putalpha(L.getchannel('A').point(lambda v: int(v * alpha)))
+    f.alpha_composite(L); twinkles(f, t, 5, 14, 700)
+def subtitle(f, t):
+    cur = [x for x in WORDS if x[2] <= t]
+    if not cur or t > cur[-1][2] + .7 or cur[-1][0] == 0: return
+    li = cur[-1][0]; line = [x for x in WORDS if x[0] == li]; k = line.index(cur[-1]); g = k // 2 * 2
+    txt = ' '.join(x[1] for x in line[g:g + 2]).translate(str.maketrans('₀₁₂₃₄₅₆₇₈₉', '0123456789'))
+    d = ImageDraw.Draw(f); ft = F(60); tw = d.textlength(txt, font=ft)
+    d.text(((W - tw) / 2, H * .74), txt, font=ft, fill=WHITE, stroke_width=6, stroke_fill=(20, 8, 40))
+# ---------------------------------------------------------------- hook
+HA, HB = img(PL['hook'][0], 1.0), img(PL['hook'][1], 1.0)
+T_REACT = [x[2] for x in WORDS if x[0] == 0][max(0, len([x for x in WORDS if x[0] == 0]) - 2)]   # reaction on the second-to-last word
+def jolt(t):
+    u = t - T_REACT
+    if not 0 <= u < .6: return 0.0
+    return math.sin(math.pi * clamp01(u / .1)) if u < .1 else math.exp(-(u - .1) * 9) * math.cos((u - .1) * 26) * .4
+def hook(t):
+    react = t >= T_REACT; j = jolt(t)
+    z = 1.05 + .22 * (1 - back_out(t / .35, 2.0)) + .05 * t / T_HOOK + .05 * abs(j)
+    sh = (12 * math.sin(t * 90), 12 * math.cos(t * 77)) if 0 <= t - T_REACT < .15 else (0, 0)
+    f = Image.fromarray(cam(HB if react else HA, z, sh[0], sh[1] - 30 * j, 2.5 * j, .62)).convert('RGBA')
+    burst(f, W / 2, 1300, t, T_REACT, 260, 18); shock(f, W / 2, 1250, t, T_REACT, 420)
+    if 0 <= t - T_REACT < 2 / FPS: f.alpha_composite(Image.new('RGBA', (W, H), (255, 255, 255, 50)))
+    dots(f, t, 9); big_title(f, t, 1 - clamp01((t - (T_HOOK - .45)) / .3))
+    return f
+def frame(t):
+    if t < T_HOOK: f = hook(t)
+    else:
+        s = [x for x in SHOTS if x[0] <= t][-1]; t0, t1, p, lab, mi = s; u = (t - t0) / max(.1, t1 - t0)
+        z0, z1, dx, dy = MOVES[mi % len(MOVES)]; e = sine_io(u)
+        z = z0 + (z1 - z0) * e + .10 * (1 - back_out((t - t0) / .4, 2.2))   # punch-in at the cut
+        cl = clip(p)
+        if cl is not None:   # real animation: play the clip (slowed to fill the shot), camera almost still
+            k = u * (len(cl) - 1); a_, b_ = cl[int(k)], cl[min(len(cl) - 1, int(k) + 1)]; m_ = k - int(k)
+            src = (a_ * (1 - m_) + b_ * m_).astype(np.uint8); z = 1.0 + .03 * e + .06 * (1 - back_out((t - t0) / .4, 2.2))
+            f = Image.fromarray(cam(src, z, 0, 0)).convert('RGBA')
+        else: f = Image.fromarray(cam(get(p), z, dx * e + 5 * math.sin(t * 1.3), dy * e + 4 * math.cos(t * 1.1))).convert('RGBA')
+        dots(f, t, mi + 3, 18); twinkles(f, t, mi + 11, 7)
+        if lab: pill(f, lab, W / 2, 300, t0 + .25, t, mi); burst(f, W / 2, 300, t, t0 + .25, 120, 12)
+        if mi % 2 == 1 and 0 <= t - t0 < 10 / FPS and mi > 0:   # Kurzgesagt-like loupe reveal: the new shot opens in a growing ringed circle
+            prev = SHOTS[mi - 1]; pz = MOVES[(mi - 1) % len(MOVES)]
+            base = Image.fromarray(cam(get(prev[2]), pz[1], pz[2], pz[3])).convert('RGBA'); q = sine_io((t - t0) * FPS / 10); r = 40 + 1250 * q
+            cx, cy = W / 2, H * .5; m = Image.new('L', (W, H), 0); ImageDraw.Draw(m).ellipse((cx - r, cy - r, cx + r, cy + r), fill=255)
+            base.paste(f, (0, 0), m); ImageDraw.Draw(base).ellipse((cx - r, cy - r, cx + r, cy + r), outline=(166, 239, 240), width=18); f = base
+        elif 0 <= t - t0 < 3 / FPS: f.alpha_composite(Image.new('RGBA', (W, H), (255, 255, 255, int(110 * (1 - (t - t0) * FPS / 3)))))
+    subtitle(f, t)
+    return f.convert('RGB')
+# ---------------------------------------------------------------- audio
+def audio(path):
+    from pad import pad_mood, ambience, SR as ASR
+    n = int(T_END * ASR); voice = np.zeros(n); mix = np.zeros(n); rng = np.random.RandomState(1)
+    for i in range(len(WT)):
+        a = dec(f'{R}voices/{V}/{i:02d}.mp3', ASR); k = int(T0[i] * ASR); e = min(n, k + len(a)); voice[k:e] += a[:e - k]
+    env = np.convolve(np.abs(voice), np.ones(int(.25 * ASR)) / int(.25 * ASR), 'same'); duck = np.convolve(np.where(env > .01, .045, .085), np.ones(int(.2 * ASR)) / int(.2 * ASR), 'same')
+    bed = pad_mood(T_END + 1, 'curieux')[:n] * duck + ambience(T_END + 1, 'vent')[:n] * duck * .25
+    def add(t, s_):
+        i = int(max(0, t) * ASR); m_ = min(len(s_), n - i)
+        if m_ > 0: mix[i:i + m_] += s_[:m_]
+    def blip(t, f0=900, d=.12, g=.14): x = np.arange(int(d * ASR)) / ASR; add(t, np.sin(2 * np.pi * (f0 + 1200 * x / d) * x) * np.exp(-x * 40) * g)
+    def whoosh(t, d=.3, g=.12): k = int(d * ASR); add(t, np.convolve(rng.normal(0, 1, k), np.ones(30) / 30, 'same') * np.sin(np.pi * np.arange(k) / k) * g)
+    def thump(t, g=.5): x = np.arange(int(.18 * ASR)) / ASR; add(t, np.sin(2 * np.pi * 55 * x) * np.exp(-x * 25) * g)
+    for k in range(len(TL)): blip(.05 + .12 * k, 600 + 200 * k, g=.1)
+    thump(T_REACT); blip(T_REACT + .02, 1300, g=.1)
+    for t0, t1, p, lab, mi in SHOTS:
+        whoosh(t0 - .12)
+        if lab: blip(t0 + .25, 700 + 100 * (mi % 4))
+    out = voice + bed * .55 + mix; out = out / (np.abs(out).max() + 1e-9) * .9
+    import soundfile as sf; sf.write(path, out.astype(np.float32), ASR)
+if __name__ == '__main__':
+    os.makedirs('/home/claude/out7', exist_ok=True)
+    if len(sys.argv) > 2 and sys.argv[2] == 'sheet':
+        ts = [float(x) for x in sys.argv[3].split(',')] if len(sys.argv) > 3 else [.3, T_REACT + .1] + [(a + b) / 2 for a, b, *_ in SHOTS]
+        tl = [frame(x).resize((180, 320)) for x in ts]; sh = Image.new('RGB', (180 * min(len(tl), 10), 320 * ((len(tl) + 9) // 10)))
+        for k, x in enumerate(tl): sh.paste(x, (180 * (k % 10), 320 * (k // 10)))
+        sh.save(f'/tmp/pp/{V}_sheet.jpg', quality=85); print('ok', round(T_END, 1), 's', len(SHOTS), 'plans')
+    else:
+        wav = f'/tmp/pp/{V}.wav'; audio(wav); out = f'/home/claude/out7/{V}_v7.mp4'
+        p = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-i', wav,
+                              '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '21', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '160k', '-af', 'loudnorm=I=-14:TP=-1.5', '-shortest', out + '.tmp.mp4'], stdin=subprocess.PIPE)
+        for i in range(int(T_END * FPS)): p.stdin.write(np.asarray(frame(i / FPS)).tobytes())
+        p.stdin.close(); p.wait(); os.replace(out + '.tmp.mp4', out); os.remove(wav); print('video ok', out, round(T_END, 1))
