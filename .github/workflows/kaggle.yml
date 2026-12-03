@@ -25,6 +25,6 @@ jobs:
           KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
           KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
           KAGGLE_OWNER: tktpas4
-          KAGGLE_ONLY: hfk2
+          KAGGLE_ONLY: hfk3
           SKIP_WAIT: '1'
-          KAGGLE_MAX: '30'
+          KAGGLE_MAX: '60'

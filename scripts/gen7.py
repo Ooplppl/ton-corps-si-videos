@@ -65,7 +65,8 @@ def lut_to(src, ref):
     return L
 def clip(p):
     """Wan clip of this keyframe (videos/hfk2/<name>.mp4), colour-locked to the keyframe; None if missing"""
-    n = os.path.basename(p)[:-4]; f = f'{R}videos/hfk2/{n}.mp4'
+    n = os.path.basename(p)[:-4]; f = f'{R}videos/hfk3/{n}.mp4'   # Kaggle GPU (12 steps, cleaner) first
+    if not os.path.exists(f): f = f'{R}videos/hfk2/{n}.mp4'
     if not os.path.exists(f) or n in BAD: return None
     if n not in CLIPS:
         if len(CLIPS) > 1: CLIPS.pop(next(iter(CLIPS)))
