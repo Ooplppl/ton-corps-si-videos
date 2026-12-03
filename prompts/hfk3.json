@@ -38,7 +38,7 @@
   },
   "tcs02_07a": {
    "image": "images/hfk2/tcs02_07a.jpg",
-   "prompt": "The two halves of the cut speech-bubble ribbon slowly fall down and fade; the boy blinks twice and tilts his head, confused. His head, face, hair and skin keep exactly the same colours and shape. Animate this exact image like a Kurzgesagt animation: ONE clear main action that matches the description (a character blinks, tilts the head, raises or moves an arm, reacts; objects bounce, wobble like jelly, rotate in place, pop slightly bigger then settle; particles and liquids flow along their path; glows pulse; sparkles twinkle). Smooth, readable, springy motion with a little overshoot. Camera nearly still. Keep EXACTLY the flat vector art style, colours, faces and shapes of the input image in every frame. No new objects, no text, no morphing, no colour change."
+   "prompt": "The boy scratches his head and blinks, looking confused, the question marks bob up and down and pop; his face, hair and clothes keep exactly the same colours and shape. Animate this exact image like a Kurzgesagt animation: ONE clear main action that matches the description (a character blinks, tilts the head, raises or moves an arm, reacts; objects bounce, wobble like jelly, rotate in place, pop slightly bigger then settle; particles and liquids flow along their path; glows pulse; sparkles twinkle). Smooth, readable, springy motion with a little overshoot. Camera nearly still. Keep EXACTLY the flat vector art style, colours, faces and shapes of the input image in every frame. No new objects, no text, no morphing, no colour change."
   },
   "tcs02_08a": {
    "image": "images/hfk2/tcs02_08a.jpg",
