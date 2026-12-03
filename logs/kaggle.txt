@@ -107,3 +107,12 @@ push Kernel version 1 successfully pushed.  Please check progress at https://www
  ⚠ Warning: 'NvidiaTeslaP100' is retired.
   Sessions run on the default GPU (NvidiaTeslaT4) instead.
 
+previous run TKTPAS4/TCS-WAN5B HAS STATUS "KERNELWORKERSTATUS.ERROR"
+ok hfk2 tcs06_07a
+kernel log tail: gpu True Tesla T4
+ok hfk2__tcs06_07a 209 s
+
+status raw: TKTPAS4/TCS-WAN5B HAS STATUS "KERNELWORKERSTATUS.ERROR"
+pending 56
+push Kernel version 2 successfully pushed.  Please check progress at https://www.kaggle.com/code/tktpas4/tcs-wan5b
+ 
