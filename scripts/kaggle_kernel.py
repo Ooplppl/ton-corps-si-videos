@@ -20,7 +20,7 @@ with torch.no_grad():
         pe, ne = pipe.encode_prompt(prompt=j['prompt'], negative_prompt=NEG, do_classifier_free_guidance=True, device=pipe.text_encoder.device)
         EMB[j['out']] = (pe.to('cpu'), ne.to('cpu'))
 pipe.text_encoder = None; gc.collect(); torch.cuda.empty_cache()
-pipe.to('cuda'); pipe.vae.enable_tiling()
+pipe.enable_model_cpu_offload(); pipe.vae.enable_tiling()
 L('loaded, prompts encoded', len(EMB))
 for j in JOBS:
     t = time.time()
