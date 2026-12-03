@@ -50,7 +50,7 @@
   },
   "tcs02_09a": {
    "image": "images/hfk2/tcs02_09a.jpg",
-   "prompt": "The tiny cleaning crew happily back at work cleaning a sparkling pink brain, while the boy from the character reference (dark curly hair, warm brown skin, mustard-yellow sweater, teal trousers, red sneakers, big round eyes, pink blush) sleeps peacefully. Animate this exact image like a Kurzgesagt animation: ONE clear main action that matches the description (a character blinks, tilts the head, raises or moves an arm, reacts; objects bounce, wobble like jelly, rotate in place, pop slightly bigger then settle; particles and liquids flow along their path; glows pulse; sparkles twinkle). Smooth, readable, springy motion with a little overshoot. Camera nearly still. Keep EXACTLY the flat vector art style, colours, faces and shapes of the input image in every frame. No new objects, no text, no morphing, no colour change."
+   "prompt": "The tiny cleaning-crew characters sweep and polish the sparkling pink brain, while the boy sleeps peacefully and breathes slowly; nobody falls, the boy stays in place. Animate this exact image like a Kurzgesagt animation: ONE clear main action that matches the description (a character blinks, tilts the head, raises or moves an arm, reacts; objects bounce, wobble like jelly, rotate in place, pop slightly bigger then settle; particles and liquids flow along their path; glows pulse; sparkles twinkle). Smooth, readable, springy motion with a little overshoot. Camera nearly still. Keep EXACTLY the flat vector art style, colours, faces and shapes of the input image in every frame. No new objects, no text, no morphing, no colour change."
   },
   "tcs02_09b": {
    "image": "images/hfk2/tcs02_09b.jpg",
