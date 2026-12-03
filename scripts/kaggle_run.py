@@ -20,6 +20,7 @@ def collect():
 if user:
     for i in range(300):
         st = status()
+        if os.environ.get('SKIP_WAIT') and 'QUEUED' in st: L('queued too long, replacing it'); break
         if 'RUNNING' in st or 'QUEUED' in st:
             if i % 15 == 0: L('previous run still going', st.strip()[:150])
             time.sleep(60); continue
@@ -45,7 +46,7 @@ src = open('scripts/kaggle_kernel.py').read().replace('__JOBS__', json.dumps(job
 open(f'{k}/anim.py', 'w').write(src)
 slug = 'tcs-wan5b'
 json.dump({'id': f'{user}/{slug}', 'title': slug, 'code_file': 'anim.py', 'language': 'python', 'kernel_type': 'script',
-           'is_private': True, 'enable_gpu': True, 'machine_shape': os.environ.get('KAGGLE_GPU', 'NvidiaTeslaT4'), 'enable_internet': True, 'dataset_sources': [], 'competition_sources': [], 'kernel_sources': []},
+           'is_private': True, 'enable_gpu': True, **({'machine_shape': os.environ['KAGGLE_GPU']} if os.environ.get('KAGGLE_GPU') else {}), 'enable_internet': True, 'dataset_sources': [], 'competition_sources': [], 'kernel_sources': []},
           open(f'{k}/kernel-metadata.json', 'w'))
 r = subprocess.run(['kaggle', 'kernels', 'push', '-p', k], capture_output=True, text=True)
 L('push', r.stdout[-500:], r.stderr[-500:])
