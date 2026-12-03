@@ -138,3 +138,234 @@ status TKTPAS4/TCS-WAN5B HAS STATUS "KERNELWORKERSTATUS.RUNNING"
 running TKTPAS4/TCS-WAN5B HAS STATUS "KERNELWORKERSTATUS.RUNNING"
 status TKTPAS4/TCS-WAN5B HAS STATUS "KERNELWORKERSTATUS.RUNNING"
 running TKTPAS4/TCS-WAN5B HAS STATUS "KERNELWORKERSTATUS.RUNNING"
+status TKTPAS4/TCS-WAN5B HAS STATUS "KERNELWORKERSTATUS.COMPLETE"
+ok hfk3 tcs05_05a
+ok hfk3 tcs06_05b
+ok hfk3 tcs03_02a
+ok hfk3 tcs06_03a
+ok hfk3 tcs04_06a
+ok hfk3 tcs03_05a
+ok hfk3 tcs02_04a
+ok hfk3 tcs02_01a
+ok hfk3 tcs03_02b
+ok hfk3 tcs04_08b
+ok hfk3 tcs02_03a
+ok hfk3 tcs04_08a
+ok hfk3 tcs05_07a
+ok hfk3 tcs04_03a
+ok hfk3 tcs02_08b
+ok hfk3 tcs03_01a
+ok hfk3 tcs03_07a
+ok hfk3 tcs06_08b
+ok hfk3 tcs04_01a
+ok hfk3 tcs05_04b
+ok hfk3 tcs04_04b
+ok hfk3 tcs06_09a
+ok hfk3 tcs04_09a
+ok hfk3 tcs03_07b
+ok hfk3 tcs04_04a
+ok hfk3 tcs02_05a
+ok hfk3 tcs05_06a
+ok hfk3 tcs05_03a
+ok hfk3 tcs04_02a
+ok hfk3 tcs02_02a
+ok hfk3 tcs03_06a
+ok hfk3 tcs02_06a
+ok hfk3 tcs04_05a
+ok hfk3 tcs02_09a
+ok hfk3 tcs03_09a
+ok hfk3 tcs06_07a
+ok hfk3 tcs05_02a
+ok hfk3 tcs04_07a
+ok hfk3 tcs02_07a
+ok hfk3 tcs06_06a
+ok hfk3 tcs05_08a
+ok hfk3 tcs02_03b
+ok hfk3 tcs02_05b
+ok hfk3 tcs05_09a
+ok hfk3 tcs06_05a
+ok hfk3 tcs06_08a
+ok hfk3 tcs03_04a
+ok hfk3 tcs06_04a
+ok hfk3 tcs02_08a
+ok hfk3 tcs02_01b
+ok hfk3 tcs05_01a
+ok hfk3 tcs05_07b
+ok hfk3 tcs02_09b
+ok hfk3 tcs03_03a
+ok hfk3 tcs05_04a
+ok hfk3 tcs03_08a
+kernel log tail: gpu True Tesla T4
+loaded, prompts encoded 56
+ok hfk3__tcs02_01a 171 s
+ok hfk3__tcs02_01b 180 s
+ok hfk3__tcs02_02a 176 s
+ok hfk3__tcs02_03a 175 s
+ok hfk3__tcs02_03b 177 s
+ok hfk3__tcs02_04a 170 s
+ok hfk3__tcs02_05a 172 s
+ok hfk3__tcs02_05b 174 s
+ok hfk3__tcs02_06a 173 s
+ok hfk3__tcs02_07a 173 s
+ok hfk3__tcs02_08a 177 s
+ok hfk3__tcs02_08b 185 s
+ok hfk3__tcs02_09a 174 s
+ok hfk3__tcs02_09b 177 s
+ok hfk3__tcs03_01a 173 s
+ok hfk3__tcs03_02a 171 s
+ok hfk3__tcs03_02b 177 s
+ok hfk3__tcs03_03a 174 s
+ok hfk3__tcs03_04a 173 s
+ok hfk3__tcs03_05a 173 s
+ok hfk3__tcs03_06a 173 s
+ok hfk3__tcs03_07a 172 s
+ok hfk3__tcs03_07b 172 s
+ok hfk3__tcs03_08a 175 s
+ok hfk3__tcs03_09a 176 s
+ok hfk3__tcs04_01a 174 s
+ok hfk3__tcs04_02a 187 s
+ok hfk3__tcs04_03a 180 s
+ok hfk3__tcs04_04a 177 s
+ok hfk3__tcs04_04b 170 s
+ok hfk3__tcs04_05a 173 s
+ok hfk3__tcs04_06a 175 s
+ok hfk3__tcs04_07a 178 s
+ok hfk3__tcs04_08a 173 s
+ok hfk3__tcs04_08b 174 s
+ok hfk3__tcs04_09a 172 s
+ok hfk3__tcs05_01a 175 s
+ok hfk3__tcs05_02a 184 s
+ok hfk3__tcs05_03a 184 s
+ok hfk3__tcs05_04a 182 s
+ok hfk3__tcs05_04b 173 s
+ok hfk3__tcs05_05a 177 s
+ok hfk3__tcs05_06a 171 s
+ok hfk3__tcs05_07a 184 s
+ok hfk3__tcs05_07b 188 s
+ok hfk3__tcs05_08a 175 s
+ok hfk3__tcs05_09a 174 s
+ok hfk3__tcs06_03a 173 s
+ok hfk3__tcs06_04a 171 s
+ok hfk3__tcs06_05a 173 s
+ok hfk3__tcs06_05b 176 s
+ok hfk3__tcs06_06a 171 s
+ok hfk3__tcs06_07a 180 s
+ok hfk3__tcs06_08a 172 s
+ok hfk3__tcs06_08b 172 s
+ok hfk3__tcs06_09a 177 s
+
+ok hfk3 tcs05_05a
+ok hfk3 tcs06_05b
+ok hfk3 tcs03_02a
+ok hfk3 tcs06_03a
+ok hfk3 tcs04_06a
+ok hfk3 tcs03_05a
+ok hfk3 tcs02_04a
+ok hfk3 tcs02_01a
+ok hfk3 tcs03_02b
+ok hfk3 tcs04_08b
+ok hfk3 tcs02_03a
+ok hfk3 tcs04_08a
+ok hfk3 tcs05_07a
+ok hfk3 tcs04_03a
+ok hfk3 tcs02_08b
+ok hfk3 tcs03_01a
+ok hfk3 tcs03_07a
+ok hfk3 tcs06_08b
+ok hfk3 tcs04_01a
+ok hfk3 tcs05_04b
+ok hfk3 tcs04_04b
+ok hfk3 tcs06_09a
+ok hfk3 tcs04_09a
+ok hfk3 tcs03_07b
+ok hfk3 tcs04_04a
+ok hfk3 tcs02_05a
+ok hfk3 tcs05_06a
+ok hfk3 tcs05_03a
+ok hfk3 tcs04_02a
+ok hfk3 tcs02_02a
+ok hfk3 tcs03_06a
+ok hfk3 tcs02_06a
+ok hfk3 tcs04_05a
+ok hfk3 tcs02_09a
+ok hfk3 tcs03_09a
+ok hfk3 tcs06_07a
+ok hfk3 tcs05_02a
+ok hfk3 tcs04_07a
+ok hfk3 tcs02_07a
+ok hfk3 tcs06_06a
+ok hfk3 tcs05_08a
+ok hfk3 tcs02_03b
+ok hfk3 tcs02_05b
+ok hfk3 tcs05_09a
+ok hfk3 tcs06_05a
+ok hfk3 tcs06_08a
+ok hfk3 tcs03_04a
+ok hfk3 tcs06_04a
+ok hfk3 tcs02_08a
+ok hfk3 tcs02_01b
+ok hfk3 tcs05_01a
+ok hfk3 tcs05_07b
+ok hfk3 tcs02_09b
+ok hfk3 tcs03_03a
+ok hfk3 tcs05_04a
+ok hfk3 tcs03_08a
+kernel log tail: gpu True Tesla T4
+loaded, prompts encoded 56
+ok hfk3__tcs02_01a 171 s
+ok hfk3__tcs02_01b 180 s
+ok hfk3__tcs02_02a 176 s
+ok hfk3__tcs02_03a 175 s
+ok hfk3__tcs02_03b 177 s
+ok hfk3__tcs02_04a 170 s
+ok hfk3__tcs02_05a 172 s
+ok hfk3__tcs02_05b 174 s
+ok hfk3__tcs02_06a 173 s
+ok hfk3__tcs02_07a 173 s
+ok hfk3__tcs02_08a 177 s
+ok hfk3__tcs02_08b 185 s
+ok hfk3__tcs02_09a 174 s
+ok hfk3__tcs02_09b 177 s
+ok hfk3__tcs03_01a 173 s
+ok hfk3__tcs03_02a 171 s
+ok hfk3__tcs03_02b 177 s
+ok hfk3__tcs03_03a 174 s
+ok hfk3__tcs03_04a 173 s
+ok hfk3__tcs03_05a 173 s
+ok hfk3__tcs03_06a 173 s
+ok hfk3__tcs03_07a 172 s
+ok hfk3__tcs03_07b 172 s
+ok hfk3__tcs03_08a 175 s
+ok hfk3__tcs03_09a 176 s
+ok hfk3__tcs04_01a 174 s
+ok hfk3__tcs04_02a 187 s
+ok hfk3__tcs04_03a 180 s
+ok hfk3__tcs04_04a 177 s
+ok hfk3__tcs04_04b 170 s
+ok hfk3__tcs04_05a 173 s
+ok hfk3__tcs04_06a 175 s
+ok hfk3__tcs04_07a 178 s
+ok hfk3__tcs04_08a 173 s
+ok hfk3__tcs04_08b 174 s
+ok hfk3__tcs04_09a 172 s
+ok hfk3__tcs05_01a 175 s
+ok hfk3__tcs05_02a 184 s
+ok hfk3__tcs05_03a 184 s
+ok hfk3__tcs05_04a 182 s
+ok hfk3__tcs05_04b 173 s
+ok hfk3__tcs05_05a 177 s
+ok hfk3__tcs05_06a 171 s
+ok hfk3__tcs05_07a 184 s
+ok hfk3__tcs05_07b 188 s
+ok hfk3__tcs05_08a 175 s
+ok hfk3__tcs05_09a 174 s
+ok hfk3__tcs06_03a 173 s
+ok hfk3__tcs06_04a 171 s
+ok hfk3__tcs06_05a 173 s
+ok hfk3__tcs06_05b 176 s
+ok hfk3__tcs06_06a 171 s
+ok hfk3__tcs06_07a 180 s
+ok hfk3__tcs06_08a 172 s
+ok hfk3__tcs06_08b 172 s
+ok hfk3__tcs06_09a 177 s
+
