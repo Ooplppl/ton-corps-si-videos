@@ -42,7 +42,7 @@
   },
   "tcs02_08a": {
    "image": "images/hfk2/tcs02_08a.jpg",
-   "prompt": "A 1960s American lab with simple retro furniture, a teenage boy sitting wide awake on a chair while two scientists in white coats take notes, a calendar on the wall. Animate this exact image like a Kurzgesagt animation: ONE clear main action that matches the description (a character blinks, tilts the head, raises or moves an arm, reacts; objects bounce, wobble like jelly, rotate in place, pop slightly bigger then settle; particles and liquids flow along their path; glows pulse; sparkles twinkle). Smooth, readable, springy motion with a little overshoot. Camera nearly still. Keep EXACTLY the flat vector art style, colours, faces and shapes of the input image in every frame. No new objects, no text, no morphing, no colour change."
+   "prompt": "In a retro 1960s lab, the two scientists in white coats write in their notebooks and nod, the teenage boy on the chair yawns and rubs his eyes. Everyone keeps exactly the same face and clothes. Animate this exact image like a Kurzgesagt animation: ONE clear main action that matches the description (a character blinks, tilts the head, raises or moves an arm, reacts; objects bounce, wobble like jelly, rotate in place, pop slightly bigger then settle; particles and liquids flow along their path; glows pulse; sparkles twinkle). Smooth, readable, springy motion with a little overshoot. Camera nearly still. Keep EXACTLY the flat vector art style, colours, faces and shapes of the input image in every frame. No new objects, no text, no morphing, no colour change."
   },
   "tcs02_08b": {
    "image": "images/hfk2/tcs02_08b.jpg",
