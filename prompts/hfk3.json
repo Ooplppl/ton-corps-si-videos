@@ -38,7 +38,7 @@
   },
   "tcs02_07a": {
    "image": "images/hfk2/tcs02_07a.jpg",
-   "prompt": "The scissors snap shut and cut the speech-bubble ribbon in two, the two halves fall down; the boy blinks and looks confused. His mouth, face and hands stay exactly the same, nothing is put in his mouth. Animate this exact image like a Kurzgesagt animation: ONE clear main action that matches the description (a character blinks, tilts the head, raises or moves an arm, reacts; objects bounce, wobble like jelly, rotate in place, pop slightly bigger then settle; particles and liquids flow along their path; glows pulse; sparkles twinkle). Smooth, readable, springy motion with a little overshoot. Camera nearly still. Keep EXACTLY the flat vector art style, colours, faces and shapes of the input image in every frame. No new objects, no text, no morphing, no colour change."
+   "prompt": "The two halves of the cut speech-bubble ribbon slowly fall down and fade; the boy blinks twice and tilts his head, confused. His head, face, hair and skin keep exactly the same colours and shape. Animate this exact image like a Kurzgesagt animation: ONE clear main action that matches the description (a character blinks, tilts the head, raises or moves an arm, reacts; objects bounce, wobble like jelly, rotate in place, pop slightly bigger then settle; particles and liquids flow along their path; glows pulse; sparkles twinkle). Smooth, readable, springy motion with a little overshoot. Camera nearly still. Keep EXACTLY the flat vector art style, colours, faces and shapes of the input image in every frame. No new objects, no text, no morphing, no colour change."
   },
   "tcs02_08a": {
    "image": "images/hfk2/tcs02_08a.jpg",
@@ -50,7 +50,7 @@
   },
   "tcs02_09a": {
    "image": "images/hfk2/tcs02_09a.jpg",
-   "prompt": "The tiny cleaning-crew characters sweep and polish the sparkling pink brain, while the boy sleeps peacefully and breathes slowly; nobody falls, the boy stays in place. Animate this exact image like a Kurzgesagt animation: ONE clear main action that matches the description (a character blinks, tilts the head, raises or moves an arm, reacts; objects bounce, wobble like jelly, rotate in place, pop slightly bigger then settle; particles and liquids flow along their path; glows pulse; sparkles twinkle). Smooth, readable, springy motion with a little overshoot. Camera nearly still. Keep EXACTLY the flat vector art style, colours, faces and shapes of the input image in every frame. No new objects, no text, no morphing, no colour change."
+   "prompt": "The tiny cleaning-crew characters sweep and polish the glowing pink brain, sparkles twinkle around; the sleeping boy only breathes slowly and smiles, he stays lying in the same place. Animate this exact image like a Kurzgesagt animation: ONE clear main action that matches the description (a character blinks, tilts the head, raises or moves an arm, reacts; objects bounce, wobble like jelly, rotate in place, pop slightly bigger then settle; particles and liquids flow along their path; glows pulse; sparkles twinkle). Smooth, readable, springy motion with a little overshoot. Camera nearly still. Keep EXACTLY the flat vector art style, colours, faces and shapes of the input image in every frame. No new objects, no text, no morphing, no colour change."
   },
   "tcs02_09b": {
    "image": "images/hfk2/tcs02_09b.jpg",
@@ -238,7 +238,7 @@
   },
   "k6": {
    "image": "images/hfk2/k6.jpg",
-   "prompt": "The orange dome muscle bounces like a trampoline and the glowing cyan air bubble flies high up with motion lines, the yellow star flashes. Animate this exact image like a Kurzgesagt animation: ONE clear main action that matches the description (a character blinks, tilts the head, raises or moves an arm, reacts; objects bounce, wobble like jelly, rotate in place, pop slightly bigger then settle; particles and liquids flow along their path; glows pulse; sparkles twinkle). Smooth, readable, springy motion with a little overshoot. Camera nearly still. Keep EXACTLY the flat vector art style, colours, faces and shapes of the input image in every frame. No new objects, no text, no morphing, no colour change."
+   "prompt": "The orange dome muscle with a face dips down once and springs back up like a trampoline, the glowing cyan bubble rises straight up to the top and the yellow star twinkles. The dome keeps exactly its half-moon shape: no legs, no arms, no new parts. Animate this exact image like a Kurzgesagt animation: ONE clear main action that matches the description (a character blinks, tilts the head, raises or moves an arm, reacts; objects bounce, wobble like jelly, rotate in place, pop slightly bigger then settle; particles and liquids flow along their path; glows pulse; sparkles twinkle). Smooth, readable, springy motion with a little overshoot. Camera nearly still. Keep EXACTLY the flat vector art style, colours, faces and shapes of the input image in every frame. No new objects, no text, no morphing, no colour change."
   }
  }
 }
