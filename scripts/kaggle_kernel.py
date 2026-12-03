@@ -10,22 +10,32 @@ JOBS = __JOBS__
 log = open('/kaggle/working/log.txt', 'a')
 def L(*a): print(*a, flush=True); print(*a, file=log, flush=True)
 L('gpu', torch.cuda.is_available(), torch.cuda.get_device_name(0) if torch.cuda.is_available() else '')
-pipe = WanImageToVideoPipeline.from_pretrained('Wan-AI/Wan2.2-TI2V-5B-Diffusers', torch_dtype=torch.float16)
-pipe.enable_model_cpu_offload(); pipe.vae.enable_tiling()
+import gc
 NEG = 'color bleeding, color shift, oversaturated, blurry, deformed, morphing, flicker, 3D render, thick outlines'
+pipe = WanImageToVideoPipeline.from_pretrained('Wan-AI/Wan2.2-TI2V-5B-Diffusers', torch_dtype=torch.float16, low_cpu_mem_usage=True)
+# memory: encode every prompt once on GPU, then drop the big text encoder (it caused the out-of-memory crash)
+pipe.text_encoder.to('cuda:1' if torch.cuda.device_count() > 1 else 'cuda'); EMB = {}
+with torch.no_grad():
+    for j in JOBS:
+        pe, ne = pipe.encode_prompt(prompt=j['prompt'], negative_prompt=NEG, do_classifier_free_guidance=True, device=pipe.text_encoder.device)
+        EMB[j['out']] = (pe.to('cpu'), ne.to('cpu'))
+pipe.text_encoder = None; gc.collect(); torch.cuda.empty_cache()
+pipe.to('cuda'); pipe.vae.enable_tiling()
+L('loaded, prompts encoded', len(EMB))
 for j in JOBS:
     t = time.time()
     try:
         urllib.request.urlretrieve(j['url'], '/tmp/in.jpg')
         img = Image.open('/tmp/in.jpg').convert('RGB').resize((480, 832), Image.LANCZOS)
-        fr = pipe(image=img, prompt=j['prompt'], negative_prompt=NEG, width=480, height=832, num_frames=49, num_inference_steps=12, guidance_scale=3.0,
+        pe, ne = EMB[j['out']]
+        fr = pipe(image=img, prompt_embeds=pe.to('cuda'), negative_prompt_embeds=ne.to('cuda'), width=480, height=832, num_frames=49, num_inference_steps=12, guidance_scale=3.0,
                   generator=torch.Generator().manual_seed(7)).frames[0]
         d = '/tmp/fr'; os.makedirs(d, exist_ok=True)
         for i, f in enumerate(fr):
             a = np.asarray(f); a = (a * 255).round().astype('uint8') if a.dtype != np.uint8 else a
             Image.fromarray(a).resize((1108, 1920), Image.LANCZOS).filter(ImageFilter.UnsharpMask(radius=2, percent=80, threshold=2)).crop((14, 0, 1094, 1920)).save(f'{d}/{i:04d}.png')
         subprocess.run([FF, '-y', '-loglevel', 'error', '-framerate', '24', '-i', f'{d}/%04d.png', '-c:v', 'libx264', '-crf', '16', '-pix_fmt', 'yuv420p', f"/kaggle/working/{j['out']}.mp4"], check=True)
-        L('ok', j['out'], round(time.time() - t), 's')
+        L('ok', j['out'], round(time.time() - t), 's'); del fr; gc.collect(); torch.cuda.empty_cache()
     except Exception as e:
         L('err', j['out'], repr(e)[:300])
 # r2

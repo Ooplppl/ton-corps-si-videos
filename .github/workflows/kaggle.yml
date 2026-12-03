@@ -27,5 +27,4 @@ jobs:
           KAGGLE_OWNER: tktpas4
           KAGGLE_ONLY: hfk2
           SKIP_WAIT: '1'
-          KAGGLE_GPU: NvidiaTeslaP100
           KAGGLE_MAX: '30'
