@@ -223,6 +223,22 @@
   "tcs06_09a": {
    "image": "images/hfk2/tcs06_09a.jpg",
    "prompt": "the boy from the character reference (dark curly hair, warm brown skin, mustard-yellow sweater, teal trousers, red sneakers, big round eyes, pink blush) jumping out from behind a door to scare his friend, playful, the friend jumps in surprise, both laughing. Animate this exact image like a Kurzgesagt animation: ONE clear main action that matches the description (a character blinks, tilts the head, raises or moves an arm, reacts; objects bounce, wobble like jelly, rotate in place, pop slightly bigger then settle; particles and liquids flow along their path; glows pulse; sparkles twinkle). Smooth, readable, springy motion with a little overshoot. Camera nearly still. Keep EXACTLY the flat vector art style, colours, faces and shapes of the input image in every frame. No new objects, no text, no morphing, no colour change."
+  },
+  "k2": {
+   "image": "images/hfk2/k2.jpg",
+   "prompt": "The glowing pink lungs inside the dark silhouette slowly inflate and deflate like breathing, the pink glow pulses. Animate this exact image like a Kurzgesagt animation: ONE clear main action that matches the description (a character blinks, tilts the head, raises or moves an arm, reacts; objects bounce, wobble like jelly, rotate in place, pop slightly bigger then settle; particles and liquids flow along their path; glows pulse; sparkles twinkle). Smooth, readable, springy motion with a little overshoot. Camera nearly still. Keep EXACTLY the flat vector art style, colours, faces and shapes of the input image in every frame. No new objects, no text, no morphing, no colour change."
+  },
+  "k3": {
+   "image": "images/hfk2/k3.jpg",
+   "prompt": "The orange dome-shaped muscle with a cute face blinks, smiles and wobbles softly like jelly under the breathing pink lungs. Animate this exact image like a Kurzgesagt animation: ONE clear main action that matches the description (a character blinks, tilts the head, raises or moves an arm, reacts; objects bounce, wobble like jelly, rotate in place, pop slightly bigger then settle; particles and liquids flow along their path; glows pulse; sparkles twinkle). Smooth, readable, springy motion with a little overshoot. Camera nearly still. Keep EXACTLY the flat vector art style, colours, faces and shapes of the input image in every frame. No new objects, no text, no morphing, no colour change."
+  },
+  "k5": {
+   "image": "images/hfk2/k5.jpg",
+   "prompt": "The orange dome-shaped muscle with a worried face trembles faster and faster, eyebrows raised, the lungs above glow. Animate this exact image like a Kurzgesagt animation: ONE clear main action that matches the description (a character blinks, tilts the head, raises or moves an arm, reacts; objects bounce, wobble like jelly, rotate in place, pop slightly bigger then settle; particles and liquids flow along their path; glows pulse; sparkles twinkle). Smooth, readable, springy motion with a little overshoot. Camera nearly still. Keep EXACTLY the flat vector art style, colours, faces and shapes of the input image in every frame. No new objects, no text, no morphing, no colour change."
+  },
+  "k6": {
+   "image": "images/hfk2/k6.jpg",
+   "prompt": "The orange dome muscle bounces like a trampoline and the glowing cyan air bubble flies high up with motion lines, the yellow star flashes. Animate this exact image like a Kurzgesagt animation: ONE clear main action that matches the description (a character blinks, tilts the head, raises or moves an arm, reacts; objects bounce, wobble like jelly, rotate in place, pop slightly bigger then settle; particles and liquids flow along their path; glows pulse; sparkles twinkle). Smooth, readable, springy motion with a little overshoot. Camera nearly still. Keep EXACTLY the flat vector art style, colours, faces and shapes of the input image in every frame. No new objects, no text, no morphing, no colour change."
   }
  }
 }
