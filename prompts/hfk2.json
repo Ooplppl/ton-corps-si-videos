@@ -38,7 +38,7 @@
   },
   "tcs02_07a": {
    "image": "images/hfk2/tcs02_07a.jpg",
-   "prompt": "the boy from the character reference (dark curly hair, warm brown skin, mustard-yellow sweater, teal trousers, red sneakers, big round eyes, pink blush) talking, a speech-bubble ribbon coming out of his mouth is cut in half by a pair of scissors, confused face. Animate this exact image like a Kurzgesagt animation: ONE clear main action that matches the description (a character blinks, tilts the head, raises or moves an arm, reacts; objects bounce, wobble like jelly, rotate in place, pop slightly bigger then settle; particles and liquids flow along their path; glows pulse; sparkles twinkle). Smooth, readable, springy motion with a little overshoot. Camera nearly still. Keep EXACTLY the flat vector art style, colours, faces and shapes of the input image in every frame. No new objects, no text, no morphing, no colour change."
+   "prompt": "The scissors snap shut and cut the speech-bubble ribbon in two, the two halves fall down; the boy blinks and looks confused. His mouth, face and hands stay exactly the same, nothing is put in his mouth. Animate this exact image like a Kurzgesagt animation: ONE clear main action that matches the description (a character blinks, tilts the head, raises or moves an arm, reacts; objects bounce, wobble like jelly, rotate in place, pop slightly bigger then settle; particles and liquids flow along their path; glows pulse; sparkles twinkle). Smooth, readable, springy motion with a little overshoot. Camera nearly still. Keep EXACTLY the flat vector art style, colours, faces and shapes of the input image in every frame. No new objects, no text, no morphing, no colour change."
   },
   "tcs02_08a": {
    "image": "images/hfk2/tcs02_08a.jpg",
