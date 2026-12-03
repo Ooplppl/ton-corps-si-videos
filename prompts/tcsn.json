@@ -1,0 +1,469 @@
+{
+ "engine": "agnes",
+ "size": [
+  768,
+  1344
+ ],
+ "style": "",
+ "img_ver": "n1",
+ "pause": 20,
+ "chars": {},
+ "images": {
+  "ref_TCS02H": {
+   "prompt": "EXTREME close-up of the face of the boy from the character reference (dark curly hair, warm brown skin, mustard-yellow sweater, teal trousers, red sneakers, big round eyes, pink blush), the face fills most of the frame and is cropped by the bottom edge, placed in the lower two thirds, empty space at the top third for a title; it is night, his eyes are wide open with dark circles, lit by the cold blue glow of a phone; behind him a busy colourful night background: deep violet with swirling magenta and cyan shapes, a glowing moon and many sparkle stars. Kurzgesagt-like vertical 9:16 science-explainer illustration in exactly the drawing style of the reference images (style only, never copy their subjects or any text): flat vector colour fills with one darker cel-shading tone, soft glows and light halos around important elements, gentle gradients in the background, tiny glowing dots and four-pointed sparkle stars, rich saturated colours (deep navy and violet, coral pink, orange, pale yellow, mint, cyan), busy colourful composition, the main subject BIG in the frame, never pure black, no outlines, no text, no letters, no numbers, no watermark.",
+   "refs": [
+    "A",
+    "AH",
+    "H1"
+   ]
+  },
+  "tcs02_h2": {
+   "prompt": "The same extreme close-up as the first reference image (same boy, same framing, same background), now yawning hugely with eyes squeezed shut, a tiny tear of tiredness. Kurzgesagt-like vertical 9:16 science-explainer illustration in exactly the drawing style of the reference images (style only, never copy their subjects or any text): flat vector colour fills with one darker cel-shading tone, soft glows and light halos around important elements, gentle gradients in the background, tiny glowing dots and four-pointed sparkle stars, rich saturated colours (deep navy and violet, coral pink, orange, pale yellow, mint, cyan), busy colourful composition, the main subject BIG in the frame, never pure black, no outlines, no text, no letters, no numbers, no watermark.",
+   "refs": [
+    "TCS02H",
+    "A",
+    "H1"
+   ]
+  },
+  "tcs02_01a": {
+   "prompt": "Inside a dark navy head silhouette in side view, a big glowing pink brain; tiny cute round cleaning-crew characters with brooms and mops sweep glowing yellow waste particles out of it. Kurzgesagt-like vertical 9:16 science-explainer illustration in exactly the drawing style of the reference images (style only, never copy their subjects or any text): flat vector colour fills with one darker cel-shading tone, soft glows and light halos around important elements, gentle gradients in the background, tiny glowing dots and four-pointed sparkle stars, rich saturated colours (deep navy and violet, coral pink, orange, pale yellow, mint, cyan), busy colourful composition, the main subject BIG in the frame, never pure black, no outlines, no text, no letters, no numbers, no watermark.",
+   "refs": [
+    "H2",
+    "H1"
+   ]
+  },
+  "tcs02_01b": {
+   "prompt": "Close-up: the cute cleaning-crew bubbles push carts of glowing yellow waste along glowing cyan channels out of the pink brain, cheerful. Kurzgesagt-like vertical 9:16 science-explainer illustration in exactly the drawing style of the reference images (style only, never copy their subjects or any text): flat vector colour fills with one darker cel-shading tone, soft glows and light halos around important elements, gentle gradients in the background, tiny glowing dots and four-pointed sparkle stars, rich saturated colours (deep navy and violet, coral pink, orange, pale yellow, mint, cyan), busy colourful composition, the main subject BIG in the frame, never pure black, no outlines, no text, no letters, no numbers, no watermark.",
+   "refs": [
+    "H2",
+    "H1"
+   ]
+  },
+  "tcs02_02a": {
+   "prompt": "the boy from the character reference (dark curly hair, warm brown skin, mustard-yellow sweater, teal trousers, red sneakers, big round eyes, pink blush) lying in bed at night wide awake under a magenta blanket, phone light on his face; outside the bedroom door the tiny cleaning crew waits, locked out, sad. Kurzgesagt-like vertical 9:16 science-explainer illustration in exactly the drawing style of the reference images (style only, never copy their subjects or any text): flat vector colour fills with one darker cel-shading tone, soft glows and light halos around important elements, gentle gradients in the background, tiny glowing dots and four-pointed sparkle stars, rich saturated colours (deep navy and violet, coral pink, orange, pale yellow, mint, cyan), busy colourful composition, the main subject BIG in the frame, never pure black, no outlines, no text, no letters, no numbers, no watermark.",
+   "refs": [
+    "A",
+    "H1"
+   ]
+  },
+  "tcs02_03a": {
+   "prompt": "the boy from the character reference (dark curly hair, warm brown skin, mustard-yellow sweater, teal trousers, red sneakers, big round eyes, pink blush) at a desk at night, slumped, eyes half closed, a glowing desk lamp, an open book, slow snail crawling on the desk. Kurzgesagt-like vertical 9:16 science-explainer illustration in exactly the drawing style of the reference images (style only, never copy their subjects or any text): flat vector colour fills with one darker cel-shading tone, soft glows and light halos around important elements, gentle gradients in the background, tiny glowing dots and four-pointed sparkle stars, rich saturated colours (deep navy and violet, coral pink, orange, pale yellow, mint, cyan), busy colourful composition, the main subject BIG in the frame, never pure black, no outlines, no text, no letters, no numbers, no watermark.",
+   "refs": [
+    "A",
+    "H1"
+   ]
+  },
+  "tcs02_03b": {
+   "prompt": "Close-up of an open book whose lines are drawn as blurry wavy squiggles going round in circles, a confused swirl above it (no letters). Kurzgesagt-like vertical 9:16 science-explainer illustration in exactly the drawing style of the reference images (style only, never copy their subjects or any text): flat vector colour fills with one darker cel-shading tone, soft glows and light halos around important elements, gentle gradients in the background, tiny glowing dots and four-pointed sparkle stars, rich saturated colours (deep navy and violet, coral pink, orange, pale yellow, mint, cyan), busy colourful composition, the main subject BIG in the frame, never pure black, no outlines, no text, no letters, no numbers, no watermark.",
+   "refs": [
+    "H2",
+    "H1"
+   ]
+  },
+  "tcs02_04a": {
+   "prompt": "A pink brain with a small glowing red-orange emotional character inside it bouncing wildly, one half laughing, the other half angry, sparks flying. Kurzgesagt-like vertical 9:16 science-explainer illustration in exactly the drawing style of the reference images (style only, never copy their subjects or any text): flat vector colour fills with one darker cel-shading tone, soft glows and light halos around important elements, gentle gradients in the background, tiny glowing dots and four-pointed sparkle stars, rich saturated colours (deep navy and violet, coral pink, orange, pale yellow, mint, cyan), busy colourful composition, the main subject BIG in the frame, never pure black, no outlines, no text, no letters, no numbers, no watermark.",
+   "refs": [
+    "H2",
+    "H1"
+   ]
+  },
+  "tcs02_05a": {
+   "prompt": "A pink brain seen as a city at night whose lights switch off in patches, dark spots spreading. Kurzgesagt-like vertical 9:16 science-explainer illustration in exactly the drawing style of the reference images (style only, never copy their subjects or any text): flat vector colour fills with one darker cel-shading tone, soft glows and light halos around important elements, gentle gradients in the background, tiny glowing dots and four-pointed sparkle stars, rich saturated colours (deep navy and violet, coral pink, orange, pale yellow, mint, cyan), busy colourful composition, the main subject BIG in the frame, never pure black, no outlines, no text, no letters, no numbers, no watermark.",
+   "refs": [
+    "H2",
+    "H1"
+   ]
+  },
+  "tcs02_05b": {
+   "prompt": "the boy from the character reference (dark curly hair, warm brown skin, mustard-yellow sweater, teal trousers, red sneakers, big round eyes, pink blush) sitting, his head nodding forward, eyes closing for a second, a little glowing power-off symbol above his head. Kurzgesagt-like vertical 9:16 science-explainer illustration in exactly the drawing style of the reference images (style only, never copy their subjects or any text): flat vector colour fills with one darker cel-shading tone, soft glows and light halos around important elements, gentle gradients in the background, tiny glowing dots and four-pointed sparkle stars, rich saturated colours (deep navy and violet, coral pink, orange, pale yellow, mint, cyan), busy colourful composition, the main subject BIG in the frame, never pure black, no outlines, no text, no letters, no numbers, no watermark.",
+   "refs": [
+    "A",
+    "H1"
+   ]
+  },
+  "tcs02_06a": {
+   "prompt": "Dark bedroom, the boy from the character reference (dark curly hair, warm brown skin, mustard-yellow sweater, teal trousers, red sneakers, big round eyes, pink blush) looking worried at the corners where soft purple shadow shapes seem to move, cute not scary. Kurzgesagt-like vertical 9:16 science-explainer illustration in exactly the drawing style of the reference images (style only, never copy their subjects or any text): flat vector colour fills with one darker cel-shading tone, soft glows and light halos around important elements, gentle gradients in the background, tiny glowing dots and four-pointed sparkle stars, rich saturated colours (deep navy and violet, coral pink, orange, pale yellow, mint, cyan), busy colourful composition, the main subject BIG in the frame, never pure black, no outlines, no text, no letters, no numbers, no watermark.",
+   "refs": [
+    "A",
+    "H1"
+   ]
+  },
+  "tcs02_07a": {
+   "prompt": "the boy from the character reference (dark curly hair, warm brown skin, mustard-yellow sweater, teal trousers, red sneakers, big round eyes, pink blush) talking, a speech-bubble ribbon coming out of his mouth is cut in half by a pair of scissors, confused face. Kurzgesagt-like vertical 9:16 science-explainer illustration in exactly the drawing style of the reference images (style only, never copy their subjects or any text): flat vector colour fills with one darker cel-shading tone, soft glows and light halos around important elements, gentle gradients in the background, tiny glowing dots and four-pointed sparkle stars, rich saturated colours (deep navy and violet, coral pink, orange, pale yellow, mint, cyan), busy colourful composition, the main subject BIG in the frame, never pure black, no outlines, no text, no letters, no numbers, no watermark.",
+   "refs": [
+    "A",
+    "H1"
+   ]
+  },
+  "tcs02_08a": {
+   "prompt": "A 1960s American lab with simple retro furniture, a teenage boy sitting wide awake on a chair while two scientists in white coats take notes, a calendar on the wall. Kurzgesagt-like vertical 9:16 science-explainer illustration in exactly the drawing style of the reference images (style only, never copy their subjects or any text): flat vector colour fills with one darker cel-shading tone, soft glows and light halos around important elements, gentle gradients in the background, tiny glowing dots and four-pointed sparkle stars, rich saturated colours (deep navy and violet, coral pink, orange, pale yellow, mint, cyan), busy colourful composition, the main subject BIG in the frame, never pure black, no outlines, no text, no letters, no numbers, no watermark.",
+   "refs": [
+    "A",
+    "H1"
+   ]
+  },
+  "tcs02_08b": {
+   "prompt": "A big wall calendar with pages flying off one after another, a tired cartoon moon next to it. Kurzgesagt-like vertical 9:16 science-explainer illustration in exactly the drawing style of the reference images (style only, never copy their subjects or any text): flat vector colour fills with one darker cel-shading tone, soft glows and light halos around important elements, gentle gradients in the background, tiny glowing dots and four-pointed sparkle stars, rich saturated colours (deep navy and violet, coral pink, orange, pale yellow, mint, cyan), busy colourful composition, the main subject BIG in the frame, never pure black, no outlines, no text, no letters, no numbers, no watermark.",
+   "refs": [
+    "H2",
+    "H1"
+   ]
+  },
+  "tcs02_09a": {
+   "prompt": "The tiny cleaning crew happily back at work cleaning a sparkling pink brain, while the boy from the character reference (dark curly hair, warm brown skin, mustard-yellow sweater, teal trousers, red sneakers, big round eyes, pink blush) sleeps peacefully. Kurzgesagt-like vertical 9:16 science-explainer illustration in exactly the drawing style of the reference images (style only, never copy their subjects or any text): flat vector colour fills with one darker cel-shading tone, soft glows and light halos around important elements, gentle gradients in the background, tiny glowing dots and four-pointed sparkle stars, rich saturated colours (deep navy and violet, coral pink, orange, pale yellow, mint, cyan), busy colourful composition, the main subject BIG in the frame, never pure black, no outlines, no text, no letters, no numbers, no watermark.",
+   "refs": [
+    "A",
+    "H1"
+   ]
+  },
+  "tcs02_09b": {
+   "prompt": "Cosy bedroom at night, the boy from the character reference (dark curly hair, warm brown skin, mustard-yellow sweater, teal trousers, red sneakers, big round eyes, pink blush) sleeping with a smile under a magenta blanket, a smiling moon and stars through the round window. Kurzgesagt-like vertical 9:16 science-explainer illustration in exactly the drawing style of the reference images (style only, never copy their subjects or any text): flat vector colour fills with one darker cel-shading tone, soft glows and light halos around important elements, gentle gradients in the background, tiny glowing dots and four-pointed sparkle stars, rich saturated colours (deep navy and violet, coral pink, orange, pale yellow, mint, cyan), busy colourful composition, the main subject BIG in the frame, never pure black, no outlines, no text, no letters, no numbers, no watermark.",
+   "refs": [
+    "A",
+    "H1"
+   ]
+  },
+  "ref_TCS03H": {
+   "prompt": "EXTREME close-up of the face of the boy from the character reference (dark curly hair, warm brown skin, mustard-yellow sweater, teal trousers, red sneakers, big round eyes, pink blush), the face fills most of the frame and is cropped by the bottom edge, placed in the lower two thirds, empty space at the top third for a title; he presses both hands on his belly and blushes, embarrassed, in a colourful classroom background with a green board, swirling cyan and magenta shapes and sparkles. Kurzgesagt-like vertical 9:16 science-explainer illustration in exactly the drawing style of the reference images (style only, never copy their subjects or any text): flat vector colour fills with one darker cel-shading tone, soft glows and light halos around important elements, gentle gradients in the background, tiny glowing dots and four-pointed sparkle stars, rich saturated colours (deep navy and violet, coral pink, orange, pale yellow, mint, cyan), busy colourful composition, the main subject BIG in the frame, never pure black, no outlines, no text, no letters, no numbers, no watermark.",
+   "refs": [
+    "A",
+    "AH",
+    "H1"
+   ]
+  },
+  "tcs03_h2": {
+   "prompt": "The same extreme close-up as the first reference image (same boy, same framing, same background), eyes popping wide, big glowing yellow sound waves coming from his belly. Kurzgesagt-like vertical 9:16 science-explainer illustration in exactly the drawing style of the reference images (style only, never copy their subjects or any text): flat vector colour fills with one darker cel-shading tone, soft glows and light halos around important elements, gentle gradients in the background, tiny glowing dots and four-pointed sparkle stars, rich saturated colours (deep navy and violet, coral pink, orange, pale yellow, mint, cyan), busy colourful composition, the main subject BIG in the frame, never pure black, no outlines, no text, no letters, no numbers, no watermark.",
+   "refs": [
+    "TCS03H",
+    "A",
+    "H1"
+   ]
+  },
+  "tcs03_01a": {
+   "prompt": "Front view of the boy from the character reference (dark curly hair, warm brown skin, mustard-yellow sweater, teal trousers, red sneakers, big round eyes, pink blush)'s torso as a dark navy silhouette, inside it a glowing pink stomach holding a tiny broom, sparkles. Kurzgesagt-like vertical 9:16 science-explainer illustration in exactly the drawing style of the reference images (style only, never copy their subjects or any text): flat vector colour fills with one darker cel-shading tone, soft glows and light halos around important elements, gentle gradients in the background, tiny glowing dots and four-pointed sparkle stars, rich saturated colours (deep navy and violet, coral pink, orange, pale yellow, mint, cyan), busy colourful composition, the main subject BIG in the frame, never pure black, no outlines, no text, no letters, no numbers, no watermark.",
+   "refs": [
+    "A",
+    "H1"
+   ]
+  },
+  "tcs03_02a": {
+   "prompt": "Inside a dark navy torso silhouette: a glowing pink stomach and a coiled orange intestine; a bright glowing band, a wave of squeezing, travels along them. Kurzgesagt-like vertical 9:16 science-explainer illustration in exactly the drawing style of the reference images (style only, never copy their subjects or any text): flat vector colour fills with one darker cel-shading tone, soft glows and light halos around important elements, gentle gradients in the background, tiny glowing dots and four-pointed sparkle stars, rich saturated colours (deep navy and violet, coral pink, orange, pale yellow, mint, cyan), busy colourful composition, the main subject BIG in the frame, never pure black, no outlines, no text, no letters, no numbers, no watermark.",
+   "refs": [
+    "H2",
+    "H1"
+   ]
+  },
+  "tcs03_02b": {
+   "prompt": "Close-up of a pink tube-shaped intestine with a glowing ring squeezing it, pushing forward like a wave. Kurzgesagt-like vertical 9:16 science-explainer illustration in exactly the drawing style of the reference images (style only, never copy their subjects or any text): flat vector colour fills with one darker cel-shading tone, soft glows and light halos around important elements, gentle gradients in the background, tiny glowing dots and four-pointed sparkle stars, rich saturated colours (deep navy and violet, coral pink, orange, pale yellow, mint, cyan), busy colourful composition, the main subject BIG in the frame, never pure black, no outlines, no text, no letters, no numbers, no watermark.",
+   "refs": [
+    "H2",
+    "H1"
+   ]
+  },
+  "tcs03_03a": {
+   "prompt": "Inside a pink tube, a giant cute broom sweeps crumbs and small bits forward, dust sparkles. Kurzgesagt-like vertical 9:16 science-explainer illustration in exactly the drawing style of the reference images (style only, never copy their subjects or any text): flat vector colour fills with one darker cel-shading tone, soft glows and light halos around important elements, gentle gradients in the background, tiny glowing dots and four-pointed sparkle stars, rich saturated colours (deep navy and violet, coral pink, orange, pale yellow, mint, cyan), busy colourful composition, the main subject BIG in the frame, never pure black, no outlines, no text, no letters, no numbers, no watermark.",
+   "refs": [
+    "H2",
+    "H1"
+   ]
+  },
+  "tcs03_04a": {
+   "prompt": "Inside a mostly empty pink intestine tube: only big round air bubbles and a little puddle of liquid. Kurzgesagt-like vertical 9:16 science-explainer illustration in exactly the drawing style of the reference images (style only, never copy their subjects or any text): flat vector colour fills with one darker cel-shading tone, soft glows and light halos around important elements, gentle gradients in the background, tiny glowing dots and four-pointed sparkle stars, rich saturated colours (deep navy and violet, coral pink, orange, pale yellow, mint, cyan), busy colourful composition, the main subject BIG in the frame, never pure black, no outlines, no text, no letters, no numbers, no watermark.",
+   "refs": [
+    "H2",
+    "H1"
+   ]
+  },
+  "tcs03_05a": {
+   "prompt": "the boy from the character reference (dark curly hair, warm brown skin, mustard-yellow sweater, teal trousers, red sneakers, big round eyes, pink blush) blowing across the mouth of an empty glass bottle, glowing sound waves coming out of the bottle. Kurzgesagt-like vertical 9:16 science-explainer illustration in exactly the drawing style of the reference images (style only, never copy their subjects or any text): flat vector colour fills with one darker cel-shading tone, soft glows and light halos around important elements, gentle gradients in the background, tiny glowing dots and four-pointed sparkle stars, rich saturated colours (deep navy and violet, coral pink, orange, pale yellow, mint, cyan), busy colourful composition, the main subject BIG in the frame, never pure black, no outlines, no text, no letters, no numbers, no watermark.",
+   "refs": [
+    "A",
+    "H1"
+   ]
+  },
+  "tcs03_06a": {
+   "prompt": "A pink stomach full of colourful food pieces (bread, apple, rice), tiny sound waves fading, muffled. Kurzgesagt-like vertical 9:16 science-explainer illustration in exactly the drawing style of the reference images (style only, never copy their subjects or any text): flat vector colour fills with one darker cel-shading tone, soft glows and light halos around important elements, gentle gradients in the background, tiny glowing dots and four-pointed sparkle stars, rich saturated colours (deep navy and violet, coral pink, orange, pale yellow, mint, cyan), busy colourful composition, the main subject BIG in the frame, never pure black, no outlines, no text, no letters, no numbers, no watermark.",
+   "refs": [
+    "H2",
+    "H1"
+   ]
+  },
+  "tcs03_07a": {
+   "prompt": "A pink stomach character sending a small glowing capsule messenger flying up a glowing path towards a brain. Kurzgesagt-like vertical 9:16 science-explainer illustration in exactly the drawing style of the reference images (style only, never copy their subjects or any text): flat vector colour fills with one darker cel-shading tone, soft glows and light halos around important elements, gentle gradients in the background, tiny glowing dots and four-pointed sparkle stars, rich saturated colours (deep navy and violet, coral pink, orange, pale yellow, mint, cyan), busy colourful composition, the main subject BIG in the frame, never pure black, no outlines, no text, no letters, no numbers, no watermark.",
+   "refs": [
+    "H2",
+    "H1"
+   ]
+  },
+  "tcs03_07b": {
+   "prompt": "A pink brain character receiving the glowing message, dreaming of a plate of food (bread, apple, soup) in a thought bubble. Kurzgesagt-like vertical 9:16 science-explainer illustration in exactly the drawing style of the reference images (style only, never copy their subjects or any text): flat vector colour fills with one darker cel-shading tone, soft glows and light halos around important elements, gentle gradients in the background, tiny glowing dots and four-pointed sparkle stars, rich saturated colours (deep navy and violet, coral pink, orange, pale yellow, mint, cyan), busy colourful composition, the main subject BIG in the frame, never pure black, no outlines, no text, no letters, no numbers, no watermark.",
+   "refs": [
+    "H2",
+    "H1"
+   ]
+  },
+  "tcs03_08a": {
+   "prompt": "A very long coiled pink small intestine stretched across the frame next to the boy from the character reference (dark curly hair, warm brown skin, mustard-yellow sweater, teal trousers, red sneakers, big round eyes, pink blush) holding a long measuring tape, amazed. Kurzgesagt-like vertical 9:16 science-explainer illustration in exactly the drawing style of the reference images (style only, never copy their subjects or any text): flat vector colour fills with one darker cel-shading tone, soft glows and light halos around important elements, gentle gradients in the background, tiny glowing dots and four-pointed sparkle stars, rich saturated colours (deep navy and violet, coral pink, orange, pale yellow, mint, cyan), busy colourful composition, the main subject BIG in the frame, never pure black, no outlines, no text, no letters, no numbers, no watermark.",
+   "refs": [
+    "A",
+    "H1"
+   ]
+  },
+  "tcs03_09a": {
+   "prompt": "the boy from the character reference (dark curly hair, warm brown skin, mustard-yellow sweater, teal trousers, red sneakers, big round eyes, pink blush) in a colourful classroom, his belly glowing with a small broom icon, smiling confidently while classmates turn around. Kurzgesagt-like vertical 9:16 science-explainer illustration in exactly the drawing style of the reference images (style only, never copy their subjects or any text): flat vector colour fills with one darker cel-shading tone, soft glows and light halos around important elements, gentle gradients in the background, tiny glowing dots and four-pointed sparkle stars, rich saturated colours (deep navy and violet, coral pink, orange, pale yellow, mint, cyan), busy colourful composition, the main subject BIG in the frame, never pure black, no outlines, no text, no letters, no numbers, no watermark.",
+   "refs": [
+    "A",
+    "H1"
+   ]
+  },
+  "ref_TCS04H": {
+   "prompt": "EXTREME close-up of the face of the boy from the character reference (dark curly hair, warm brown skin, mustard-yellow sweater, teal trousers, red sneakers, big round eyes, pink blush), the face fills most of the frame and is cropped by the bottom edge, placed in the lower two thirds, empty space at the top third for a title; he is holding his breath, cheeks puffed like a balloon, pinching his nose, eyes wide; behind him a colourful underwater-like background with big cyan bubbles, swirling blue and magenta shapes and sparkles. Kurzgesagt-like vertical 9:16 science-explainer illustration in exactly the drawing style of the reference images (style only, never copy their subjects or any text): flat vector colour fills with one darker cel-shading tone, soft glows and light halos around important elements, gentle gradients in the background, tiny glowing dots and four-pointed sparkle stars, rich saturated colours (deep navy and violet, coral pink, orange, pale yellow, mint, cyan), busy colourful composition, the main subject BIG in the frame, never pure black, no outlines, no text, no letters, no numbers, no watermark.",
+   "refs": [
+    "A",
+    "AH",
+    "H1"
+   ]
+  },
+  "tcs04_h2": {
+   "prompt": "The same extreme close-up as the first reference image (same boy, same framing, same background), cheeks even more puffed, face turning slightly purple, eyes bulging, sweat drops. Kurzgesagt-like vertical 9:16 science-explainer illustration in exactly the drawing style of the reference images (style only, never copy their subjects or any text): flat vector colour fills with one darker cel-shading tone, soft glows and light halos around important elements, gentle gradients in the background, tiny glowing dots and four-pointed sparkle stars, rich saturated colours (deep navy and violet, coral pink, orange, pale yellow, mint, cyan), busy colourful composition, the main subject BIG in the frame, never pure black, no outlines, no text, no letters, no numbers, no watermark.",
+   "refs": [
+    "TCS04H",
+    "A",
+    "H1"
+   ]
+  },
+  "tcs04_01a": {
+   "prompt": "the boy from the character reference (dark curly hair, warm brown skin, mustard-yellow sweater, teal trousers, red sneakers, big round eyes, pink blush) inhaling deeply, chest puffed, glowing cyan air flowing into big pink lungs visible through his chest. Kurzgesagt-like vertical 9:16 science-explainer illustration in exactly the drawing style of the reference images (style only, never copy their subjects or any text): flat vector colour fills with one darker cel-shading tone, soft glows and light halos around important elements, gentle gradients in the background, tiny glowing dots and four-pointed sparkle stars, rich saturated colours (deep navy and violet, coral pink, orange, pale yellow, mint, cyan), busy colourful composition, the main subject BIG in the frame, never pure black, no outlines, no text, no letters, no numbers, no watermark.",
+   "refs": [
+    "A",
+    "H1"
+   ]
+  },
+  "tcs04_02a": {
+   "prompt": "Inside a red glowing blood vessel, many happy round red oxygen bubble characters floating, sparkles. Kurzgesagt-like vertical 9:16 science-explainer illustration in exactly the drawing style of the reference images (style only, never copy their subjects or any text): flat vector colour fills with one darker cel-shading tone, soft glows and light halos around important elements, gentle gradients in the background, tiny glowing dots and four-pointed sparkle stars, rich saturated colours (deep navy and violet, coral pink, orange, pale yellow, mint, cyan), busy colourful composition, the main subject BIG in the frame, never pure black, no outlines, no text, no letters, no numbers, no watermark.",
+   "refs": [
+    "H2",
+    "H1"
+   ]
+  },
+  "tcs04_03a": {
+   "prompt": "Inside a red blood vessel, grumpy grey-green bubble characters rising and multiplying among the red ones. Kurzgesagt-like vertical 9:16 science-explainer illustration in exactly the drawing style of the reference images (style only, never copy their subjects or any text): flat vector colour fills with one darker cel-shading tone, soft glows and light halos around important elements, gentle gradients in the background, tiny glowing dots and four-pointed sparkle stars, rich saturated colours (deep navy and violet, coral pink, orange, pale yellow, mint, cyan), busy colourful composition, the main subject BIG in the frame, never pure black, no outlines, no text, no letters, no numbers, no watermark.",
+   "refs": [
+    "H2",
+    "H1"
+   ]
+  },
+  "tcs04_04a": {
+   "prompt": "A pink brain with a tiny cute sensor character holding a radar dish pointed at grumpy grey-green bubbles below. Kurzgesagt-like vertical 9:16 science-explainer illustration in exactly the drawing style of the reference images (style only, never copy their subjects or any text): flat vector colour fills with one darker cel-shading tone, soft glows and light halos around important elements, gentle gradients in the background, tiny glowing dots and four-pointed sparkle stars, rich saturated colours (deep navy and violet, coral pink, orange, pale yellow, mint, cyan), busy colourful composition, the main subject BIG in the frame, never pure black, no outlines, no text, no letters, no numbers, no watermark.",
+   "refs": [
+    "H2",
+    "H1"
+   ]
+  },
+  "tcs04_04b": {
+   "prompt": "A pink brain with a big glowing red alarm siren on top, flashing red and orange light rays. Kurzgesagt-like vertical 9:16 science-explainer illustration in exactly the drawing style of the reference images (style only, never copy their subjects or any text): flat vector colour fills with one darker cel-shading tone, soft glows and light halos around important elements, gentle gradients in the background, tiny glowing dots and four-pointed sparkle stars, rich saturated colours (deep navy and violet, coral pink, orange, pale yellow, mint, cyan), busy colourful composition, the main subject BIG in the frame, never pure black, no outlines, no text, no letters, no numbers, no watermark.",
+   "refs": [
+    "H2",
+    "H1"
+   ]
+  },
+  "tcs04_05a": {
+   "prompt": "An orange dome-shaped muscle with a determined cute face knocking on a closed door with a tiny fist, inside a dark chest silhouette. Kurzgesagt-like vertical 9:16 science-explainer illustration in exactly the drawing style of the reference images (style only, never copy their subjects or any text): flat vector colour fills with one darker cel-shading tone, soft glows and light halos around important elements, gentle gradients in the background, tiny glowing dots and four-pointed sparkle stars, rich saturated colours (deep navy and violet, coral pink, orange, pale yellow, mint, cyan), busy colourful composition, the main subject BIG in the frame, never pure black, no outlines, no text, no letters, no numbers, no watermark.",
+   "refs": [
+    "DF",
+    "H2"
+   ]
+  },
+  "tcs04_06a": {
+   "prompt": "A big glowing stopwatch next to the boy from the character reference (dark curly hair, warm brown skin, mustard-yellow sweater, teal trousers, red sneakers, big round eyes, pink blush) holding his breath, cheeks puffed. Kurzgesagt-like vertical 9:16 science-explainer illustration in exactly the drawing style of the reference images (style only, never copy their subjects or any text): flat vector colour fills with one darker cel-shading tone, soft glows and light halos around important elements, gentle gradients in the background, tiny glowing dots and four-pointed sparkle stars, rich saturated colours (deep navy and violet, coral pink, orange, pale yellow, mint, cyan), busy colourful composition, the main subject BIG in the frame, never pure black, no outlines, no text, no letters, no numbers, no watermark.",
+   "refs": [
+    "A",
+    "H1"
+   ]
+  },
+  "tcs04_07a": {
+   "prompt": "A calm freediver floating peacefully deep under water in a dark blue ocean, a few bubbles rising, light rays from above. Kurzgesagt-like vertical 9:16 science-explainer illustration in exactly the drawing style of the reference images (style only, never copy their subjects or any text): flat vector colour fills with one darker cel-shading tone, soft glows and light halos around important elements, gentle gradients in the background, tiny glowing dots and four-pointed sparkle stars, rich saturated colours (deep navy and violet, coral pink, orange, pale yellow, mint, cyan), busy colourful composition, the main subject BIG in the frame, never pure black, no outlines, no text, no letters, no numbers, no watermark.",
+   "refs": [
+    "H2",
+    "H1"
+   ]
+  },
+  "tcs04_08a": {
+   "prompt": "A dark navy silhouette of the boy from the character reference (dark curly hair, warm brown skin, mustard-yellow sweater, teal trousers, red sneakers, big round eyes, pink blush), a big glowing pink brain inside his head reaching down with glowing hands to grab his lungs. Kurzgesagt-like vertical 9:16 science-explainer illustration in exactly the drawing style of the reference images (style only, never copy their subjects or any text): flat vector colour fills with one darker cel-shading tone, soft glows and light halos around important elements, gentle gradients in the background, tiny glowing dots and four-pointed sparkle stars, rich saturated colours (deep navy and violet, coral pink, orange, pale yellow, mint, cyan), busy colourful composition, the main subject BIG in the frame, never pure black, no outlines, no text, no letters, no numbers, no watermark.",
+   "refs": [
+    "A",
+    "H1"
+   ]
+  },
+  "tcs04_08b": {
+   "prompt": "the boy from the character reference (dark curly hair, warm brown skin, mustard-yellow sweater, teal trousers, red sneakers, big round eyes, pink blush) gasping a huge breath of air, mouth wide open, glowing cyan air rushing in, relieved. Kurzgesagt-like vertical 9:16 science-explainer illustration in exactly the drawing style of the reference images (style only, never copy their subjects or any text): flat vector colour fills with one darker cel-shading tone, soft glows and light halos around important elements, gentle gradients in the background, tiny glowing dots and four-pointed sparkle stars, rich saturated colours (deep navy and violet, coral pink, orange, pale yellow, mint, cyan), busy colourful composition, the main subject BIG in the frame, never pure black, no outlines, no text, no letters, no numbers, no watermark.",
+   "refs": [
+    "A",
+    "H1"
+   ]
+  },
+  "tcs04_09a": {
+   "prompt": "the boy from the character reference (dark curly hair, warm brown skin, mustard-yellow sweater, teal trousers, red sneakers, big round eyes, pink blush) breathing calmly and smiling, a small pink brain character winking above his head, soft sparkles. Kurzgesagt-like vertical 9:16 science-explainer illustration in exactly the drawing style of the reference images (style only, never copy their subjects or any text): flat vector colour fills with one darker cel-shading tone, soft glows and light halos around important elements, gentle gradients in the background, tiny glowing dots and four-pointed sparkle stars, rich saturated colours (deep navy and violet, coral pink, orange, pale yellow, mint, cyan), busy colourful composition, the main subject BIG in the frame, never pure black, no outlines, no text, no letters, no numbers, no watermark.",
+   "refs": [
+    "A",
+    "H1"
+   ]
+  },
+  "ref_TCS05H": {
+   "prompt": "EXTREME close-up of the face of the boy from the character reference (dark curly hair, warm brown skin, mustard-yellow sweater, teal trousers, red sneakers, big round eyes, pink blush), the face fills most of the frame and is cropped by the bottom edge, placed in the lower two thirds, empty space at the top third for a title; he holds his wrinkled pruney fingertips right in front of his surprised face; behind him a colourful bath background with big glowing soap bubbles, swirling cyan and pink shapes and sparkles. Kurzgesagt-like vertical 9:16 science-explainer illustration in exactly the drawing style of the reference images (style only, never copy their subjects or any text): flat vector colour fills with one darker cel-shading tone, soft glows and light halos around important elements, gentle gradients in the background, tiny glowing dots and four-pointed sparkle stars, rich saturated colours (deep navy and violet, coral pink, orange, pale yellow, mint, cyan), busy colourful composition, the main subject BIG in the frame, never pure black, no outlines, no text, no letters, no numbers, no watermark.",
+   "refs": [
+    "A",
+    "AH",
+    "H1"
+   ]
+  },
+  "tcs05_h2": {
+   "prompt": "Big close-up of the same boy's wrinkled fingertips from the first reference image, filling the frame, water droplets, glowing soap bubbles, surprised eyes behind them. Kurzgesagt-like vertical 9:16 science-explainer illustration in exactly the drawing style of the reference images (style only, never copy their subjects or any text): flat vector colour fills with one darker cel-shading tone, soft glows and light halos around important elements, gentle gradients in the background, tiny glowing dots and four-pointed sparkle stars, rich saturated colours (deep navy and violet, coral pink, orange, pale yellow, mint, cyan), busy colourful composition, the main subject BIG in the frame, never pure black, no outlines, no text, no letters, no numbers, no watermark.",
+   "refs": [
+    "TCS05H",
+    "A",
+    "H1"
+   ]
+  },
+  "tcs05_01a": {
+   "prompt": "A fingertip next to a sponge soaking water, with a big red cross over the sponge. Kurzgesagt-like vertical 9:16 science-explainer illustration in exactly the drawing style of the reference images (style only, never copy their subjects or any text): flat vector colour fills with one darker cel-shading tone, soft glows and light halos around important elements, gentle gradients in the background, tiny glowing dots and four-pointed sparkle stars, rich saturated colours (deep navy and violet, coral pink, orange, pale yellow, mint, cyan), busy colourful composition, the main subject BIG in the frame, never pure black, no outlines, no text, no letters, no numbers, no watermark.",
+   "refs": [
+    "H2",
+    "H1"
+   ]
+  },
+  "tcs05_02a": {
+   "prompt": "A hand in dark navy silhouette with a glowing yellow network of nerves inside it, sparkles. Kurzgesagt-like vertical 9:16 science-explainer illustration in exactly the drawing style of the reference images (style only, never copy their subjects or any text): flat vector colour fills with one darker cel-shading tone, soft glows and light halos around important elements, gentle gradients in the background, tiny glowing dots and four-pointed sparkle stars, rich saturated colours (deep navy and violet, coral pink, orange, pale yellow, mint, cyan), busy colourful composition, the main subject BIG in the frame, never pure black, no outlines, no text, no letters, no numbers, no watermark.",
+   "refs": [
+    "H2",
+    "H1"
+   ]
+  },
+  "tcs05_03a": {
+   "prompt": "Under the skin of a fingertip: glowing yellow nerves sending lightning signals to small red blood vessels that squeeze and get thinner. Kurzgesagt-like vertical 9:16 science-explainer illustration in exactly the drawing style of the reference images (style only, never copy their subjects or any text): flat vector colour fills with one darker cel-shading tone, soft glows and light halos around important elements, gentle gradients in the background, tiny glowing dots and four-pointed sparkle stars, rich saturated colours (deep navy and violet, coral pink, orange, pale yellow, mint, cyan), busy colourful composition, the main subject BIG in the frame, never pure black, no outlines, no text, no letters, no numbers, no watermark.",
+   "refs": [
+    "H2",
+    "H1"
+   ]
+  },
+  "tcs05_04a": {
+   "prompt": "Cross-section of a fingertip losing volume, the skin on top folding into wrinkles. Kurzgesagt-like vertical 9:16 science-explainer illustration in exactly the drawing style of the reference images (style only, never copy their subjects or any text): flat vector colour fills with one darker cel-shading tone, soft glows and light halos around important elements, gentle gradients in the background, tiny glowing dots and four-pointed sparkle stars, rich saturated colours (deep navy and violet, coral pink, orange, pale yellow, mint, cyan), busy colourful composition, the main subject BIG in the frame, never pure black, no outlines, no text, no letters, no numbers, no watermark.",
+   "refs": [
+    "H2",
+    "H1"
+   ]
+  },
+  "tcs05_04b": {
+   "prompt": "A balloon deflating and wrinkling next to a wrinkled fingertip, same wrinkles. Kurzgesagt-like vertical 9:16 science-explainer illustration in exactly the drawing style of the reference images (style only, never copy their subjects or any text): flat vector colour fills with one darker cel-shading tone, soft glows and light halos around important elements, gentle gradients in the background, tiny glowing dots and four-pointed sparkle stars, rich saturated colours (deep navy and violet, coral pink, orange, pale yellow, mint, cyan), busy colourful composition, the main subject BIG in the frame, never pure black, no outlines, no text, no letters, no numbers, no watermark.",
+   "refs": [
+    "H2",
+    "H1"
+   ]
+  },
+  "tcs05_05a": {
+   "prompt": "Two hands side by side in water: the left one wrinkled with glowing yellow nerves, the right one smooth with dim grey nerves. Kurzgesagt-like vertical 9:16 science-explainer illustration in exactly the drawing style of the reference images (style only, never copy their subjects or any text): flat vector colour fills with one darker cel-shading tone, soft glows and light halos around important elements, gentle gradients in the background, tiny glowing dots and four-pointed sparkle stars, rich saturated colours (deep navy and violet, coral pink, orange, pale yellow, mint, cyan), busy colourful composition, the main subject BIG in the frame, never pure black, no outlines, no text, no letters, no numbers, no watermark.",
+   "refs": [
+    "H2",
+    "H1"
+   ]
+  },
+  "tcs05_06a": {
+   "prompt": "the boy from the character reference (dark curly hair, warm brown skin, mustard-yellow sweater, teal trousers, red sneakers, big round eyes, pink blush) in a bath, only his hands and feet glow and are wrinkled, the rest of his body normal. Kurzgesagt-like vertical 9:16 science-explainer illustration in exactly the drawing style of the reference images (style only, never copy their subjects or any text): flat vector colour fills with one darker cel-shading tone, soft glows and light halos around important elements, gentle gradients in the background, tiny glowing dots and four-pointed sparkle stars, rich saturated colours (deep navy and violet, coral pink, orange, pale yellow, mint, cyan), busy colourful composition, the main subject BIG in the frame, never pure black, no outlines, no text, no letters, no numbers, no watermark.",
+   "refs": [
+    "A",
+    "H1"
+   ]
+  },
+  "tcs05_07a": {
+   "prompt": "Wrinkled fingers firmly gripping a wet slippery bar of soap, water splashing. Kurzgesagt-like vertical 9:16 science-explainer illustration in exactly the drawing style of the reference images (style only, never copy their subjects or any text): flat vector colour fills with one darker cel-shading tone, soft glows and light halos around important elements, gentle gradients in the background, tiny glowing dots and four-pointed sparkle stars, rich saturated colours (deep navy and violet, coral pink, orange, pale yellow, mint, cyan), busy colourful composition, the main subject BIG in the frame, never pure black, no outlines, no text, no letters, no numbers, no watermark.",
+   "refs": [
+    "H2",
+    "H1"
+   ]
+  },
+  "tcs05_07b": {
+   "prompt": "A big rain tyre with deep treads next to a wrinkled fingertip, rain drops, same pattern. Kurzgesagt-like vertical 9:16 science-explainer illustration in exactly the drawing style of the reference images (style only, never copy their subjects or any text): flat vector colour fills with one darker cel-shading tone, soft glows and light halos around important elements, gentle gradients in the background, tiny glowing dots and four-pointed sparkle stars, rich saturated colours (deep navy and violet, coral pink, orange, pale yellow, mint, cyan), busy colourful composition, the main subject BIG in the frame, never pure black, no outlines, no text, no letters, no numbers, no watermark.",
+   "refs": [
+    "H2",
+    "H1"
+   ]
+  },
+  "tcs05_08a": {
+   "prompt": "the boy from the character reference (dark curly hair, warm brown skin, mustard-yellow sweater, teal trousers, red sneakers, big round eyes, pink blush) out of the bath wrapped in a towel, his fingertips smoothing back with little sparkles. Kurzgesagt-like vertical 9:16 science-explainer illustration in exactly the drawing style of the reference images (style only, never copy their subjects or any text): flat vector colour fills with one darker cel-shading tone, soft glows and light halos around important elements, gentle gradients in the background, tiny glowing dots and four-pointed sparkle stars, rich saturated colours (deep navy and violet, coral pink, orange, pale yellow, mint, cyan), busy colourful composition, the main subject BIG in the frame, never pure black, no outlines, no text, no letters, no numbers, no watermark.",
+   "refs": [
+    "A",
+    "H1"
+   ]
+  },
+  "tcs05_09a": {
+   "prompt": "Close-up of the boy from the character reference (dark curly hair, warm brown skin, mustard-yellow sweater, teal trousers, red sneakers, big round eyes, pink blush)'s fingertips each wearing a tiny cute rain tyre, he laughs. Kurzgesagt-like vertical 9:16 science-explainer illustration in exactly the drawing style of the reference images (style only, never copy their subjects or any text): flat vector colour fills with one darker cel-shading tone, soft glows and light halos around important elements, gentle gradients in the background, tiny glowing dots and four-pointed sparkle stars, rich saturated colours (deep navy and violet, coral pink, orange, pale yellow, mint, cyan), busy colourful composition, the main subject BIG in the frame, never pure black, no outlines, no text, no letters, no numbers, no watermark.",
+   "refs": [
+    "A",
+    "H1"
+   ]
+  },
+  "tcs06_03a": {
+   "prompt": "Side view cross-section of a throat in a dark navy silhouette: glowing cyan air rushing up the windpipe and a small pink door (the epiglottis) slamming shut, cartoon. Kurzgesagt-like vertical 9:16 science-explainer illustration in exactly the drawing style of the reference images (style only, never copy their subjects or any text): flat vector colour fills with one darker cel-shading tone, soft glows and light halos around important elements, gentle gradients in the background, tiny glowing dots and four-pointed sparkle stars, rich saturated colours (deep navy and violet, coral pink, orange, pale yellow, mint, cyan), busy colourful composition, the main subject BIG in the frame, never pure black, no outlines, no text, no letters, no numbers, no watermark.",
+   "refs": [
+    "H2",
+    "H1"
+   ]
+  },
+  "tcs06_04a": {
+   "prompt": "A glowing cyan air bubble bumping hard into a closed small pink door inside a throat, a big yellow starburst. Kurzgesagt-like vertical 9:16 science-explainer illustration in exactly the drawing style of the reference images (style only, never copy their subjects or any text): flat vector colour fills with one darker cel-shading tone, soft glows and light halos around important elements, gentle gradients in the background, tiny glowing dots and four-pointed sparkle stars, rich saturated colours (deep navy and violet, coral pink, orange, pale yellow, mint, cyan), busy colourful composition, the main subject BIG in the frame, never pure black, no outlines, no text, no letters, no numbers, no watermark.",
+   "refs": [
+    "H2",
+    "H1"
+   ]
+  },
+  "tcs06_05a": {
+   "prompt": "the boy from the character reference (dark curly hair, warm brown skin, mustard-yellow sweater, teal trousers, red sneakers, big round eyes, pink blush) eating very fast, cheeks full, crumbs flying. Kurzgesagt-like vertical 9:16 science-explainer illustration in exactly the drawing style of the reference images (style only, never copy their subjects or any text): flat vector colour fills with one darker cel-shading tone, soft glows and light halos around important elements, gentle gradients in the background, tiny glowing dots and four-pointed sparkle stars, rich saturated colours (deep navy and violet, coral pink, orange, pale yellow, mint, cyan), busy colourful composition, the main subject BIG in the frame, never pure black, no outlines, no text, no letters, no numbers, no watermark.",
+   "refs": [
+    "A",
+    "H1"
+   ]
+  },
+  "tcs06_05b": {
+   "prompt": "the boy from the character reference (dark curly hair, warm brown skin, mustard-yellow sweater, teal trousers, red sneakers, big round eyes, pink blush) laughing very hard next to a fizzy drink full of bubbles. Kurzgesagt-like vertical 9:16 science-explainer illustration in exactly the drawing style of the reference images (style only, never copy their subjects or any text): flat vector colour fills with one darker cel-shading tone, soft glows and light halos around important elements, gentle gradients in the background, tiny glowing dots and four-pointed sparkle stars, rich saturated colours (deep navy and violet, coral pink, orange, pale yellow, mint, cyan), busy colourful composition, the main subject BIG in the frame, never pure black, no outlines, no text, no letters, no numbers, no watermark.",
+   "refs": [
+    "A",
+    "H1"
+   ]
+  },
+  "tcs06_06a": {
+   "prompt": "the boy from the character reference (dark curly hair, warm brown skin, mustard-yellow sweater, teal trousers, red sneakers, big round eyes, pink blush) relaxed, the last small hiccup bubbles fading away around him, a calm clock. Kurzgesagt-like vertical 9:16 science-explainer illustration in exactly the drawing style of the reference images (style only, never copy their subjects or any text): flat vector colour fills with one darker cel-shading tone, soft glows and light halos around important elements, gentle gradients in the background, tiny glowing dots and four-pointed sparkle stars, rich saturated colours (deep navy and violet, coral pink, orange, pale yellow, mint, cyan), busy colourful composition, the main subject BIG in the frame, never pure black, no outlines, no text, no letters, no numbers, no watermark.",
+   "refs": [
+    "A",
+    "H1"
+   ]
+  },
+  "tcs06_07a": {
+   "prompt": "A friendly old man with grey hair (generic cartoon, not a real person) hiccuping, small hiccup bubbles, a long calendar with many years. Kurzgesagt-like vertical 9:16 science-explainer illustration in exactly the drawing style of the reference images (style only, never copy their subjects or any text): flat vector colour fills with one darker cel-shading tone, soft glows and light halos around important elements, gentle gradients in the background, tiny glowing dots and four-pointed sparkle stars, rich saturated colours (deep navy and violet, coral pink, orange, pale yellow, mint, cyan), busy colourful composition, the main subject BIG in the frame, never pure black, no outlines, no text, no letters, no numbers, no watermark.",
+   "refs": [
+    "H2",
+    "H1"
+   ]
+  },
+  "tcs06_08a": {
+   "prompt": "the boy from the character reference (dark curly hair, warm brown skin, mustard-yellow sweater, teal trousers, red sneakers, big round eyes, pink blush) holding his breath, cheeks puffed. Kurzgesagt-like vertical 9:16 science-explainer illustration in exactly the drawing style of the reference images (style only, never copy their subjects or any text): flat vector colour fills with one darker cel-shading tone, soft glows and light halos around important elements, gentle gradients in the background, tiny glowing dots and four-pointed sparkle stars, rich saturated colours (deep navy and violet, coral pink, orange, pale yellow, mint, cyan), busy colourful composition, the main subject BIG in the frame, never pure black, no outlines, no text, no letters, no numbers, no watermark.",
+   "refs": [
+    "A",
+    "H1"
+   ]
+  },
+  "tcs06_08b": {
+   "prompt": "the boy from the character reference (dark curly hair, warm brown skin, mustard-yellow sweater, teal trousers, red sneakers, big round eyes, pink blush) drinking a glass of water, question marks floating around. Kurzgesagt-like vertical 9:16 science-explainer illustration in exactly the drawing style of the reference images (style only, never copy their subjects or any text): flat vector colour fills with one darker cel-shading tone, soft glows and light halos around important elements, gentle gradients in the background, tiny glowing dots and four-pointed sparkle stars, rich saturated colours (deep navy and violet, coral pink, orange, pale yellow, mint, cyan), busy colourful composition, the main subject BIG in the frame, never pure black, no outlines, no text, no letters, no numbers, no watermark.",
+   "refs": [
+    "A",
+    "H1"
+   ]
+  },
+  "tcs06_09a": {
+   "prompt": "the boy from the character reference (dark curly hair, warm brown skin, mustard-yellow sweater, teal trousers, red sneakers, big round eyes, pink blush) jumping out from behind a door to scare his friend, playful, the friend jumps in surprise, both laughing. Kurzgesagt-like vertical 9:16 science-explainer illustration in exactly the drawing style of the reference images (style only, never copy their subjects or any text): flat vector colour fills with one darker cel-shading tone, soft glows and light halos around important elements, gentle gradients in the background, tiny glowing dots and four-pointed sparkle stars, rich saturated colours (deep navy and violet, coral pink, orange, pale yellow, mint, cyan), busy colourful composition, the main subject BIG in the frame, never pure black, no outlines, no text, no letters, no numbers, no watermark.",
+   "refs": [
+    "A",
+    "H1"
+   ]
+  }
+ }
+}
