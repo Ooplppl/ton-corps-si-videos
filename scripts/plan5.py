@@ -94,7 +94,8 @@ for v, d in V.items():
         for si, (p, lab) in enumerate(L):
             if p.startswith('@'): row.append([f'tcsh/{p[1:]}.jpg', lab]); continue
             n = f'{v}_{li:02d}{"ab"[si]}'
-            refs = ['A', 'H1'] if 'boy' in p else (['DF', 'H2'] if 'dome' in p else ['H2', 'H1'])
+            refs = ['A', 'H2'] if 'the boy from' in p else (['DF', 'H2'] if 'dome' in p else ['H2'])
+            if 'the boy from' in p: p = p + ' Take ONLY the face, hair, skin and clothes of the boy from the first reference image; his pose, framing and setting are new, exactly as described.'
             im[n] = {"prompt": p + S, "refs": refs}; row.append([f'tcsn/{n}.jpg', lab])
         shots.append(row)
     plans[v] = {'hook': hook, 'lines': shots}
