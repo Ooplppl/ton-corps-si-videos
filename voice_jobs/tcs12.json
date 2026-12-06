@@ -1,0 +1,16 @@
+{
+ "voice": "fr-FR-RemyMultilingualNeural",
+ "rate": "-2%",
+ "lines": [
+  "Pourquoi tes oreilles se bouchent en avion ?",
+  "L'avion décolle, il monte, et d'un coup, tu entends comme sous l'eau.",
+  "Derrière ton tympan, il y a une petite pièce remplie d'air : l'oreille moyenne.",
+  "Quand l'avion monte, la pression dans la cabine baisse, comme si tu étais en haut d'une montagne.",
+  "L'air coincé derrière ton tympan pousse alors vers l'extérieur, et le tympan se bombe comme un ballon.",
+  "Heureusement, un petit tuyau de trois ou quatre centimètres relie ton oreille au fond de ta gorge.",
+  "Quand tu avales, que tu bâilles ou que tu mâches, ce tuyau s'ouvre et l'air s'équilibre : pop !",
+  "À la descente, c'est l'inverse : la pression remonte et pousse ton tympan vers l'intérieur.",
+  "C'est souvent là que ça gêne le plus. Voilà pourquoi les bébés boivent pendant l'atterrissage.",
+  "Alors en avion, mâche, bois, bâille. Et si ton voisin te regarde bizarrement, explique-lui la physique."
+ ]
+}

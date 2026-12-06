@@ -7,3 +7,8 @@
 - tcs07 : bloquer un éternuement
 - tcs08 : chair de poule
 - tcs09 : arrêter de cligner des yeux
+- 20261207 tcs10 : pourquoi on bâille
+- 20261207 tcs11 : le cerveau gelé (glace mangée trop vite)
+- 20261207 tcs12 : les oreilles bouchées en avion
+- 20261207 tcs13 : les fourmis dans les jambes
+- 20261207 tcs14 : plus grand le matin que le soir

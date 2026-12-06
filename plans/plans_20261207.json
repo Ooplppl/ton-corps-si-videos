@@ -1,0 +1,356 @@
+{
+ "tcs10": {
+  "hook": [
+   "tcsp/ref_TCS10H.jpg",
+   "tcsp/tcs10_h2.jpg"
+  ],
+  "lines": [
+   [
+    [
+     "tcsp/tcs10_01a.jpg",
+     "6 secondes"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs10_02a.jpg",
+     "Grande inspiration"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs10_03a.jpg",
+     "Ventilateur"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs10_04a.jpg",
+     "En classe"
+    ],
+    [
+     "tcsp/tcs10_04b.jpg",
+     null
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs10_05a.jpg",
+     "Avant ta naissance"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs10_06a.jpg",
+     "Contagieux"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs10_07a.jpg",
+     "1 adulte sur 2"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs10_08a.jpg",
+     "Même les chiens"
+    ],
+    [
+     "tcsp/tcs10_08b.jpg",
+     null
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs10_09a.jpg",
+     null
+    ]
+   ]
+  ]
+ },
+ "tcs11": {
+  "hook": [
+   "tcsp/ref_TCS11H.jpg",
+   "tcsp/tcs11_h2.jpg"
+  ],
+  "lines": [
+   [
+    [
+     "tcsp/tcs11_01a.jpg",
+     "Aïe !"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs11_02a.jpg",
+     "Pas gelé"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs11_03a.jpg",
+     "Le palais"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs11_04a.jpg",
+     "Ils se resserrent"
+    ],
+    [
+     "tcsp/tcs11_04b.jpg",
+     "Puis se dilatent"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs11_05a.jpg",
+     "Le nerf"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs11_06a.jpg",
+     "Mauvaise adresse"
+    ],
+    [
+     "tcsp/tcs11_06b.jpg",
+     null
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs11_07a.jpg",
+     "Moins d'une minute"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs11_08a.jpg",
+     "Langue au palais"
+    ],
+    [
+     "tcsp/tcs11_08b.jpg",
+     "Eau tiède"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs11_09a.jpg",
+     null
+    ]
+   ]
+  ]
+ },
+ "tcs12": {
+  "hook": [
+   "tcsp/ref_TCS12H.jpg",
+   "tcsp/tcs12_h2.jpg"
+  ],
+  "lines": [
+   [
+    [
+     "tcsp/tcs12_01a.jpg",
+     "Comme sous l'eau"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs12_02a.jpg",
+     "Oreille moyenne"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs12_03a.jpg",
+     "La pression baisse"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs12_04a.jpg",
+     "Tympan bombé"
+    ],
+    [
+     "tcsp/tcs12_04b.jpg",
+     null
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs12_05a.jpg",
+     "3 à 4 cm"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs12_06a.jpg",
+     "Pop !"
+    ],
+    [
+     "tcsp/tcs12_06b.jpg",
+     "Équilibre"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs12_07a.jpg",
+     "Descente"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs12_08a.jpg",
+     "Atterrissage"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs12_09a.jpg",
+     null
+    ]
+   ]
+  ]
+ },
+ "tcs13": {
+  "hook": [
+   "tcsp/ref_TCS13H.jpg",
+   "tcsp/tcs13_h2.jpg"
+  ],
+  "lines": [
+   [
+    [
+     "tcsp/tcs13_01a.jpg",
+     "Assis trop longtemps"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs13_02a.jpg",
+     "Picotements"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs13_03a.jpg",
+     "Les nerfs"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs13_04a.jpg",
+     "Écrasé"
+    ],
+    [
+     "tcsp/tcs13_04b.jpg",
+     null
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs13_05a.jpg",
+     "Où est ma jambe ?"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs13_06a.jpg",
+     "Réveil"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs13_07a.jpg",
+     "Paresthésie"
+    ],
+    [
+     "tcsp/tcs13_07b.jpg",
+     null
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs13_08a.jpg",
+     "1 à 2 minutes"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs13_09a.jpg",
+     null
+    ]
+   ]
+  ]
+ },
+ "tcs14": {
+  "hook": [
+   "tcsp/ref_TCS14H.jpg",
+   "tcsp/tcs14_h2.jpg"
+  ],
+  "lines": [
+   [
+    [
+     "tcsp/tcs14_01a.jpg",
+     "Le matin"
+    ],
+    [
+     "tcsp/tcs14_01b.jpg",
+     "Le soir"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs14_02a.jpg",
+     "Colonne"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs14_03a.jpg",
+     "Vertèbres"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs14_04a.jpg",
+     "23 coussins"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs14_05a.jpg",
+     "Le poids"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs14_06a.jpg",
+     "Ils s'aplatissent"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs14_07a.jpg",
+     "La nuit"
+    ],
+    [
+     "tcsp/tcs14_07b.jpg",
+     "Ils regonflent"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs14_08a.jpg",
+     "+5 cm"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs14_09a.jpg",
+     null
+    ]
+   ]
+  ]
+ }
+}
