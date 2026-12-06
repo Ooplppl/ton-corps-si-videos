@@ -38,6 +38,6 @@ La police est dans scripts/fonts/baloo.ttf ; gen7.py lit tous les plans/plans*.j
 2. Pour chaque vidéo : `python3 scripts/gen7.py tcsNN` → /home/claude/out7/tcsNN_v7.mp4. Regarder 6-8 images par vidéo (planche groupée).
 3. Compresser sous 7,5 Mo (ffmpeg, 2 passes si besoin), copier dans publish/, commit + push.
 4. Google Drive : envoyer, partager par lien.
-5. Buffer : YouTube (Short, titre + description FR, catégorie 27 Éducation) — 3 YouTube max par jour — et TikTok pour les 5.
-   Créneaux du jour D : 12 h, 14 h 30, 17 h, 19 h 30, 21 h (YouTube sur 3 d'entre eux). Les 2 autres YouTube : vidIQ seulement si c'est gratuit, sinon les mettre sur les créneaux YouTube libres des jours suivants (noter dans textes/file_youtube.md).
+5. Buffer : les 5 vidéos sur YouTube (Short, titre + description FR, catégorie 27 Éducation) ET sur TikTok — l'utilisateur veut 5 YouTube par jour.
+   Créneaux du jour D : 12 h, 14 h 30, 17 h, 19 h 30, 21 h. Si Buffer refuse un YouTube (limite), vidIQ seulement si c'est gratuit, sinon noter dans textes/file_youtube.md et reprogrammer au premier créneau possible.
 6. Ne jamais rien payer ; ne jamais toucher aux vidéos déjà publiées. Envoyer un court bilan à l'utilisateur.
