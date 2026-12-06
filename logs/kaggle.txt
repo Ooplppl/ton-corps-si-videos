@@ -574,3 +574,4 @@ status raw: TKTPAS4/TCS-WAN5B HAS STATUS "KERNELWORKERSTATUS.COMPLETE"
 pending 25
 push Kernel version 7 successfully pushed.  Please check progress at https://www.kaggle.com/code/tktpas4/tcs-wan5b
  
+status TKTPAS4/TCS-WAN5B HAS STATUS "KERNELWORKERSTATUS.RUNNING"
