@@ -20,6 +20,8 @@ La police est dans scripts/fonts/baloo.ttf ; gen7.py lit tous les plans/plans*.j
    hook (gros plan {FACE}… + réaction), L = 9 lignes (phrases 2 à 10), 1 ou 2 plans par ligne : [image, étiquette courte ou null, une seule action simple].
    Le garçon {BOY} sur ~40 % des plans, le renard {FOX} 1 à 3 fois, au plus 2 personnages principaux.
    {CROWD} seulement quand la scène s'y prête (classe, rue, cantine…). ~12-14 plans par vidéo (quota Kaggle).
+   HOOK façon Kurzgesagt (obligatoire) : champ "hook_motion" = [action gros plan, action réaction], grandes actions expressives (tête, yeux, cheveux, fond qui tourbillonne, particules).
+   plan_nuit en fait 2 clips Kaggle par vidéo (tcsNN_hA/hB, en tête de file) ; gen7 les joue avec rayons, bokeh en parallaxe, titre qui claque, sortie en zoom-blur.
    Champs aussi : sujet, titre (≤ 60 car.), description (2 phrases + 3-5 hashtags FR, ex. #corpshumain #science #shorts).
 3. `python3 scripts/plan_nuit.py D` puis commit + push → les workflows assets (images Agnes) et voices (Rémy) démarrent seuls.
 

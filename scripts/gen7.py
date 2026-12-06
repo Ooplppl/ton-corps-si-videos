@@ -71,9 +71,9 @@ def lut_to(src, ref):
         hr = np.bincount(ref[..., c].ravel(), minlength=256).cumsum() / ref[..., c].size
         L[c] = np.clip(np.searchsorted(hr, hs), 0, 255)
     return L
-def clip(p):
+def clip(p, n=None):
     """Wan clip of this keyframe (videos/hfk2/<name>.mp4), colour-locked to the keyframe; None if missing"""
-    n = os.path.basename(p)[:-4]; f = f'{R}videos/hfk3/{n}.mp4'   # Kaggle GPU (12 steps, cleaner) first
+    n = n or os.path.basename(p)[:-4]; f = f'{R}videos/hfk3/{n}.mp4'   # Kaggle GPU (12 steps, cleaner) first
     if not os.path.exists(f): f = f'{R}videos/hfk2/{n}.mp4'
     if not os.path.exists(f) or n in BAD: return None
     if n not in CLIPS:
@@ -172,14 +172,46 @@ def jolt(t):
     u = t - T_REACT
     if not 0 <= u < .6: return 0.0
     return math.sin(math.pi * clamp01(u / .1)) if u < .1 else math.exp(-(u - .1) * 9) * math.cos((u - .1) * 26) * .4
+def hclip(t, i):
+    """hook clip (videos/hfk3/<V>_hA|hB.mp4) frame at local time t, played 1.15x, ping-pong; None if no clip"""
+    cl = clip(PL['hook'][i], f'{V}_h' + 'AB'[i])
+    if cl is None: return None
+    n_ = len(cl); ph = (max(0, t) * 24 * 1.15) % (2 * n_ - 2); k = int(ph if ph < n_ - 1 else 2 * n_ - 2 - ph)
+    return np.ascontiguousarray(cl[k])
+def rays(f, t, x, y, n=14, a=38):
+    L = Image.new('RGBA', (W, H)); d = ImageDraw.Draw(L); r = 2200
+    for i in range(n):
+        th = 2 * math.pi * i / n + t * .9; w = math.pi / n * .55
+        d.polygon([(x, y), (x + r * math.cos(th - w), y + r * math.sin(th - w)), (x + r * math.cos(th + w), y + r * math.sin(th + w))], fill=(255, 240, 180, a))
+    A = np.array(L.getchannel('A'), np.float32) * np.clip(1.4 - np.arange(H)[:, None] / 520, 0, 1)   # rays only around the title (top), never over the face
+    L.putalpha(Image.fromarray(A.astype(np.uint8))); f.alpha_composite(L)
+def bokeh(f, t, seed=4, n=9):
+    L = Image.new('RGBA', (W, H)); d = ImageDraw.Draw(L); rng = np.random.RandomState(seed)
+    for i in range(n):
+        x0, y0, r, sp, ph = rng.uniform(0, W), rng.uniform(0, H * .45), rng.uniform(20, 55), rng.uniform(60, 160), rng.uniform(0, 6.3)
+        x = (x0 + sp * t * (1 if i % 2 else -1)) % (W + 200) - 100; y = y0 + 40 * math.sin(t * 2 + ph)
+        d.ellipse((x - r, y - r, x + r, y + r), fill=(255, 255, 255, 22) if i % 3 else (255, 230, 90, 30))
+    f.alpha_composite(L)
 def hook(t):
+    """Kurzgesagt-like hook: everything moves - animated close-up (Kaggle clip if any), fast punch-in, drifting parallax bokeh,
+    rotating light rays behind the slamming title, hard reaction cut with shake + burst, zoom-blur exit into the first shot"""
     react = t >= T_REACT; j = jolt(t)
-    z = 1.05 + .22 * (1 - back_out(t / .35, 2.0)) + .05 * t / T_HOOK + .05 * abs(j)
-    sh = (12 * math.sin(t * 90), 12 * math.cos(t * 77)) if 0 <= t - T_REACT < .15 else (0, 0)
-    f = Image.fromarray(cam(HB if react else HA, z, sh[0], sh[1] - 30 * j, 2.5 * j, .62)).convert('RGBA')
+    z = 1.05 + .30 * (1 - back_out(t / .3, 2.0)) + .08 * t / T_HOOK + .05 * abs(j)
+    sh = (14 * math.sin(t * 90), 14 * math.cos(t * 77)) if 0 <= t - T_REACT < .18 else (0, 0)
+    src = hclip(t - T_REACT if react else t, 1 if react else 0)
+    if src is None: src = HB if react else HA; dx, dy = 10 * math.sin(t * 2.3), 8 * math.cos(t * 1.9)
+    else: dx, dy = 0, 0
+    f = Image.fromarray(cam(src, z, dx + sh[0], dy + sh[1] - 30 * j, 2.5 * j + .8 * math.sin(t * 1.7), .62)).convert('RGBA')
+    rays(f, t, W / 2, 330, a=60); bokeh(f, t)
     burst(f, W / 2, 1300, t, T_REACT, 260, 18); shock(f, W / 2, 1250, t, T_REACT, 420)
+    for k in range(len(TL)): shock(f, W / 2, 300, t, .05 + .12 * k + .2, 260, WHITE, 10)   # each title line lands with a ring
     if 0 <= t - T_REACT < 2 / FPS: f.alpha_composite(Image.new('RGBA', (W, H), (255, 255, 255, 50)))
-    dots(f, t, 9); big_title(f, t, 1 - clamp01((t - (T_HOOK - .45)) / .3))
+    dots(f, t * 3, 9); big_title(f, t, 1 - clamp01((t - (T_HOOK - .45)) / .3))
+    u = (t - (T_HOOK - .22)) / .22
+    if u > 0:   # zoom-blur exit
+        a = np.asarray(f.convert('RGB')).astype(np.float32); acc = a.copy()
+        for q in range(1, 5): acc += cam(a.astype(np.uint8), 1 + .06 * q * u, 0, 0).astype(np.float32)
+        f = Image.fromarray((acc / 5).astype(np.uint8)).convert('RGBA'); f.alpha_composite(Image.new('RGBA', (W, H), (255, 255, 255, int(120 * u))))
     return f
 def frame(t):
     if t < T_HOOK: f = hook(t)

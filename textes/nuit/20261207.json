@@ -93,6 +93,10 @@
      "The boy finishes a yawn and smiles at the viewer, the sparkles twinkle."
     ]
    ]
+  ],
+  "hook_motion": [
+   "He yawns hugely and slowly, his mouth stretching wide, his head tilting back, his hand rising to his mouth, the moon and stars swirl behind.",
+   "He blinks sleepily twice, wipes a tear with a small smile, his head sways, the stars twinkle."
   ]
  },
  {
@@ -194,6 +198,10 @@
      "The boy and the fox take a small lick of their ice creams and smile."
     ]
    ]
+  ],
+  "hook_motion": [
+   "He opens his mouth wide and bites into the ice cream, his eyes go big, the colourful shapes swirl behind.",
+   "He clutches his forehead and squeezes his eyes, his head shakes, the icy blue shards burst outward and spin."
   ]
  },
  {
@@ -290,6 +298,10 @@
      "The boy yawns and the fox sips from its cup, the clouds drift by."
     ]
    ]
+  ],
+  "hook_motion": [
+   "He presses his hands on his ears and frowns, his head tilts left and right, the clouds rush past the window.",
+   "His eyes pop wide open with relief, his mouth makes an 'oh', the glowing ring pops and expands beside his ear."
   ]
  },
  {
@@ -386,6 +398,10 @@
      "The boy and the fox stretch their legs out and smile."
     ]
    ]
+  ],
+  "hook_motion": [
+   "He looks down in surprise, his eyes widen, his mouth wobbles, the glowing yellow sparkles rise up fast around him.",
+   "He giggles and winces, shoulders shaking, the yellow sparkles fizz and swirl all around him."
   ]
  },
  {
@@ -482,6 +498,10 @@
      "The fox rises on tiptoe and the boy smiles proudly."
     ]
    ]
+  ],
+  "hook_motion": [
+   "He stretches up tall and proud, his hand pats the top of his head, the glowing height chart lights up from bottom to top.",
+   "He frowns in surprise, his hand slides down a little on the glowing chart, his eyebrows jump up."
   ]
  }
 ]

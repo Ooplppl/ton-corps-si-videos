@@ -22,6 +22,10 @@ FACE = f"EXTREME close-up of the face of {BOY}, the face fills most of the frame
 MOVE = (" Animate this exact image like a Kurzgesagt animation: ONE clear main action as described. Smooth, readable, springy motion with a little overshoot. Camera nearly still. "
         "Keep EXACTLY the flat vector art style, colours, faces, skin colour and shapes of the input image in every frame; every character keeps the same number of arms and legs, attached to the body. "
         "Background figures keep their exact shape and colours. No new objects, no text, no morphing, no colour change.")
+HMOVE = (" Animate this exact image like the opening hook of a Kurzgesagt video: LOTS of lively motion at once - the main action is big, fast and expressive, "
+         "the hair bounces, the eyes and eyebrows move, the background shapes swirl and drift, the glowing dots and sparkle stars float and twinkle, a gentle push-in of the camera. "
+         "Keep EXACTLY the flat vector art style, colours, face, skin colour and shapes of the input image in every frame; same number of arms and fingers, attached to the body. No new objects, no text, no morphing, no colour change.")
+HDEF = ["He reacts strongly and expressively, his head moves, his eyes widen then squint.", "He reacts strongly with a big expressive face change, his head bounces."]
 D = sys.argv[1]; MODE = sys.argv[2] if len(sys.argv) > 2 else 'plan'
 os.chdir(R)
 def sub(t): return t.replace('{BOY}', BOY).replace('{FOX}', FOX).replace('{CROWD}', CROWD).replace('{FACE}', FACE)
@@ -38,6 +42,10 @@ if MODE == 'plan':
         h0, h1 = sub(d['hook'][0]), sub(d['hook'][1])
         im[f'ref_{v.upper()}H'] = {"prompt": h0 + TAKE_B + S, "refs": ['A']}
         im[f'{v}_h2'] = {"prompt": h1 + S, "refs": [v.upper() + 'H', 'A']}
+        for k, (src, txt) in enumerate(((f'ref_{v.upper()}H', h0), (f'{v}_h2', h1))):   # hook clips: lots of motion (Kurzgesagt-like)
+            act = (d.get('hook_motion') or HDEF)[k]
+            motion[f'{v}_h' + 'AB'[k]] = {"image": f'images/hfk2/{v}_h' + 'AB'[k] + '.jpg', "src": src, "hook": True, "perso": True,
+                                          "prompt": act + ' ' + txt.replace(BOY, 'the boy').replace(FACE.replace(BOY, 'the boy'), 'Extreme close-up of the boy\'s face: ') + HMOVE}
         shots = []
         for li, L in enumerate(d['L'], 1):
             row = []
@@ -60,9 +68,12 @@ if MODE == 'plan':
     print(ids, len(im), 'images', len(motion), 'clips')
 elif MODE == 'motion':
     motion = json.load(open(f'plans/motion_{D}.json')); hk = json.load(open('prompts/hfk3.json')); os.makedirs('images/hfk2', exist_ok=True); miss = []
+    hooks = {n: m for n, m in motion.items() if m.get('hook')}
+    hk['videos'] = {**{n: None for n in hooks}, **hk['videos']}   # hooks first in the queue
     for n, m in motion.items():
-        if not os.path.exists(f'images/tcsp/{n}.jpg'): miss.append(n); continue
-        shutil.copy(f'images/tcsp/{n}.jpg', f'images/hfk2/{n}.jpg')
+        src = m.get('src', n)
+        if not os.path.exists(f'images/tcsp/{src}.jpg'): miss.append(n); hk['videos'].pop(n, None) if hk['videos'].get(n) is None else 0; continue
+        shutil.copy(f'images/tcsp/{src}.jpg', f'images/hfk2/{n}.jpg')
         hk['videos'][n] = {'image': m['image'], 'prompt': m['prompt']}
     json.dump(hk, open('prompts/hfk3.json', 'w'), indent=1, ensure_ascii=False)
     print('clips en file :', len(motion) - len(miss), '| images manquantes :', miss)
