@@ -379,6 +379,10 @@
   "tcs09_09b": {
    "image": "images/hfk2/tcs09_09b.jpg",
    "prompt": "The boy and the fox blink at the same time and smile. The boy from the boy reference and the small orange fox from the fox reference standing side by side, both blinking with one eye and smiling, the fox on the right; the boy has no tail. Animate this exact image like a Kurzgesagt animation: ONE clear main action as described. Smooth, readable, springy motion with a little overshoot. Camera nearly still. Keep EXACTLY the flat vector art style, colours, faces, skin colour and shapes of the input image in every frame; every character keeps the same number of arms and legs, attached to the body. Background figures keep their exact shape and colours. No new objects, no text, no morphing, no colour change."
+  },
+  "tcs09_08a": {
+   "image": "images/hfk2/tcs09_08a.jpg",
+   "prompt": "The brain rolls the paint roller across and the bright picture covers the dark band. A big cartoon eye with its eyelid closed for a blink; above it a big pink brain holding a glowing paint roller paints a bright colourful picture of a sunny park over the dark band of the blink, so the view stays bright. No person. Animate this exact image like a Kurzgesagt animation: ONE clear main action as described. Smooth, readable, springy motion with a little overshoot. Camera nearly still. Keep EXACTLY the flat vector art style, colours, faces, skin colour and shapes of the input image in every frame; every character keeps the same number of arms and legs, attached to the body. Background figures keep their exact shape and colours. No new objects, no text, no morphing, no colour change."
   }
  }
 }
