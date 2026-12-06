@@ -1,0 +1,224 @@
+{
+ "tcs07": {
+  "hook": [
+   "tcsp/ref_TCS07H.jpg",
+   "tcsp/tcs07_h2.jpg"
+  ],
+  "lines": [
+   [
+    [
+     "hfk2/tcs07_01a_r.jpg",
+     "Capteurs"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs07_02a.jpg",
+     "Alerte !"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs07_03a.jpg",
+     "Inspire"
+    ],
+    [
+     "tcsp/tcs07_03b.jpg",
+     null
+    ]
+   ],
+   [
+    [
+     "hfk2/tcs07_04a_r.jpg",
+     null
+    ]
+   ],
+   [
+    [
+     "hfk2/tcs07_05a_r.jpg",
+     "Atchoum !"
+    ],
+    [
+     "tcsp/tcs07_05b.jpg",
+     "Plusieurs mètres"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs07_06a.jpg",
+     "Bloqué"
+    ]
+   ],
+   [
+    [
+     "hfk2/tcs07_07a_r.jpg",
+     "Oreilles"
+    ]
+   ],
+   [
+    [
+     "hfk2/tcs07_08a_r.jpg",
+     "Lumière forte"
+    ],
+    [
+     "tcsp/tcs07_08b.jpg",
+     "1 sur 4"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs07_09a.jpg",
+     "Dans le coude"
+    ],
+    [
+     "tcsp/tcs07_09b.jpg",
+     null
+    ]
+   ]
+  ]
+ },
+ "tcs08": {
+  "hook": [
+   "tcsp/ref_TCS08H.jpg",
+   "tcsp/tcs08_h2.jpg"
+  ],
+  "lines": [
+   [
+    [
+     "tcsp/tcs08_01a.jpg",
+     "Froid"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs08_02a.jpg",
+     "Muscle minuscule"
+    ]
+   ],
+   [
+    [
+     "hfk2/tcs08_03a_r.jpg",
+     "Signal"
+    ],
+    [
+     "hfk2/tcs08_03b_r.jpg",
+     "Contraction"
+    ]
+   ],
+   [
+    [
+     "hfk2/tcs08_04a_r.jpg",
+     "Chair de poule"
+    ]
+   ],
+   [
+    [
+     "hfk2/tcs08_05a_r.jpg",
+     "Doudoune"
+    ],
+    [
+     "tcsp/tcs08_05b.jpg",
+     null
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs08_06a.jpg",
+     "Surprise"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs08_07a.jpg",
+     "Adrénaline"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs08_08a.jpg",
+     "Rien qu'en y pensant"
+    ]
+   ],
+   [
+    [
+     "hfk2/tcs08_09a_r.jpg",
+     null
+    ],
+    [
+     "hfk2/tcs08_09b_r.jpg",
+     null
+    ]
+   ]
+  ]
+ },
+ "tcs09": {
+  "hook": [
+   "tcsp/ref_TCS09H.jpg",
+   "tcsp/tcs09_h2.jpg"
+  ],
+  "lines": [
+   [
+    [
+     "hfk2/tcs09_01a_r.jpg",
+     "15 par minute"
+    ]
+   ],
+   [
+    [
+     "hfk2/tcs09_02a_r.jpg",
+     "Essuie-glace"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs09_03a.jpg",
+     "Protection"
+    ]
+   ],
+   [
+    [
+     "hfk2/tcs09_04a_r.jpg",
+     "Ça sèche"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs09_05a.jpg",
+     "Ça pique"
+    ],
+    [
+     "tcsp/tcs09_05b.jpg",
+     "Flou"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs09_06a.jpg",
+     "Clignement forcé"
+    ]
+   ],
+   [
+    [
+     "hfk2/tcs09_07a_r.jpg",
+     "Écrans"
+    ]
+   ],
+   [
+    [
+     "hfk2/tcs09_08a_r.jpg",
+     "Effacé"
+    ]
+   ],
+   [
+    [
+     "hfk2/tcs09_09a_r.jpg",
+     "Regarde au loin"
+    ],
+    [
+     "hfk2/tcs09_09b_r.jpg",
+     null
+    ]
+   ]
+  ]
+ }
+}
