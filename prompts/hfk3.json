@@ -383,6 +383,58 @@
   "tcs09_08a": {
    "image": "images/hfk2/tcs09_08a.jpg",
    "prompt": "The brain rolls the paint roller across and the bright picture covers the dark band. A big cartoon eye with its eyelid closed for a blink; above it a big pink brain holding a glowing paint roller paints a bright colourful picture of a sunny park over the dark band of the blink, so the view stays bright. No person. Animate this exact image like a Kurzgesagt animation: ONE clear main action as described. Smooth, readable, springy motion with a little overshoot. Camera nearly still. Keep EXACTLY the flat vector art style, colours, faces, skin colour and shapes of the input image in every frame; every character keeps the same number of arms and legs, attached to the body. Background figures keep their exact shape and colours. No new objects, no text, no morphing, no colour change."
+  },
+  "tcs07_01a_r": {
+   "image": "images/hfk2/tcs07_01a_r.jpg",
+   "prompt": "The small glowing cyan sensor hairs inside the nose gently sway and glow brighter; the yellow pollen grain softly pulses. Very gentle, subtle motion only; everything else stays perfectly still. Camera still. Keep EXACTLY the flat vector art style, colours, faces, eyes, skin colour and shapes of the input image in every frame. No hands or objects entering the frame, no new objects, no particles, no text, no morphing, no colour change."
+  },
+  "tcs07_04a_r": {
+   "image": "images/hfk2/tcs07_04a_r.jpg",
+   "prompt": "The boy keeps his eyes squeezed shut and slowly tilts his head back a little, his nose wrinkles; his hands stay down out of the frame. Very gentle, subtle motion only; everything else stays perfectly still. Camera still. Keep EXACTLY the flat vector art style, colours, faces, eyes, skin colour and shapes of the input image in every frame. No hands or objects entering the frame, no new objects, no particles, no text, no morphing, no colour change."
+  },
+  "tcs07_05a_r": {
+   "image": "images/hfk2/tcs07_05a_r.jpg",
+   "prompt": "The glowing cyan droplets drift outward slowly from the boy's mouth; the boy's face and head stay fully visible and unchanged. Very gentle, subtle motion only; everything else stays perfectly still. Camera still. Keep EXACTLY the flat vector art style, colours, faces, eyes, skin colour and shapes of the input image in every frame. No hands or objects entering the frame, no new objects, no particles, no text, no morphing, no colour change."
+  },
+  "tcs07_07a_r": {
+   "image": "images/hfk2/tcs07_07a_r.jpg",
+   "prompt": "The red pressure arrow in the throat pulses upward and the ears glow a little brighter orange. Very gentle, subtle motion only; everything else stays perfectly still. Camera still. Keep EXACTLY the flat vector art style, colours, faces, eyes, skin colour and shapes of the input image in every frame. No hands or objects entering the frame, no new objects, no particles, no text, no morphing, no colour change."
+  },
+  "tcs07_08a_r": {
+   "image": "images/hfk2/tcs07_08a_r.jpg",
+   "prompt": "The boy squints a little, the sun behind him glows brighter; his head and face stay still, facing forward. Very gentle, subtle motion only; everything else stays perfectly still. Camera still. Keep EXACTLY the flat vector art style, colours, faces, eyes, skin colour and shapes of the input image in every frame. No hands or objects entering the frame, no new objects, no particles, no text, no morphing, no colour change."
+  },
+  "tcs08_03a_r": {
+   "image": "images/hfk2/tcs08_03a_r.jpg",
+   "prompt": "The cyan lightning lines between the brain and the body flicker and glow brighter, one after another. Very gentle, subtle motion only; everything else stays perfectly still. Camera still. Keep EXACTLY the flat vector art style, colours, faces, eyes, skin colour and shapes of the input image in every frame. No hands or objects entering the frame, no new objects, no particles, no text, no morphing, no colour change."
+  },
+  "tcs08_03b_r": {
+   "image": "images/hfk2/tcs08_03b_r.jpg",
+   "prompt": "The two little muscle characters pull the rope and lean back slightly, keeping their faces and bodies the same. Very gentle, subtle motion only; everything else stays perfectly still. Camera still. Keep EXACTLY the flat vector art style, colours, faces, eyes, skin colour and shapes of the input image in every frame. No hands or objects entering the frame, no new objects, no particles, no text, no morphing, no colour change."
+  },
+  "tcs08_04a_r": {
+   "image": "images/hfk2/tcs08_04a_r.jpg",
+   "prompt": "The hairs slowly straighten up a little and the small bumps at their base swell slightly. Very gentle, subtle motion only; everything else stays perfectly still. Camera still. Keep EXACTLY the flat vector art style, colours, faces, eyes, skin colour and shapes of the input image in every frame. No hands or objects entering the frame, no new objects, no particles, no text, no morphing, no colour change."
+  },
+  "tcs08_09b_r": {
+   "image": "images/hfk2/tcs08_09b_r.jpg",
+   "prompt": "The fox slowly wiggles its ears and the boy smiles; both keep exactly the same eyes and faces; snow falls outside the window. Very gentle, subtle motion only; everything else stays perfectly still. Camera still. Keep EXACTLY the flat vector art style, colours, faces, eyes, skin colour and shapes of the input image in every frame. No hands or objects entering the frame, no new objects, no particles, no text, no morphing, no colour change."
+  },
+  "tcs09_02a_r": {
+   "image": "images/hfk2/tcs09_02a_r.jpg",
+   "prompt": "The shiny cyan tear layer on the eye slowly glistens and a soft highlight slides across it; the eyelid stays in place. Very gentle, subtle motion only; everything else stays perfectly still. Camera still. Keep EXACTLY the flat vector art style, colours, faces, eyes, skin colour and shapes of the input image in every frame. No hands or objects entering the frame, no new objects, no particles, no text, no morphing, no colour change."
+  },
+  "tcs09_04a_r": {
+   "image": "images/hfk2/tcs09_04a_r.jpg",
+   "prompt": "The cracks on the dry eye slowly spread a little further; nothing else moves. Very gentle, subtle motion only; everything else stays perfectly still. Camera still. Keep EXACTLY the flat vector art style, colours, faces, eyes, skin colour and shapes of the input image in every frame. No hands or objects entering the frame, no new objects, no particles, no text, no morphing, no colour change."
+  },
+  "tcs09_09a_r": {
+   "image": "images/hfk2/tcs09_09a_r.jpg",
+   "prompt": "The boy breathes calmly, his raised hand waves slowly; his eyes and face stay the same; clouds drift in the window. Very gentle, subtle motion only; everything else stays perfectly still. Camera still. Keep EXACTLY the flat vector art style, colours, faces, eyes, skin colour and shapes of the input image in every frame. No hands or objects entering the frame, no new objects, no particles, no text, no morphing, no colour change."
+  },
+  "tcs09_07a_r": {
+   "image": "images/hfk2/tcs09_07a_r.jpg",
+   "prompt": "The phone screen glow pulses softly on the boy's face; the boy stays still. Very gentle, subtle motion only; everything else stays perfectly still. Camera still. Keep EXACTLY the flat vector art style, colours, faces, eyes, skin colour and shapes of the input image in every frame. No hands or objects entering the frame, no new objects, no particles, no text, no morphing, no colour change."
   }
  }
 }
