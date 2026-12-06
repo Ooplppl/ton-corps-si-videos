@@ -5,9 +5,13 @@ import sys, os, json, math, subprocess, numpy as np, cv2
 sys.path.insert(0, '/home/claude/tcs'); sys.path.insert(0, '/home/claude/ton-corps-si-videos/scripts')
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 R = '/home/claude/ton-corps-si-videos/'; W, H, FPS = 1080, 1920, 30
-V = sys.argv[1]; PL = {**json.load(open('/home/claude/tcs/plans7.json')), **json.load(open('/home/claude/tcs/plans8.json'))}[V]
+import glob as _g
+os.makedirs('/home/claude/tcs', exist_ok=True); os.makedirs('/tmp/pp', exist_ok=True)
+_PL = {}
+for _f in sorted(_g.glob(R + 'plans/plans*.json')) + [x for x in ('/home/claude/tcs/plans7.json', '/home/claude/tcs/plans8.json') if os.path.exists(x)]: _PL.update(json.load(open(_f)))
+V = sys.argv[1]; PL = _PL[V]
 LINES = json.load(open(f'{R}voice_jobs/{V}.json'))['lines']
-FONT = '/root/.fonts/baloo.ttf'
+FONT = '/root/.fonts/baloo.ttf' if os.path.exists('/root/.fonts/baloo.ttf') else R + 'scripts/fonts/baloo.ttf'
 def F(s): return ImageFont.truetype(FONT, max(1, int(s)))
 def clamp01(x): return max(0.0, min(1.0, x))
 def back_out(u, s=1.7): u = clamp01(u) - 1; return u * u * ((s + 1) * u + s) + 1
@@ -82,7 +86,9 @@ def clip(p):
         ref = np.array(Image.open(R + 'images/' + p).convert('RGB').resize((W, H)))
         CLIPS[n] = [(lambda L: np.stack([L[c][x[..., c]] for c in range(3)], -1))(lut_to(x[::4, ::4], ref[::4, ::4])) for x in fr]   # colour lock frame by frame (skin never drifts)
     return CLIPS[n]
-BAD = set(json.load(open('/home/claude/tcs/bad_clips.json'))) if os.path.exists('/home/claude/tcs/bad_clips.json') else set()
+BAD = set()
+for _b in ('/home/claude/tcs/bad_clips.json', R + 'bad_clips.json'):
+    if os.path.exists(_b): BAD |= set(json.load(open(_b)))
 MOVES = [(1.00, 1.08, 0, 0), (1.10, 1.02, 0, 0), (1.04, 1.06, 0, -70), (1.05, 1.05, 60, 0), (1.04, 1.10, 0, 30), (1.08, 1.03, -50, 0)]
 def cam(arr, z, dx, dy, rot=0.0, cy=.55):
     M = cv2.getRotationMatrix2D((arr.shape[1] / 2, arr.shape[0] * cy), rot, z)

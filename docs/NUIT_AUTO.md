@@ -1,0 +1,43 @@
+# Production automatique de nuit : 5 vidéos par jour (sans demander d'autorisation)
+
+Chaque étape est lancée par une tâche programmée dans une session neuve. Toujours répondre en français.
+Date du lot `D` = date du jour de PUBLICATION (AAAAMMJJ), c'est-à-dire le lendemain de l'étape 1.
+
+## 0. Installation (début de chaque étape)
+```
+git clone --depth 1 https://github.com/Ooplppl/ton-corps-si-videos /home/claude/ton-corps-si-videos   # ou git pull
+pip install -q --break-system-packages faster-whisper soundfile opencv-python-headless
+mkdir -p /home/claude/tcs /tmp/pp
+```
+La police est dans scripts/fonts/baloo.ttf ; gen7.py lit tous les plans/plans*.json et bad_clips.json du dépôt.
+
+## Étape 1 (soir, ~20 h 45) : sujets + scripts
+1. Lire textes/sujets_faits.md : ne JAMAIS refaire un sujet. Choisir 5 sujets « corps humain / science du corps » variés
+   (organes, réflexes, sens, sommeil, digestion, os, muscles, peau, cerveau, sang, immunité…), forme « Et si… ? » ou « Pourquoi… ? ».
+   Interdits (halal) : vulgarité, sujets religieux sensibles, théorie de l'évolution, violence ou blessures gores, sexualité/puberté, drogues/alcool. Rester exact et prudent (pas de conseil médical risqué).
+2. Écrire textes/nuit/D.json en suivant EXACTEMENT le modèle de scripts/plan8.py (tcs07-09) :
+   10 phrases (~190-210 mots, tutoiement, 1re phrase = titre, petite blague sèche, chiffre concret, fin en clin d'œil, pas d'« abonne-toi »),
+   hook (gros plan {FACE}… + réaction), L = 9 lignes (phrases 2 à 10), 1 ou 2 plans par ligne : [image, étiquette courte ou null, une seule action simple].
+   Le garçon {BOY} sur ~40 % des plans, le renard {FOX} 1 à 3 fois, au plus 2 personnages principaux.
+   {CROWD} seulement quand la scène s'y prête (classe, rue, cantine…). ~12-14 plans par vidéo (quota Kaggle).
+   Champs aussi : sujet, titre (≤ 60 car.), description (2 phrases + 3-5 hashtags FR, ex. #corpshumain #science #shorts).
+3. `python3 scripts/plan_nuit.py D` puis commit + push → les workflows assets (images Agnes) et voices (Rémy) démarrent seuls.
+
+## Étape 2 (~23 h 35) : images-clés
+1. `git pull`. Vérifier que toutes les images de plans/motion_D.json existent dans images/tcsp (sinon `gh workflow run assets.yml` et reprogrammer +45 min).
+2. Contrôle visuel UNIQUEMENT des images avec personnages ("perso": true) : UNE planche groupée (vignettes ~300 px). Raté (visage, yeux, membres, couleur de peau, objet humanisé) → simplifier le prompt dans textes/nuit/D.json, supprimer l'image, relancer plan_nuit.py D + push.
+3. `python3 scripts/plan_nuit.py D motion`, commit + push, puis `gh workflow run kaggle.yml` (la file Kaggle tourne aussi toutes les 3 h).
+
+## Étape 3 (~4 h 15) : contrôle des clips
+1. `git pull`. `python3 scripts/qa_clips.py videos/hfk3` sur tous les plans du lot.
+2. Contrôle visuel seulement des clips avec personnages + des clips signalés : planches groupées (6 images par clip), visages, yeux, membres, peau, foule du fond.
+3. Raté → `python3 scripts/plan_nuit.py D redo <nom> "<action plus simple>"`, push, `gh workflow run kaggle.yml`.
+
+## Étape 4 (~7 h 45) : montage + publication
+1. `git pull`. Clips relancés encore ratés (ou absents) → leur nom dans bad_clips.json (gen7 anime alors l'image fixe dans le code).
+2. Pour chaque vidéo : `python3 scripts/gen7.py tcsNN` → /home/claude/out7/tcsNN_v7.mp4. Regarder 6-8 images par vidéo (planche groupée).
+3. Compresser sous 7,5 Mo (ffmpeg, 2 passes si besoin), copier dans publish/, commit + push.
+4. Google Drive : envoyer, partager par lien.
+5. Buffer : YouTube (Short, titre + description FR, catégorie 27 Éducation) — 3 YouTube max par jour — et TikTok pour les 5.
+   Créneaux du jour D : 12 h, 14 h 30, 17 h, 19 h 30, 21 h (YouTube sur 3 d'entre eux). Les 2 autres YouTube : vidIQ seulement si c'est gratuit, sinon les mettre sur les créneaux YouTube libres des jours suivants (noter dans textes/file_youtube.md).
+6. Ne jamais rien payer ; ne jamais toucher aux vidéos déjà publiées. Envoyer un court bilan à l'utilisateur.

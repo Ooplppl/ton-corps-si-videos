@@ -1,0 +1,9 @@
+- tcs01 : et si ton corps manquait d'eau
+- tcs02 : et si tu ne dormais pas pendant trois jours
+- tcs03 : pourquoi ton ventre gargouille
+- tcs04 : retenir sa respiration
+- tcs05 : doigts fripés dans l'eau
+- tcs06 : le hoquet
+- tcs07 : bloquer un éternuement
+- tcs08 : chair de poule
+- tcs09 : arrêter de cligner des yeux

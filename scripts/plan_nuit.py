@@ -1,0 +1,77 @@
+"""Lot de la nuit, générique (même méthode que plan8.py / tcs07-09).
+Entrée : textes/nuit/<date>.json = liste de 5 vidéos :
+  {"sujet": "...", "titre": "Et si ... ?", "description": "...",
+   "voice": [10 phrases], "hook": [gros plan, réaction],
+   "L": [[ [image, étiquette|null, action], ... ] par phrase 2..10]}
+   Dans les textes d'image, écrire {BOY}, {FOX}, {CROWD}, {FACE} : ils sont remplacés par les blocs de plan8.
+usage :
+  python3 scripts/plan_nuit.py <date>          -> numéros tcsNN, voice_jobs, prompts/tcsp.json, plans/plans_<date>.json, plans/motion_<date>.json
+  python3 scripts/plan_nuit.py <date> motion   -> copie les images-clés vers images/hfk2 et ajoute les animations à prompts/hfk3.json
+  python3 scripts/plan_nuit.py <date> redo nom "action plus simple"  -> supprime le clip raté et relance avec une action plus simple"""
+import json, os, sys, glob, re, shutil
+R = '/home/claude/ton-corps-si-videos/'
+S = (" Kurzgesagt-like vertical 9:16 science-explainer illustration: flat vector colour fills with one darker cel-shading tone, soft glows and light halos around important elements, "
+     "gentle gradients in the background, tiny glowing dots and four-pointed sparkle stars, rich saturated colours (deep navy and violet, coral pink, orange, pale yellow, mint, cyan), "
+     "the main subject BIG in the frame, at most two main characters with big clear faces, every limb clearly separated from the body, no thin objects sticking out, never pure black, no outlines, no text, no letters, no numbers, no watermark.")
+CROWD = " In the background, a few simple flat background people of medium size (never tiny), well separated, faces made only of two dot eyes, solid colours."
+BOY = "the boy from the character reference (dark curly hair, warm dark brown skin, mustard-yellow sweater, teal trousers, red sneakers, big round eyes, pink blush)"
+FOX = "the small orange fox mascot from the fox reference (bright orange fur, white chest and white tail tip, big plain white round eyes, dark navy nose and paws, big pointed ears)"
+TAKE_B = " Take ONLY the face, hair, skin colour and clothes of the boy from the boy reference image; his pose, framing and setting are new, exactly as described."
+TAKE_F = " Take ONLY the look and colours of the fox from the fox reference sheet (one single fox, not the sheet); its pose and setting are new, exactly as described."
+FACE = f"EXTREME close-up of the face of {BOY}, the face fills most of the frame and is cropped by the bottom edge, placed in the lower two thirds, empty space at the top third for a title; "
+MOVE = (" Animate this exact image like a Kurzgesagt animation: ONE clear main action as described. Smooth, readable, springy motion with a little overshoot. Camera nearly still. "
+        "Keep EXACTLY the flat vector art style, colours, faces, skin colour and shapes of the input image in every frame; every character keeps the same number of arms and legs, attached to the body. "
+        "Background figures keep their exact shape and colours. No new objects, no text, no morphing, no colour change.")
+D = sys.argv[1]; MODE = sys.argv[2] if len(sys.argv) > 2 else 'plan'
+os.chdir(R)
+def sub(t): return t.replace('{BOY}', BOY).replace('{FOX}', FOX).replace('{CROWD}', CROWD).replace('{FACE}', FACE)
+if MODE == 'plan':
+    spec = json.load(open(f'textes/nuit/{D}.json'))
+    meta = f'plans/meta_{D}.json'
+    if os.path.exists(meta): ids = json.load(open(meta))['ids']
+    else:
+        last = max(int(m.group(1)) for f in glob.glob('voice_jobs/tcs*.json') for m in [re.match(r'.*tcs(\d+)\.json$', f)] if m)
+        ids = [f'tcs{last + 1 + k:02d}' for k in range(len(spec))]
+    im, plans, motion = {}, {}, {}
+    for v, d in zip(ids, spec):
+        json.dump({"voice": "fr-FR-RemyMultilingualNeural", "rate": "-2%", "lines": d['voice']}, open(f'voice_jobs/{v}.json', 'w'), indent=1, ensure_ascii=False)
+        h0, h1 = sub(d['hook'][0]), sub(d['hook'][1])
+        im[f'ref_{v.upper()}H'] = {"prompt": h0 + TAKE_B + S, "refs": ['A']}
+        im[f'{v}_h2'] = {"prompt": h1 + S, "refs": [v.upper() + 'H', 'A']}
+        shots = []
+        for li, L in enumerate(d['L'], 1):
+            row = []
+            for si, (p, lab, act) in enumerate(L):
+                p = sub(p); n = f'{v}_{li:02d}{"ab"[si]}'
+                refs = (['A'] if BOY in p else []) + (['FX'] if FOX in p else [])
+                im[n] = {"prompt": p + (TAKE_B if BOY in p else '') + (TAKE_F if FOX in p else '') + S, "refs": refs}
+                row.append([f'tcsp/{n}.jpg', lab])
+                motion[n] = {"image": f'images/hfk2/{n}.jpg', "prompt": act + ' ' + p.replace(BOY, 'the boy').replace(FOX, 'the small orange fox') + MOVE,
+                             "perso": bool(refs) or 'people' in p or 'person' in p}
+            shots.append(row)
+        plans[v] = {'hook': [f'tcsp/ref_{v.upper()}H.jpg', f'tcsp/{v}_h2.jpg'], 'lines': shots}
+    json.dump({"engine": "agnes", "size": [768, 1344], "style": "", "img_ver": "n1", "pause": 20, "chars": {}, "images": im}, open('prompts/tcsp.json', 'w'), indent=1, ensure_ascii=False)
+    json.dump(plans, open(f'plans/plans_{D}.json', 'w'), indent=1, ensure_ascii=False)
+    json.dump(motion, open(f'plans/motion_{D}.json', 'w'), indent=1, ensure_ascii=False)
+    new = not os.path.exists(meta)
+    with open('textes/sujets_faits.md', 'a') as f:
+        for v, d in (zip(ids, spec) if new else []): f.write(f"- {D} {v} : {d['sujet']}\n")
+    json.dump({'ids': ids, 'titres': [d['titre'] for d in spec], 'descriptions': [d.get('description', '') for d in spec], 'sujets': [d['sujet'] for d in spec]}, open(meta, 'w'), indent=1, ensure_ascii=False)
+    print(ids, len(im), 'images', len(motion), 'clips')
+elif MODE == 'motion':
+    motion = json.load(open(f'plans/motion_{D}.json')); hk = json.load(open('prompts/hfk3.json')); os.makedirs('images/hfk2', exist_ok=True); miss = []
+    for n, m in motion.items():
+        if not os.path.exists(f'images/tcsp/{n}.jpg'): miss.append(n); continue
+        shutil.copy(f'images/tcsp/{n}.jpg', f'images/hfk2/{n}.jpg')
+        hk['videos'][n] = {'image': m['image'], 'prompt': m['prompt']}
+    json.dump(hk, open('prompts/hfk3.json', 'w'), indent=1, ensure_ascii=False)
+    print('clips en file :', len(motion) - len(miss), '| images manquantes :', miss)
+elif MODE == 'redo':
+    n, act = sys.argv[3], sys.argv[4]; hk = json.load(open('prompts/hfk3.json'))
+    base = hk['videos'][n]['prompt'].split(' Animate this exact image')[0]
+    desc = base.split('. ', 1)[1] if '. ' in base else base
+    hk['videos'][n]['prompt'] = act + ' ' + desc + MOVE
+    json.dump(hk, open('prompts/hfk3.json', 'w'), indent=1, ensure_ascii=False)
+    for f in (f'videos/hfk3/{n}.mp4', f'claims/hfk3_{n}'):
+        if os.path.exists(f): os.remove(f)
+    print('relancé', n)
