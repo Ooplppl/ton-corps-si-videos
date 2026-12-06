@@ -379,3 +379,9 @@ Mesures 02/12, refs (8 vidéos) : noir 0-13 %, aplats 76-84 %, image qui change 
 - **Changements d'état** : une couleur se répand à l'intérieur d'un objet (cerveau qui devient bleu par zones).
 - **Transitions** : cercle-loupe posé sur un détail, qui grandit jusqu'à remplir l'écran et devient la scène suivante.
 - **Règle** : une action principale claire par plan, mouvement souple avec un léger dépassement, caméra presque fixe pendant l'action.
+
+## Contrôle qualité de chaque plan animé (06/12)
+1. **Prévention, dès l'image-clé :** au plus 2 personnages par plan, visages grands (jamais de petits personnages au loin, l'IA les déforme), poses simples, pas d'objet fin qui dépasse (ciseaux, rubans) ; une seule action claire dans la consigne d'animation ; « pas de nouvelles parties, mêmes couleurs » dans la consigne.
+2. **Contrôle automatique :** `scripts/qa_clips.py` compare chaque clip à son image-clé : dérive de couleur (peau, vêtements), dérive de structure (membres qui partent, déformation, objets qui apparaissent), scintillement. Tout clip signalé est revu en priorité.
+3. **Contrôle visuel :** planche de 6 images en grand par clip (pas des vignettes), en regardant d'abord les visages, les mains et les plus petits personnages.
+4. **Correction :** couleurs recalées image par image sur l'image-clé ; un clip raté est relancé avec une autre action (pas d'image fixe) ; s'il rate deux fois, on change le moment (nouvelle image-clé).
