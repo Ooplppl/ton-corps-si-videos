@@ -339,6 +339,46 @@
   "tcs09_09a": {
    "image": "images/hfk2/tcs09_09a.jpg",
    "prompt": "The boy looks far away and blinks slowly, relaxed. the boy looking far away through a big round window at colourful mountains, relaxed, eyes soft. Animate this exact image like a Kurzgesagt animation: ONE clear main action as described. Smooth, readable, springy motion with a little overshoot. Camera nearly still. Keep EXACTLY the flat vector art style, colours, faces, skin colour and shapes of the input image in every frame; every character keeps the same number of arms and legs, attached to the body. Background figures keep their exact shape and colours. No new objects, no text, no morphing, no colour change."
+  },
+  "tcs07_03b": {
+   "image": "images/hfk2/tcs07_03b.jpg",
+   "prompt": "The fox flattens its ears and looks up nervously, its tail swishes once. the small orange fox sitting next to a big pepper shaker, looking worried, ears flat. Animate this exact image like a Kurzgesagt animation: ONE clear main action as described. Smooth, readable, springy motion with a little overshoot. Camera nearly still. Keep EXACTLY the flat vector art style, colours, faces, skin colour and shapes of the input image in every frame; every character keeps the same number of arms and legs, attached to the body. Background figures keep their exact shape and colours. No new objects, no text, no morphing, no colour change."
+  },
+  "tcs07_08b": {
+   "image": "images/hfk2/tcs07_08b.jpg",
+   "prompt": "The fox wrinkles its nose and does a tiny cute sneeze, its ears bounce. the small orange fox looking up at a bright glowing sun, about to sneeze, eyes closed, nose wrinkled. Animate this exact image like a Kurzgesagt animation: ONE clear main action as described. Smooth, readable, springy motion with a little overshoot. Camera nearly still. Keep EXACTLY the flat vector art style, colours, faces, skin colour and shapes of the input image in every frame; every character keeps the same number of arms and legs, attached to the body. Background figures keep their exact shape and colours. No new objects, no text, no morphing, no colour change."
+  },
+  "tcs07_09b": {
+   "image": "images/hfk2/tcs07_09b.jpg",
+   "prompt": "The boy and the fox wave happily, the sparkles twinkle. the boy and the small orange fox side by side, both smiling, giving a thumbs up and a raised paw, colourful background with sparkles. Animate this exact image like a Kurzgesagt animation: ONE clear main action as described. Smooth, readable, springy motion with a little overshoot. Camera nearly still. Keep EXACTLY the flat vector art style, colours, faces, skin colour and shapes of the input image in every frame; every character keeps the same number of arms and legs, attached to the body. Background figures keep their exact shape and colours. No new objects, no text, no morphing, no colour change."
+  },
+  "tcs08_05a": {
+   "image": "images/hfk2/tcs08_05a.jpg",
+   "prompt": "The fox's fur puffs up bigger like a ball and it smiles cosily, snowflakes fall. the small orange fox sitting in the snow with its fur all fluffed up into a big round puffball, cosy and smiling, snowflakes falling. Animate this exact image like a Kurzgesagt animation: ONE clear main action as described. Smooth, readable, springy motion with a little overshoot. Camera nearly still. Keep EXACTLY the flat vector art style, colours, faces, skin colour and shapes of the input image in every frame; every character keeps the same number of arms and legs, attached to the body. Background figures keep their exact shape and colours. No new objects, no text, no morphing, no colour change."
+  },
+  "tcs08_06a": {
+   "image": "images/hfk2/tcs08_06a.jpg",
+   "prompt": "The fox pops up from behind the cushion with its paws raised and the boy leans back in surprise. Living room with a big purple cushion: the small orange fox (from the fox reference) jumps out from behind the cushion with both front paws raised, playful smile; on the right, the boy from the boy reference leans back in surprise, both hands up, mouth open in an O. Animate this exact image like a Kurzgesagt animation: ONE clear main action as described. Smooth, readable, springy motion with a little overshoot. Camera nearly still. Keep EXACTLY the flat vector art style, colours, faces, skin colour and shapes of the input image in every frame; every character keeps the same number of arms and legs, attached to the body. Background figures keep their exact shape and colours. No new objects, no text, no morphing, no colour change."
+  },
+  "tcs08_09a": {
+   "image": "images/hfk2/tcs08_09a.jpg",
+   "prompt": "The boy brings his arm closer and his eyes widen, the sparkles twinkle. the boy looking at his own forearm in amazement, a magnifying glass showing tiny cute muscles under the skin, sparkles. Animate this exact image like a Kurzgesagt animation: ONE clear main action as described. Smooth, readable, springy motion with a little overshoot. Camera nearly still. Keep EXACTLY the flat vector art style, colours, faces, skin colour and shapes of the input image in every frame; every character keeps the same number of arms and legs, attached to the body. Background figures keep their exact shape and colours. No new objects, no text, no morphing, no colour change."
+  },
+  "tcs09_01a": {
+   "image": "images/hfk2/tcs09_01a.jpg",
+   "prompt": "The boy blinks twice calmly and the stopwatch hand ticks forward. Big close-up of the boy's face blinking calmly, a glowing stopwatch floating beside him. Animate this exact image like a Kurzgesagt animation: ONE clear main action as described. Smooth, readable, springy motion with a little overshoot. Camera nearly still. Keep EXACTLY the flat vector art style, colours, faces, skin colour and shapes of the input image in every frame; every character keeps the same number of arms and legs, attached to the body. Background figures keep their exact shape and colours. No new objects, no text, no morphing, no colour change."
+  },
+  "tcs09_05a": {
+   "image": "images/hfk2/tcs09_05a.jpg",
+   "prompt": "The boy rubs his eye and winces, the sparks flicker. Close-up of the boy rubbing one red eye, wincing, small glowing orange sparks around the eye. Animate this exact image like a Kurzgesagt animation: ONE clear main action as described. Smooth, readable, springy motion with a little overshoot. Camera nearly still. Keep EXACTLY the flat vector art style, colours, faces, skin colour and shapes of the input image in every frame; every character keeps the same number of arms and legs, attached to the body. Background figures keep their exact shape and colours. No new objects, no text, no morphing, no colour change."
+  },
+  "tcs09_05b": {
+   "image": "images/hfk2/tcs09_05b.jpg",
+   "prompt": "The fox squints and tilts its head, the haze wobbles. the small orange fox looking at the viewer through a blurry wavy haze, the fox squints. Animate this exact image like a Kurzgesagt animation: ONE clear main action as described. Smooth, readable, springy motion with a little overshoot. Camera nearly still. Keep EXACTLY the flat vector art style, colours, faces, skin colour and shapes of the input image in every frame; every character keeps the same number of arms and legs, attached to the body. Background figures keep their exact shape and colours. No new objects, no text, no morphing, no colour change."
+  },
+  "tcs09_09b": {
+   "image": "images/hfk2/tcs09_09b.jpg",
+   "prompt": "The boy and the fox blink at the same time and smile. The boy from the boy reference and the small orange fox from the fox reference standing side by side, both blinking with one eye and smiling, the fox on the right; the boy has no tail. Animate this exact image like a Kurzgesagt animation: ONE clear main action as described. Smooth, readable, springy motion with a little overshoot. Camera nearly still. Keep EXACTLY the flat vector art style, colours, faces, skin colour and shapes of the input image in every frame; every character keeps the same number of arms and legs, attached to the body. Background figures keep their exact shape and colours. No new objects, no text, no morphing, no colour change."
   }
  }
 }
