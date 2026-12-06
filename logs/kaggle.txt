@@ -695,3 +695,4 @@ status raw: CANNOT ACCESS KERNEL 'TKTPAS4/TCS-WAN5B' (PERMISSION 'KERNELS.GET' W
 pending 60
 push Kernel version 1 successfully pushed.  Please check progress at https://www.kaggle.com/code/tktpas4/tcs-wan5b
  
+status TKTPAS4/TCS-WAN5B HAS STATUS "KERNELWORKERSTATUS.RUNNING"
