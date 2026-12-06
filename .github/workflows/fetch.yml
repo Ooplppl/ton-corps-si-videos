@@ -1,0 +1,17 @@
+name: fetch
+on:
+  push:
+    paths: ['fetch/*.url']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          mkdir -p fetched
+          for f in fetch/*.url; do n=$(basename "$f" .url); [ -f "fetched/$n" ] && continue; curl -sSL -o "fetched/$n" "$(cat "$f")" && echo "ok $n"; done
+          git config user.name bot; git config user.email bot@users.noreply.github.com
+          git add fetched && git commit -qm "fetched files" && for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done || true
