@@ -5,7 +5,7 @@ import sys, os, json, math, subprocess, numpy as np, cv2
 sys.path.insert(0, '/home/claude/tcs'); sys.path.insert(0, '/home/claude/ton-corps-si-videos/scripts')
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 R = '/home/claude/ton-corps-si-videos/'; W, H, FPS = 1080, 1920, 30
-V = sys.argv[1]; PL = json.load(open('/home/claude/tcs/plans7.json'))[V]
+V = sys.argv[1]; PL = {**json.load(open('/home/claude/tcs/plans7.json')), **json.load(open('/home/claude/tcs/plans8.json'))}[V]
 LINES = json.load(open(f'{R}voice_jobs/{V}.json'))['lines']
 FONT = '/root/.fonts/baloo.ttf'
 def F(s): return ImageFont.truetype(FONT, max(1, int(s)))
@@ -15,7 +15,7 @@ def pop(t, t0, n=9): return 0.0 if t < t0 else back_out((t - t0) * FPS / n)
 def sine_io(u): return .5 - .5 * math.cos(math.pi * clamp01(u))
 YEL, WHITE, CY = (247, 228, 119), (255, 255, 255), (166, 239, 240)
 # ---------------------------------------------------------------- voice + word timings
-SR = 16000; GAP = .32
+SR = 16000; GAP = .55   # method v2: ~10 real pauses/min, reading pauses
 def dec(f, sr=SR): return np.frombuffer(subprocess.check_output(['ffmpeg', '-v', '0', '-i', f, '-f', 'f32le', '-ac', '1', '-ar', str(sr), '-']), np.float32).copy()
 cache = f'/home/claude/tcs/words_{V}.json'
 if os.path.exists(cache): WT = json.load(open(cache))
@@ -31,7 +31,11 @@ for i, wt in enumerate(WT): T0.append(t); t += wt['dur'] + GAP + (.35 if i == 0 
 T_END = t + .6
 WORDS = []   # script words with times (proportional alignment on whisper tokens)
 for i, wt in enumerate(WT):
-    sw = LINES[i].replace('…', ' ').split(); toks = wt['w'] or [['x', 0, wt['dur']]]
+    sw = []
+    for x in LINES[i].replace('…', ' ').split():
+        if sw and not any(c.isalnum() for c in x): sw[-1] += '\u00a0' + x   # French ' !' / ' ?' / ' :' stick to the previous word
+        else: sw.append(x)
+    toks = wt['w'] or [['x', 0, wt['dur']]]
     ls = np.cumsum([0] + [len(x) + 1 for x in sw]); tl = np.cumsum([0] + [len(x[0]) + 1 for x in toks])
     for k, x in enumerate(sw):
         f = ls[k] / ls[-1] * tl[-1]; j = min(len(toks) - 1, int(np.searchsorted(tl, f, 'right') - 1))
@@ -76,7 +80,7 @@ def clip(p):
             if not ok: break
             fr.append(cv2.cvtColor(cv2.resize(x, (W, H)), cv2.COLOR_BGR2RGB))
         ref = np.array(Image.open(R + 'images/' + p).convert('RGB').resize((W, H)))
-        L = lut_to(fr[0][::4, ::4], ref[::4, ::4]); CLIPS[n] = [np.stack([L[c][x[..., c]] for c in range(3)], -1) for x in fr]
+        CLIPS[n] = [(lambda L: np.stack([L[c][x[..., c]] for c in range(3)], -1))(lut_to(x[::4, ::4], ref[::4, ::4])) for x in fr]   # colour lock frame by frame (skin never drifts)
     return CLIPS[n]
 BAD = set(json.load(open('/home/claude/tcs/bad_clips.json'))) if os.path.exists('/home/claude/tcs/bad_clips.json') else set()
 MOVES = [(1.00, 1.08, 0, 0), (1.10, 1.02, 0, 0), (1.04, 1.06, 0, -70), (1.05, 1.05, 60, 0), (1.04, 1.10, 0, 30), (1.08, 1.03, -50, 0)]
@@ -179,18 +183,19 @@ def frame(t):
         z = z0 + (z1 - z0) * e + .10 * (1 - back_out((t - t0) / .4, 2.2))   # punch-in at the cut
         cl = clip(p)
         if cl is not None:   # real animation: play the clip (slowed to fill the shot), camera almost still
-            k = u * (len(cl) - 1); a_, b_ = cl[int(k)], cl[min(len(cl) - 1, int(k) + 1)]; m_ = k - int(k)
+            n_ = len(cl); ph = ((t - t0) * 24 * .85) % (2 * n_ - 2); k = ph if ph < n_ - 1 else 2 * n_ - 2 - ph   # ping-pong at 0.85x: lively, never frozen
+            a_, b_ = cl[int(k)], cl[min(n_ - 1, int(k) + 1)]; m_ = k - int(k)
             src = (a_ * (1 - m_) + b_ * m_).astype(np.uint8); z = 1.0 + .03 * e + .06 * (1 - back_out((t - t0) / .4, 2.2))
             f = Image.fromarray(cam(src, z, 0, 0)).convert('RGBA')
         else: f = Image.fromarray(cam(get(p), z, dx * e + 5 * math.sin(t * 1.3), dy * e + 4 * math.cos(t * 1.1))).convert('RGBA')
         dots(f, t, mi + 3, 18); twinkles(f, t, mi + 11, 7)
         if lab: pill(f, lab, W / 2, 300, t0 + .25, t, mi); burst(f, W / 2, 300, t, t0 + .25, 120, 12)
-        if mi % 2 == 1 and 0 <= t - t0 < 10 / FPS and mi > 0:   # Kurzgesagt-like loupe reveal: the new shot opens in a growing ringed circle
+        if mi % 3 == 1 and 0 <= t - t0 < 8 / FPS and mi > 0:   # Kurzgesagt-like loupe reveal: the new shot opens in a growing ringed circle
             prev = SHOTS[mi - 1]; pz = MOVES[(mi - 1) % len(MOVES)]
-            base = Image.fromarray(cam(get(prev[2]), pz[1], pz[2], pz[3])).convert('RGBA'); q = sine_io((t - t0) * FPS / 10); r = 40 + 1250 * q
+            base = Image.fromarray(cam(get(prev[2]), pz[1], pz[2], pz[3])).convert('RGBA'); q = sine_io((t - t0) * FPS / 8); r = 40 + 1250 * q
             cx, cy = W / 2, H * .5; m = Image.new('L', (W, H), 0); ImageDraw.Draw(m).ellipse((cx - r, cy - r, cx + r, cy + r), fill=255)
             base.paste(f, (0, 0), m); ImageDraw.Draw(base).ellipse((cx - r, cy - r, cx + r, cy + r), outline=(166, 239, 240), width=18); f = base
-        elif 0 <= t - t0 < 3 / FPS: f.alpha_composite(Image.new('RGBA', (W, H), (255, 255, 255, int(110 * (1 - (t - t0) * FPS / 3)))))
+        elif mi % 3 == 2 and 0 <= t - t0 < 3 / FPS: f.alpha_composite(Image.new('RGBA', (W, H), (255, 255, 255, int(110 * (1 - (t - t0) * FPS / 3)))))
     subtitle(f, t)
     return f.convert('RGB')
 # ---------------------------------------------------------------- audio
@@ -210,7 +215,7 @@ def audio(path):
     for k in range(len(TL)): blip(.05 + .12 * k, 600 + 200 * k, g=.1)
     thump(T_REACT); blip(T_REACT + .02, 1300, g=.1)
     for t0, t1, p, lab, mi in SHOTS:
-        whoosh(t0 - .12)
+        whoosh(t0 - .12) if mi % 3 else blip(t0, 300, .06, .05)
         if lab: blip(t0 + .25, 700 + 100 * (mi % 4))
     out = voice + bed * .55 + mix; out = out / (np.abs(out).max() + 1e-9) * .9
     import soundfile as sf; sf.write(path, out.astype(np.float32), ASR)

@@ -435,6 +435,26 @@
   "tcs09_07a_r": {
    "image": "images/hfk2/tcs09_07a_r.jpg",
    "prompt": "The phone screen glow pulses softly on the boy's face; the boy stays still. Very gentle, subtle motion only; everything else stays perfectly still. Camera still. Keep EXACTLY the flat vector art style, colours, faces, eyes, skin colour and shapes of the input image in every frame. No hands or objects entering the frame, no new objects, no particles, no text, no morphing, no colour change."
+  },
+  "tcs08_05a_r": {
+   "image": "images/hfk2/tcs08_05a_r.jpg",
+   "prompt": "The fluffy fur of the fox puffs up very slightly and settles, snowflakes fall slowly; the fox's face does not change. Very gentle, subtle motion only; everything else stays perfectly still. Camera still. Keep EXACTLY the flat vector art style, colours, faces, eyes, skin colour and shapes of the input image in every frame; the fox's eyes stay plain white circles without pupils; the boy's eyes stay exactly the same. No hands or objects entering the frame, no new objects, no particles, no text, no morphing, no colour change."
+  },
+  "tcs08_09a_r": {
+   "image": "images/hfk2/tcs08_09a_r.jpg",
+   "prompt": "The boy slowly raises his arm a little closer to the magnifying glass, the sparkles twinkle; his face does not change. Very gentle, subtle motion only; everything else stays perfectly still. Camera still. Keep EXACTLY the flat vector art style, colours, faces, eyes, skin colour and shapes of the input image in every frame; the fox's eyes stay plain white circles without pupils; the boy's eyes stay exactly the same. No hands or objects entering the frame, no new objects, no particles, no text, no morphing, no colour change."
+  },
+  "tcs09_01a_r": {
+   "image": "images/hfk2/tcs09_01a_r.jpg",
+   "prompt": "The stopwatch hand ticks forward and the stopwatch glows; the boy's face stays exactly the same. Very gentle, subtle motion only; everything else stays perfectly still. Camera still. Keep EXACTLY the flat vector art style, colours, faces, eyes, skin colour and shapes of the input image in every frame; the fox's eyes stay plain white circles without pupils; the boy's eyes stay exactly the same. No hands or objects entering the frame, no new objects, no particles, no text, no morphing, no colour change."
+  },
+  "tcs09_08a_r": {
+   "image": "images/hfk2/tcs09_08a_r.jpg",
+   "prompt": "The paint roller slowly rolls a little to the right over the bright park picture; the eye and the brain stay still. Very gentle, subtle motion only; everything else stays perfectly still. Camera still. Keep EXACTLY the flat vector art style, colours, faces, eyes, skin colour and shapes of the input image in every frame; the fox's eyes stay plain white circles without pupils; the boy's eyes stay exactly the same. No hands or objects entering the frame, no new objects, no particles, no text, no morphing, no colour change."
+  },
+  "tcs09_09b_r": {
+   "image": "images/hfk2/tcs09_09b_r.jpg",
+   "prompt": "The boy's raised hand waves slowly and the fox's tail swishes once; both faces stay exactly the same. Very gentle, subtle motion only; everything else stays perfectly still. Camera still. Keep EXACTLY the flat vector art style, colours, faces, eyes, skin colour and shapes of the input image in every frame; the fox's eyes stay plain white circles without pupils; the boy's eyes stay exactly the same. No hands or objects entering the frame, no new objects, no particles, no text, no morphing, no colour change."
   }
  }
 }
