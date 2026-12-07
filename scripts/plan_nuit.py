@@ -21,11 +21,11 @@ HEROES = {
  'B': ("the boy from the character reference (very simple flat minimalist design: big round head, short light-brown hair as one rounded shape, fair light skin, pink cheeks, small oval eyes, mustard-yellow sweater, blue trousers, red shoes, tube-like arms with mitten hands)", 'boy', 'his', 'B2'),
  'G': ("the girl from the character reference (very simple flat minimalist design: big round head, blond ponytail as one rounded shape, fair light skin, pink cheeks, small oval eyes, coral-pink sweater, teal trousers, white shoes, tube-like arms with mitten hands)", 'girl', 'her', 'G2'),
  # personnages de l'utilisateur (planche Gemini du 7/12) : C1 scientifique, C2 exploratrice, C3b garçon au bonnet, C4b sportif, C5 petit enfant
- 'C1': ("the woman from the character reference (flat vector style, short dark purple bob hair, round glasses, teal lab coat, magenta top, dark trousers)", 'woman', 'her', 'C1'),
+ 'C1': ("the woman from the character reference (flat vector style, short dark purple bob hair, round glasses, warm orange skin, long teal lab coat, magenta top, dark purple trousers, dark purple flat shoes)", 'woman', 'her', 'C1'),
  'C2': ("the girl from the character reference (flat vector style, long orange-red hair, green jacket, yellow shirt, violet trousers, brown boots, small backpack)", 'girl', 'her', 'C2'),
- 'C3': ("the boy from the character reference (flat vector style, coral-orange beanie, brown hair, pink cheeks, mustard-yellow hoodie, teal trousers)", 'boy', 'his', 'C3b'),
- 'C4': ("the strong man from the character reference (flat vector style, spiky red hair, big muscles, loose teal t-shirt, long dark grey sports trousers)", 'man', 'his', 'C4b'),
- 'C5': ("the toddler from the character reference (flat vector style, blond hair, pink striped shirt, teal overalls)", 'toddler', 'his', 'C5'),
+ 'C3': ("the boy from the character reference (flat vector style, coral-orange beanie, brown hair, pink skin and cheeks, mustard-yellow hoodie, teal trousers with rolled cuffs, purple shoes)", 'boy', 'his', 'C3b'),
+ 'C4': ("the strong man from the character reference (flat vector style, spiky red hair, pink skin, strong arms, teal t-shirt, long black sports trousers, purple sneakers)", 'man', 'his', 'C4b'),
+ 'C5': ("the toddler from the character reference (flat vector style, blond hair, pink striped t-shirt, teal overalls, pink shoes)", 'toddler', 'his', 'C5'),
  'A': ("the boy from the character reference (dark curly hair, warm dark brown skin, mustard-yellow sweater, teal trousers, red sneakers, big round eyes, pink blush)", 'boy', 'his', 'A'),
 }
 REFGEN = {  # fiches de référence générées une fois à partir de ref_A (même dessin, autre personnage)
@@ -59,7 +59,7 @@ if MODE == 'plan':
         ids = [f'tcs{last + 1 + k:02d}' for k in range(len(spec))]
     im, plans, motion = {}, {}, {}
     for k, pr in REFGEN.items(): im[k] = {"prompt": pr + S, "refs": ['A']}
-    for k in ('ref_B2', 'ref_G2', 'ref_C1', 'ref_C2', 'ref_C3', 'ref_C3b', 'ref_C4', 'ref_C4b', 'ref_C5'):   # fiches simplifiées (déjà générées), gardées dans le lot
+    for k in ('ref_B2', 'ref_G2', 'ref_C1', 'ref_C2', 'ref_C3', 'ref_C3b', 'ref_C4', 'ref_C4b', 'ref_C5', 'ref_C1s', 'ref_C3s', 'ref_C4s', 'ref_C5s'):   # fiches simplifiées (déjà générées), gardées dans le lot
         if os.path.exists(f'images/tcsp/{k}.jpg'): im[k] = {"prompt": "kept", "refs": []}
     for v, d in zip(ids, spec):
         set_hero(d.get('hero', 'C3'))
