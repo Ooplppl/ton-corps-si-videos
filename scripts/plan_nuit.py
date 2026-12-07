@@ -16,6 +16,21 @@ S = (" Kurzgesagt-like vertical 9:16 science-explainer illustration: flat vector
 CROWD = " In the background, a few simple flat background people of medium size (never tiny), well separated, faces made only of two dot eyes, solid colours."
 BOY = "the boy from the character reference (dark curly hair, warm dark brown skin, mustard-yellow sweater, teal trousers, red sneakers, big round eyes, pink blush)"
 FOX = "the small orange fox mascot from the fox reference (bright orange fur, white chest and white tail tip, big plain white round eyes, dark navy nose and paws, big pointed ears)"
+# personnages principaux : B (défaut depuis le 7/12, garçon blanc), G (fille blanche), A (garçon d'origine). Champ "hero" par vidéo pour varier.
+HEROES = {
+ 'B': ("the boy from the character reference (short light-brown hair, fair light skin, mustard-yellow sweater, teal trousers, red sneakers, big round eyes, pink blush)", 'boy', 'his'),
+ 'G': ("the girl from the character reference (blond hair in a ponytail, fair light skin, coral-pink sweater, teal trousers, white sneakers, big round eyes, pink blush)", 'girl', 'her'),
+ 'A': ("the boy from the character reference (dark curly hair, warm dark brown skin, mustard-yellow sweater, teal trousers, red sneakers, big round eyes, pink blush)", 'boy', 'his'),
+}
+REFGEN = {  # fiches de référence générées une fois à partir de ref_A (même dessin, autre personnage)
+ 'ref_B': "Full-body character reference of a cartoon boy standing and waving, plain light background: the SAME drawing style, proportions, clothes and pose as the reference image, but with fair light skin and short straight light-brown hair.",
+ 'ref_G': "Full-body character reference of a cartoon girl standing and waving, plain light background: the SAME drawing style and proportions as the reference image, but a girl with fair light skin, blond hair in a ponytail, a long-sleeved coral-pink sweater, teal trousers and white sneakers.",
+}
+def set_hero(k):
+    global BOY, TAKE_B, FACE, HK, NAME
+    HK = k; BOY, NAME, pos = HEROES[k]
+    TAKE_B = f" Take ONLY the face, hair, skin colour and clothes of the {NAME} from the character reference image; {pos} pose, framing and setting are new, exactly as described."
+    FACE = f"EXTREME close-up of the face of {BOY}, the face fills most of the frame and is cropped by the bottom edge, placed in the lower two thirds, empty space at the top third for a title; "
 TAKE_B = " Take ONLY the face, hair, skin colour and clothes of the boy from the boy reference image; his pose, framing and setting are new, exactly as described."
 TAKE_F = " Take ONLY the look and colours of the fox from the fox reference sheet (one single fox, not the sheet); its pose and setting are new, exactly as described."
 FACE = f"EXTREME close-up of the face of {BOY}, the face fills most of the frame and is cropped by the bottom edge, placed in the lower two thirds, empty space at the top third for a title; "
@@ -37,24 +52,26 @@ if MODE == 'plan':
         last = max(int(m.group(1)) for f in glob.glob('voice_jobs/tcs*.json') for m in [re.match(r'.*tcs(\d+)\.json$', f)] if m)
         ids = [f'tcs{last + 1 + k:02d}' for k in range(len(spec))]
     im, plans, motion = {}, {}, {}
+    for k, pr in REFGEN.items(): im[k] = {"prompt": pr + S, "refs": ['A']}
     for v, d in zip(ids, spec):
+        set_hero(d.get('hero', 'B'))
         json.dump({"voice": "fr-FR-RemyMultilingualNeural", "rate": "-2%", "lines": d['voice']}, open(f'voice_jobs/{v}.json', 'w'), indent=1, ensure_ascii=False)
         h0, h1 = sub(d['hook'][0]), sub(d['hook'][1])
-        im[f'ref_{v.upper()}H'] = {"prompt": h0 + (TAKE_B if BOY in h0 else '') + S, "refs": ['A'] if BOY in h0 else []}
-        im[f'{v}_h2'] = {"prompt": h1 + S, "refs": [v.upper() + 'H', 'A']}
+        im[f'ref_{v.upper()}H'] = {"prompt": h0 + (TAKE_B if BOY in h0 else '') + S, "refs": [HK] if BOY in h0 else []}
+        im[f'{v}_h2'] = {"prompt": h1 + S, "refs": [v.upper() + 'H', HK]}
         for k, (src, txt) in enumerate(((f'ref_{v.upper()}H', h0), (f'{v}_h2', h1))):   # hook clips: lots of motion (Kurzgesagt-like)
             act = (d.get('hook_motion') or HDEF)[k]
             motion[f'{v}_h' + 'AB'[k]] = {"image": f'images/hfk2/{v}_h' + 'AB'[k] + '.jpg', "src": src, "hook": True, "perso": True,
-                                          "prompt": act + ' ' + txt.replace(BOY, 'the boy').replace(FACE.replace(BOY, 'the boy'), 'Extreme close-up of the boy\'s face: ') + HMOVE}
+                                          "prompt": act + ' ' + txt.replace(FACE, f'Extreme close-up of the {NAME}\'s face: ').replace(BOY, 'the ' + NAME) + HMOVE}
         shots = []
         for li, L in enumerate(d['L'], 1):
             row = []
             for si, (p, lab, act) in enumerate(L):
                 p = sub(p); n = f'{v}_{li:02d}{"ab"[si]}'
-                refs = (['A'] if BOY in p else []) + (['FX'] if FOX in p else [])
+                refs = ([HK] if BOY in p else []) + (['FX'] if FOX in p else [])
                 im[n] = {"prompt": p + (TAKE_B if BOY in p else '') + (TAKE_F if FOX in p else '') + S, "refs": refs}
                 row.append([f'tcsp/{n}.jpg', lab])
-                motion[n] = {"image": f'images/hfk2/{n}.jpg', "prompt": act + ' ' + p.replace(BOY, 'the boy').replace(FOX, 'the small orange fox') + MOVE,
+                motion[n] = {"image": f'images/hfk2/{n}.jpg', "prompt": act + ' ' + p.replace(BOY, 'the ' + NAME).replace(FOX, 'the small orange fox') + MOVE,
                              "perso": bool(refs) or 'people' in p or 'person' in p}
             shots.append(row)
         plans[v] = {'hook': [f'tcsp/ref_{v.upper()}H.jpg', f'tcsp/{v}_h2.jpg'], 'lines': shots, **({'hook_style': d['hook_style']} if d.get('hook_style') else {})}
