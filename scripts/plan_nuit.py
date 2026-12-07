@@ -18,7 +18,7 @@ BOY = "the boy from the character reference (dark curly hair, warm dark brown sk
 FOX = "the small orange fox mascot from the fox reference (bright orange fur, white chest and white tail tip, big plain white round eyes, dark navy nose and paws, big pointed ears)"
 # personnages principaux : B (défaut depuis le 7/12, garçon blanc), G (fille blanche), A (garçon d'origine). Champ "hero" par vidéo pour varier.
 HEROES = {
- 'B': ("the boy from the character reference (short light-brown hair, fair light skin, mustard-yellow sweater, teal trousers, red sneakers, big round eyes, pink blush)", 'boy', 'his'),
+ 'B': ("the boy from the character reference (short light-brown hair, fair light skin, mustard-yellow sweater, blue trousers, red sneakers, big round eyes, pink blush)", 'boy', 'his'),
  'G': ("the girl from the character reference (blond hair in a ponytail, fair light skin, coral-pink sweater, teal trousers, white sneakers, big round eyes, pink blush)", 'girl', 'her'),
  'A': ("the boy from the character reference (dark curly hair, warm dark brown skin, mustard-yellow sweater, teal trousers, red sneakers, big round eyes, pink blush)", 'boy', 'his'),
 }
