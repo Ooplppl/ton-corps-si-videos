@@ -18,9 +18,9 @@ BOY = "the boy from the character reference (dark curly hair, warm dark brown sk
 FOX = "the small orange fox mascot from the fox reference (bright orange fur, white chest and white tail tip, big plain white round eyes, dark navy nose and paws, big pointed ears)"
 # personnages principaux : B (défaut depuis le 7/12, garçon blanc), G (fille blanche), A (garçon d'origine). Champ "hero" par vidéo pour varier.
 HEROES = {
- 'B': ("the boy from the character reference (short light-brown hair, fair light skin, mustard-yellow sweater, blue trousers, red sneakers, big round eyes, pink blush)", 'boy', 'his'),
- 'G': ("the girl from the character reference (blond hair in a ponytail, fair light skin, coral-pink sweater, teal trousers, white sneakers, big round eyes, pink blush)", 'girl', 'her'),
- 'A': ("the boy from the character reference (dark curly hair, warm dark brown skin, mustard-yellow sweater, teal trousers, red sneakers, big round eyes, pink blush)", 'boy', 'his'),
+ 'B': ("the boy from the character reference (very simple flat minimalist design: big round head, short light-brown hair as one rounded shape, fair light skin, pink cheeks, small oval eyes, mustard-yellow sweater, blue trousers, red shoes, tube-like arms with mitten hands)", 'boy', 'his', 'B2'),
+ 'G': ("the girl from the character reference (very simple flat minimalist design: big round head, blond ponytail as one rounded shape, fair light skin, pink cheeks, small oval eyes, coral-pink sweater, teal trousers, white shoes, tube-like arms with mitten hands)", 'girl', 'her', 'G2'),
+ 'A': ("the boy from the character reference (dark curly hair, warm dark brown skin, mustard-yellow sweater, teal trousers, red sneakers, big round eyes, pink blush)", 'boy', 'his', 'A'),
 }
 REFGEN = {  # fiches de référence générées une fois à partir de ref_A (même dessin, autre personnage)
  'ref_B': "Full-body character reference of a cartoon boy standing and waving, plain light background: the SAME drawing style, proportions, clothes and pose as the reference image, but with fair light skin and short straight light-brown hair.",
@@ -28,7 +28,7 @@ REFGEN = {  # fiches de référence générées une fois à partir de ref_A (mê
 }
 def set_hero(k):
     global BOY, TAKE_B, FACE, HK, NAME
-    HK = k; BOY, NAME, pos = HEROES[k]
+    BOY, NAME, pos, HK = HEROES[k]
     TAKE_B = f" Take ONLY the face, hair, skin colour and clothes of the {NAME} from the character reference image; {pos} pose, framing and setting are new, exactly as described."
     FACE = f"EXTREME close-up of the face of {BOY}, the face fills most of the frame and is cropped by the bottom edge, placed in the lower two thirds, empty space at the top third for a title; "
 TAKE_B = " Take ONLY the face, hair, skin colour and clothes of the boy from the boy reference image; his pose, framing and setting are new, exactly as described."
@@ -53,6 +53,8 @@ if MODE == 'plan':
         ids = [f'tcs{last + 1 + k:02d}' for k in range(len(spec))]
     im, plans, motion = {}, {}, {}
     for k, pr in REFGEN.items(): im[k] = {"prompt": pr + S, "refs": ['A']}
+    for k in ('ref_B2', 'ref_G2'):   # fiches simplifiées (déjà générées), gardées dans le lot
+        if os.path.exists(f'images/tcsp/{k}.jpg'): im[k] = {"prompt": "kept", "refs": []}
     for v, d in zip(ids, spec):
         set_hero(d.get('hero', 'B'))
         json.dump({"voice": "fr-FR-RemyMultilingualNeural", "rate": "-2%", "lines": d['voice']}, open(f'voice_jobs/{v}.json', 'w'), indent=1, ensure_ascii=False)

@@ -21,6 +21,14 @@
     "A"
    ]
   },
+  "ref_B2": {
+   "prompt": "kept",
+   "refs": []
+  },
+  "ref_G2": {
+   "prompt": "kept",
+   "refs": []
+  },
   "ref_TCS15H": {
    "prompt": "A single glowing white and cyan silhouette of a child spinning on one foot, arms out, motion swirl lines around it. Centered on a near-black deep navy background with a few tiny stars, nothing else in the frame, strong glow and light halo around the subject, empty space at the top third for a title. Kurzgesagt-like vertical 9:16 science-explainer illustration: flat vector colour fills with one darker cel-shading tone, soft glows and light halos around important elements, gentle gradients in the background, tiny glowing dots and four-pointed sparkle stars, rich saturated colours (deep navy and violet, coral pink, orange, pale yellow, mint, cyan), the main subject BIG in the frame, at most two main characters with big clear faces, every limb clearly separated from the body, no thin objects sticking out, never pure black, no outlines, no text, no letters, no numbers, no watermark.",
    "refs": []
@@ -91,18 +99,6 @@
    "refs": [
     "A",
     "FX"
-   ]
-  },
-  "ref_B2": {
-   "prompt": "An ORIGINAL cartoon boy character: fair light skin with pink cheeks, short light-brown hair as one simple rounded shape, mustard-yellow sweater, blue trousers, red shoes. Very simple flat minimalist vector character design for an animated science explainer: big round head, simple rounded rectangle body, arms and legs as smooth soft tubes with simple mitten hands, small simple oval eyes with a white highlight, tiny simple nose, small mouth, soft flat colours with one darker shade, no outlines, no texture, no fine details, no fingers detail, full body standing straight facing the viewer, arms slightly away from the body, legs slightly apart, every limb clearly separated, plain light background, no text.",
-   "refs": [
-    "B"
-   ]
-  },
-  "ref_G2": {
-   "prompt": "An ORIGINAL cartoon girl character: fair light skin with pink cheeks, blond hair as one simple rounded shape with a ponytail, coral-pink sweater, teal trousers, white shoes. Very simple flat minimalist vector character design for an animated science explainer: big round head, simple rounded rectangle body, arms and legs as smooth soft tubes with simple mitten hands, small simple oval eyes with a white highlight, tiny simple nose, small mouth, soft flat colours with one darker shade, no outlines, no texture, no fine details, no fingers detail, full body standing straight facing the viewer, arms slightly away from the body, legs slightly apart, every limb clearly separated, plain light background, no text.",
-   "refs": [
-    "G"
    ]
   }
  }

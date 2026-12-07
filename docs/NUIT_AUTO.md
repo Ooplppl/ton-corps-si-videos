@@ -19,7 +19,7 @@ La police est dans scripts/fonts/baloo.ttf ; gen7.py lit tous les plans/plans*.j
    10 phrases (~190-210 mots, tutoiement, 1re phrase = titre, petite blague sèche, chiffre concret, fin en clin d'œil, pas d'« abonne-toi »),
    hook (gros plan {FACE}… + réaction), L = 9 lignes (phrases 2 à 10), 1 ou 2 plans par ligne : [image, étiquette courte ou null, une seule action simple].
    PERSONNAGE PRINCIPAL (demande du 7/12) : blanc par défaut. Champ "hero" par vidéo : "B" garçon blanc (défaut), "G" fille blanche, "A" garçon d'origine ;
-   on peut varier de temps en temps. {BOY} désigne le personnage choisi.
+   on peut varier de temps en temps. {BOY} désigne le personnage choisi. Design simplifié, plat et minimaliste (fiches ref_B2 / ref_G2) : moins de détails = images plus régulières et animations qui se déforment moins. Personnages originaux, jamais ceux de Kurzgesagt.
    Le personnage {BOY} sur ~40 % des plans, le renard {FOX} 1 à 3 fois, au plus 2 personnages principaux.
    {CROWD} seulement quand la scène s'y prête (classe, rue, cantine…). ~12-14 plans par vidéo (quota Kaggle).
    HOOK façon Kurzgesagt (obligatoire) : champ "hook_motion" = [action gros plan, action réaction], grandes actions expressives (tête, yeux, cheveux, fond qui tourbillonne, particules).
