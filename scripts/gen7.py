@@ -210,8 +210,11 @@ def bouncy_title(f, t, alpha):
     for txt, sz, col in TL:
         ft = F(sz); tw = ImageDraw.Draw(L).textlength(txt, font=ft)
         if tw > W * .9: ft = F(sz * W * .9 / tw); tw = ImageDraw.Draw(L).textlength(txt, font=ft)
-        x = (W - tw * 1.04 - txt.count(' ') * ImageDraw.Draw(L).textlength(' ', font=ft) * 1.4) / 2
-        for ch in txt:
+        dd = ImageDraw.Draw(L); adv = lambda i, ch: dd.textlength(ch, font=ft) * (2.4 if ch == ' ' and txt[i + 1:i + 2] not in ('?', '!', ':') else 1.04)
+        tot = sum(adv(i, c) for i, c in enumerate(txt))
+        if tot > W * .92: ft = F(ft.size * W * .92 / tot); tot = sum(adv(i, c) for i, c in enumerate(txt))
+        x = (W - tot) / 2
+        for ci, ch in enumerate(txt):
             cw = ImageDraw.Draw(L).textlength(ch, font=ft); k = pop(t, .04 + .035 * n, 7); n += 1
             if ch != ' ' and k > .02:
                 g = Image.new('RGBA', (int(cw * 1.6) + 40, int(ft.size * 1.6) + 40)); gd = ImageDraw.Draw(g)
@@ -220,7 +223,7 @@ def bouncy_title(f, t, alpha):
                 rot = (5 * math.sin(n * 2.1) + 3 * math.sin(t * 5 + n)) * (1 if k >= 1 else 2 - k)
                 g = g.rotate(rot, resample=Image.BICUBIC, expand=False).resize((max(1, int(g.width * k)), max(1, int(g.height * k))))
                 L.alpha_composite(g, (int(x + cw / 2 - g.width / 2 + 10), int(y + ft.size * .6 - g.height / 2 + 4 * math.sin(t * 6 + n))))
-            x += cw * (2.4 if ch == ' ' else 1.04)
+            x += adv(ci, ch)
         y += ft.size * .95
     G = L.filter(ImageFilter.GaussianBlur(22)); f.alpha_composite(Image.fromarray((np.array(G) * [1, 1, 1, .6]).astype(np.uint8)))
     if alpha < 1: L.putalpha(L.getchannel('A').point(lambda v: int(v * alpha)))
