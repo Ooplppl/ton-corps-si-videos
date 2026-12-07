@@ -92,6 +92,18 @@
     "A",
     "FX"
    ]
+  },
+  "ref_B2": {
+   "prompt": "An ORIGINAL cartoon boy character: fair light skin with pink cheeks, short light-brown hair as one simple rounded shape, mustard-yellow sweater, blue trousers, red shoes. Very simple flat minimalist vector character design for an animated science explainer: big round head, simple rounded rectangle body, arms and legs as smooth soft tubes with simple mitten hands, small simple oval eyes with a white highlight, tiny simple nose, small mouth, soft flat colours with one darker shade, no outlines, no texture, no fine details, no fingers detail, full body standing straight facing the viewer, arms slightly away from the body, legs slightly apart, every limb clearly separated, plain light background, no text.",
+   "refs": [
+    "B"
+   ]
+  },
+  "ref_G2": {
+   "prompt": "An ORIGINAL cartoon girl character: fair light skin with pink cheeks, blond hair as one simple rounded shape with a ponytail, coral-pink sweater, teal trousers, white shoes. Very simple flat minimalist vector character design for an animated science explainer: big round head, simple rounded rectangle body, arms and legs as smooth soft tubes with simple mitten hands, small simple oval eyes with a white highlight, tiny simple nose, small mouth, soft flat colours with one darker shade, no outlines, no texture, no fine details, no fingers detail, full body standing straight facing the viewer, arms slightly away from the body, legs slightly apart, every limb clearly separated, plain light background, no text.",
+   "refs": [
+    "G"
+   ]
   }
  }
 }
