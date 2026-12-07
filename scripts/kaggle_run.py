@@ -1,17 +1,18 @@
 """Animate pending clips on Kaggle's free GPU (30 h/week). Runs inside GitHub Actions."""
 import os, json, glob, subprocess, time, shutil
 repo = os.environ['GITHUB_REPOSITORY']
+SLUG = os.environ.get('KAGGLE_SLUG', 'tcs-wan5b'); KFILE = os.environ.get('KAGGLE_KERNEL', 'scripts/kaggle_kernel.py')
 user = os.environ.get('KAGGLE_OWNER') or os.environ.get('KAGGLE_USERNAME', '').strip().lstrip('@')
-log = open('logs/kaggle.txt', 'a')
+log = open('logs/kaggle.txt' if SLUG == 'tcs-wan5b' else f'logs/{SLUG}.txt', 'a')
 def L(*a):
     print(*a, file=log, flush=True); print(*a, flush=True)
 def status():
-    r = subprocess.run(['kaggle', 'kernels', 'status', f'{user}/tcs-wan5b'], capture_output=True, text=True)
+    r = subprocess.run(['kaggle', 'kernels', 'status', f'{user}/{SLUG}'], capture_output=True, text=True)
     return (r.stdout + r.stderr).upper()
 REDO = set(json.load(open('redo.json'))) if os.path.exists('redo.json') else set()   # clips relancés : ne pas reprendre l'ancienne sortie Kaggle
 def collect():
     od = '/tmp/kout'; shutil.rmtree(od, ignore_errors=True); os.makedirs(od)
-    subprocess.run(['kaggle', 'kernels', 'output', f'{user}/tcs-wan5b', '-p', od], capture_output=True, text=True)
+    subprocess.run(['kaggle', 'kernels', 'output', f'{user}/{SLUG}', '-p', od], capture_output=True, text=True)
     for f in glob.glob(f'{od}/*.mp4'):
         b, n = os.path.basename(f)[:-4].split('__', 1)
         if n in REDO: L('skip old output', n); continue
@@ -45,9 +46,9 @@ if not jobs or not user:
     subprocess.run('git add videos logs && git commit -qm "kaggle clips" && (git pull -q --rebase; git push -q)', shell=True)   # garder ce que collect() a repris
     raise SystemExit(0)
 k = '/tmp/kern'; shutil.rmtree(k, ignore_errors=True); os.makedirs(k)
-src = open('scripts/kaggle_kernel.py').read().replace('__JOBS__', json.dumps(jobs))
+src = open(KFILE).read().replace('__JOBS__', json.dumps(jobs))
 open(f'{k}/anim.py', 'w').write(src)
-slug = 'tcs-wan5b'
+slug = SLUG
 json.dump({'id': f'{user}/{slug}', 'title': slug, 'code_file': 'anim.py', 'language': 'python', 'kernel_type': 'script',
            'is_private': True, 'enable_gpu': True, **({'machine_shape': os.environ['KAGGLE_GPU']} if os.environ.get('KAGGLE_GPU') else {}), 'enable_internet': True, 'dataset_sources': [], 'competition_sources': [], 'kernel_sources': []},
           open(f'{k}/kernel-metadata.json', 'w'))

@@ -1,0 +1,16 @@
+{
+ "videos": {
+  "tcs15_hA": {
+   "image": "images/hfk2/tcs15_hA.jpg",
+   "prompt": "The glowing white silhouette turns round and round on one foot like a spinning top, arms stretched out, the glowing rings whirl fast around it. Same silhouette shape the whole time. A single glowing white and cyan silhouette of a child spinning on one foot, arms out, motion swirl lines around it. Centered on a near-black deep navy background with a few tiny stars, nothing else in the frame, strong glow and light halo around the subject, empty space at the top third for a title. Animate this exact image as a smooth flat 2D motion-design animation: ONE clear main action as described. Smooth, readable, springy motion with a little overshoot. Camera nearly still. Keep EXACTLY the flat vector art style, colours, faces, skin colour and shapes of the input image in every frame; every character keeps the same number of arms and legs, attached to the body. Background figures keep their exact shape and colours. No new objects, no text, no letters, no hands or people entering the frame, no morphing, no colour change."
+  },
+  "tcs15_01a": {
+   "image": "images/hfk2/tcs15_01a.jpg",
+   "prompt": "The boy spins round with his arms out and the swirl lines whirl. the boy spinning on the spot in a park with arms out, dizzy swirl lines around his head, the trees tilted. Animate this exact image like a Kurzgesagt animation: ONE clear main action as described. Smooth, readable, springy motion with a little overshoot. Camera nearly still. Keep EXACTLY the flat vector art style, colours, faces, skin colour and shapes of the input image in every frame; every character keeps the same number of arms and legs, attached to the body. Background figures keep their exact shape and colours. No new objects, no text, no morphing, no colour change."
+  },
+  "tcs15_04a": {
+   "image": "images/hfk2/tcs15_04a.jpg",
+   "prompt": "The glowing pink liquid flows upward inside the transparent tube, tiny bubbles rising. The tube stays still. Cross-section of one transparent cyan tube with glowing pink liquid flowing along it, tiny soft hair-like sensors bending in the flow. Animate this exact image as a smooth flat 2D motion-design animation: ONE clear main action as described. Smooth, readable, springy motion with a little overshoot. Camera nearly still. Keep EXACTLY the flat vector art style, colours, faces, skin colour and shapes of the input image in every frame; every character keeps the same number of arms and legs, attached to the body. Background figures keep their exact shape and colours. No new objects, no text, no letters, no hands or people entering the frame, no morphing, no colour change."
+  }
+ }
+}
