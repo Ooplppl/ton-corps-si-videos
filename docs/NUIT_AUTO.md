@@ -18,7 +18,8 @@ La police est dans scripts/fonts/baloo.ttf ; gen7.py lit tous les plans/plans*.j
 2. Écrire textes/nuit/D.json en suivant EXACTEMENT le modèle de scripts/plan8.py (tcs07-09) :
    10 phrases (~190-210 mots, tutoiement, 1re phrase = titre, petite blague sèche, chiffre concret, fin en clin d'œil, pas d'« abonne-toi »),
    hook (gros plan {FACE}… + réaction), L = 9 lignes (phrases 2 à 10), 1 ou 2 plans par ligne : [image, étiquette courte ou null, une seule action simple].
-   PERSONNAGE PRINCIPAL (demande du 7/12) : blanc par défaut. Champ "hero" par vidéo : "B" garçon blanc (défaut), "G" fille blanche, "A" garçon d'origine ;
+   PERSONNAGES (7/12) : ceux de l'utilisateur. "hero" = C3 (garçon au bonnet, défaut), C1 scientifique, C2 exploratrice, C4 sportif, C5 petit enfant ; varier selon le sujet. Anciens : B, G, A.
+   (Ancienne règle : blanc par défaut.) Champ "hero" par vidéo : "B" garçon blanc (défaut), "G" fille blanche, "A" garçon d'origine ;
    on peut varier de temps en temps. {BOY} désigne le personnage choisi. Design simplifié, plat et minimaliste (fiches ref_B2 / ref_G2) : moins de détails = images plus régulières et animations qui se déforment moins. Personnages originaux, jamais ceux de Kurzgesagt.
    Le personnage {BOY} sur ~40 % des plans, le renard {FOX} 1 à 3 fois, au plus 2 personnages principaux.
    {CROWD} seulement quand la scène s'y prête (classe, rue, cantine…). ~12-14 plans par vidéo (quota Kaggle).

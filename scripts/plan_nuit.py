@@ -20,6 +20,12 @@ FOX = "the small orange fox mascot from the fox reference (bright orange fur, wh
 HEROES = {
  'B': ("the boy from the character reference (very simple flat minimalist design: big round head, short light-brown hair as one rounded shape, fair light skin, pink cheeks, small oval eyes, mustard-yellow sweater, blue trousers, red shoes, tube-like arms with mitten hands)", 'boy', 'his', 'B2'),
  'G': ("the girl from the character reference (very simple flat minimalist design: big round head, blond ponytail as one rounded shape, fair light skin, pink cheeks, small oval eyes, coral-pink sweater, teal trousers, white shoes, tube-like arms with mitten hands)", 'girl', 'her', 'G2'),
+ # personnages de l'utilisateur (planche Gemini du 7/12) : C1 scientifique, C2 exploratrice, C3b garçon au bonnet, C4b sportif, C5 petit enfant
+ 'C1': ("the woman from the character reference (flat vector style, short dark purple bob hair, round glasses, teal lab coat, magenta top, dark trousers)", 'woman', 'her', 'C1'),
+ 'C2': ("the girl from the character reference (flat vector style, long orange-red hair, green jacket, yellow shirt, violet trousers, brown boots, small backpack)", 'girl', 'her', 'C2'),
+ 'C3': ("the boy from the character reference (flat vector style, coral-orange beanie, brown hair, pink cheeks, mustard-yellow hoodie, teal trousers)", 'boy', 'his', 'C3b'),
+ 'C4': ("the strong man from the character reference (flat vector style, spiky red hair, big muscles, loose teal t-shirt, long dark grey sports trousers)", 'man', 'his', 'C4b'),
+ 'C5': ("the toddler from the character reference (flat vector style, blond hair, pink striped shirt, teal overalls)", 'toddler', 'his', 'C5'),
  'A': ("the boy from the character reference (dark curly hair, warm dark brown skin, mustard-yellow sweater, teal trousers, red sneakers, big round eyes, pink blush)", 'boy', 'his', 'A'),
 }
 REFGEN = {  # fiches de référence générées une fois à partir de ref_A (même dessin, autre personnage)
@@ -53,10 +59,10 @@ if MODE == 'plan':
         ids = [f'tcs{last + 1 + k:02d}' for k in range(len(spec))]
     im, plans, motion = {}, {}, {}
     for k, pr in REFGEN.items(): im[k] = {"prompt": pr + S, "refs": ['A']}
-    for k in ('ref_B2', 'ref_G2'):   # fiches simplifiées (déjà générées), gardées dans le lot
+    for k in ('ref_B2', 'ref_G2', 'ref_C1', 'ref_C2', 'ref_C3', 'ref_C3b', 'ref_C4', 'ref_C4b', 'ref_C5'):   # fiches simplifiées (déjà générées), gardées dans le lot
         if os.path.exists(f'images/tcsp/{k}.jpg'): im[k] = {"prompt": "kept", "refs": []}
     for v, d in zip(ids, spec):
-        set_hero(d.get('hero', 'B'))
+        set_hero(d.get('hero', 'C3'))
         json.dump({"voice": "fr-FR-RemyMultilingualNeural", "rate": "-2%", "lines": d['voice']}, open(f'voice_jobs/{v}.json', 'w'), indent=1, ensure_ascii=False)
         h0, h1 = sub(d['hook'][0]), sub(d['hook'][1])
         im[f'ref_{v.upper()}H'] = {"prompt": h0 + (TAKE_B if BOY in h0 else '') + S, "refs": [HK] if BOY in h0 else []}
