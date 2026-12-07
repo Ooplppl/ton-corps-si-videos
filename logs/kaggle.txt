@@ -832,3 +832,30 @@ push Kernel version 4 successfully pushed.  Please check progress at https://www
  
 status TKTPAS4/TCS-WAN5B HAS STATUS "KERNELWORKERSTATUS.RUNNING"
 running TKTPAS4/TCS-WAN5B HAS STATUS "KERNELWORKERSTATUS.RUNNING"
+status TKTPAS4/TCS-WAN5B HAS STATUS "KERNELWORKERSTATUS.COMPLETE"
+skip old output tcs11_hB
+skip old output tcs13_06a
+skip old output tcs14_06a
+skip old output tcs13_01a
+skip old output tcs14_04a
+kernel log tail: gpu True Tesla T4
+loaded, prompts encoded 5
+ok hfk3__tcs13_06a 176 s
+ok hfk3__tcs11_hB 179 s
+ok hfk3__tcs13_01a 174 s
+ok hfk3__tcs14_04a 185 s
+ok hfk3__tcs14_06a 180 s
+
+skip old output tcs11_hB
+skip old output tcs13_06a
+skip old output tcs14_06a
+skip old output tcs13_01a
+skip old output tcs14_04a
+kernel log tail: gpu True Tesla T4
+loaded, prompts encoded 5
+ok hfk3__tcs13_06a 176 s
+ok hfk3__tcs11_hB 179 s
+ok hfk3__tcs13_01a 174 s
+ok hfk3__tcs14_04a 185 s
+ok hfk3__tcs14_06a 180 s
+
