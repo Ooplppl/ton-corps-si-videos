@@ -48,3 +48,7 @@ status raw: TKTPAS4/TCS-ANIMEGEN HAS STATUS "KERNELWORKERSTATUS.ERROR"
 pending 2
 push Kernel version 3 successfully pushed.  Please check progress at https://www.kaggle.com/code/tktpas4/tcs-animegen
  
+queued too long, replacing it
+pending 1
+push Kernel push error: Maximum batch GPU session count of 2 reached.
+ 
