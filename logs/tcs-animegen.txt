@@ -7,3 +7,7 @@ status raw: CANNOT ACCESS KERNEL 'TKTPAS4/TCS-ANIMEGEN' (PERMISSION 'KERNELS.GET
 pending 3
 push Kernel version 1 successfully pushed.  Please check progress at https://www.kaggle.com/code/tktpas4/tcs-animegen
  
+queued too long, replacing it
+pending 3
+push Kernel version 2 successfully pushed.  Please check progress at https://www.kaggle.com/code/tktpas4/tcs-animegen
+ 
