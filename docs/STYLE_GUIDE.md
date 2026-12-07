@@ -1,0 +1,46 @@
+---
+name: ton-corps-si-style
+description: Guide de style des shorts « Ton Corps Si… » (vulgarisation du corps humain, vertical 9:16), tiré de l'analyse de 7 shorts de référence de grandes chaînes de vulgarisation animée. À lire avant d'écrire un lot (textes/nuit/D.json) ou de toucher au montage (scripts/gen7.py).
+---
+
+# Guide de style « Ton Corps Si… »
+
+Source : analyse plan par plan de 7 shorts de référence (52 à 71 s, 480×854, 9:16) envoyés par l'utilisateur le 8/12.
+On reprend le RYTHME, la MISE EN SCÈNE et les PROCÉDÉS. Jamais leurs personnages, leurs dessins ni leurs titres :
+nos personnages et mascottes sont ceux de l'utilisateur (fiches ref_C*, ref_M_*, renard ref_FX).
+
+## Chiffres mesurés
+| Mesure | Références | Règle pour nous |
+|---|---|---|
+| Durée | 52–71 s (moy. 61 s) | 55–65 s |
+| Coupes franches | 3 à 11 par vidéo (~7/min) | peu de coupes sèches |
+| Nouvelle idée visuelle | toutes les 2–4 s | 1 plan par phrase, 2 si phrase > 4 s |
+| Hook | 0–3 s, UNE action continue sous le titre | voir plus bas |
+| Volume moyen | −15 à −24 dB (voix + effets) | loudnorm −14 LUFS |
+
+## Hook (0–3 s)
+- Le titre-question est déjà là à la 1re image, ou il s'écrit en moins d'1 s. Gros, sur 2–3 lignes, en haut de l'image, avec un mot-clé énorme.
+- Sous le titre, UNE action forte et continue : un laser qui sort, une haltère qu'on soulève, une silhouette qui tourne, un objet qui se transforme. Pas une image fixe.
+- Fond très contrasté : soit sombre (navy / violet / noir) avec un sujet lumineux, soit couleur vive unie.
+- Vers 2–3 s, la scène se TRANSFORME (un objet arrive, un zoom traverse) plutôt que de couper.
+
+## Corps de la vidéo
+- Un seul sujet central, gros et lisible, sur un fond simple (aplat, dégradé, motif hexagonal ou points).
+- Transitions par le MOUVEMENT : zoom qui traverse, glissé latéral (whip), objet qui remplit l'écran, loupe/cercle qui s'ouvre. Coupe sèche seulement pour une chute comique.
+- Étiquettes en pastilles arrondies (« Dopamine », « Gravité »). Étapes numérotées : rond jaune avec 1, 2, 3 collé à la pastille (étiquette « 1 Payer » dans le JSON).
+- Chiffres mis en scène : gros nombre dans une pastille (prix, compte, pourcentage).
+- Mascottes et personnages récurrents qui réagissent (sueur, sursaut, clin d'œil) : ils rendent les explications drôles.
+- Sous-titres : 2 mots à la fois, blancs, centrés aux 3/4 de la hauteur, jamais sur le visage.
+
+## Ton du texte
+- 1re phrase = la question du titre. Puis du concret tout de suite (« Tu tournes dix fois… »).
+- Une blague sèche ou une réplique d'un personnage dans une bulle toutes les 15–20 s.
+- Fin : une chute courte et un peu culottée, ou une grosse carte texte (« Et si… ? »). Pas d'« abonne-toi ».
+
+## Son (règle halal de la chaîne)
+- Les références ont une musique ; PAS NOUS : pas de musique instrumentale. Voix + bruitages courts (whoosh à chaque transition, pop sur chaque étiquette, boum sur le hook).
+
+## Où c'est appliqué dans le code
+- scripts/gen7.py : hook v8 (`hook_style: "k"`, spirale, titre qui rebondit, chute + fumée), pastilles numérotées (`"1 Texte"`), transitions loupe / flash / whip, sous-titres 2 mots.
+- scripts/plan_nuit.py : personnages {BOY} (héros C1–C5), mascottes {BRAIN} {HEART} {WBC} {GERM} {RBC} {NEURON} {STOMACH}, renard {FOX}.
+- docs/NUIT_AUTO.md : procédure de nuit (renvoie à ce guide).

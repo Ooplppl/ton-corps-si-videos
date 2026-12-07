@@ -128,7 +128,13 @@ PILLC = [YEL, CY, (255, 170, 200), (180, 255, 170)]
 def pill(f, text, x, y, t0, t, k_i=0):
     k = pop(t, t0, 9)
     if k <= 0: return
+    num = None
+    if len(text) > 2 and text[0].isdigit() and text[1] == ' ': num, text = text[0], text[2:]
     d = ImageDraw.Draw(f); size = 64; ft = F(size * k); tw = d.textlength(text, font=ft); pw, ph = tw + 70 * k, size * 1.55 * k
+    if num:   # rond numéroté collé à gauche de la pastille
+        r = ph * .62; cx = x - pw / 2 - r * .35
+        d.ellipse((cx - r + 5, y - r + 7, cx + r + 5, y + r + 7), fill=(20, 8, 50)); d.ellipse((cx - r, y - r, cx + r, y + r), fill=(255, 196, 40))
+        nw = d.textlength(num, font=ft); d.text((cx - nw / 2, y - ph / 2 + size * .16 * k), num, font=ft, fill=(40, 14, 60)); x += r * .5
     d.rounded_rectangle((x - pw / 2 + 6, y - ph / 2 + 8, x + pw / 2 + 6, y + ph / 2 + 8), radius=ph / 2, fill=(20, 8, 50))
     d.rounded_rectangle((x - pw / 2, y - ph / 2, x + pw / 2, y + ph / 2), radius=ph / 2, fill=PILLC[k_i % 4]); d.text((x - tw / 2, y - ph / 2 + size * .16 * k), text, font=ft, fill=(40, 14, 60))
 def bubble(f, text, x, y, t0, t, t1=99, size=90):
@@ -302,6 +308,12 @@ def frame(t):
             base = Image.fromarray(cam(get(prev[2]), pz[1], pz[2], pz[3])).convert('RGBA'); q = sine_io((t - t0) * FPS / 8); r = 40 + 1250 * q
             cx, cy = W / 2, H * .5; m = Image.new('L', (W, H), 0); ImageDraw.Draw(m).ellipse((cx - r, cy - r, cx + r, cy + r), fill=255)
             base.paste(f, (0, 0), m); ImageDraw.Draw(base).ellipse((cx - r, cy - r, cx + r, cy + r), outline=(166, 239, 240), width=18); f = base
+        elif mi % 3 == 0 and mi > 0 and 0 <= t - t0 < 7 / FPS:   # whip pan : l'ancien plan file à gauche, le nouveau arrive de la droite
+            q = sine_io((t - t0) * FPS / 7); prev = SHOTS[mi - 1]; pz = MOVES[(mi - 1) % len(MOVES)]
+            old = cam(get(prev[2]), pz[1], pz[2], pz[3]); new = np.asarray(f.convert('RGB')); off = int(W * q)
+            comp = np.concatenate([old[:, off:], new[:, :off]], axis=1) if off > 0 else old
+            k_ = 31; comp = cv2.blur(comp, (k_, 1)) if 0.1 < q < 0.9 else comp
+            f = Image.fromarray(np.ascontiguousarray(comp)).convert('RGBA')
         elif mi % 3 == 2 and 0 <= t - t0 < 3 / FPS: f.alpha_composite(Image.new('RGBA', (W, H), (255, 255, 255, int(110 * (1 - (t - t0) * FPS / 3)))))
     subtitle(f, t)
     return f.convert('RGB')

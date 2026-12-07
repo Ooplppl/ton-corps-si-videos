@@ -12,6 +12,7 @@ mkdir -p /home/claude/tcs /tmp/pp
 La police est dans scripts/fonts/baloo.ttf ; gen7.py lit tous les plans/plans*.json et bad_clips.json du dépôt.
 
 ## Étape 1 (soir, ~20 h 45) : sujets + scripts
+0. Lire docs/STYLE_GUIDE.md (rythme, hook, transitions, pastilles numérotées, ton) et l'appliquer.
 1. Lire textes/sujets_faits.md : ne JAMAIS refaire un sujet. Choisir 5 sujets « corps humain / science du corps » variés
    (organes, réflexes, sens, sommeil, digestion, os, muscles, peau, cerveau, sang, immunité…), forme « Et si… ? » ou « Pourquoi… ? ».
    Interdits (halal) : vulgarité, sujets religieux sensibles, théorie de l'évolution, violence ou blessures gores, sexualité/puberté, drogues/alcool. Rester exact et prudent (pas de conseil médical risqué).
