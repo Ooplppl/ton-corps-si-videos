@@ -41,7 +41,14 @@ try:   # Lightning: 4 steps, no CFG
     pipe.set_adapters(['high', 'low'], adapter_weights=[1.0, 1.0]); STEPS, CFG = int(os.environ.get('AG_STEPS', '8')), 1.0; L('lightning lora ok', STEPS)
 except Exception:
     L('lightning lora failed, 12 steps', traceback.format_exc()[-600:])
-pipe.enable_model_cpu_offload(); pipe.vae.enable_tiling()
+if torch.cuda.device_count() > 1:   # T4 x2 : un expert par GPU, plus de va-et-vient avec la RAM (le 1er essai a planté au 2e clip)
+    from accelerate.hooks import add_hook_to_module, AlignDevicesHook
+    pipe.transformer.to('cuda:0'); pipe.transformer_2.to('cuda:1'); pipe.vae.to('cuda:0'); gc.collect(); torch.cuda.empty_cache()
+    add_hook_to_module(pipe.transformer_2, AlignDevicesHook(execution_device='cuda:1', io_same_device=True))
+    L('2 GPU mode')
+else:
+    pipe.enable_model_cpu_offload()
+pipe.vae.enable_tiling()
 L('steps', STEPS)
 for j in JOBS:
     t = time.time()

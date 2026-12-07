@@ -26,4 +26,3 @@ jobs:
           KAGGLE_KERNEL: scripts/kaggle_kernel_ag.py
           SKIP_WAIT: '1'
           KAGGLE_MAX: '20'
-          KAGGLE_GPU: 'NvidiaTeslaT4'
