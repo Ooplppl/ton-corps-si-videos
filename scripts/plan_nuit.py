@@ -85,4 +85,6 @@ elif MODE == 'redo':
     json.dump(hk, open('prompts/hfk3.json', 'w'), indent=1, ensure_ascii=False)
     for f in (f'videos/hfk3/{n}.mp4', f'claims/hfk3_{n}'):
         if os.path.exists(f): os.remove(f)
+    rd = set(json.load(open('redo.json'))) if os.path.exists('redo.json') else set(); rd.add(n)
+    json.dump(sorted(rd), open('redo.json', 'w'))   # kaggle_run ne recopie pas l'ancienne sortie de ce clip
     print('relancé', n)
