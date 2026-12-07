@@ -1,0 +1,32 @@
+{
+ "engine": "agnes",
+ "size": [
+  1024,
+  1024
+ ],
+ "style": "",
+ "img_ver": "n1",
+ "pause": 20,
+ "chars": {},
+ "images": {
+  "pp1": {
+   "prompt": "Head and shoulders of the boy from the character reference (dark curly hair, warm dark brown skin, mustard-yellow sweater, big round eyes, pink blush), big happy smile, looking at the viewer, a glowing pink cartoon heart and a glowing cyan cartoon brain floating on each side of his head, deep navy background with a soft violet radial glow and tiny sparkle stars, centered in the middle third of the image. Take ONLY the face, hair, skin colour and clothes of the boy from the boy reference image; new pose. Kurzgesagt-like flat vector illustration, YouTube channel profile picture: the subject centered and filling the middle of the frame, everything important inside a central circle, plain simple background, flat colour fills with one darker cel-shading tone, soft glow and light halo, rich saturated colours (deep navy and violet, coral pink, orange, pale yellow, mint, cyan), big clear friendly face, no outlines, no text, no letters, no numbers, no watermark.",
+   "refs": [
+    "A"
+   ]
+  },
+  "pp2": {
+   "prompt": "Head and shoulders of the boy from the character reference (dark curly hair, warm dark brown skin, mustard-yellow sweater, big round eyes, pink blush) smiling at the viewer with the small orange fox mascot from the fox reference (bright orange fur, white chest, big plain white round eyes, dark navy nose, big pointed ears) peeking over his shoulder, both cheerful, a few glowing anatomical icons (heart, lungs, brain) orbiting softly, deep navy and violet background with sparkles, both faces centered in the middle third of the image. Take ONLY the face, hair, skin colour and clothes of the boy from the boy reference image; new pose. Take ONLY the look and colours of the fox from the fox reference sheet (one single fox, not the sheet); new pose. Kurzgesagt-like flat vector illustration, YouTube channel profile picture: the subject centered and filling the middle of the frame, everything important inside a central circle, plain simple background, flat colour fills with one darker cel-shading tone, soft glow and light halo, rich saturated colours (deep navy and violet, coral pink, orange, pale yellow, mint, cyan), big clear friendly face, no outlines, no text, no letters, no numbers, no watermark.",
+   "refs": [
+    "A",
+    "FX"
+   ]
+  },
+  "pp3": {
+   "prompt": "Head of the small orange fox mascot from the fox reference (bright orange fur, white chest, big plain white round eyes, dark navy nose, big pointed ears) smiling at the viewer, holding a small glowing pink cartoon heart in its paws, centered, deep violet background with a soft glow ring and sparkles, the fox's head in the middle third of the image. Take ONLY the look and colours of the fox from the fox reference sheet (one single fox, not the sheet); new pose. Kurzgesagt-like flat vector illustration, YouTube channel profile picture: the subject centered and filling the middle of the frame, everything important inside a central circle, plain simple background, flat colour fills with one darker cel-shading tone, soft glow and light halo, rich saturated colours (deep navy and violet, coral pink, orange, pale yellow, mint, cyan), big clear friendly face, no outlines, no text, no letters, no numbers, no watermark.",
+   "refs": [
+    "FX"
+   ]
+  }
+ }
+}
