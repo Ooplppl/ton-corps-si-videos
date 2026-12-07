@@ -90,10 +90,10 @@ BAD = set()
 for _b in ('/home/claude/tcs/bad_clips.json', R + 'bad_clips.json'):
     if os.path.exists(_b): BAD |= set(json.load(open(_b)))
 MOVES = [(1.00, 1.08, 0, 0), (1.10, 1.02, 0, 0), (1.04, 1.06, 0, -70), (1.05, 1.05, 60, 0), (1.04, 1.10, 0, 30), (1.08, 1.03, -50, 0)]
-def cam(arr, z, dx, dy, rot=0.0, cy=.55):
+def cam(arr, z, dx, dy, rot=0.0, cy=.55, bv=None):
     M = cv2.getRotationMatrix2D((arr.shape[1] / 2, arr.shape[0] * cy), rot, z)
     M[0, 2] += (W - arr.shape[1]) / 2 + dx; M[1, 2] += (H - arr.shape[0]) / 2 + dy
-    return cv2.warpAffine(arr, M, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
+    return cv2.warpAffine(arr, M, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT if bv is None else cv2.BORDER_CONSTANT, borderValue=bv or 0)
 # ---------------------------------------------------------------- overlays
 def star(d, x, y, r, col=WHITE):
     d.polygon([(x, y - r), (x + r * .22, y - r * .22), (x + r, y), (x + r * .22, y + r * .22), (x, y + r), (x - r * .22, y + r * .22), (x - r, y), (x - r * .22, y - r * .22)], fill=col)
@@ -263,7 +263,7 @@ def hook_k(t):
     if src is None: src = HB if react else HA
     z = 1.04 + .25 * (1 - back_out(t / .35, 2.0)) + .06 * t / T_HOOK
     spin = (35 * t + 60 * t * t) if PL.get('hook_spin') else .6 * math.sin(t * 1.5)   # hook_spin : le monde entier tourne de plus en plus vite
-    if not react: f = Image.fromarray(cam(src, z + (.25 if PL.get('hook_spin') else 0), 6 * math.sin(t * 2), 0, spin, .55)).convert('RGBA')
+    if not react: f = Image.fromarray(cam(src, z + (.1 if PL.get('hook_spin') else 0), 6 * math.sin(t * 2), 0, spin, .55, (10, 8, 34) if PL.get('hook_spin') else None)).convert('RGBA')
     else:   # the new scene drops in from the top with a bounce, over the old one
         f = Image.fromarray(cam(HA if hclip(t, 0) is None else hclip(t, 0), z, 0, 0)).convert('RGBA')
         dy = int(-H * (1 - back_out(u / .32, 1.3))); top = Image.fromarray(cam(src, z, 0, 0, 0, .55)).convert('RGBA')
