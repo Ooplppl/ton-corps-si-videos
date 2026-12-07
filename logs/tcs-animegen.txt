@@ -15,3 +15,22 @@ status TKTPAS4/TCS-ANIMEGEN HAS STATUS "KERNELWORKERSTATUS.RUNNING"
 running TKTPAS4/TCS-ANIMEGEN HAS STATUS "KERNELWORKERSTATUS.RUNNING"
 status TKTPAS4/TCS-ANIMEGEN HAS STATUS "KERNELWORKERSTATUS.RUNNING"
 running TKTPAS4/TCS-ANIMEGEN HAS STATUS "KERNELWORKERSTATUS.RUNNING"
+status TKTPAS4/TCS-ANIMEGEN HAS STATUS "KERNELWORKERSTATUS.ERROR"
+ok hfk3ag tcs15_hA
+kernel log tail: gpu True 2 Tesla T4
+base loaded 81 s
+prompts encoded 3
+experts loaded 233 s
+lightning lora ok 8
+steps 8
+ok hfk3ag__tcs15_hA 807 s mean 0.195
+
+ok hfk3ag tcs15_hA
+kernel log tail: gpu True 2 Tesla T4
+base loaded 81 s
+prompts encoded 3
+experts loaded 233 s
+lightning lora ok 8
+steps 8
+ok hfk3ag__tcs15_hA 807 s mean 0.195
+
