@@ -1,5 +1,9 @@
 {
  "videos": {
+  "tcs13_06a": {
+   "image": "images/hfk2/tcs13_06a.jpg",
+   "prompt": "The glowing yellow cable springs straight and glows brighter, the small pink cushion floats up and away. A single thick glowing yellow cable lying across a plain dark navy and violet background, springing straight and glowing bright, a small soft pink cushion floating away above it, sparkles. No people, no characters. Animate this exact image like a Kurzgesagt animation: ONE clear main action as described. Smooth, readable, springy motion with a little overshoot. Camera nearly still. Keep EXACTLY the flat vector art style, colours, faces, skin colour and shapes of the input image in every frame; every character keeps the same number of arms and legs, attached to the body. Background figures keep their exact shape and colours. No new objects, no text, no morphing, no colour change."
+  },
   "tcs10_hA": {
    "image": "images/hfk2/tcs10_hA.jpg",
    "prompt": "He yawns hugely and slowly, his mouth stretching wide, his head tilting back, his hand rising to his mouth, the moon and stars swirl behind. Extreme close-up of the boy's face: he is in the middle of a huge yawn, mouth wide open, eyes squeezed into happy crescents, one hand half raised; behind him a busy colourful evening background: swirling violet and coral shapes, a glowing crescent moon and sparkle stars. Animate this exact image like the opening hook of a Kurzgesagt video: LOTS of lively motion at once - the main action is big, fast and expressive, the hair bounces, the eyes and eyebrows move, the background shapes swirl and drift, the glowing dots and sparkle stars float and twinkle, a gentle push-in of the camera. Keep EXACTLY the flat vector art style, colours, face, skin colour and shapes of the input image in every frame; same number of arms and fingers, attached to the body. No new objects, no text, no morphing, no colour change."
