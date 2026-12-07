@@ -1,0 +1,81 @@
+{
+ "tcs16_hA": {
+  "image": "images/hfk2/tcs16_hA.jpg",
+  "src": "ref_TCS16H",
+  "hook": true,
+  "perso": true,
+  "prompt": "The stomach mascot wobbles and shakes hard, the rumble lines pulse outward, its face looks very hungry. the cute pink stomach mascot from the stomach reference (pink stomach with a tube on top and one at the bottom, smile, small arms, small yellow bandage), glowing softly, wobbling with an empty hungry face, small curved rumble lines around it. Centered on a near-black deep navy background with a few tiny stars, nothing else in the frame, strong glow and light halo around the subject, empty space at the top third for a title. Animate this exact image as a lively opening shot: LOTS of lively motion at once - the main action is big, fast and expressive, the hair bounces, the eyes and eyebrows move, the background shapes swirl and drift, the glowing dots and sparkle stars float and twinkle, a gentle push-in of the camera. Keep EXACTLY the flat vector art style, colours, face, skin colour and shapes of the input image in every frame; same number of arms and fingers, attached to the body. No new objects, no text, no letters, no words, no hands entering the frame, no morphing, no colour change."
+ },
+ "tcs16_hB": {
+  "image": "images/hfk2/tcs16_hB.jpg",
+  "src": "tcs16_h2",
+  "hook": true,
+  "perso": true,
+  "prompt": "The red alarm light on the brain flashes and spins, the brain and the stomach jump in surprise. The same dark starry background as the first reference image: the cute pink brain mascot from the brain reference (soft rounded pink folds, two dark round eyes, small smile, thin purple arms, small yellow bandage) floating above the cute pink stomach mascot from the stomach reference (pink stomach with a tube on top and one at the bottom, smile, small arms, small yellow bandage), a big red glowing alarm light on top of the brain, both surprised. Centered on a near-black deep navy background with a few tiny stars, nothing else in the frame, strong glow and light halo around the subject, empty space at the top third for a title. Animate this exact image as a lively opening shot: LOTS of lively motion at once - the main action is big, fast and expressive, the hair bounces, the eyes and eyebrows move, the background shapes swirl and drift, the glowing dots and sparkle stars float and twinkle, a gentle push-in of the camera. Keep EXACTLY the flat vector art style, colours, face, skin colour and shapes of the input image in every frame; same number of arms and fingers, attached to the body. No new objects, no text, no letters, no words, no hands entering the frame, no morphing, no colour change."
+ },
+ "tcs16_01a": {
+  "image": "images/hfk2/tcs16_01a.jpg",
+  "prompt": "The boy rubs his tummy and his head droops dreamily, the clock hand ticks. the boy in a bright classroom at his desk, holding his tummy, eyes half closed dreaming of food, a clock on the wall near noon. In the background, a few simple flat background people of medium size (never tiny), well separated, faces made only of two dot eyes, solid colours. Animate this exact image as a smooth flat 2D motion-design animation: ONE clear main action as described. Smooth, readable, springy motion with a little overshoot. Camera nearly still. Keep EXACTLY the flat vector art style, colours, faces, skin colour and shapes of the input image in every frame; every character keeps the same number of arms and legs, attached to the body. Background figures keep their exact shape and colours. No new objects, no text, no letters, no hands or people entering the frame, no morphing, no colour change.",
+  "perso": true
+ },
+ "tcs16_01b": {
+  "image": "images/hfk2/tcs16_01b.jpg",
+  "prompt": "The stomach mascot wobbles and the sound lines pulse outward. the cute pink stomach mascot from the stomach reference (pink stomach with a tube on top and one at the bottom, smile, small arms, small yellow bandage) rumbling, small curved sound lines around it, an empty hungry face, plain colourful background. Animate this exact image as a smooth flat 2D motion-design animation: ONE clear main action as described. Smooth, readable, springy motion with a little overshoot. Camera nearly still. Keep EXACTLY the flat vector art style, colours, faces, skin colour and shapes of the input image in every frame; every character keeps the same number of arms and legs, attached to the body. Background figures keep their exact shape and colours. No new objects, no text, no letters, no hands or people entering the frame, no morphing, no colour change.",
+  "perso": true
+ },
+ "tcs16_02a": {
+  "image": "images/hfk2/tcs16_02a.jpg",
+  "prompt": "Small glowing yellow capsules pop out of the stomach one by one. the cute pink stomach mascot from the stomach reference (pink stomach with a tube on top and one at the bottom, smile, small arms, small yellow bandage) squeezing out small glowing yellow capsule-shaped messengers from its wall, plain violet background, sparkles. Animate this exact image as a smooth flat 2D motion-design animation: ONE clear main action as described. Smooth, readable, springy motion with a little overshoot. Camera nearly still. Keep EXACTLY the flat vector art style, colours, faces, skin colour and shapes of the input image in every frame; every character keeps the same number of arms and legs, attached to the body. Background figures keep their exact shape and colours. No new objects, no text, no letters, no hands or people entering the frame, no morphing, no colour change.",
+  "perso": true
+ },
+ "tcs16_03a": {
+  "image": "images/hfk2/tcs16_03a.jpg",
+  "prompt": "The yellow capsules float quickly upward along the red river. Small glowing yellow capsule messengers riding a red river of blood flowing upward through a stylised blood vessel tunnel, glowing. Animate this exact image as a smooth flat 2D motion-design animation: ONE clear main action as described. Smooth, readable, springy motion with a little overshoot. Camera nearly still. Keep EXACTLY the flat vector art style, colours, faces, skin colour and shapes of the input image in every frame; every character keeps the same number of arms and legs, attached to the body. Background figures keep their exact shape and colours. No new objects, no text, no letters, no hands or people entering the frame, no morphing, no colour change.",
+  "perso": false
+ },
+ "tcs16_04a": {
+  "image": "images/hfk2/tcs16_04a.jpg",
+  "prompt": "The tiny capsule knocks on the door and the door glows. the cute pink brain mascot from the brain reference (soft rounded pink folds, two dark round eyes, small smile, thin purple arms, small yellow bandage) with a small glowing door on its lower side, a tiny yellow capsule messenger knocking on the door, plain navy background. Animate this exact image as a smooth flat 2D motion-design animation: ONE clear main action as described. Smooth, readable, springy motion with a little overshoot. Camera nearly still. Keep EXACTLY the flat vector art style, colours, faces, skin colour and shapes of the input image in every frame; every character keeps the same number of arms and legs, attached to the body. Background figures keep their exact shape and colours. No new objects, no text, no letters, no hands or people entering the frame, no morphing, no colour change.",
+  "perso": true
+ },
+ "tcs16_05a": {
+  "image": "images/hfk2/tcs16_05a.jpg",
+  "prompt": "The red alarm light flashes and spins on top of the brain. the cute pink brain mascot from the brain reference (soft rounded pink folds, two dark round eyes, small smile, thin purple arms, small yellow bandage) with a big red glowing alarm light on its top, its eyes wide, red light rays around it. Animate this exact image as a smooth flat 2D motion-design animation: ONE clear main action as described. Smooth, readable, springy motion with a little overshoot. Camera nearly still. Keep EXACTLY the flat vector art style, colours, faces, skin colour and shapes of the input image in every frame; every character keeps the same number of arms and legs, attached to the body. Background figures keep their exact shape and colours. No new objects, no text, no letters, no hands or people entering the frame, no morphing, no colour change.",
+  "perso": true
+ },
+ "tcs16_05b": {
+  "image": "images/hfk2/tcs16_05b.jpg",
+  "prompt": "The boy sniffs and leans toward the smell lines, the steam curls. the boy sniffing the air with a big smile, glowing wavy smell lines coming from a steaming plate of food at the edge of the frame. Animate this exact image as a smooth flat 2D motion-design animation: ONE clear main action as described. Smooth, readable, springy motion with a little overshoot. Camera nearly still. Keep EXACTLY the flat vector art style, colours, faces, skin colour and shapes of the input image in every frame; every character keeps the same number of arms and legs, attached to the body. Background figures keep their exact shape and colours. No new objects, no text, no letters, no hands or people entering the frame, no morphing, no colour change.",
+  "perso": true
+ },
+ "tcs16_06a": {
+  "image": "images/hfk2/tcs16_06a.jpg",
+  "prompt": "The boy brings the spoon to his mouth and smiles. the boy sitting at a kitchen table happily eating a bowl of soup with a spoon, cosy kitchen. Animate this exact image as a smooth flat 2D motion-design animation: ONE clear main action as described. Smooth, readable, springy motion with a little overshoot. Camera nearly still. Keep EXACTLY the flat vector art style, colours, faces, skin colour and shapes of the input image in every frame; every character keeps the same number of arms and legs, attached to the body. Background figures keep their exact shape and colours. No new objects, no text, no letters, no hands or people entering the frame, no morphing, no colour change.",
+  "perso": true
+ },
+ "tcs16_06b": {
+  "image": "images/hfk2/tcs16_06b.jpg",
+  "prompt": "The stomach mascot swells a little rounder and the gauge fills up. the cute pink stomach mascot from the stomach reference (pink stomach with a tube on top and one at the bottom, smile, small arms, small yellow bandage) getting rounder and fuller, smiling, a glowing gauge beside it filling up. Animate this exact image as a smooth flat 2D motion-design animation: ONE clear main action as described. Smooth, readable, springy motion with a little overshoot. Camera nearly still. Keep EXACTLY the flat vector art style, colours, faces, skin colour and shapes of the input image in every frame; every character keeps the same number of arms and legs, attached to the body. Background figures keep their exact shape and colours. No new objects, no text, no letters, no hands or people entering the frame, no morphing, no colour change.",
+  "perso": true
+ },
+ "tcs16_07a": {
+  "image": "images/hfk2/tcs16_07a.jpg",
+  "prompt": "The green signal crawls slowly along the winding path and the stopwatch hand turns. A long glowing green signal travelling slowly along a winding path from a stomach at the bottom to a brain at the top, a glowing stopwatch beside the path. Animate this exact image as a smooth flat 2D motion-design animation: ONE clear main action as described. Smooth, readable, springy motion with a little overshoot. Camera nearly still. Keep EXACTLY the flat vector art style, colours, faces, skin colour and shapes of the input image in every frame; every character keeps the same number of arms and legs, attached to the body. Background figures keep their exact shape and colours. No new objects, no text, no letters, no hands or people entering the frame, no morphing, no colour change.",
+  "perso": false
+ },
+ "tcs16_08a": {
+  "image": "images/hfk2/tcs16_08a.jpg",
+  "prompt": "The boy shovels food quickly and reaches for more. the boy at a table eating very fast from a huge plate, cheeks puffed, reaching for a second helping, funny. Animate this exact image as a smooth flat 2D motion-design animation: ONE clear main action as described. Smooth, readable, springy motion with a little overshoot. Camera nearly still. Keep EXACTLY the flat vector art style, colours, faces, skin colour and shapes of the input image in every frame; every character keeps the same number of arms and legs, attached to the body. Background figures keep their exact shape and colours. No new objects, no text, no letters, no hands or people entering the frame, no morphing, no colour change.",
+  "perso": true
+ },
+ "tcs16_08b": {
+  "image": "images/hfk2/tcs16_08b.jpg",
+  "prompt": "The fox's round tummy rises and falls slowly as it rests. the small orange fox lying on its back with a round full tummy, eyes closed, satisfied, next to an empty plate. Animate this exact image as a smooth flat 2D motion-design animation: ONE clear main action as described. Smooth, readable, springy motion with a little overshoot. Camera nearly still. Keep EXACTLY the flat vector art style, colours, faces, skin colour and shapes of the input image in every frame; every character keeps the same number of arms and legs, attached to the body. Background figures keep their exact shape and colours. No new objects, no text, no letters, no hands or people entering the frame, no morphing, no colour change.",
+  "perso": true
+ },
+ "tcs16_09a": {
+  "image": "images/hfk2/tcs16_09a.jpg",
+  "prompt": "The boy takes a calm slow bite and the stomach mascot gives a thumbs up. the boy and the cute pink stomach mascot from the stomach reference (pink stomach with a tube on top and one at the bottom, smile, small arms, small yellow bandage) sitting side by side at a table, the boy eating slowly with a calm smile, the stomach giving a thumbs up, warm kitchen light. Animate this exact image as a smooth flat 2D motion-design animation: ONE clear main action as described. Smooth, readable, springy motion with a little overshoot. Camera nearly still. Keep EXACTLY the flat vector art style, colours, faces, skin colour and shapes of the input image in every frame; every character keeps the same number of arms and legs, attached to the body. Background figures keep their exact shape and colours. No new objects, no text, no letters, no hands or people entering the frame, no morphing, no colour change.",
+  "perso": true
+ }
+}

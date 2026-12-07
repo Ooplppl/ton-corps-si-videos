@@ -1,0 +1,114 @@
+[
+ {
+  "sujet": "pourquoi on a faim (ghréline, estomac, cerveau)",
+  "titre": "Pourquoi tu as faim ?",
+  "hero": "C3",
+  "hook_style": "k",
+  "description": "Quand ton estomac est vide, il envoie une hormone à ton cerveau : la ghréline. Voici comment ton corps décide que c'est l'heure de manger. #corpshumain #science #shorts #faim",
+  "voice": [
+   "Pourquoi tu as faim ?",
+   "Midi approche, ton ventre gargouille, et soudain tu ne penses plus qu'à une chose : manger.",
+   "Tout commence dans ton estomac. Quand il est vide, ses parois fabriquent une hormone : la ghréline.",
+   "Elle voyage dans ton sang jusqu'à ton cerveau, comme un petit messager pressé.",
+   "Là, elle frappe à la porte de l'hypothalamus, le centre de contrôle de la faim.",
+   "Message reçu : ton cerveau allume l'alarme. Tu as faim, et tu repères la moindre odeur de nourriture.",
+   "Puis tu manges. Ton estomac se remplit, s'étire, et la ghréline redescend.",
+   "Mais le signal « stop, j'ai assez mangé » met environ vingt minutes à arriver au cerveau.",
+   "Voilà pourquoi ceux qui mangent trop vite se resservent avant même de sentir qu'ils n'ont plus faim.",
+   "Alors mange doucement. Ton estomac parle, mais ton cerveau a un peu de réseau."
+  ],
+  "hook": [
+   "{STOMACH}, glowing softly, wobbling with an empty hungry face, small curved rumble lines around it. Centered on a near-black deep navy background with a few tiny stars, nothing else in the frame, strong glow and light halo around the subject, empty space at the top third for a title.",
+   "The same dark starry background as the first reference image: {BRAIN} floating above {STOMACH}, a big red glowing alarm light on top of the brain, both surprised. Centered on a near-black deep navy background with a few tiny stars, nothing else in the frame, strong glow and light halo around the subject, empty space at the top third for a title."
+  ],
+  "hook_motion": [
+   "The stomach mascot wobbles and shakes hard, the rumble lines pulse outward, its face looks very hungry.",
+   "The red alarm light on the brain flashes and spins, the brain and the stomach jump in surprise."
+  ],
+  "L": [
+   [
+    [
+     "{BOY} in a bright classroom at his desk, holding his tummy, eyes half closed dreaming of food, a clock on the wall near noon.{CROWD}",
+     "Midi",
+     "The boy rubs his tummy and his head droops dreamily, the clock hand ticks."
+    ],
+    [
+     "{STOMACH} rumbling, small curved sound lines around it, an empty hungry face, plain colourful background.",
+     null,
+     "The stomach mascot wobbles and the sound lines pulse outward."
+    ]
+   ],
+   [
+    [
+     "{STOMACH} squeezing out small glowing yellow capsule-shaped messengers from its wall, plain violet background, sparkles.",
+     "1 Ghréline",
+     "Small glowing yellow capsules pop out of the stomach one by one."
+    ]
+   ],
+   [
+    [
+     "Small glowing yellow capsule messengers riding a red river of blood flowing upward through a stylised blood vessel tunnel, glowing.",
+     "2 Dans le sang",
+     "The yellow capsules float quickly upward along the red river."
+    ]
+   ],
+   [
+    [
+     "{BRAIN} with a small glowing door on its lower side, a tiny yellow capsule messenger knocking on the door, plain navy background.",
+     "3 Hypothalamus",
+     "The tiny capsule knocks on the door and the door glows."
+    ]
+   ],
+   [
+    [
+     "{BRAIN} with a big red glowing alarm light on its top, its eyes wide, red light rays around it.",
+     "Alarme !",
+     "The red alarm light flashes and spins on top of the brain."
+    ],
+    [
+     "{BOY} sniffing the air with a big smile, glowing wavy smell lines coming from a steaming plate of food at the edge of the frame.",
+     null,
+     "The boy sniffs and leans toward the smell lines, the steam curls."
+    ]
+   ],
+   [
+    [
+     "{BOY} sitting at a kitchen table happily eating a bowl of soup with a spoon, cosy kitchen.",
+     "On mange",
+     "The boy brings the spoon to his mouth and smiles."
+    ],
+    [
+     "{STOMACH} getting rounder and fuller, smiling, a glowing gauge beside it filling up.",
+     null,
+     "The stomach mascot swells a little rounder and the gauge fills up."
+    ]
+   ],
+   [
+    [
+     "A long glowing green signal travelling slowly along a winding path from a stomach at the bottom to a brain at the top, a glowing stopwatch beside the path.",
+     "20 minutes",
+     "The green signal crawls slowly along the winding path and the stopwatch hand turns."
+    ]
+   ],
+   [
+    [
+     "{BOY} at a table eating very fast from a huge plate, cheeks puffed, reaching for a second helping, funny.",
+     "Trop vite",
+     "The boy shovels food quickly and reaches for more."
+    ],
+    [
+     "{FOX} lying on its back with a round full tummy, eyes closed, satisfied, next to an empty plate.",
+     null,
+     "The fox's round tummy rises and falls slowly as it rests."
+    ]
+   ],
+   [
+    [
+     "{BOY} and {STOMACH} sitting side by side at a table, the boy eating slowly with a calm smile, the stomach giving a thumbs up, warm kitchen light.",
+     null,
+     "The boy takes a calm slow bite and the stomach mascot gives a thumbs up."
+    ]
+   ]
+  ]
+ }
+]

@@ -44,3 +44,13 @@ nos personnages et mascottes sont ceux de l'utilisateur (fiches ref_C*, ref_M_*,
 - scripts/gen7.py : hook v8 (`hook_style: "k"`, spirale, titre qui rebondit, chute + fumée), pastilles numérotées (`"1 Texte"`), transitions loupe / flash / whip, sous-titres 2 mots.
 - scripts/plan_nuit.py : personnages {BOY} (héros C1–C5), mascottes {BRAIN} {HEART} {WBC} {GERM} {RBC} {NEURON} {STOMACH}, renard {FOX}.
 - docs/NUIT_AUTO.md : procédure de nuit (renvoie à ce guide).
+
+## Méthode de travail (de la référence à la vidéo finie)
+1. **Outils** (déjà en place dans le dépôt) : FFmpeg (coupe, compression, export), faster-whisper (minutage des sous-titres), gen7.py (montage et motion design en code, rôle d'un Remotion), Agnes (images-clés), Wan 2.2 et AnimeGen sur Kaggle (animation), edge-tts Rémy (voix).
+2. **Dossiers** : références dans `refs/` (vidéos d'inspiration, jamais republiées), fiches personnages/mascottes dans `images/tcsp/ref_*`, rushs/clips dans `videos/hfk3` (Wan) et `videos/hfk3ag` (AnimeGen), exports dans `publish/`.
+3. **Extraire un style** : 1 à 5 vidéos du même style ; mesurer durée, coupes (ffmpeg scene > 0.3), planche des 4 premières secondes (3 img/s) et planche générale (1 img/4 s) ; noter hook, titres, sous-titres, étiquettes, transitions, ton, son ; mettre à jour CE guide plutôt que tout réexpliquer.
+4. **Appliquer par étapes, en validant à chaque fois** :
+   a. texte + découpage (D.json) → b. images-clés (planche des images avec personnages) → c. clips (planche 4 images/clip : visage, membres, texte parasite, mains qui entrent) → d. aperçu des 3 premières secondes (hook) → e. montage complet → f. compression < 7,5 Mo → g. programmation.
+   Montrer à l'utilisateur au moins le hook (étape d) avant de tout monter quand il est là.
+5. **Retouches ciblées** : un retour = un réglage précis (vitesse d'un zoom, style du titre, un clip à refaire avec une action plus simple), pas tout refaire. Un clip raté deux fois → image fixe animée en code (bad_clips.json).
+6. **Animation** : AnimeGen (Lightning seulement sur l'expert « low noise », CFG 3,5) pour les 2 clips du hook, où le mouvement compte le plus ; Wan 2.2 pour le reste (plus rapide). Jamais le nom d'une marque dans les consignes d'animation (le modèle l'écrit à l'écran).

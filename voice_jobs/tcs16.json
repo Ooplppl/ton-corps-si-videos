@@ -1,0 +1,16 @@
+{
+ "voice": "fr-FR-RemyMultilingualNeural",
+ "rate": "-2%",
+ "lines": [
+  "Pourquoi tu as faim ?",
+  "Midi approche, ton ventre gargouille, et soudain tu ne penses plus qu'à une chose : manger.",
+  "Tout commence dans ton estomac. Quand il est vide, ses parois fabriquent une hormone : la ghréline.",
+  "Elle voyage dans ton sang jusqu'à ton cerveau, comme un petit messager pressé.",
+  "Là, elle frappe à la porte de l'hypothalamus, le centre de contrôle de la faim.",
+  "Message reçu : ton cerveau allume l'alarme. Tu as faim, et tu repères la moindre odeur de nourriture.",
+  "Puis tu manges. Ton estomac se remplit, s'étire, et la ghréline redescend.",
+  "Mais le signal « stop, j'ai assez mangé » met environ vingt minutes à arriver au cerveau.",
+  "Voilà pourquoi ceux qui mangent trop vite se resservent avant même de sentir qu'ils n'ont plus faim.",
+  "Alors mange doucement. Ton estomac parle, mais ton cerveau a un peu de réseau."
+ ]
+}

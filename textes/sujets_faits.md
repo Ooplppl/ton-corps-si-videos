@@ -13,3 +13,4 @@
 - 20261207 tcs13 : les fourmis dans les jambes
 - 20261207 tcs14 : plus grand le matin que le soir
 - 20261207k tcs15 : la tête qui tourne (oreille interne)
+- 20261208t tcs16 : pourquoi on a faim (ghréline, estomac, cerveau)

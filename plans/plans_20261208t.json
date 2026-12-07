@@ -1,0 +1,81 @@
+{
+ "tcs16": {
+  "hook": [
+   "tcsp/ref_TCS16H.jpg",
+   "tcsp/tcs16_h2.jpg"
+  ],
+  "lines": [
+   [
+    [
+     "tcsp/tcs16_01a.jpg",
+     "Midi"
+    ],
+    [
+     "tcsp/tcs16_01b.jpg",
+     null
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs16_02a.jpg",
+     "1 Ghréline"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs16_03a.jpg",
+     "2 Dans le sang"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs16_04a.jpg",
+     "3 Hypothalamus"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs16_05a.jpg",
+     "Alarme !"
+    ],
+    [
+     "tcsp/tcs16_05b.jpg",
+     null
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs16_06a.jpg",
+     "On mange"
+    ],
+    [
+     "tcsp/tcs16_06b.jpg",
+     null
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs16_07a.jpg",
+     "20 minutes"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs16_08a.jpg",
+     "Trop vite"
+    ],
+    [
+     "tcsp/tcs16_08b.jpg",
+     null
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs16_09a.jpg",
+     null
+    ]
+   ]
+  ],
+  "hook_style": "k"
+ }
+}

@@ -78,8 +78,8 @@ if MODE == 'plan':
         set_hero(d.get('hero', 'C3'))
         json.dump({"voice": "fr-FR-RemyMultilingualNeural", "rate": "-2%", "lines": d['voice']}, open(f'voice_jobs/{v}.json', 'w'), indent=1, ensure_ascii=False)
         h0, h1 = sub(d['hook'][0]), sub(d['hook'][1])
-        im[f'ref_{v.upper()}H'] = {"prompt": h0 + (TAKE_B if BOY in h0 else '') + S, "refs": [HK] if BOY in h0 else []}
-        im[f'{v}_h2'] = {"prompt": h1 + S, "refs": [v.upper() + 'H', HK]}
+        im[f'ref_{v.upper()}H'] = {"prompt": h0 + (TAKE_B if BOY in h0 else '') + masc_take(h0) + S, "refs": ([HK] if BOY in h0 else []) + masc_refs(h0)}
+        im[f'{v}_h2'] = {"prompt": h1 + masc_take(h1) + S, "refs": [v.upper() + 'H'] + ([HK] if BOY in h1 else []) + masc_refs(h1)}
         for k, (src, txt) in enumerate(((f'ref_{v.upper()}H', h0), (f'{v}_h2', h1))):   # hook clips: lots of motion (Kurzgesagt-like)
             act = (d.get('hook_motion') or HDEF)[k]
             motion[f'{v}_h' + 'AB'[k]] = {"image": f'images/hfk2/{v}_h' + 'AB'[k] + '.jpg', "src": src, "hook": True, "perso": True,
