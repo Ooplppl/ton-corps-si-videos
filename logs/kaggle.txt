@@ -790,3 +790,43 @@ ok hfk3__tcs14_07b 185 s
 ok hfk3__tcs14_08a 184 s
 ok hfk3__tcs14_09a 175 s
 
+previous run TKTPAS4/TCS-WAN5B HAS STATUS "KERNELWORKERSTATUS.COMPLETE"
+ok hfk3 tcs12_hB
+ok hfk3 tcs14_01b
+ok hfk3 tcs13_hB
+ok hfk3 tcs14_09a
+ok hfk3 tcs12_06a
+ok hfk3 tcs12_hA
+ok hfk3 tcs14_08a
+skip old output tcs11_hB
+skip old output tcs13_06a
+ok hfk3 tcs14_05a
+skip old output tcs14_06a
+skip old output tcs13_01a
+ok hfk3 tcs14_07a
+ok hfk3 tcs14_07b
+skip old output tcs14_04a
+ok hfk3 tcs13_hA
+kernel log tail: gpu True Tesla T4
+loaded, prompts encoded 16
+ok hfk3__tcs13_06a 176 s
+ok hfk3__tcs11_hB 182 s
+ok hfk3__tcs12_hA 179 s
+ok hfk3__tcs12_hB 176 s
+ok hfk3__tcs13_hA 175 s
+ok hfk3__tcs13_hB 175 s
+ok hfk3__tcs12_06a 176 s
+ok hfk3__tcs13_01a 178 s
+ok hfk3__tcs14_01b 176 s
+ok hfk3__tcs14_04a 187 s
+ok hfk3__tcs14_05a 177 s
+ok hfk3__tcs14_06a 183 s
+ok hfk3__tcs14_07a 175 s
+ok hfk3__tcs14_07b 185 s
+ok hfk3__tcs14_08a 184 s
+ok hfk3__tcs14_09a 175 s
+
+status raw: TKTPAS4/TCS-WAN5B HAS STATUS "KERNELWORKERSTATUS.COMPLETE"
+pending 5
+push Kernel version 4 successfully pushed.  Please check progress at https://www.kaggle.com/code/tktpas4/tcs-wan5b
+ 
