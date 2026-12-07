@@ -57,7 +57,7 @@ L('push', r.stdout[-500:], r.stderr[-500:])
 if r.returncode == 0 and REDO:
     REDO -= {j['out'].split('__', 1)[1] for j in jobs}; json.dump(sorted(REDO), open('redo.json', 'w'))   # la nouvelle sortie de ces clips doit être reprise
 def sync():
-    subprocess.run('git add logs redo.json; git commit -qm "kaggle log" && (git pull -q --rebase; git push -q)', shell=True)
+    subprocess.run('git add logs redo.json videos; git commit -qm "kaggle log"; git pull -q --rebase -X theirs; git push -q', shell=True)
 sync()
 if r.returncode != 0:
     raise SystemExit(0)
