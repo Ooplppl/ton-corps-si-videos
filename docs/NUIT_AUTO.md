@@ -21,6 +21,7 @@ La police est dans scripts/fonts/baloo.ttf ; gen7.py lit tous les plans/plans*.j
    PERSONNAGES (7/12) : ceux de l'utilisateur. "hero" = C3 (garçon au bonnet, défaut), C1 scientifique, C2 exploratrice, C4 sportif, C5 petit enfant ; varier selon le sujet. Anciens : B, G, A.
    (Ancienne règle : blanc par défaut.) Champ "hero" par vidéo : "B" garçon blanc (défaut), "G" fille blanche, "A" garçon d'origine ;
    on peut varier de temps en temps. {BOY} désigne le personnage choisi. Design simplifié, plat et minimaliste (fiches ref_B2 / ref_G2) : moins de détails = images plus régulières et animations qui se déforment moins. Personnages originaux, jamais ceux de Kurzgesagt.
+   MASCOTTES (fiches de l'utilisateur) : {BRAIN} {HEART} {WBC} {GERM} {RBC} {NEURON} {STOMACH} → à utiliser dès qu'un de ces organes/cellules apparaît, au lieu d'un dessin libre.
    Le personnage {BOY} sur ~40 % des plans, le renard {FOX} 1 à 3 fois, au plus 2 personnages principaux.
    {CROWD} seulement quand la scène s'y prête (classe, rue, cantine…). ~12-14 plans par vidéo (quota Kaggle).
    HOOK façon Kurzgesagt (obligatoire) : champ "hook_motion" = [action gros plan, action réaction], grandes actions expressives (tête, yeux, cheveux, fond qui tourbillonne, particules).

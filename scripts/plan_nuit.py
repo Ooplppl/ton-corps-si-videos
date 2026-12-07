@@ -49,7 +49,20 @@ HMOVE = (" Animate this exact image as a lively opening shot: LOTS of lively mot
 HDEF = ["He reacts strongly and expressively, his head moves, his eyes widen then squint.", "He reacts strongly with a big expressive face change, his head bounces."]
 D = sys.argv[1]; MODE = sys.argv[2] if len(sys.argv) > 2 else 'plan'
 os.chdir(R)
-def sub(t): return t.replace('{BOY}', BOY).replace('{FOX}', FOX).replace('{CROWD}', CROWD).replace('{FACE}', FACE)
+MASC = {   # mascottes de l'utilisateur (Gemini, 7/12) : écrire {BRAIN}, {HEART}... dans les textes d'image
+ 'BRAIN': ("the cute pink brain mascot from the brain reference (soft rounded pink folds, two dark round eyes, small smile, thin purple arms, small yellow bandage)", 'M_BRAIN'),
+ 'HEART': ("the cute anatomical heart mascot from the heart reference (red heart with blue and red vessels on top, two dark round eyes, small smile, small yellow bandage)", 'M_HEART'),
+ 'WBC': ("the cute white blood cell mascot from the white blood cell reference (soft wavy white-lilac blob, brave smile, small arms, small yellow bandage)", 'M_WBC'),
+ 'GERM': ("the cute green bacterium mascot from the germ reference (green bean-shaped body, wavy green flagella, dark green arms, small yellow bandage)", 'M_GERM'),
+ 'RBC': ("the cute red blood cell mascot from the red blood cell reference (red disc with a darker dip in the middle, smile, small arms, small yellow bandage)", 'M_RBC'),
+ 'NEURON': ("the cute blue neuron mascot from the neuron reference (round blue body with branching arms, glowing tips, a long tail with yellow segments, small yellow bandage)", 'M_NEURON'),
+ 'STOMACH': ("the cute pink stomach mascot from the stomach reference (pink stomach with a tube on top and one at the bottom, smile, small arms, small yellow bandage)", 'M_STOMACH'),
+}
+def masc_refs(p): return [k for d, k in MASC.values() if d in p]
+def masc_take(p): return ''.join(f" Take ONLY the look of {d.split(' from ')[0]} from its reference image (one single mascot); its pose and setting are new." for d, k in MASC.values() if d in p)
+def sub(t):
+    for k, (d, _) in MASC.items(): t = t.replace('{' + k + '}', d)
+    return t.replace('{BOY}', BOY).replace('{FOX}', FOX).replace('{CROWD}', CROWD).replace('{FACE}', FACE)
 if MODE == 'plan':
     spec = json.load(open(f'textes/nuit/{D}.json'))
     meta = f'plans/meta_{D}.json'
@@ -59,7 +72,7 @@ if MODE == 'plan':
         ids = [f'tcs{last + 1 + k:02d}' for k in range(len(spec))]
     im, plans, motion = {}, {}, {}
     for k, pr in REFGEN.items(): im[k] = {"prompt": pr + S, "refs": ['A']}
-    for k in ('ref_B2', 'ref_G2', 'ref_C1', 'ref_C2', 'ref_C3', 'ref_C3b', 'ref_C4', 'ref_C4b', 'ref_C5', 'ref_C1s', 'ref_C3s', 'ref_C4s', 'ref_C5s'):   # fiches simplifiées (déjà générées), gardées dans le lot
+    for k in ('ref_B2', 'ref_G2', 'ref_C1', 'ref_C2', 'ref_C3', 'ref_C3b', 'ref_C4', 'ref_C4b', 'ref_C5', 'ref_C1s', 'ref_C3s', 'ref_C4s', 'ref_C5s') + tuple('ref_' + k for _, k in MASC.values()):   # fiches simplifiées (déjà générées), gardées dans le lot
         if os.path.exists(f'images/tcsp/{k}.jpg'): im[k] = {"prompt": "kept", "refs": []}
     for v, d in zip(ids, spec):
         set_hero(d.get('hero', 'C3'))
@@ -76,8 +89,8 @@ if MODE == 'plan':
             row = []
             for si, (p, lab, act) in enumerate(L):
                 p = sub(p); n = f'{v}_{li:02d}{"ab"[si]}'
-                refs = ([HK] if BOY in p else []) + (['FX'] if FOX in p else [])
-                im[n] = {"prompt": p + (TAKE_B if BOY in p else '') + (TAKE_F if FOX in p else '') + S, "refs": refs}
+                refs = ([HK] if BOY in p else []) + (['FX'] if FOX in p else []) + masc_refs(p)
+                im[n] = {"prompt": p + (TAKE_B if BOY in p else '') + (TAKE_F if FOX in p else '') + masc_take(p) + S, "refs": refs}
                 row.append([f'tcsp/{n}.jpg', lab])
                 motion[n] = {"image": f'images/hfk2/{n}.jpg', "prompt": act + ' ' + p.replace(BOY, 'the ' + NAME).replace(FOX, 'the small orange fox') + MOVE,
                              "perso": bool(refs) or 'people' in p or 'person' in p}

@@ -29,6 +29,78 @@
    "prompt": "kept",
    "refs": []
   },
+  "ref_C1": {
+   "prompt": "kept",
+   "refs": []
+  },
+  "ref_C2": {
+   "prompt": "kept",
+   "refs": []
+  },
+  "ref_C3": {
+   "prompt": "kept",
+   "refs": []
+  },
+  "ref_C3b": {
+   "prompt": "kept",
+   "refs": []
+  },
+  "ref_C4": {
+   "prompt": "kept",
+   "refs": []
+  },
+  "ref_C4b": {
+   "prompt": "kept",
+   "refs": []
+  },
+  "ref_C5": {
+   "prompt": "kept",
+   "refs": []
+  },
+  "ref_C1s": {
+   "prompt": "kept",
+   "refs": []
+  },
+  "ref_C3s": {
+   "prompt": "kept",
+   "refs": []
+  },
+  "ref_C4s": {
+   "prompt": "kept",
+   "refs": []
+  },
+  "ref_C5s": {
+   "prompt": "kept",
+   "refs": []
+  },
+  "ref_M_BRAIN": {
+   "prompt": "kept",
+   "refs": []
+  },
+  "ref_M_HEART": {
+   "prompt": "kept",
+   "refs": []
+  },
+  "ref_M_WBC": {
+   "prompt": "kept",
+   "refs": []
+  },
+  "ref_M_GERM": {
+   "prompt": "kept",
+   "refs": []
+  },
+  "ref_M_RBC": {
+   "prompt": "kept",
+   "refs": []
+  },
+  "ref_M_NEURON": {
+   "prompt": "kept",
+   "refs": []
+  },
+  "ref_M_STOMACH": {
+   "prompt": "kept",
+   "refs": []
+  },
   "ref_TCS15H": {
    "prompt": "A single glowing white and cyan silhouette of a child spinning on one foot, arms out, motion swirl lines around it. Centered on a near-black deep navy background with a few tiny stars, nothing else in the frame, strong glow and light halo around the subject, empty space at the top third for a title. Kurzgesagt-like vertical 9:16 science-explainer illustration: flat vector colour fills with one darker cel-shading tone, soft glows and light halos around important elements, gentle gradients in the background, tiny glowing dots and four-pointed sparkle stars, rich saturated colours (deep navy and violet, coral pink, orange, pale yellow, mint, cyan), the main subject BIG in the frame, at most two main characters with big clear faces, every limb clearly separated from the body, no thin objects sticking out, never pure black, no outlines, no text, no letters, no numbers, no watermark.",
    "refs": []
@@ -99,18 +171,6 @@
    "refs": [
     "A",
     "FX"
-   ]
-  },
-  "ref_C3b": {
-   "prompt": "The same boy as the reference image but with a coral-orange beanie hat instead of the cap, brown hair, and a mustard-yellow hoodie with teal trousers, holding nothing. Same flat vector character design, same proportions, face, skin colour and style as the reference image; full body, standing, facing the viewer, arms slightly away from the body, plain dark violet background, no text.",
-   "refs": [
-    "C3"
-   ]
-  },
-  "ref_C4b": {
-   "prompt": "The same strong man as the reference image but wearing a loose teal short-sleeved t-shirt and long dark grey sports trousers down to the ankles, holding nothing. Same flat vector character design, same proportions, face, skin colour and style as the reference image; full body, standing, facing the viewer, arms slightly away from the body, plain dark violet background, no text.",
-   "refs": [
-    "C4"
    ]
   }
  }
