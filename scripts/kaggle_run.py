@@ -42,6 +42,7 @@ for pf in [f'prompts/{b}.json' for b in os.environ.get('KAGGLE_ONLY', '').split(
 jobs = jobs[:int(os.environ.get('KAGGLE_MAX', '40'))]
 L('pending', len(jobs))
 if not jobs or not user:
+    subprocess.run('git add videos logs && git commit -qm "kaggle clips" && (git pull -q --rebase; git push -q)', shell=True)   # garder ce que collect() a repris
     raise SystemExit(0)
 k = '/tmp/kern'; shutil.rmtree(k, ignore_errors=True); os.makedirs(k)
 src = open('scripts/kaggle_kernel.py').read().replace('__JOBS__', json.dumps(jobs))
@@ -53,7 +54,7 @@ json.dump({'id': f'{user}/{slug}', 'title': slug, 'code_file': 'anim.py', 'langu
 r = subprocess.run(['kaggle', 'kernels', 'push', '-p', k], capture_output=True, text=True)
 L('push', r.stdout[-500:], r.stderr[-500:])
 if r.returncode == 0 and REDO:
-    json.dump(sorted(REDO - {j['out'].split('__', 1)[1] for j in jobs}), open('redo.json', 'w'))
+    REDO -= {j['out'].split('__', 1)[1] for j in jobs}; json.dump(sorted(REDO), open('redo.json', 'w'))   # la nouvelle sortie de ces clips doit être reprise
 def sync():
     subprocess.run('git add logs redo.json; git commit -qm "kaggle log" && (git pull -q --rebase; git push -q)', shell=True)
 sync()
