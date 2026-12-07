@@ -34,11 +34,11 @@ try:   # 2) the two AnimeGen experts, GGUF Q4
     L('experts loaded', round(time.time() - t0), 's')
 except Exception:
     L('err experts', traceback.format_exc()[-1500:]); raise SystemExit(0)
-STEPS, CFG = 12, 3.5
+STEPS, CFG, CFG2 = 12, 3.5, 3.5
 try:   # Lightning: 4 steps, no CFG
-    pipe.load_lora_weights('lightx2v/Wan2.2-Lightning', weight_name='Wan2.2-I2V-A14B-4steps-lora-rank64-Seko-V1/high_noise_model.safetensors', adapter_name='high')
+    # Lightning seulement sur l'expert « détails » (low noise) : l'expert « mouvement » (high noise) garde ses vraies étapes + CFG, sinon le clip reste presque immobile
     pipe.load_lora_weights('lightx2v/Wan2.2-Lightning', weight_name='Wan2.2-I2V-A14B-4steps-lora-rank64-Seko-V1/low_noise_model.safetensors', adapter_name='low', load_into_transformer_2=True)
-    pipe.set_adapters(['high', 'low'], adapter_weights=[1.0, 1.0]); STEPS, CFG = int(os.environ.get('AG_STEPS', '8')), 1.0; L('lightning lora ok', STEPS)
+    STEPS, CFG, CFG2 = 10, 3.5, 1.0; L('lightning lora (low only) ok', STEPS)
 except Exception:
     L('lightning lora failed, 12 steps', traceback.format_exc()[-600:])
 if torch.cuda.device_count() > 1:   # T4 x2 : un expert par GPU, plus de va-et-vient avec la RAM (le 1er essai a planté au 2e clip)
@@ -57,7 +57,7 @@ for j in JOBS:
         img = Image.open('/tmp/in.jpg').convert('RGB').resize((480, 832), Image.LANCZOS)
         pe, ne = EMB[j['out']]
         kw = dict(negative_prompt_embeds=ne.to('cuda')) if CFG > 1 else {}
-        fr = pipe(image=img, prompt_embeds=pe.to('cuda'), width=480, height=832, num_frames=49, num_inference_steps=STEPS, guidance_scale=CFG, guidance_scale_2=CFG,
+        fr = pipe(image=img, prompt_embeds=pe.to('cuda'), width=480, height=832, num_frames=49, num_inference_steps=STEPS, guidance_scale=CFG, guidance_scale_2=CFG2,
                   generator=torch.Generator().manual_seed(7), **kw).frames[0]
         d = '/tmp/fr'; os.makedirs(d, exist_ok=True)
         for f in os.listdir(d): os.remove(f'{d}/{f}')
