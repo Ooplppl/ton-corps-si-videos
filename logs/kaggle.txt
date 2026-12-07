@@ -954,3 +954,7 @@ kernel log tail: gpu True Tesla T4
 loaded, prompts encoded 1
 ok hfk3__tcs15_08a 180 s
 
+queued too long, replacing it
+pending 5
+push Kernel push error: Maximum batch GPU session count of 2 reached.
+ 
