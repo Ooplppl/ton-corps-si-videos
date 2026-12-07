@@ -34,12 +34,12 @@ def set_hero(k):
 TAKE_B = " Take ONLY the face, hair, skin colour and clothes of the boy from the boy reference image; his pose, framing and setting are new, exactly as described."
 TAKE_F = " Take ONLY the look and colours of the fox from the fox reference sheet (one single fox, not the sheet); its pose and setting are new, exactly as described."
 FACE = f"EXTREME close-up of the face of {BOY}, the face fills most of the frame and is cropped by the bottom edge, placed in the lower two thirds, empty space at the top third for a title; "
-MOVE = (" Animate this exact image like a Kurzgesagt animation: ONE clear main action as described. Smooth, readable, springy motion with a little overshoot. Camera nearly still. "
+MOVE = (" Animate this exact image as a smooth flat 2D motion-design animation: ONE clear main action as described. Smooth, readable, springy motion with a little overshoot. Camera nearly still. "
         "Keep EXACTLY the flat vector art style, colours, faces, skin colour and shapes of the input image in every frame; every character keeps the same number of arms and legs, attached to the body. "
-        "Background figures keep their exact shape and colours. No new objects, no text, no morphing, no colour change.")
-HMOVE = (" Animate this exact image like the opening hook of a Kurzgesagt video: LOTS of lively motion at once - the main action is big, fast and expressive, "
+        "Background figures keep their exact shape and colours. No new objects, no text, no letters, no hands or people entering the frame, no morphing, no colour change.")
+HMOVE = (" Animate this exact image as a lively opening shot: LOTS of lively motion at once - the main action is big, fast and expressive, "
          "the hair bounces, the eyes and eyebrows move, the background shapes swirl and drift, the glowing dots and sparkle stars float and twinkle, a gentle push-in of the camera. "
-         "Keep EXACTLY the flat vector art style, colours, face, skin colour and shapes of the input image in every frame; same number of arms and fingers, attached to the body. No new objects, no text, no morphing, no colour change.")
+         "Keep EXACTLY the flat vector art style, colours, face, skin colour and shapes of the input image in every frame; same number of arms and fingers, attached to the body. No new objects, no text, no letters, no words, no hands entering the frame, no morphing, no colour change.")
 HDEF = ["He reacts strongly and expressively, his head moves, his eyes widen then squint.", "He reacts strongly with a big expressive face change, his head bounces."]
 D = sys.argv[1]; MODE = sys.argv[2] if len(sys.argv) > 2 else 'plan'
 os.chdir(R)
