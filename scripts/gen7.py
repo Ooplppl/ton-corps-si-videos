@@ -210,17 +210,17 @@ def bouncy_title(f, t, alpha):
     for txt, sz, col in TL:
         ft = F(sz); tw = ImageDraw.Draw(L).textlength(txt, font=ft)
         if tw > W * .9: ft = F(sz * W * .9 / tw); tw = ImageDraw.Draw(L).textlength(txt, font=ft)
-        x = (W - tw) / 2
+        x = (W - tw * 1.04 - txt.count(' ') * ImageDraw.Draw(L).textlength(' ', font=ft) * 1.4) / 2
         for ch in txt:
             cw = ImageDraw.Draw(L).textlength(ch, font=ft); k = pop(t, .04 + .035 * n, 7); n += 1
             if ch != ' ' and k > .02:
                 g = Image.new('RGBA', (int(cw * 1.6) + 40, int(ft.size * 1.6) + 40)); gd = ImageDraw.Draw(g)
                 for e in range(7, 0, -1): gd.text((20, 20 + e * 3), ch, font=ft, fill=(60, 20, 120))   # extrusion
                 gd.text((20, 20), ch, font=ft, fill=col, stroke_width=4, stroke_fill=(30, 10, 60))
-                rot = (12 * math.sin(n * 2.1) + 6 * math.sin(t * 5 + n)) * (1 if k >= 1 else 2 - k)
+                rot = (5 * math.sin(n * 2.1) + 3 * math.sin(t * 5 + n)) * (1 if k >= 1 else 2 - k)
                 g = g.rotate(rot, resample=Image.BICUBIC, expand=False).resize((max(1, int(g.width * k)), max(1, int(g.height * k))))
                 L.alpha_composite(g, (int(x + cw / 2 - g.width / 2 + 10), int(y + ft.size * .6 - g.height / 2 + 4 * math.sin(t * 6 + n))))
-            x += cw
+            x += cw * (2.4 if ch == ' ' else 1.04)
         y += ft.size * .95
     G = L.filter(ImageFilter.GaussianBlur(22)); f.alpha_composite(Image.fromarray((np.array(G) * [1, 1, 1, .6]).astype(np.uint8)))
     if alpha < 1: L.putalpha(L.getchannel('A').point(lambda v: int(v * alpha)))
@@ -262,7 +262,8 @@ def hook_k(t):
     if not react: f = Image.fromarray(cam(src, z, 6 * math.sin(t * 2), 0, .6 * math.sin(t * 1.5), .55)).convert('RGBA')
     else:   # the new scene drops in from the top with a bounce, over the old one
         f = Image.fromarray(cam(HA if hclip(t, 0) is None else hclip(t, 0), z, 0, 0)).convert('RGBA')
-        dy = -H * (1 - back_out(u / .32, 1.3)); f.alpha_composite(Image.fromarray(cam(src, z, 0, dy, 0, .55)).convert('RGBA'))
+        dy = int(-H * (1 - back_out(u / .32, 1.3))); top = Image.fromarray(cam(src, z, 0, 0, 0, .55)).convert('RGBA')
+        f.paste(top, (0, dy))   # plain shift, no mirrored border
     spiral(f, t); bokeh(f, t)
     puff(f, t, T_REACT + .28); burst(f, W / 2, H * .5, t, T_REACT + .3, 300, 18, CY)
     if 0 <= u - .3 < 3 / FPS: f.alpha_composite(Image.new('RGBA', (W, H), (255, 255, 255, 90)))
