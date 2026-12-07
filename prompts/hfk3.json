@@ -771,6 +771,10 @@
   "tcs15_09a": {
    "image": "images/hfk2/tcs15_09a.jpg",
    "prompt": "The stopwatch hand ticks and the boy and the fox smile. the boy and the small orange fox sitting on the grass side by side, smiling, a glowing stopwatch between them, the park straight again. Animate this exact image like a Kurzgesagt animation: ONE clear main action as described. Smooth, readable, springy motion with a little overshoot. Camera nearly still. Keep EXACTLY the flat vector art style, colours, faces, skin colour and shapes of the input image in every frame; every character keeps the same number of arms and legs, attached to the body. Background figures keep their exact shape and colours. No new objects, no text, no morphing, no colour change."
+  },
+  "tcs15_08a": {
+   "image": "images/hfk2/tcs15_08a.jpg",
+   "prompt": "The boy spins and his head snaps round to keep looking at the star. the boy spinning on the spot on a stage under a spotlight, his head turned to keep looking at one glowing star in front of him, swirl lines. Animate this exact image like a Kurzgesagt animation: ONE clear main action as described. Smooth, readable, springy motion with a little overshoot. Camera nearly still. Keep EXACTLY the flat vector art style, colours, faces, skin colour and shapes of the input image in every frame; every character keeps the same number of arms and legs, attached to the body. Background figures keep their exact shape and colours. No new objects, no text, no morphing, no colour change."
   }
  }
 }
