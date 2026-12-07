@@ -22,6 +22,9 @@ La police est dans scripts/fonts/baloo.ttf ; gen7.py lit tous les plans/plans*.j
    {CROWD} seulement quand la scène s'y prête (classe, rue, cantine…). ~12-14 plans par vidéo (quota Kaggle).
    HOOK façon Kurzgesagt (obligatoire) : champ "hook_motion" = [action gros plan, action réaction], grandes actions expressives (tête, yeux, cheveux, fond qui tourbillonne, particules).
    plan_nuit en fait 2 clips Kaggle par vidéo (tcsNN_hA/hB, en tête de file) ; gen7 les joue avec rayons, bokeh en parallaxe, titre qui claque, sortie en zoom-blur.
+   HOOK v8 (analyse d'un short Kurzgesagt, conseillé) : "hook_style": "k". hook[0] = UN sujet symbolique lumineux centré sur fond presque noir étoilé (pas de gros plan de visage),
+   hook[1] = la même scène transformée (un objet arrive, le sujet change). gen7 : spirale qui tourne derrière (seulement sur le fond sombre), titre lettre par lettre qui rebondit en 3D,
+   la 2e scène tombe d'en haut avec rebond + bouffée de fumée + flash, sortie zoom-blur. Le hook = une transformation continue, pas un simple changement d'image.
    Champs aussi : sujet, titre (≤ 60 car.), description (2 phrases + 3-5 hashtags FR, ex. #corpshumain #science #shorts).
 3. `python3 scripts/plan_nuit.py D` puis commit + push → les workflows assets (images Agnes) et voices (Rémy) démarrent seuls.
 

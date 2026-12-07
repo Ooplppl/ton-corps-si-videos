@@ -1,0 +1,77 @@
+{
+ "tcs15": {
+  "hook": [
+   "tcsp/ref_TCS15H.jpg",
+   "tcsp/tcs15_h2.jpg"
+  ],
+  "lines": [
+   [
+    [
+     "tcsp/tcs15_01a.jpg",
+     "10 tours"
+    ],
+    [
+     "tcsp/tcs15_01b.jpg",
+     "Ça tourne !"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs15_02a.jpg",
+     "Oreille interne"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs15_03a.jpg",
+     "Petit pois"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs15_04a.jpg",
+     "Liquide"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs15_05a.jpg",
+     "Signal"
+    ],
+    [
+     "tcsp/tcs15_05b.jpg",
+     null
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs15_06a.jpg",
+     "Il continue"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs15_07a.jpg",
+     "Conflit"
+    ],
+    [
+     "tcsp/tcs15_07b.jpg",
+     null
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs15_08a.jpg",
+     "Fixer un point"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs15_09a.jpg",
+     null
+    ]
+   ]
+  ],
+  "hook_style": "k"
+ }
+}

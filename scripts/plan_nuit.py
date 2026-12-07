@@ -40,7 +40,7 @@ if MODE == 'plan':
     for v, d in zip(ids, spec):
         json.dump({"voice": "fr-FR-RemyMultilingualNeural", "rate": "-2%", "lines": d['voice']}, open(f'voice_jobs/{v}.json', 'w'), indent=1, ensure_ascii=False)
         h0, h1 = sub(d['hook'][0]), sub(d['hook'][1])
-        im[f'ref_{v.upper()}H'] = {"prompt": h0 + TAKE_B + S, "refs": ['A']}
+        im[f'ref_{v.upper()}H'] = {"prompt": h0 + (TAKE_B if BOY in h0 else '') + S, "refs": ['A'] if BOY in h0 else []}
         im[f'{v}_h2'] = {"prompt": h1 + S, "refs": [v.upper() + 'H', 'A']}
         for k, (src, txt) in enumerate(((f'ref_{v.upper()}H', h0), (f'{v}_h2', h1))):   # hook clips: lots of motion (Kurzgesagt-like)
             act = (d.get('hook_motion') or HDEF)[k]
@@ -57,7 +57,7 @@ if MODE == 'plan':
                 motion[n] = {"image": f'images/hfk2/{n}.jpg', "prompt": act + ' ' + p.replace(BOY, 'the boy').replace(FOX, 'the small orange fox') + MOVE,
                              "perso": bool(refs) or 'people' in p or 'person' in p}
             shots.append(row)
-        plans[v] = {'hook': [f'tcsp/ref_{v.upper()}H.jpg', f'tcsp/{v}_h2.jpg'], 'lines': shots}
+        plans[v] = {'hook': [f'tcsp/ref_{v.upper()}H.jpg', f'tcsp/{v}_h2.jpg'], 'lines': shots, **({'hook_style': d['hook_style']} if d.get('hook_style') else {})}
     json.dump({"engine": "agnes", "size": [768, 1344], "style": "", "img_ver": "n1", "pause": 20, "chars": {}, "images": im}, open('prompts/tcsp.json', 'w'), indent=1, ensure_ascii=False)
     json.dump(plans, open(f'plans/plans_{D}.json', 'w'), indent=1, ensure_ascii=False)
     json.dump(motion, open(f'plans/motion_{D}.json', 'w'), indent=1, ensure_ascii=False)

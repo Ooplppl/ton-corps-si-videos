@@ -1,0 +1,108 @@
+[
+ {
+  "sujet": "la tête qui tourne (oreille interne)",
+  "titre": "Pourquoi tu as la tête qui tourne ?",
+  "hook_style": "k",
+  "description": "Au fond de ton oreille, trois petits tubes remplis de liquide t'aident à tenir debout. Voici pourquoi la tête te tourne après avoir tourné sur toi-même. #corpshumain #science #shorts #oreille",
+  "voice": [
+   "Pourquoi tu as la tête qui tourne ?",
+   "Tourne sur toi-même dix fois, arrête-toi… et le monde continue de tourner.",
+   "La coupable se cache tout au fond de ton oreille : l'oreille interne.",
+   "Elle contient trois petits tubes en boucle, remplis de liquide, pas plus gros qu'un petit pois.",
+   "Quand tu tournes, ce liquide tourne avec toi et fait plier de minuscules cils.",
+   "Ces cils préviennent ton cerveau : on tourne, on tourne !",
+   "Mais quand tu t'arrêtes d'un coup, le liquide, lui, continue sa course quelques secondes.",
+   "Tes yeux disent : on ne bouge plus. Ton oreille dit : on tourne encore. Ton cerveau ne sait plus qui croire.",
+   "Les danseurs ont une astuce : ils fixent un point et tournent la tête au dernier moment.",
+   "Alors la prochaine fois que tout tourne, attends quelques secondes. Ton liquide est juste en retard."
+  ],
+  "hook": [
+   "A single glowing white and cyan silhouette of a child spinning on one foot, arms out, motion swirl lines around it. Centered on a near-black deep navy background with a few tiny stars, nothing else in the frame, strong glow and light halo around the subject, empty space at the top third for a title.",
+   "The same dark starry background as the first reference image: now a big glowing inner ear organ (three looping cyan tubes like a little roller coaster, filled with glowing pink liquid) floating on a round glowing blue platform, centered. Centered on a near-black deep navy background with a few tiny stars, nothing else in the frame, strong glow and light halo around the subject, empty space at the top third for a title."
+  ],
+  "hook_motion": [
+   "The glowing silhouette spins fast on one foot, the swirl lines whirl around it.",
+   "The glowing inner ear bobs gently and the pink liquid swirls round and round inside the loops."
+  ],
+  "L": [
+   [
+    [
+     "{BOY} spinning on the spot in a park with arms out, dizzy swirl lines around his head, the trees tilted.",
+     "10 tours",
+     "The boy spins round with his arms out and the swirl lines whirl."
+    ],
+    [
+     "{BOY} standing still but wobbling, eyes spiralling, the background tilted and blurred around him.",
+     "Ça tourne !",
+     "The boy wobbles left and right, the tilted background sways."
+    ]
+   ],
+   [
+    [
+     "Side cross-section of a cartoon head in a dark navy silhouette, the ear canal leading deep inside to a small glowing cyan organ with three loops, glowing highlight.",
+     "Oreille interne",
+     "A soft glow travels down the ear canal to the glowing organ."
+    ]
+   ],
+   [
+    [
+     "Big close-up of a glowing inner ear: three looping cyan tubes filled with glowing pink liquid, next to a small green pea for size, sparkles.",
+     "Petit pois",
+     "The pink liquid shimmers gently inside the loops, the pea wobbles."
+    ]
+   ],
+   [
+    [
+     "Cross-section of one transparent cyan tube with glowing pink liquid flowing along it, tiny soft hair-like sensors bending in the flow.",
+     "Liquide",
+     "The liquid flows along the tube and the tiny sensors bend with it."
+    ]
+   ],
+   [
+    [
+     "A glowing signal racing from the inner ear up to a big pink brain, the brain spinning around with dizzy eyes.",
+     "Signal",
+     "The signal races up and the brain spins round once."
+    ],
+    [
+     "{FOX} spinning in circles chasing its own tail, a dizzy smile, swirl lines.",
+     null,
+     "The fox spins round chasing its tail."
+    ]
+   ],
+   [
+    [
+     "Cross-section of the transparent cyan tube: the walls stopped, the glowing pink liquid still swirling forward in a wave, small motion lines.",
+     "Il continue",
+     "The pink liquid keeps swirling forward in a wave."
+    ]
+   ],
+   [
+    [
+     "Split scene: on the left a big cartoon eye saying stop with a calm face, on the right a glowing inner ear with swirl lines, a confused pink brain between them with question mark shapes (no letters).",
+     "Conflit",
+     "The brain looks left then right, the question marks wobble."
+    ],
+    [
+     "{BOY} sitting on the grass, holding his head, eyes swirling, small stars circling above his head.",
+     null,
+     "The small stars circle around the boy's head."
+    ]
+   ],
+   [
+    [
+     "A cartoon ballet dancer in a purple outfit spinning on tiptoe on a stage, her head turned to look at one glowing star in front of her, spotlight.",
+     "Fixer un point",
+     "The dancer spins and her head snaps round to keep looking at the star."
+    ]
+   ],
+   [
+    [
+     "{BOY} and {FOX} sitting on the grass side by side, smiling, a glowing stopwatch between them, the park straight again.",
+     null,
+     "The stopwatch hand ticks and the boy and the fox smile."
+    ]
+   ]
+  ]
+ }
+]

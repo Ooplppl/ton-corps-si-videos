@@ -192,7 +192,48 @@ def bokeh(f, t, seed=4, n=9):
         x = (x0 + sp * t * (1 if i % 2 else -1)) % (W + 200) - 100; y = y0 + 40 * math.sin(t * 2 + ph)
         d.ellipse((x - r, y - r, x + r, y + r), fill=(255, 255, 255, 22) if i % 3 else (255, 230, 90, 30))
     f.alpha_composite(L)
+KHOOK = PL.get('hook_style') == 'k'   # hook v8 (analyse d'un short Kurzgesagt) : sujet lumineux sur fond sombre, spirale, lettres qui rebondissent, chute + bouffée de fumée
+def spiral(f, t, cx=W / 2, cy=H * .5):
+    """rotating magenta/violet spiral arms, drawn only on the dark background (never over the glowing subject)"""
+    L = Image.new('RGBA', (W, H)); d = ImageDraw.Draw(L); k = 1 - clamp01((t - T_REACT) / .25)   # collapses at the beat
+    if k <= 0: return
+    for arm in range(9):
+        pts = [(cx + r * k * math.cos(arm * .698 + t * 2.2 + r / 260), cy + r * k * math.sin(arm * .698 + t * 2.2 + r / 260)) for r in range(40, 1500, 30)]
+        d.line(pts, fill=(255, 60, 170, 150) if arm % 2 else (150, 60, 255, 130), width=46)
+    L = L.filter(ImageFilter.GaussianBlur(10)); a = np.asarray(f.convert('L'), np.float32)
+    m = np.clip((70 - a) / 50, 0, 1)   # only where the frame is dark
+    L.putalpha(Image.fromarray((np.asarray(L.getchannel('A'), np.float32) * m).astype(np.uint8))); f.alpha_composite(L)
+def bouncy_title(f, t, alpha):
+    """letters pop one by one with a tilt and a fake 3D extrusion, like the reference hook"""
+    if alpha <= .02: return
+    L = Image.new('RGBA', (W, H)); y = 120; n = 0
+    for txt, sz, col in TL:
+        ft = F(sz); tw = ImageDraw.Draw(L).textlength(txt, font=ft)
+        if tw > W * .9: ft = F(sz * W * .9 / tw); tw = ImageDraw.Draw(L).textlength(txt, font=ft)
+        x = (W - tw) / 2
+        for ch in txt:
+            cw = ImageDraw.Draw(L).textlength(ch, font=ft); k = pop(t, .04 + .035 * n, 7); n += 1
+            if ch != ' ' and k > .02:
+                g = Image.new('RGBA', (int(cw * 1.6) + 40, int(ft.size * 1.6) + 40)); gd = ImageDraw.Draw(g)
+                for e in range(7, 0, -1): gd.text((20, 20 + e * 3), ch, font=ft, fill=(60, 20, 120))   # extrusion
+                gd.text((20, 20), ch, font=ft, fill=col, stroke_width=4, stroke_fill=(30, 10, 60))
+                rot = (12 * math.sin(n * 2.1) + 6 * math.sin(t * 5 + n)) * (1 if k >= 1 else 2 - k)
+                g = g.rotate(rot, resample=Image.BICUBIC, expand=False).resize((max(1, int(g.width * k)), max(1, int(g.height * k))))
+                L.alpha_composite(g, (int(x + cw / 2 - g.width / 2 + 10), int(y + ft.size * .6 - g.height / 2 + 4 * math.sin(t * 6 + n))))
+            x += cw
+        y += ft.size * .95
+    G = L.filter(ImageFilter.GaussianBlur(22)); f.alpha_composite(Image.fromarray((np.array(G) * [1, 1, 1, .6]).astype(np.uint8)))
+    if alpha < 1: L.putalpha(L.getchannel('A').point(lambda v: int(v * alpha)))
+    f.alpha_composite(L)
+def puff(f, t, t0, x=W / 2, y=H * .8):
+    u = (t - t0) / .7
+    if not 0 <= u < 1: return
+    d = ImageDraw.Draw(f); rng = np.random.RandomState(3)
+    for i in range(22):
+        a = math.pi * (i / 21); r = 120 + 420 * (1 - (1 - u) ** 3) * rng.uniform(.6, 1); s = (70 + 40 * rng.rand()) * (1 - u * .8)
+        d.ellipse((x + r * math.cos(a) * (-1 if i % 2 else 1) - s, y - r * .25 * math.sin(a) - s, x + r * math.cos(a) * (-1 if i % 2 else 1) + s, y - r * .25 * math.sin(a) + s), fill=(255, 255, 255, int(255 * (1 - u))))
 def hook(t):
+    if KHOOK: return hook_k(t)
     """Kurzgesagt-like hook: everything moves - animated close-up (Kaggle clip if any), fast punch-in, drifting parallax bokeh,
     rotating light rays behind the slamming title, hard reaction cut with shake + burst, zoom-blur exit into the first shot"""
     react = t >= T_REACT; j = jolt(t)
@@ -212,6 +253,25 @@ def hook(t):
         a = np.asarray(f.convert('RGB')).astype(np.float32); acc = a.copy()
         for q in range(1, 5): acc += cam(a.astype(np.uint8), 1 + .06 * q * u, 0, 0).astype(np.float32)
         f = Image.fromarray((acc / 5).astype(np.uint8)).convert('RGBA'); f.alpha_composite(Image.new('RGBA', (W, H), (255, 255, 255, int(120 * u))))
+    return f
+def hook_k(t):
+    react = t >= T_REACT; u = t - T_REACT
+    src = hclip(u if react else t, 1 if react else 0)
+    if src is None: src = HB if react else HA
+    z = 1.04 + .25 * (1 - back_out(t / .35, 2.0)) + .06 * t / T_HOOK
+    if not react: f = Image.fromarray(cam(src, z, 6 * math.sin(t * 2), 0, .6 * math.sin(t * 1.5), .55)).convert('RGBA')
+    else:   # the new scene drops in from the top with a bounce, over the old one
+        f = Image.fromarray(cam(HA if hclip(t, 0) is None else hclip(t, 0), z, 0, 0)).convert('RGBA')
+        dy = -H * (1 - back_out(u / .32, 1.3)); f.alpha_composite(Image.fromarray(cam(src, z, 0, dy, 0, .55)).convert('RGBA'))
+    spiral(f, t); bokeh(f, t)
+    puff(f, t, T_REACT + .28); burst(f, W / 2, H * .5, t, T_REACT + .3, 300, 18, CY)
+    if 0 <= u - .3 < 3 / FPS: f.alpha_composite(Image.new('RGBA', (W, H), (255, 255, 255, 90)))
+    dots(f, t * 3, 9); bouncy_title(f, t, 1 - clamp01((t - (T_HOOK - .45)) / .3))
+    v = (t - (T_HOOK - .22)) / .22
+    if v > 0:
+        a = np.asarray(f.convert('RGB')).astype(np.float32); acc = a.copy()
+        for q in range(1, 5): acc += cam(a.astype(np.uint8), 1 + .06 * q * v, 0, 0).astype(np.float32)
+        f = Image.fromarray((acc / 5).astype(np.uint8)).convert('RGBA'); f.alpha_composite(Image.new('RGBA', (W, H), (255, 255, 255, int(120 * v))))
     return f
 def frame(t):
     if t < T_HOOK: f = hook(t)
