@@ -28,3 +28,4 @@ jobs:
           KAGGLE_ONLY: hfk3
           SKIP_WAIT: '1'
           KAGGLE_MAX: '60'
+          KAGGLE_GPU: 'NvidiaTeslaT4'   # un seul T4 (sans valeur, Kaggle met T4 x2 par défaut)
