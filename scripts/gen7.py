@@ -262,6 +262,9 @@ def hook_k(t):
     react = t >= T_REACT; u = t - T_REACT
     src = hclip(u if react else t, 1 if react else 0)
     if src is None: src = HB if react else HA
+    elif PL.get('hook_mask_top'):   # cache un faux texte généré en haut du clip (sous le titre)
+        src = src.copy(); hh = int(src.shape[0] * PL['hook_mask_top']); g = np.linspace(1, 0, 60)[:, None, None]
+        src[:hh] = (10, 8, 34); src[hh:hh + 60] = (src[hh:hh + 60] * (1 - g) + np.array((10, 8, 34)) * g).astype(np.uint8)
     z = 1.04 + .25 * (1 - back_out(t / .35, 2.0)) + .06 * t / T_HOOK
     spin = (35 * t + 60 * t * t) if PL.get('hook_spin') else .6 * math.sin(t * 1.5)   # hook_spin : le monde entier tourne de plus en plus vite
     if not react: f = Image.fromarray(cam(src, z + (.1 if PL.get('hook_spin') else 0), 6 * math.sin(t * 2), 0, spin, .55, (10, 8, 34) if PL.get('hook_spin') else None)).convert('RGBA')

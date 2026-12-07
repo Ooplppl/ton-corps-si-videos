@@ -73,6 +73,7 @@
    ]
   ],
   "hook_style": "k",
-  "hook_spin": true
+  "hook_spin": true,
+  "hook_mask_top": 0.3
  }
 }
