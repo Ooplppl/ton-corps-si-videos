@@ -38,7 +38,7 @@ STEPS, CFG = 12, 3.5
 try:   # Lightning: 4 steps, no CFG
     pipe.load_lora_weights('lightx2v/Wan2.2-Lightning', weight_name='Wan2.2-I2V-A14B-4steps-lora-rank64-Seko-V1/high_noise_model.safetensors', adapter_name='high')
     pipe.load_lora_weights('lightx2v/Wan2.2-Lightning', weight_name='Wan2.2-I2V-A14B-4steps-lora-rank64-Seko-V1/low_noise_model.safetensors', adapter_name='low', load_into_transformer_2=True)
-    pipe.set_adapters(['high', 'low'], adapter_weights=[1.0, 1.0]); STEPS, CFG = 4, 1.0; L('lightning lora ok')
+    pipe.set_adapters(['high', 'low'], adapter_weights=[1.0, 1.0]); STEPS, CFG = int(os.environ.get('AG_STEPS', '8')), 1.0; L('lightning lora ok', STEPS)
 except Exception:
     L('lightning lora failed, 12 steps', traceback.format_exc()[-600:])
 pipe.enable_model_cpu_offload(); pipe.vae.enable_tiling()
