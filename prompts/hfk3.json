@@ -2,7 +2,7 @@
  "videos": {
   "tcs13_06a": {
    "image": "images/hfk2/tcs13_06a.jpg",
-   "prompt": "The glowing yellow cable springs straight and glows brighter, the small pink cushion floats up and away. A single thick glowing yellow cable lying across a plain dark navy and violet background, springing straight and glowing bright, a small soft pink cushion floating away above it, sparkles. No people, no characters. Animate this exact image like a Kurzgesagt animation: ONE clear main action as described. Smooth, readable, springy motion with a little overshoot. Camera nearly still. Keep EXACTLY the flat vector art style, colours, faces, skin colour and shapes of the input image in every frame; every character keeps the same number of arms and legs, attached to the body. Background figures keep their exact shape and colours. No new objects, no text, no morphing, no colour change."
+   "prompt": "The yellow cable softly pulses brighter and dimmer and the small pink cushion floats slowly upward. Nothing else enters the frame, no hands, no people. A single thick glowing yellow cable lying across a plain dark navy and violet background, springing straight and glowing bright, a small soft pink cushion floating away above it, sparkles. No people, no characters. Animate this exact image like a Kurzgesagt animation: ONE clear main action as described. Smooth, readable, springy motion with a little overshoot. Camera nearly still. Keep EXACTLY the flat vector art style, colours, faces, skin colour and shapes of the input image in every frame; every character keeps the same number of arms and legs, attached to the body. Background figures keep their exact shape and colours. No new objects, no text, no morphing, no colour change."
   },
   "tcs10_hA": {
    "image": "images/hfk2/tcs10_hA.jpg",
@@ -18,7 +18,7 @@
   },
   "tcs11_hB": {
    "image": "images/hfk2/tcs11_hB.jpg",
-   "prompt": "He rubs his forehead with his hand and squeezes his eyes, his head tilts a little; the icy blue shards twinkle, no new shapes. The same extreme close-up as the first reference image (same boy, same framing, same background), right after the bite: he presses one hand on his forehead, eyes squeezed shut, a few glowing icy blue shards around his head. Animate this exact image like a Kurzgesagt animation: ONE clear main action as described. Smooth, readable, springy motion with a little overshoot. Camera nearly still. Keep EXACTLY the flat vector art style, colours, faces, skin colour and shapes of the input image in every frame; every character keeps the same number of arms and legs, attached to the body. Background figures keep their exact shape and colours. No new objects, no text, no morphing, no colour change."
+   "prompt": "Almost still: he keeps his hand on his forehead and slowly blinks once, the small icy blue shards twinkle in place. Sharp, never blurry. Nothing enters the frame. The same extreme close-up as the first reference image (same boy, same framing, same background), right after the bite: he presses one hand on his forehead, eyes squeezed shut, a few glowing icy blue shards around his head. Animate this exact image like a Kurzgesagt animation: ONE clear main action as described. Smooth, readable, springy motion with a little overshoot. Camera nearly still. Keep EXACTLY the flat vector art style, colours, faces, skin colour and shapes of the input image in every frame; every character keeps the same number of arms and legs, attached to the body. Background figures keep their exact shape and colours. No new objects, no text, no morphing, no colour change."
   },
   "tcs12_hA": {
    "image": "images/hfk2/tcs12_hA.jpg",
@@ -638,7 +638,7 @@
   },
   "tcs13_01a": {
    "image": "images/hfk2/tcs13_01a.jpg",
-   "prompt": "The boy stays sitting cross-legged and wiggles his leg, looking confused. the boy sitting cross-legged on a rug, then trying to stand up, one leg wobbly, a confused face, cosy living room. Animate this exact image like a Kurzgesagt animation: ONE clear main action as described. Smooth, readable, springy motion with a little overshoot. Camera nearly still. Keep EXACTLY the flat vector art style, colours, faces, skin colour and shapes of the input image in every frame; every character keeps the same number of arms and legs, attached to the body. Background figures keep their exact shape and colours. No new objects, no text, no morphing, no colour change."
+   "prompt": "He stays seated cross-legged on the rug the whole time and only tilts his head slightly, looking confused. He never stands up. Nothing enters the frame. the boy sitting cross-legged on a rug, then trying to stand up, one leg wobbly, a confused face, cosy living room. Animate this exact image like a Kurzgesagt animation: ONE clear main action as described. Smooth, readable, springy motion with a little overshoot. Camera nearly still. Keep EXACTLY the flat vector art style, colours, faces, skin colour and shapes of the input image in every frame; every character keeps the same number of arms and legs, attached to the body. Background figures keep their exact shape and colours. No new objects, no text, no morphing, no colour change."
   },
   "tcs13_02a": {
    "image": "images/hfk2/tcs13_02a.jpg",
@@ -694,7 +694,7 @@
   },
   "tcs14_04a": {
    "image": "images/hfk2/tcs14_04a.jpg",
-   "prompt": "The cyan cushions between the bones wobble gently and the water droplets shimmer. Close-up of the stack of cream bone pieces with soft glowing cyan cushions between them, the cushions filled with glowing water droplets. Animate this exact image like a Kurzgesagt animation: ONE clear main action as described. Smooth, readable, springy motion with a little overshoot. Camera nearly still. Keep EXACTLY the flat vector art style, colours, faces, skin colour and shapes of the input image in every frame; every character keeps the same number of arms and legs, attached to the body. Background figures keep their exact shape and colours. No new objects, no text, no morphing, no colour change."
+   "prompt": "Very subtle: the cyan cushions between the bones glow softly brighter and dimmer, the bones stay perfectly still. Nothing enters the frame. Close-up of the stack of cream bone pieces with soft glowing cyan cushions between them, the cushions filled with glowing water droplets. Animate this exact image like a Kurzgesagt animation: ONE clear main action as described. Smooth, readable, springy motion with a little overshoot. Camera nearly still. Keep EXACTLY the flat vector art style, colours, faces, skin colour and shapes of the input image in every frame; every character keeps the same number of arms and legs, attached to the body. Background figures keep their exact shape and colours. No new objects, no text, no morphing, no colour change."
   },
   "tcs14_05a": {
    "image": "images/hfk2/tcs14_05a.jpg",
@@ -702,7 +702,7 @@
   },
   "tcs14_06a": {
    "image": "images/hfk2/tcs14_06a.jpg",
-   "prompt": "The cushions flatten slowly and tiny droplets drift out. Close-up of the stack of cream bone pieces, the cyan cushions slowly flattening, a few tiny glowing water droplets escaping. Animate this exact image like a Kurzgesagt animation: ONE clear main action as described. Smooth, readable, springy motion with a little overshoot. Camera nearly still. Keep EXACTLY the flat vector art style, colours, faces, skin colour and shapes of the input image in every frame; every character keeps the same number of arms and legs, attached to the body. Background figures keep their exact shape and colours. No new objects, no text, no morphing, no colour change."
+   "prompt": "The cyan cushions under the bones slowly flatten a little and a few tiny water droplets drift upward; the bones stay still. Nothing enters the frame. Close-up of the stack of cream bone pieces, the cyan cushions slowly flattening, a few tiny glowing water droplets escaping. Animate this exact image like a Kurzgesagt animation: ONE clear main action as described. Smooth, readable, springy motion with a little overshoot. Camera nearly still. Keep EXACTLY the flat vector art style, colours, faces, skin colour and shapes of the input image in every frame; every character keeps the same number of arms and legs, attached to the body. Background figures keep their exact shape and colours. No new objects, no text, no morphing, no colour change."
   },
   "tcs14_07a": {
    "image": "images/hfk2/tcs14_07a.jpg",
