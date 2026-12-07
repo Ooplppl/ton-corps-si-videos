@@ -959,3 +959,4 @@ pending 5
 push Kernel push error: Maximum batch GPU session count of 2 reached.
  
 status TKTPAS4/TCS-WAN5B HAS STATUS "KERNELWORKERSTATUS.QUEUED"
+running TKTPAS4/TCS-WAN5B HAS STATUS "KERNELWORKERSTATUS.QUEUED"
