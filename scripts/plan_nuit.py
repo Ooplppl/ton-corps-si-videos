@@ -74,7 +74,7 @@ if MODE == 'plan':
                 motion[n] = {"image": f'images/hfk2/{n}.jpg', "prompt": act + ' ' + p.replace(BOY, 'the ' + NAME).replace(FOX, 'the small orange fox') + MOVE,
                              "perso": bool(refs) or 'people' in p or 'person' in p}
             shots.append(row)
-        plans[v] = {'hook': [f'tcsp/ref_{v.upper()}H.jpg', f'tcsp/{v}_h2.jpg'], 'lines': shots, **({'hook_style': d['hook_style']} if d.get('hook_style') else {})}
+        plans[v] = {'hook': [f'tcsp/ref_{v.upper()}H.jpg', f'tcsp/{v}_h2.jpg'], 'lines': shots, **{k: d[k] for k in ('hook_style', 'hook_spin') if d.get(k)}}
     json.dump({"engine": "agnes", "size": [768, 1344], "style": "", "img_ver": "n1", "pause": 20, "chars": {}, "images": im}, open('prompts/tcsp.json', 'w'), indent=1, ensure_ascii=False)
     json.dump(plans, open(f'plans/plans_{D}.json', 'w'), indent=1, ensure_ascii=False)
     json.dump(motion, open(f'plans/motion_{D}.json', 'w'), indent=1, ensure_ascii=False)

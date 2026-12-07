@@ -262,7 +262,8 @@ def hook_k(t):
     src = hclip(u if react else t, 1 if react else 0)
     if src is None: src = HB if react else HA
     z = 1.04 + .25 * (1 - back_out(t / .35, 2.0)) + .06 * t / T_HOOK
-    if not react: f = Image.fromarray(cam(src, z, 6 * math.sin(t * 2), 0, .6 * math.sin(t * 1.5), .55)).convert('RGBA')
+    spin = (35 * t + 60 * t * t) if PL.get('hook_spin') else .6 * math.sin(t * 1.5)   # hook_spin : le monde entier tourne de plus en plus vite
+    if not react: f = Image.fromarray(cam(src, z + (.25 if PL.get('hook_spin') else 0), 6 * math.sin(t * 2), 0, spin, .55)).convert('RGBA')
     else:   # the new scene drops in from the top with a bounce, over the old one
         f = Image.fromarray(cam(HA if hclip(t, 0) is None else hclip(t, 0), z, 0, 0)).convert('RGBA')
         dy = int(-H * (1 - back_out(u / .32, 1.3))); top = Image.fromarray(cam(src, z, 0, 0, 0, .55)).convert('RGBA')

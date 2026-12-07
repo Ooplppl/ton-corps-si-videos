@@ -104,6 +104,7 @@
     ]
    ]
   ],
-  "hero": "A"
+  "hero": "A",
+  "hook_spin": true
  }
 ]
