@@ -16,7 +16,7 @@ def cut(p):
     from rembg import remove, new_session
     _S = _S or new_session('isnet-anime')
     o = remove(Image.open(p).convert('RGB'), session=_S); o = o.crop(o.getbbox()); o.save(c); return o
-def bg_frame(bg, t, dx=0.0, zoom=1.06):
+def bg_frame(bg, t, dx=0.0, zoom=1.12):
     w, h = int(W * zoom), int(H * zoom); b = bg.resize((w, h), Image.LANCZOS)
     x = int((w - W) / 2 + dx); y = int((h - H) / 2)
     return b.crop((x, y, x + W, y + H))
@@ -35,12 +35,12 @@ def render(mode, bgp, poses, out, dur=3.0):
             k = int(t * 8) % len(P); ph = (t * 8) % 1
             x = -250 + (W + 500) * t / dur
             bob = -22 * abs(math.sin(math.pi * (t * 4)))             # monte au passage, descend au contact
-            f = bg_frame(bg, t, dx=-60 * t / dur)
+            f = bg_frame(bg, t, dx=-55 + 110 * t / dur)
             paste(f, P[k], x, H * .86 + bob, H * .55, sx=1 + .02 * math.sin(t * 25), sy=1 - .02 * math.sin(t * 25))
         else:                # geste : repos -> geste -> repos, avec anticipation et rebond
             cyc = 1.4; u = (t % cyc) / cyc; k = 1 if .25 < u < .75 else 0
             sq = 1 + .05 * math.sin(2 * math.pi * u * 2)
-            f = bg_frame(bg, t, zoom=1.06 + .03 * t / dur)
+            f = bg_frame(bg, t, zoom=1.12 + .03 * t / dur)
             paste(f, P[k] if len(P) > 1 else P[0], W / 2, H * .9, H * .62, sx=2 - sq, sy=sq, rot=1.5 * math.sin(2 * math.pi * u))
         ff.stdin.write(np.asarray(f.convert('RGB')).tobytes())
     ff.stdin.close(); ff.wait(); print('ok', out)
