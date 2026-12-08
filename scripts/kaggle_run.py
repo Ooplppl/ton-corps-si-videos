@@ -55,6 +55,7 @@ json.dump({'id': f'{user}/{slug}', 'title': slug, 'code_file': 'anim.py', 'langu
            'is_private': True, 'enable_gpu': True, **({'machine_shape': os.environ['KAGGLE_GPU']} if os.environ.get('KAGGLE_GPU') else {}), 'enable_internet': True, 'dataset_sources': [], 'competition_sources': [], 'kernel_sources': []},
           open(f'{k}/kernel-metadata.json', 'w'))
 r = subprocess.run(['kaggle', 'kernels', 'push', '-p', k], capture_output=True, text=True)
+if 'error' in (r.stdout + r.stderr).lower(): r.returncode = r.returncode or 1   # « Kernel push error » sort avec le code 0
 L('push', r.stdout[-500:], r.stderr[-500:])
 if r.returncode == 0 and REDO:
     REDO -= {j['out'].split('__', 1)[1] for j in jobs}; json.dump(sorted(REDO), open('redo.json', 'w'))   # la nouvelle sortie de ces clips doit être reprise
