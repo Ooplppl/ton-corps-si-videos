@@ -1,9 +1,12 @@
 name: kaggle-wan14
 on:
   workflow_dispatch:
+    inputs:
+      slug: {default: 'tcs-wan14'}
+      part: {default: ''}
 permissions:
   contents: write
-concurrency: {group: kaggle_ag, cancel-in-progress: false}
+concurrency: {group: 'kaggle_ag_${{ inputs.slug }}', cancel-in-progress: false}
 jobs:
   k:
     runs-on: ubuntu-latest
@@ -22,7 +25,8 @@ jobs:
           KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
           KAGGLE_OWNER: tktpas4
           KAGGLE_ONLY: hfk3
-          KAGGLE_SLUG: tcs-wan14
+          KAGGLE_SLUG: ${{ inputs.slug || 'tcs-wan14' }}
+          KAGGLE_PART: ${{ inputs.part }}
           KAGGLE_KERNEL: scripts/kaggle_kernel_w14.py
           SKIP_WAIT: '1'
-          KAGGLE_MAX: '20'
+          KAGGLE_MAX: '30'

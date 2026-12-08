@@ -65,7 +65,7 @@ if torch.cuda.device_count() > 1:   # T4 x2 : un expert par GPU, plus de va-et-v
         return g
     pipe.transformer.forward = locked(pipe.transformer.forward, K0); pipe.transformer_2.forward = locked(pipe.transformer_2.forward, K1)
     pipe.vae.encode = locked(pipe.vae.encode, K1); pipe.vae.decode = locked(pipe.vae.decode, K1)
-    NT = 2; L('2 GPU mode, 2 clips en parallèle')
+    NT = 1; L('2 GPU mode (clips un par un : la version 2 clips à la fois plantait, CUDA illegal memory access)')
 else:
     pipe.enable_model_cpu_offload(); NT = 1
 pipe.vae.enable_tiling()
