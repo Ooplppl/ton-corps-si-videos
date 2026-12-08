@@ -3,6 +3,7 @@ on:
   workflow_dispatch:
     inputs:
       what: {default: 'test'}
+      voices: {default: 'Charon,Puck,Orus'}
 permissions:
   contents: write
 jobs:
@@ -11,7 +12,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: |
-          mkdir -p logs; python3 scripts/gemini_tts.py ${{ inputs.what }} 2>&1 | tee logs/gemini_tts.txt
+          mkdir -p logs; python3 scripts/gemini_tts.py ${{ inputs.what }} ${{ inputs.voices }} 2>&1 | tee logs/gemini_tts.txt
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       - run: |
