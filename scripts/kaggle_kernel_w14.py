@@ -1,6 +1,9 @@
-# Wan 2.2 I2V A14B (le « 14B » du tuto) sur Kaggle : GGUF Q4 + LoRA lightx2v 4 étapes sur les 2 experts (8 étapes en tout), 81 images à 16 i/s (5 s).
+# Wan 2.2 I2V A14B (le « 14B » du tuto) sur Kaggle : GGUF Q4 + LoRA lightx2v sur les 2 experts, 81 images à 16 i/s (5 s).
+# Version rapide : 4 étapes (ce pour quoi la LoRA Lightning est faite) au lieu de 8, et 2 clips à la fois « à la chaîne » :
+# pendant que le GPU 1 finit le clip A (expert détails), le GPU 0 commence le clip B (expert mouvement) -> les 2 GPU travaillent en même temps.
 # Same output format as kaggle_kernel.py (1080x1920 mp4 per job in /kaggle/working).
-import subprocess, sys, json, os, urllib.request, time, gc, traceback
+import subprocess, sys, json, os, urllib.request, time, gc, traceback, threading, copy
+from concurrent.futures import ThreadPoolExecutor
 os.environ['PYTORCH_CUDA_ALLOC_CONF'] = 'expandable_segments:True'   # moins de mémoire perdue (le 1er essai a manqué de 0,8 Go)
 subprocess.run([sys.executable, '-m', 'pip', 'install', '-q', '-U', 'diffusers', 'transformers', 'accelerate', 'peft', 'gguf', 'sentencepiece', 'ftfy', 'imageio', 'imageio-ffmpeg'], check=False)
 import torch, numpy as np
@@ -39,7 +42,7 @@ STEPS, CFG, CFG2 = 12, 3.5, 3.5
 try:   # Lightning: 4 steps, no CFG
     pipe.load_lora_weights('lightx2v/Wan2.2-Lightning', weight_name='Wan2.2-I2V-A14B-4steps-lora-rank64-Seko-V1/high_noise_model.safetensors', adapter_name='high')
     pipe.load_lora_weights('lightx2v/Wan2.2-Lightning', weight_name='Wan2.2-I2V-A14B-4steps-lora-rank64-Seko-V1/low_noise_model.safetensors', adapter_name='low', load_into_transformer_2=True)
-    pipe.set_adapters(['high', 'low'], adapter_weights=[1.0, 1.0]); STEPS, CFG, CFG2 = 8, 1.0, 1.0; L('lightning lora ok (2 experts)', STEPS)
+    pipe.set_adapters(['high', 'low'], adapter_weights=[1.0, 1.0]); STEPS, CFG, CFG2 = 4, 1.0, 1.0; L('lightning lora ok (2 experts)', STEPS)
 except Exception:
     L('lightning lora failed, 12 steps', traceback.format_exc()[-600:])
 if torch.cuda.device_count() > 1:   # T4 x2 : un expert par GPU, plus de va-et-vient avec la RAM (le 1er essai a planté au 2e clip)
@@ -55,21 +58,28 @@ if torch.cuda.device_count() > 1:   # T4 x2 : un expert par GPU, plus de va-et-v
         return o
     pipe.vae.encode = lambda x, *a, **k: _mv(_enc(x.to('cuda:1'), *a, **k), x.device)
     pipe.vae.decode = lambda z, *a, **k: _mv(_dec(z.to('cuda:1'), *a, **k), z.device)
-    L('2 GPU mode')
+    K0, K1 = threading.Lock(), threading.Lock()   # un seul calcul à la fois par GPU ; les 2 clips se relaient
+    def locked(f, k):
+        def g(*a, **kw):
+            with k: return f(*a, **kw)
+        return g
+    pipe.transformer.forward = locked(pipe.transformer.forward, K0); pipe.transformer_2.forward = locked(pipe.transformer_2.forward, K1)
+    pipe.vae.encode = locked(pipe.vae.encode, K1); pipe.vae.decode = locked(pipe.vae.decode, K1)
+    NT = 2; L('2 GPU mode, 2 clips en parallèle')
 else:
-    pipe.enable_model_cpu_offload()
+    pipe.enable_model_cpu_offload(); NT = 1
 pipe.vae.enable_tiling()
 L('steps', STEPS)
-for j in JOBS:
-    t = time.time()
+def run(j):
+    t = time.time(); p = copy.copy(pipe); object.__setattr__(p, 'scheduler', copy.deepcopy(pipe.scheduler))   # planificateur propre à chaque clip
     try:
-        urllib.request.urlretrieve(j['url'], '/tmp/in.jpg')
-        img = Image.open('/tmp/in.jpg').convert('RGB').resize((448, 784), Image.LANCZOS)
+        fi = f"/tmp/{j['out']}.jpg"; urllib.request.urlretrieve(j['url'], fi)
+        img = Image.open(fi).convert('RGB').resize((448, 784), Image.LANCZOS)
         pe, ne = EMB[j['out']]
         kw = dict(negative_prompt_embeds=ne.to('cuda')) if CFG > 1 else {}
-        fr = pipe(image=img, prompt_embeds=pe.to('cuda'), width=448, height=784, num_frames=81, num_inference_steps=STEPS, guidance_scale=CFG, guidance_scale_2=CFG2,
+        fr = p(image=img, prompt_embeds=pe.to('cuda'), width=448, height=784, num_frames=j.get('frames', 81), num_inference_steps=j.get('steps', STEPS), guidance_scale=CFG, guidance_scale_2=CFG2,
                   generator=torch.Generator().manual_seed(7), **kw).frames[0]
-        d = '/tmp/fr'; os.makedirs(d, exist_ok=True)
+        d = f"/tmp/fr_{j['out']}"; os.makedirs(d, exist_ok=True)
         for f in os.listdir(d): os.remove(f'{d}/{f}')
         for i, f in enumerate(fr):
             a = np.asarray(f); a = (np.nan_to_num(a) * 255).round().clip(0, 255).astype('uint8') if a.dtype != np.uint8 else a
@@ -78,3 +88,6 @@ for j in JOBS:
         L('ok', j['out'], round(time.time() - t), 's', 'mean', round(float(np.asarray(fr[0]).mean()), 3)); del fr; gc.collect(); torch.cuda.empty_cache()
     except Exception:
         L('err', j['out'], traceback.format_exc()[-800:])
+T = time.time()
+with ThreadPoolExecutor(NT) as ex: list(ex.map(run, JOBS))
+L('total clips', len(JOBS), round(time.time() - T), 's', 'soit', round((time.time() - T) / max(1, len(JOBS))), 's par clip')
