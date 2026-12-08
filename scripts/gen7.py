@@ -147,7 +147,7 @@ def bubble(f, text, x, y, t0, t, t1=99, size=90):
     d.text((x - tw / 2, y - ph / 2 + size * .18 * k), text, font=ft, fill=(40, 14, 60))
 def title_lines():
     ws = LINES[0].replace('…', '').split(); big = ws[-2:] if len(ws[-1]) <= 2 else ws[-1:]
-    rest = ws[:len(ws) - len(big)]; half = (len(rest) + 1) // 2
+    rest = ws[:len(ws) - len(big)]; half = (len(rest) + 1) // 2 if len(rest) > 3 else len(rest)   # titre court : une seule ligne avant le mot-clé
     out = [' '.join(rest[:half]), ' '.join(rest[half:]), ' '.join(big)]
     return [(x.upper(), s, c) for x, s, c in zip(out, (140, 115, 240), ((255, 230, 90), (120, 240, 255), (190, 255, 80))) if x]
 TL = title_lines()
