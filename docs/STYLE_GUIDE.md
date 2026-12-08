@@ -53,4 +53,4 @@ nos personnages et mascottes sont ceux de l'utilisateur (fiches ref_C*, ref_M_*,
    a. texte + découpage (D.json) → b. images-clés (planche des images avec personnages) → c. clips (planche 4 images/clip : visage, membres, texte parasite, mains qui entrent) → d. aperçu des 3 premières secondes (hook) → e. montage complet → f. compression < 7,5 Mo → g. programmation.
    Montrer à l'utilisateur au moins le hook (étape d) avant de tout monter quand il est là.
 5. **Retouches ciblées** : un retour = un réglage précis (vitesse d'un zoom, style du titre, un clip à refaire avec une action plus simple), pas tout refaire. Un clip raté deux fois → image fixe animée en code (bad_clips.json).
-6. **Animation** : AnimeGen (Lightning seulement sur l'expert « low noise », CFG 3,5) pour les 2 clips du hook, où le mouvement compte le plus ; Wan 2.2 pour le reste (plus rapide). Jamais le nom d'une marque dans les consignes d'animation (le modèle l'écrit à l'écran).
+6. **Animation** : Wan 2.2 seulement (décision de l'utilisateur, 8/12) ; AnimeGen abandonné (trop lent sur le T4 gratuit). Jamais le nom d'une marque dans les consignes d'animation (le modèle l'écrit à l'écran).

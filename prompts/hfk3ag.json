@@ -1,12 +1,1 @@
-{
- "videos": {
-  "tcs16_hA": {
-   "image": "images/hfk2/tcs16_hA.jpg",
-   "prompt": "The pink stomach mascot wobbles and shakes hard from side to side, bouncing up and down, its face very hungry, the curved rumble lines pulse outward again and again. Big, fast, continuous motion from the first frame to the last. Keep the flat 2D style, faces and colours of the input image. No text, no letters, no words, no new objects, no dark shapes."
-  },
-  "tcs16_hB": {
-   "image": "images/hfk2/tcs16_hB.jpg",
-   "prompt": "The red alarm light on top of the brain mascot flashes and spins fast, the brain and the stomach mascots jump up in surprise and wave their arms. Big, fast, continuous motion from the first frame to the last. Keep the flat 2D style, faces and colours of the input image. No text, no letters, no words, no new objects, no dark shapes."
-  }
- }
-}
+{"videos": {}}
