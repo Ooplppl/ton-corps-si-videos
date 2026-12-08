@@ -1,0 +1,26 @@
+{
+ "images": {},
+ "video_engine": "agnes",
+ "videos": {
+  "tcs16_08a": {
+   "image": "images/hfk2/tcs16_08a.jpg",
+   "prompt": "The boy quickly lifts a forkful of food from the plate to his mouth, chews with puffed cheeks, and goes back for another forkful. Lively, expressive cartoon animation. Keep exactly the flat 2D vector art style, colours and character design of the image. No text, no new characters.",
+   "dur": 5
+  },
+  "tcs16_05b": {
+   "image": "images/hfk2/tcs16_05b.jpg",
+   "prompt": "The boy turns toward the steaming plate, sniffs the smell with his eyes closed and a huge happy smile, then rubs his tummy. Lively, expressive cartoon animation. Keep exactly the flat 2D vector art style, colours and character design of the image. No text, no new characters.",
+   "dur": 5
+  },
+  "tcs16_01a": {
+   "image": "images/hfk2/tcs16_01a.jpg",
+   "prompt": "The boy in the classroom yawns, rubs his tummy and droops his head on his hand while the classmates behind him move a little. Lively cartoon animation. Keep exactly the flat 2D vector art style, colours and character design of the image. No text, no new characters.",
+   "dur": 5
+  },
+  "walk_C3": {
+   "image": "images/tcsp/ref_C3b.jpg",
+   "prompt": "The boy walks forward across the frame with a happy bouncy walk cycle, arms swinging, legs stepping, a natural cartoon walk. Keep exactly the flat 2D vector art style, colours and character design of the image. No text, no new characters.",
+   "dur": 5
+  }
+ }
+}
