@@ -146,3 +146,138 @@ status raw: TKTPAS4/TCS-WAN14B HAS STATUS "KERNELWORKERSTATUS.COMPLETE"
 pending 20
 push Kernel push error: Maximum batch GPU session count of 2 reached.
  
+status TKTPAS4/TCS-WAN14B HAS STATUS "KERNELWORKERSTATUS.COMPLETE"
+ok hfk3 tcs19_03a
+ok hfk3 tcs20_03a
+ok hfk3 tcs21_08b
+ok hfk3 tcs18_09a
+ok hfk3 tcs18_07a
+ok hfk3 tcs21_05a
+ok hfk3 tcs17_04a
+ok hfk3 tcs20_07a
+ok hfk3 tcs19_06a
+ok hfk3 tcs21_hA
+ok hfk3 tcs18_03a
+ok hfk3 tcs17_09a
+ok hfk3 tcs20_05a
+ok hfk3 tcs17_06a
+ok hfk3 tcs19_05a
+ok hfk3 tcs19_07a
+ok hfk3 tcs21_07a
+ok hfk3 tcs19_hA
+ok hfk3 tcs21_04a
+ok hfk3 tcs20_hA
+ok hfk3 tcs17_02a
+ok hfk3 tcs18_01b
+ok hfk3 tcs18_05a
+ok hfk3 tcs20_09a
+ok hfk3 tcs17_01a
+ok hfk3 tcs17_07b
+ok hfk3 tcs21_02a
+ok hfk3 tcs19_01b
+ok hfk3 tcs20_01a
+kernel log tail: gpu True 2 Tesla T4
+base loaded 81 s
+prompts encoded 29
+experts loaded 247 s
+lightning lora ok (2 experts) 4
+2 GPU mode (clips un par un : la version 2 clips à la fois plantait, CUDA illegal memory access)
+steps 4
+ok hfk3__tcs19_hA 494 s mean 0.268
+ok hfk3__tcs20_hA 484 s mean 0.272
+ok hfk3__tcs21_hA 483 s mean 0.362
+ok hfk3__tcs17_01a 480 s mean 0.438
+ok hfk3__tcs17_02a 474 s mean 0.263
+ok hfk3__tcs17_04a 481 s mean 0.366
+ok hfk3__tcs17_06a 474 s mean 0.374
+ok hfk3__tcs17_07b 484 s mean 0.538
+ok hfk3__tcs17_09a 476 s mean 0.566
+ok hfk3__tcs18_01b 472 s mean 0.664
+ok hfk3__tcs18_03a 489 s mean 0.314
+ok hfk3__tcs18_05a 470 s mean 0.609
+ok hfk3__tcs18_07a 470 s mean 0.178
+ok hfk3__tcs18_09a 476 s mean 0.582
+ok hfk3__tcs19_01b 477 s mean 0.577
+ok hfk3__tcs19_03a 490 s mean 0.35
+ok hfk3__tcs19_05a 486 s mean 0.406
+ok hfk3__tcs19_07a 496 s mean 0.371
+ok hfk3__tcs20_03a 479 s mean 0.291
+ok hfk3__tcs20_05a 480 s mean 0.519
+ok hfk3__tcs20_07a 482 s mean 0.566
+ok hfk3__tcs20_09a 474 s mean 0.403
+ok hfk3__tcs21_02a 473 s mean 0.223
+ok hfk3__tcs21_04a 475 s mean 0.203
+ok hfk3__tcs21_05a 486 s mean 0.305
+ok hfk3__tcs21_07a 474 s mean 0.619
+ok hfk3__tcs21_08b 476 s mean 0.458
+ok hfk3__tcs19_06a 485 s mean 0.478
+ok hfk3__tcs20_01a 483 s mean 0.52
+total clips 29 13944 s soit 481 s par clip
+
+ok hfk3 tcs19_03a
+ok hfk3 tcs20_03a
+ok hfk3 tcs21_08b
+ok hfk3 tcs18_09a
+ok hfk3 tcs18_07a
+ok hfk3 tcs21_05a
+ok hfk3 tcs17_04a
+ok hfk3 tcs20_07a
+ok hfk3 tcs19_06a
+ok hfk3 tcs21_hA
+ok hfk3 tcs18_03a
+ok hfk3 tcs17_09a
+ok hfk3 tcs20_05a
+ok hfk3 tcs17_06a
+ok hfk3 tcs19_05a
+ok hfk3 tcs19_07a
+ok hfk3 tcs21_07a
+ok hfk3 tcs19_hA
+ok hfk3 tcs21_04a
+ok hfk3 tcs20_hA
+ok hfk3 tcs17_02a
+ok hfk3 tcs18_01b
+ok hfk3 tcs18_05a
+ok hfk3 tcs20_09a
+ok hfk3 tcs17_01a
+ok hfk3 tcs17_07b
+ok hfk3 tcs21_02a
+ok hfk3 tcs19_01b
+ok hfk3 tcs20_01a
+kernel log tail: gpu True 2 Tesla T4
+base loaded 81 s
+prompts encoded 29
+experts loaded 247 s
+lightning lora ok (2 experts) 4
+2 GPU mode (clips un par un : la version 2 clips à la fois plantait, CUDA illegal memory access)
+steps 4
+ok hfk3__tcs19_hA 494 s mean 0.268
+ok hfk3__tcs20_hA 484 s mean 0.272
+ok hfk3__tcs21_hA 483 s mean 0.362
+ok hfk3__tcs17_01a 480 s mean 0.438
+ok hfk3__tcs17_02a 474 s mean 0.263
+ok hfk3__tcs17_04a 481 s mean 0.366
+ok hfk3__tcs17_06a 474 s mean 0.374
+ok hfk3__tcs17_07b 484 s mean 0.538
+ok hfk3__tcs17_09a 476 s mean 0.566
+ok hfk3__tcs18_01b 472 s mean 0.664
+ok hfk3__tcs18_03a 489 s mean 0.314
+ok hfk3__tcs18_05a 470 s mean 0.609
+ok hfk3__tcs18_07a 470 s mean 0.178
+ok hfk3__tcs18_09a 476 s mean 0.582
+ok hfk3__tcs19_01b 477 s mean 0.577
+ok hfk3__tcs19_03a 490 s mean 0.35
+ok hfk3__tcs19_05a 486 s mean 0.406
+ok hfk3__tcs19_07a 496 s mean 0.371
+ok hfk3__tcs20_03a 479 s mean 0.291
+ok hfk3__tcs20_05a 480 s mean 0.519
+ok hfk3__tcs20_07a 482 s mean 0.566
+ok hfk3__tcs20_09a 474 s mean 0.403
+ok hfk3__tcs21_02a 473 s mean 0.223
+ok hfk3__tcs21_04a 475 s mean 0.203
+ok hfk3__tcs21_05a 486 s mean 0.305
+ok hfk3__tcs21_07a 474 s mean 0.619
+ok hfk3__tcs21_08b 476 s mean 0.458
+ok hfk3__tcs19_06a 485 s mean 0.478
+ok hfk3__tcs20_01a 483 s mean 0.52
+total clips 29 13944 s soit 481 s par clip
+
