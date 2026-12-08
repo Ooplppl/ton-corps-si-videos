@@ -77,3 +77,4 @@ queued too long, replacing it
 pending 20
 push Kernel push error: Maximum batch GPU session count of 2 reached.
  
+status TKTPAS4/TCS-WAN14 HAS STATUS "KERNELWORKERSTATUS.QUEUED"
