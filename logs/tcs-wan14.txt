@@ -41,3 +41,28 @@ status TKTPAS4/TCS-WAN14 HAS STATUS "KERNELWORKERSTATUS.RUNNING"
 running TKTPAS4/TCS-WAN14 HAS STATUS "KERNELWORKERSTATUS.RUNNING"
 status TKTPAS4/TCS-WAN14 HAS STATUS "KERNELWORKERSTATUS.RUNNING"
 running TKTPAS4/TCS-WAN14 HAS STATUS "KERNELWORKERSTATUS.RUNNING"
+status TKTPAS4/TCS-WAN14 HAS STATUS "KERNELWORKERSTATUS.COMPLETE"
+ok hfk3ag w14_walk
+ok hfk3ag w14_eat
+kernel log tail: gpu True 2 Tesla T4
+base loaded 76 s
+prompts encoded 2
+experts loaded 227 s
+lightning lora ok (2 experts) 8
+2 GPU mode
+steps 8
+ok hfk3ag__w14_eat 1310 s mean 0.358
+ok hfk3ag__w14_walk 1289 s mean 0.704
+
+ok hfk3ag w14_walk
+ok hfk3ag w14_eat
+kernel log tail: gpu True 2 Tesla T4
+base loaded 76 s
+prompts encoded 2
+experts loaded 227 s
+lightning lora ok (2 experts) 8
+2 GPU mode
+steps 8
+ok hfk3ag__w14_eat 1310 s mean 0.358
+ok hfk3ag__w14_walk 1289 s mean 0.704
+
