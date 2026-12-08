@@ -1,3 +1,12 @@
 modèles TTS : ['models/gemini-2.5-flash-preview-tts', 'models/gemini-2.5-pro-preview-tts', 'models/gemini-3.1-flash-tts-preview', 'models/gemini-3.8-flash-tts', 'models/gemini-3.8-flash-lite-tts']
-ok voices/gem_Puck_sans_consigne.wav models/gemini-3.8-flash-tts
-ok voices/gem_Puck_25.wav models/gemini-2.5-flash-preview-tts
+ok voices/tcs17/gemini_full.wav models/gemini-3.8-flash-tts
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+découpé tcs17 [0.0, np.float64(2.6), np.float64(8.3), np.float64(13.3), np.float64(17.8), np.float64(22.6), np.float64(26.7), np.float64(30.9), np.float64(37.1), np.float64(41.0), 46.6]
+ok voices/tcs18/gemini_full.wav models/gemini-3.8-flash-tts
+découpé tcs18 [0.0, np.float64(2.3), np.float64(6.2), np.float64(12.0), np.float64(17.8), np.float64(22.1), np.float64(27.1), np.float64(32.7), np.float64(37.0), np.float64(41.8), 46.1]
+err Puck 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 10, mode'
+pas de voix (quota ?) pour tcs19
+ok voices/tcs20/gemini_full.wav models/gemini-3.8-flash-tts
+découpé tcs20 [0.0, np.float64(2.2), np.float64(6.3), np.float64(11.6), np.float64(15.6), np.float64(20.8), np.float64(24.4), np.float64(29.1), np.float64(32.5), np.float64(37.9), 43.1]
+ok voices/tcs21/gemini_full.wav models/gemini-3.8-flash-tts
+découpé tcs21 [0.0, np.float64(1.1), np.float64(6.1), np.float64(9.6), np.float64(14.8), np.float64(19.3), np.float64(23.4), np.float64(27.3), np.float64(30.1), np.float64(34.3), 38.4]
