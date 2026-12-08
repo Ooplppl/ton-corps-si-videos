@@ -1,1 +1,12 @@
-{"videos": {}}
+{
+ "videos": {
+  "w14_eat": {
+   "image": "images/hfk2/w14_eat.jpg",
+   "prompt": "A cheerful cartoon boy with an orange beanie, brown hair and a mustard-yellow hoodie sits at a wooden table in front of a big plate of colourful food. Medium shot, flat 2D vector animation style, warm cosy night light, small stars in the dark blue background. He picks up food with his fork, lifts it up to his mouth, chews happily with puffed cheeks, swallows, then goes back to the plate for another bite; smooth natural hand and arm movement, the camera stays still."
+  },
+  "w14_walk": {
+   "image": "images/hfk2/w14_walk.jpg",
+   "prompt": "A cheerful cartoon boy with an orange beanie, brown hair, a mustard-yellow hoodie, teal trousers and purple shoes walks along a sunny city street with colourful houses and trees. Full body side view, flat 2D vector animation style, bright daylight, the camera tracks smoothly alongside him. He walks to the right with a natural bouncy walk cycle, legs stepping one after the other, arms swinging, the trees and buildings slide past behind him."
+  }
+ }
+}
