@@ -28,4 +28,4 @@ jobs:
           KAGGLE_ONLY: hfk3
           SKIP_WAIT: '1'
           KAGGLE_MAX: '60'
-          KAGGLE_GPU: 'NvidiaTeslaP100'   # essai P100 (file T4 x2 bloquée le 8/12)
+          KAGGLE_GPU: 'NvidiaTeslaT4'   # P100 retiré par Kaggle (8/12), T4 par défaut
