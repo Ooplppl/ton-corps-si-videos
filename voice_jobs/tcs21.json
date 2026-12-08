@@ -12,5 +12,7 @@
   "En grelottant, tu peux produire plusieurs fois plus de chaleur qu'au repos.",
   "Et tes dents claquent simplement parce que les muscles de ta mâchoire font partie de la fête.",
   "Bref, quand tu grelottes, tu fais du sport sans bouger. Le sport le plus paresseux du monde."
- ]
+ ],
+ "engine": "gemini",
+ "gvoice": "Puck"
 }

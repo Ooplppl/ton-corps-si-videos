@@ -12,5 +12,7 @@
   "Ton visage est donc un véritable panneau lumineux, branché directement sur tes émotions.",
   "Certains scientifiques pensent que rougir montre aux autres que tu regrettes, ce qui aide à se faire pardonner.",
   "Donc la prochaine fois que tu rougis, pas de panique : ton visage s'excuse à ta place."
- ]
+ ],
+ "engine": "gemini",
+ "gvoice": "Puck"
 }

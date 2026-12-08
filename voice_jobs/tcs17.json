@@ -12,5 +12,7 @@
   "Ton cerveau ne peut pas la prévoir, alors il réagit à fond : tu te tortilles et tu éclates de rire.",
   "C'est aussi pour ça que tu ne sens presque plus tes vêtements de la journée : ton cerveau les ignore.",
   "Bref, impossible de te surprendre toi-même. Ton cerveau a toujours le scénario en avance."
- ]
+ ],
+ "engine": "gemini",
+ "gvoice": "Puck"
 }

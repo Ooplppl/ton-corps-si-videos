@@ -1,5 +1,8 @@
 """Voix Gemini (Google AI Studio, clé gratuite GEMINI_API_KEY) : une requête = tout le texte d'une vidéo.
-usage : python3 scripts/gemini_tts.py test   -> voices/gem_<voix>.mp3 (3 phrases de tcs17, 3 voix)"""
+usage : python3 scripts/gemini_tts.py test   -> voices/gem_<voix>.mp3 (3 phrases de tcs17, 3 voix)
+        python3 scripts/gemini_tts.py make     -> pour chaque voice_jobs/*.json avec "engine": "gemini" : tout le texte en 1 requête
+                                                  (intonation continue), puis découpe en voices/<vid>/NN.mp3 (une par phrase, comme gen7 l'attend).
+Voix de la chaîne (choix de l'utilisateur, 9/12) : Puck, modèle gemini-3.8-flash-tts, SANS consigne de style (ce modèle lit la consigne à voix haute)."""
 import os, sys, json, base64, wave, urllib.request
 K = os.environ['GEMINI_API_KEY']; B = 'https://generativelanguage.googleapis.com/v1beta'
 def get(u): return json.load(urllib.request.urlopen(u))
@@ -18,6 +21,38 @@ def tts(text, voice, out, style=True, model=None):
     p = d['candidates'][0]['content']['parts'][0]['inlineData']
     sr = int(p['mimeType'].split('rate=')[-1].split(';')[0]) if 'rate=' in p.get('mimeType', '') else 24000
     w = wave.open(out, 'wb'); w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr); w.writeframes(base64.b64decode(p['data'])); w.close(); print('ok', out, MODEL, flush=True)
+def norm(t): return ''.join(c for c in t.lower() if c.isalnum())
+def split(vid, lines, wav):
+    import subprocess, numpy as np, soundfile as sf
+    from faster_whisper import WhisperModel
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', wav, '-ar', '16000', '-ac', '1', '/tmp/s16.wav'], check=True)
+    a16, _ = sf.read('/tmp/s16.wav', dtype='float32'); full, sr = sf.read(wav, dtype='float32')
+    W = [w for sg in WhisperModel('small', compute_type='int8').transcribe(a16, language='fr', word_timestamps=True)[0] for w in sg.words]
+    tot = sum(len(norm(l)) for l in lines); got = sum(len(norm(w.word)) for w in W); k = got / max(1, tot)   # whisper peut écrire un peu autrement : on répartit au prorata
+    cuts, acc, cum, j = [0.0], 0, 0, 0
+    for l in lines[:-1]:
+        cum += len(norm(l)) * k
+        while j < len(W) - 1 and acc + len(norm(W[j].word)) <= cum + 1: acc += len(norm(W[j].word)); j += 1
+        cuts.append((W[j - 1].end + W[j].start) / 2 if j > 0 else W[0].start)
+    cuts.append(len(full) / sr)
+    for i, l in enumerate(lines):
+        seg = full[int(cuts[i] * sr):int(cuts[i + 1] * sr)]
+        sf.write('/tmp/seg.wav', seg, sr)
+        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', '/tmp/seg.wav', '-af', 'silenceremove=start_periods=1:start_threshold=-50dB,areverse,silenceremove=start_periods=1:start_threshold=-50dB,areverse', '-b:a', '128k', f'voices/{vid}/{i:02d}.mp3'], check=True)
+        open(f'voices/{vid}/{i:02d}.txt', 'w').write(l + 'gemini-Puck')
+    print('découpé', vid, [round(c, 1) for c in cuts], flush=True)
+if sys.argv[1] == 'make':
+    import glob
+    MODEL = next((m for m in ms if m.endswith('gemini-3.8-flash-tts')), MODEL)
+    for f in sorted(glob.glob('voice_jobs/*.json')):
+        vid = os.path.basename(f)[:-5]; J = json.load(open(f))
+        if J.get('engine') != 'gemini': continue
+        os.makedirs(f'voices/{vid}', exist_ok=True); wav = f'voices/{vid}/gemini_full.wav'
+        if all(os.path.exists(f'voices/{vid}/{i:02d}.txt') and open(f'voices/{vid}/{i:02d}.txt').read() == l + 'gemini-Puck' for i, l in enumerate(J['lines'])): continue
+        if not os.path.exists(wav):
+            tts(' '.join(J['lines']), J.get('gvoice', 'Puck'), wav, style=False)
+            if not os.path.exists(wav): print('pas de voix (quota ?) pour', vid); continue
+        split(vid, J['lines'], wav)
 if sys.argv[1] == 'test2':   # le modèle 3.8 lit la consigne à voix haute : on essaie sans consigne, et l'ancien modèle 2.5 avec consigne
     txt = ' '.join(json.load(open('voice_jobs/tcs17.json'))['lines'][:3])
     tts(txt, 'Puck', 'voices/gem_Puck_sans_consigne.wav', style=False)

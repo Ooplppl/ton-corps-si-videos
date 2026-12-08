@@ -12,5 +12,7 @@
   "Toute cette eau en trop finit par couler, pile au bout de ton nez.",
   "Ça a même un nom officiel : la rhinite du skieur. Si, si.",
   "Donc ton nez ne te trahit pas : il chauffe l'air pour toi. Prends juste un mouchoir."
- ]
+ ],
+ "engine": "gemini",
+ "gvoice": "Puck"
 }

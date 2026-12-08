@@ -80,7 +80,7 @@ if MODE == 'plan':
         if os.path.exists(f'images/tcsp/{k}.jpg'): im[k] = {"prompt": "kept", "refs": []}
     for v, d in zip(ids, spec):
         set_hero(d.get('hero', 'C3'))
-        json.dump({"voice": "fr-FR-RemyMultilingualNeural", "rate": "-2%", "lines": d['voice']}, open(f'voice_jobs/{v}.json', 'w'), indent=1, ensure_ascii=False)
+        json.dump({"voice": "fr-FR-RemyMultilingualNeural", "rate": "-2%", "engine": "gemini", "gvoice": "Puck", "lines": d['voice']}, open(f'voice_jobs/{v}.json', 'w'), indent=1, ensure_ascii=False)
         h0, h1 = sub(d['hook'][0]), sub(d['hook'][1])
         im[f'ref_{v.upper()}H'] = {"prompt": h0 + (TAKE_B if BOY in h0 else '') + masc_take(h0) + S, "refs": ([HK] if BOY in h0 else []) + masc_refs(h0)}
         im[f'{v}_h2'] = {"prompt": h1 + masc_take(h1) + S, "refs": [v.upper() + 'H'] + ([HK] if BOY in h1 else []) + masc_refs(h1)}

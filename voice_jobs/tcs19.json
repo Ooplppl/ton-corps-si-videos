@@ -12,5 +12,7 @@
   "Puis le muscle se reconstruit, un peu plus solide qu'avant, prêt pour la prochaine fois.",
   "C'est pour ça que la même séance, refaite la semaine suivante, fait beaucoup moins mal.",
   "Alors tes courbatures ne sont pas une punition : c'est ton muscle en plein chantier."
- ]
+ ],
+ "engine": "gemini",
+ "gvoice": "Puck"
 }
