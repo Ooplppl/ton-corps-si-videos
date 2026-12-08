@@ -1,6 +1,7 @@
 # Wan 2.2 I2V A14B (le « 14B » du tuto) sur Kaggle : GGUF Q4 + LoRA lightx2v 4 étapes sur les 2 experts (8 étapes en tout), 81 images à 16 i/s (5 s).
 # Same output format as kaggle_kernel.py (1080x1920 mp4 per job in /kaggle/working).
 import subprocess, sys, json, os, urllib.request, time, gc, traceback
+os.environ['PYTORCH_CUDA_ALLOC_CONF'] = 'expandable_segments:True'   # moins de mémoire perdue (le 1er essai a manqué de 0,8 Go)
 subprocess.run([sys.executable, '-m', 'pip', 'install', '-q', '-U', 'diffusers', 'transformers', 'accelerate', 'peft', 'gguf', 'sentencepiece', 'ftfy', 'imageio', 'imageio-ffmpeg'], check=False)
 import torch, numpy as np
 from PIL import Image, ImageFilter
@@ -43,7 +44,7 @@ except Exception:
     L('lightning lora failed, 12 steps', traceback.format_exc()[-600:])
 if torch.cuda.device_count() > 1:   # T4 x2 : un expert par GPU, plus de va-et-vient avec la RAM (le 1er essai a planté au 2e clip)
     from accelerate.hooks import add_hook_to_module, AlignDevicesHook
-    pipe.transformer.to('cuda:0'); pipe.transformer_2.to('cuda:1'); pipe.vae.to('cuda:0'); gc.collect(); torch.cuda.empty_cache()
+    pipe.transformer.to('cuda:0'); pipe.transformer_2.to('cuda:1'); pipe.vae.to('cuda:1'); gc.collect(); torch.cuda.empty_cache()
     add_hook_to_module(pipe.transformer_2, AlignDevicesHook(execution_device='cuda:1', io_same_device=True))
     L('2 GPU mode')
 else:
@@ -54,10 +55,10 @@ for j in JOBS:
     t = time.time()
     try:
         urllib.request.urlretrieve(j['url'], '/tmp/in.jpg')
-        img = Image.open('/tmp/in.jpg').convert('RGB').resize((480, 832), Image.LANCZOS)
+        img = Image.open('/tmp/in.jpg').convert('RGB').resize((448, 784), Image.LANCZOS)
         pe, ne = EMB[j['out']]
         kw = dict(negative_prompt_embeds=ne.to('cuda')) if CFG > 1 else {}
-        fr = pipe(image=img, prompt_embeds=pe.to('cuda'), width=480, height=832, num_frames=81, num_inference_steps=STEPS, guidance_scale=CFG, guidance_scale_2=CFG2,
+        fr = pipe(image=img, prompt_embeds=pe.to('cuda'), width=448, height=784, num_frames=81, num_inference_steps=STEPS, guidance_scale=CFG, guidance_scale_2=CFG2,
                   generator=torch.Generator().manual_seed(7), **kw).frames[0]
         d = '/tmp/fr'; os.makedirs(d, exist_ok=True)
         for f in os.listdir(d): os.remove(f'{d}/{f}')
