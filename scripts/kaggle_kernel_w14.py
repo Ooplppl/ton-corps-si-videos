@@ -46,6 +46,7 @@ if torch.cuda.device_count() > 1:   # T4 x2 : un expert par GPU, plus de va-et-v
     from accelerate.hooks import add_hook_to_module, AlignDevicesHook
     pipe.transformer.to('cuda:0'); pipe.transformer_2.to('cuda:1'); pipe.vae.to('cuda:1'); gc.collect(); torch.cuda.empty_cache()
     add_hook_to_module(pipe.transformer_2, AlignDevicesHook(execution_device='cuda:1', io_same_device=True))
+    add_hook_to_module(pipe.vae, AlignDevicesHook(execution_device='cuda:1', io_same_device=True))
     L('2 GPU mode')
 else:
     pipe.enable_model_cpu_offload()
