@@ -73,3 +73,7 @@ push Kernel version 1 successfully pushed.  Please check progress at https://www
 status TKTPAS4/TCS-WAN14 HAS STATUS "KERNELWORKERSTATUS.QUEUED"
 running TKTPAS4/TCS-WAN14 HAS STATUS "KERNELWORKERSTATUS.QUEUED"
 status TKTPAS4/TCS-WAN14 HAS STATUS "KERNELWORKERSTATUS.QUEUED"
+queued too long, replacing it
+pending 20
+push Kernel push error: Maximum batch GPU session count of 2 reached.
+ 
