@@ -71,6 +71,19 @@ def lut_to(src, ref):
         hr = np.bincount(ref[..., c].ravel(), minlength=256).cumsum() / ref[..., c].size
         L[c] = np.clip(np.searchsorted(hr, hs), 0, 255)
     return L
+FLAT = os.environ.get('FLAT', '1') == '1'   # nettoyage « aplats » : supprime les couleurs qui bavent
+_PAL = {}
+def flatten(img, ref, k=None):
+    """edge-preserving smoothing + soft snap to the keyframe's 24-colour palette (flat vector look, no smeared colours)"""
+    k = k or id(ref)
+    if k not in _PAL:
+        Z = cv2.resize(ref, (270, 480)).reshape(-1, 3).astype(np.float32)
+        _PAL[k] = cv2.kmeans(Z, 24, None, (cv2.TERM_CRITERIA_EPS + cv2.TERM_CRITERIA_MAX_ITER, 20, 1), 2, cv2.KMEANS_PP_CENTERS)[2]
+    cent = _PAL[k]; sm = cv2.bilateralFilter(cv2.resize(img, (540, 960), interpolation=cv2.INTER_AREA), 9, 40, 9)
+    px = sm.reshape(-1, 3).astype(np.float32); d = ((px[:, None, :] - cent[None]) ** 2).sum(-1); i = d.argmin(1)
+    w = (np.clip(1 - (np.sqrt(d[np.arange(len(i)), i]) - 10) / 30, 0, 1) * .8)[:, None]
+    out = (px * (1 - w) + cent[i] * w).reshape(sm.shape).astype(np.uint8)
+    return cv2.resize(out, (W, H), interpolation=cv2.INTER_LANCZOS4)
 def clip(p, n=None):
     """Wan clip of this keyframe (videos/hfk2/<name>.mp4), colour-locked to the keyframe; None if missing"""
     n = n or os.path.basename(p)[:-4]; f = f'{R}videos/hfk3/{n}.mp4'   # Wan 2.2 seulement (AnimeGen abandonné)   # Kaggle GPU (12 steps, cleaner) first
@@ -85,7 +98,8 @@ def clip(p, n=None):
             fr.append(cv2.cvtColor(cv2.resize(x, (W, H)), cv2.COLOR_BGR2RGB))
         ref = np.array(Image.open(R + 'images/' + p).convert('RGB').resize((W, H)))
         if n in TRIM: fr = fr[:max(8, int(len(fr) * TRIM[n]))]   # coupe la fin d'un clip où un intrus entre dans l'image
-        CLIPS[n] = [(lambda L: np.stack([L[c][x[..., c]] for c in range(3)], -1))(lut_to(x[::4, ::4], ref[::4, ::4])) for x in fr]   # colour lock frame by frame (skin never drifts)
+        lk = [(lambda L: np.stack([L[c][x[..., c]] for c in range(3)], -1))(lut_to(x[::4, ::4], ref[::4, ::4])) for x in fr]   # colour lock frame by frame (skin never drifts)
+        CLIPS[n] = [flatten(x, ref, n) for x in lk] if FLAT else lk
     return CLIPS[n]
 BAD = set()
 TRIM = json.load(open(R + 'clip_trim.json')) if os.path.exists(R + 'clip_trim.json') else {}
