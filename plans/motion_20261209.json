@@ -1,0 +1,492 @@
+{
+ "tcs17_hA": {
+  "image": "images/hfk2/tcs17_hA.jpg",
+  "src": "ref_TCS17H",
+  "hook": true,
+  "perso": true,
+  "w": 704,
+  "h": 1280,
+  "steps": 20,
+  "cfg": 5.0,
+  "prompt": "The glowing feather swirls and spins in big loops, sparkles trail behind it. A single glowing white feather floating and swaying, soft sparkles around it. Centered on a near-black deep navy background with a few tiny stars, nothing else in the frame, strong glow and light halo around the subject, empty space at the top third for a title. Animate this exact image as a lively opening shot: LOTS of lively motion at once - the main action is big, fast and expressive, the hair bounces, the eyes and eyebrows move, the background shapes swirl and drift, the glowing dots and sparkle stars float and twinkle, a gentle push-in of the camera. Keep EXACTLY the flat vector art style, colours, face, skin colour and shapes of the input image in every frame; same number of arms and fingers, attached to the body. No new objects, no text, no letters, no words, no hands entering the frame, no morphing, no colour change."
+ },
+ "tcs17_hB": {
+  "image": "images/hfk2/tcs17_hB.jpg",
+  "src": "tcs17_h2",
+  "hook": true,
+  "perso": true,
+  "w": 704,
+  "h": 1280,
+  "steps": 20,
+  "cfg": 5.0,
+  "prompt": "The feather swoops at the brain and bounces off the shield, the brain grins proudly. The same dark starry background as the first reference image: the cute pink brain mascot from the brain reference (soft rounded pink folds, two dark round eyes, small smile, thin purple arms, small yellow bandage) holding up a small glowing round shield, the white feather bouncing off the shield, the brain looks proud. Centered on a near-black deep navy background with a few tiny stars, nothing else in the frame, strong glow and light halo around the subject, empty space at the top third for a title. Animate this exact image as a lively opening shot: LOTS of lively motion at once - the main action is big, fast and expressive, the hair bounces, the eyes and eyebrows move, the background shapes swirl and drift, the glowing dots and sparkle stars float and twinkle, a gentle push-in of the camera. Keep EXACTLY the flat vector art style, colours, face, skin colour and shapes of the input image in every frame; same number of arms and fingers, attached to the body. No new objects, no text, no letters, no words, no hands entering the frame, no morphing, no colour change."
+ },
+ "tcs17_01a": {
+  "image": "images/hfk2/tcs17_01a.jpg",
+  "prompt": "The boy wiggles his fingers under his own foot and shrugs, bored. the boy sitting on a carpet in a cosy living room, tickling the sole of his own bare foot with his fingers, bored face. Animate this exact image as a smooth flat 2D motion-design animation. The character stays in place: no walking, no sliding, feet stay planted on the ground. Big, clear, readable movement of the arms, head and face only, with a little overshoot. Camera still. Keep EXACTLY the flat vector art style, crisp clean colour areas with sharp edges, the same face shape, eyes and skin colour in every frame; same number of arms, hands and fingers. No new objects, no text, no letters, no hands or people entering the frame, no colour bleeding, no morphing.",
+  "perso": true,
+  "w": 704,
+  "h": 1280,
+  "steps": 20,
+  "cfg": 5.0
+ },
+ "tcs17_01b": {
+  "image": "images/hfk2/tcs17_01b.jpg",
+  "prompt": "The boy laughs and wriggles while the fox tickles his foot with the feather. the boy on a sofa laughing hard while the small orange fox tickles his bare foot with a white feather, cosy living room. Animate this exact image as a smooth flat 2D motion-design animation. The character stays in place: no walking, no sliding, feet stay planted on the ground. Big, clear, readable movement of the arms, head and face only, with a little overshoot. Camera still. Keep EXACTLY the flat vector art style, crisp clean colour areas with sharp edges, the same face shape, eyes and skin colour in every frame; same number of arms, hands and fingers. No new objects, no text, no letters, no hands or people entering the frame, no colour bleeding, no morphing.",
+  "perso": true,
+  "w": 704,
+  "h": 1280,
+  "steps": 20,
+  "cfg": 5.0
+ },
+ "tcs17_02a": {
+  "image": "images/hfk2/tcs17_02a.jpg",
+  "prompt": "The small back part of the brain pulses with cyan light. the cute pink brain mascot from the brain reference (soft rounded pink folds, two dark round eyes, small smile, thin purple arms, small yellow bandage) with only its lower back part glowing bright cyan, plain navy background with sparkles. Animate this exact image as a smooth flat 2D motion-design animation: ONE clear main action as described. Smooth, readable, springy motion with a little overshoot. Camera nearly still. Keep EXACTLY the flat vector art style, colours, faces, skin colour and shapes of the input image in every frame; every character keeps the same number of arms and legs, attached to the body. Background figures keep their exact shape and colours. No new objects, no text, no letters, no hands or people entering the frame, no morphing, no colour change.",
+  "perso": true
+ },
+ "tcs17_03a": {
+  "image": "images/hfk2/tcs17_03a.jpg",
+  "prompt": "The boy slowly raises his hand and the glowing blue copy moves just ahead of it. the boy raising one hand, a glowing translucent blue copy of his hand appearing just ahead of it like a hologram, plain violet background. Animate this exact image as a smooth flat 2D motion-design animation. The character stays in place: no walking, no sliding, feet stay planted on the ground. Big, clear, readable movement of the arms, head and face only, with a little overshoot. Camera still. Keep EXACTLY the flat vector art style, crisp clean colour areas with sharp edges, the same face shape, eyes and skin colour in every frame; same number of arms, hands and fingers. No new objects, no text, no letters, no hands or people entering the frame, no colour bleeding, no morphing.",
+  "perso": true,
+  "w": 704,
+  "h": 1280,
+  "steps": 20,
+  "cfg": 5.0
+ },
+ "tcs17_04a": {
+  "image": "images/hfk2/tcs17_04a.jpg",
+  "prompt": "The two glowing hands slide toward each other and overlap, the stopwatch hand spins fast. Two glowing hand shapes, one blue hologram and one orange, sliding together and overlapping perfectly, a glowing stopwatch beside them, plain dark blue background. Animate this exact image as a smooth flat 2D motion-design animation: ONE clear main action as described. Smooth, readable, springy motion with a little overshoot. Camera nearly still. Keep EXACTLY the flat vector art style, colours, faces, skin colour and shapes of the input image in every frame; every character keeps the same number of arms and legs, attached to the body. Background figures keep their exact shape and colours. No new objects, no text, no letters, no hands or people entering the frame, no morphing, no colour change.",
+  "perso": false
+ },
+ "tcs17_05a": {
+  "image": "images/hfk2/tcs17_05a.jpg",
+  "prompt": "The brain mascot turns the big volume knob down and relaxes. the cute pink brain mascot from the brain reference (soft rounded pink folds, two dark round eyes, small smile, thin purple arms, small yellow bandage) turning down a big glowing volume knob with a calm smile, plain soft teal gradient background. Animate this exact image as a smooth flat 2D motion-design animation: ONE clear main action as described. Smooth, readable, springy motion with a little overshoot. Camera nearly still. Keep EXACTLY the flat vector art style, colours, faces, skin colour and shapes of the input image in every frame; every character keeps the same number of arms and legs, attached to the body. Background figures keep their exact shape and colours. No new objects, no text, no letters, no hands or people entering the frame, no morphing, no colour change.",
+  "perso": true
+ },
+ "tcs17_06a": {
+  "image": "images/hfk2/tcs17_06a.jpg",
+  "prompt": "The feather slides toward the boy's foot and he jumps in surprise. the boy sitting on a sofa with wide surprised eyes, a white feather coming from the edge of the frame toward his bare foot, cosy living room. Animate this exact image as a smooth flat 2D motion-design animation. The character stays in place: no walking, no sliding, feet stay planted on the ground. Big, clear, readable movement of the arms, head and face only, with a little overshoot. Camera still. Keep EXACTLY the flat vector art style, crisp clean colour areas with sharp edges, the same face shape, eyes and skin colour in every frame; same number of arms, hands and fingers. No new objects, no text, no letters, no hands or people entering the frame, no colour bleeding, no morphing.",
+  "perso": true,
+  "w": 704,
+  "h": 1280,
+  "steps": 20,
+  "cfg": 5.0
+ },
+ "tcs17_07a": {
+  "image": "images/hfk2/tcs17_07a.jpg",
+  "prompt": "The brain flashes yellow and bounces with surprise. the cute pink brain mascot from the brain reference (soft rounded pink folds, two dark round eyes, small smile, thin purple arms, small yellow bandage) with flashing yellow alarm lights and sparkles around it, eyes wide, plain violet background. Animate this exact image as a smooth flat 2D motion-design animation: ONE clear main action as described. Smooth, readable, springy motion with a little overshoot. Camera nearly still. Keep EXACTLY the flat vector art style, colours, faces, skin colour and shapes of the input image in every frame; every character keeps the same number of arms and legs, attached to the body. Background figures keep their exact shape and colours. No new objects, no text, no letters, no hands or people entering the frame, no morphing, no colour change.",
+  "perso": true
+ },
+ "tcs17_07b": {
+  "image": "images/hfk2/tcs17_07b.jpg",
+  "prompt": "The boy laughs and kicks his legs in the air. the boy curled up on a carpet laughing, eyes squeezed shut with joy, legs kicking, cosy living room. Animate this exact image as a smooth flat 2D motion-design animation. The character stays in place: no walking, no sliding, feet stay planted on the ground. Big, clear, readable movement of the arms, head and face only, with a little overshoot. Camera still. Keep EXACTLY the flat vector art style, crisp clean colour areas with sharp edges, the same face shape, eyes and skin colour in every frame; same number of arms, hands and fingers. No new objects, no text, no letters, no hands or people entering the frame, no colour bleeding, no morphing.",
+  "perso": true,
+  "w": 704,
+  "h": 1280,
+  "steps": 20,
+  "cfg": 5.0
+ },
+ "tcs17_08a": {
+  "image": "images/hfk2/tcs17_08a.jpg",
+  "prompt": "The glowing lines on his sleeves slowly fade and he smiles calmly. the boy standing calm in a sunny classroom wearing his hoodie, faint glowing lines on his sleeves slowly fading away. In the background, a few simple flat background people of medium size (never tiny), well separated, faces made only of two dot eyes, solid colours. Animate this exact image as a smooth flat 2D motion-design animation. The character stays in place: no walking, no sliding, feet stay planted on the ground. Big, clear, readable movement of the arms, head and face only, with a little overshoot. Camera still. Keep EXACTLY the flat vector art style, crisp clean colour areas with sharp edges, the same face shape, eyes and skin colour in every frame; same number of arms, hands and fingers. No new objects, no text, no letters, no hands or people entering the frame, no colour bleeding, no morphing.",
+  "perso": true,
+  "w": 704,
+  "h": 1280,
+  "steps": 20,
+  "cfg": 5.0
+ },
+ "tcs17_09a": {
+  "image": "images/hfk2/tcs17_09a.jpg",
+  "prompt": "The brain mascot winks and the boy laughs. the boy and the cute pink brain mascot from the brain reference (soft rounded pink folds, two dark round eyes, small smile, thin purple arms, small yellow bandage) side by side, the brain holding a small closed glowing book with a blank cover, warm orange gradient background with sparkles. Animate this exact image as a smooth flat 2D motion-design animation. The character stays in place: no walking, no sliding, feet stay planted on the ground. Big, clear, readable movement of the arms, head and face only, with a little overshoot. Camera still. Keep EXACTLY the flat vector art style, crisp clean colour areas with sharp edges, the same face shape, eyes and skin colour in every frame; same number of arms, hands and fingers. No new objects, no text, no letters, no hands or people entering the frame, no colour bleeding, no morphing.",
+  "perso": true,
+  "w": 704,
+  "h": 1280,
+  "steps": 20,
+  "cfg": 5.0
+ },
+ "tcs18_hA": {
+  "image": "images/hfk2/tcs18_hA.jpg",
+  "src": "ref_TCS18H",
+  "hook": true,
+  "perso": true,
+  "w": 704,
+  "h": 1280,
+  "steps": 20,
+  "cfg": 5.0,
+  "prompt": "The heart mascot beats fast and shakes, the pulse lines burst outward. the cute anatomical heart mascot from the heart reference (red heart with blue and red vessels on top, two dark round eyes, small smile, small yellow bandage) glowing, beating fast with a nervous blushing face, small pulse lines around it. Centered on a near-black deep navy background with a few tiny stars, nothing else in the frame, strong glow and light halo around the subject, empty space at the top third for a title. Animate this exact image as a lively opening shot: LOTS of lively motion at once - the main action is big, fast and expressive, the hair bounces, the eyes and eyebrows move, the background shapes swirl and drift, the glowing dots and sparkle stars float and twinkle, a gentle push-in of the camera. Keep EXACTLY the flat vector art style, colours, face, skin colour and shapes of the input image in every frame; same number of arms and fingers, attached to the body. No new objects, no text, no letters, no words, no hands entering the frame, no morphing, no colour change."
+ },
+ "tcs18_hB": {
+  "image": "images/hfk2/tcs18_hB.jpg",
+  "src": "tcs18_h2",
+  "hook": true,
+  "perso": true,
+  "w": 704,
+  "h": 1280,
+  "steps": 20,
+  "cfg": 5.0,
+  "prompt": "Red glowing waves rush upward from the heart and the pink-red cloud blooms and swirls. The same dark starry background as the first reference image: the cute anatomical heart mascot from the heart reference (red heart with blue and red vessels on top, two dark round eyes, small smile, small yellow bandage) sending glowing red waves upward, a big soft glowing pink-red blush cloud blooming above it. Centered on a near-black deep navy background with a few tiny stars, nothing else in the frame, strong glow and light halo around the subject, empty space at the top third for a title. Animate this exact image as a lively opening shot: LOTS of lively motion at once - the main action is big, fast and expressive, the hair bounces, the eyes and eyebrows move, the background shapes swirl and drift, the glowing dots and sparkle stars float and twinkle, a gentle push-in of the camera. Keep EXACTLY the flat vector art style, colours, face, skin colour and shapes of the input image in every frame; same number of arms and fingers, attached to the body. No new objects, no text, no letters, no words, no hands entering the frame, no morphing, no colour change."
+ },
+ "tcs18_01a": {
+  "image": "images/hfk2/tcs18_01a.jpg",
+  "prompt": "The woman stumbles forward with her arms flailing and the papers fly up. the woman stumbling in a bright laboratory, arms flailing, papers flying, colleagues in the background. In the background, a few simple flat background people of medium size (never tiny), well separated, faces made only of two dot eyes, solid colours. Animate this exact image as a smooth flat 2D motion-design animation. The character stays in place: no walking, no sliding, feet stay planted on the ground. Big, clear, readable movement of the arms, head and face only, with a little overshoot. Camera still. Keep EXACTLY the flat vector art style, crisp clean colour areas with sharp edges, the same face shape, eyes and skin colour in every frame; same number of arms, hands and fingers. No new objects, no text, no letters, no hands or people entering the frame, no colour bleeding, no morphing.",
+  "perso": true,
+  "w": 704,
+  "h": 1280,
+  "steps": 20,
+  "cfg": 5.0
+ },
+ "tcs18_01b": {
+  "image": "images/hfk2/tcs18_01b.jpg",
+  "prompt": "The woman blushes and covers her cheeks with her hands. the woman medium close-up, her cheeks bright red, embarrassed smile, plain soft pink background. Animate this exact image as a smooth flat 2D motion-design animation. The character stays in place: no walking, no sliding, feet stay planted on the ground. Big, clear, readable movement of the arms, head and face only, with a little overshoot. Camera still. Keep EXACTLY the flat vector art style, crisp clean colour areas with sharp edges, the same face shape, eyes and skin colour in every frame; same number of arms, hands and fingers. No new objects, no text, no letters, no hands or people entering the frame, no colour bleeding, no morphing.",
+  "perso": true,
+  "w": 704,
+  "h": 1280,
+  "steps": 20,
+  "cfg": 5.0
+ },
+ "tcs18_02a": {
+  "image": "images/hfk2/tcs18_02a.jpg",
+  "prompt": "The alarm light blinks and small orange droplets pop out of the brain. the cute pink brain mascot from the brain reference (soft rounded pink folds, two dark round eyes, small smile, thin purple arms, small yellow bandage) with a small red alarm light on top, releasing small glowing orange droplets, plain navy background. Animate this exact image as a smooth flat 2D motion-design animation: ONE clear main action as described. Smooth, readable, springy motion with a little overshoot. Camera nearly still. Keep EXACTLY the flat vector art style, colours, faces, skin colour and shapes of the input image in every frame; every character keeps the same number of arms and legs, attached to the body. Background figures keep their exact shape and colours. No new objects, no text, no letters, no hands or people entering the frame, no morphing, no colour change.",
+  "perso": true
+ },
+ "tcs18_03a": {
+  "image": "images/hfk2/tcs18_03a.jpg",
+  "prompt": "The orange droplets float quickly along the red river. Small glowing orange droplets riding a red river of blood through a stylised blood vessel tunnel, glowing. Animate this exact image as a smooth flat 2D motion-design animation: ONE clear main action as described. Smooth, readable, springy motion with a little overshoot. Camera nearly still. Keep EXACTLY the flat vector art style, colours, faces, skin colour and shapes of the input image in every frame; every character keeps the same number of arms and legs, attached to the body. Background figures keep their exact shape and colours. No new objects, no text, no letters, no hands or people entering the frame, no morphing, no colour change.",
+  "perso": false
+ },
+ "tcs18_04a": {
+  "image": "images/hfk2/tcs18_04a.jpg",
+  "prompt": "The red tubes swell wider and the red blood cells flow in. Stylised view under the skin: thin red blood vessel tubes widening, the cute red blood cell mascot from the red blood cell reference (red disc with a darker dip in the middle, smile, small arms, small yellow bandage) flowing in with many small red discs, soft pink background. Animate this exact image as a smooth flat 2D motion-design animation: ONE clear main action as described. Smooth, readable, springy motion with a little overshoot. Camera nearly still. Keep EXACTLY the flat vector art style, colours, faces, skin colour and shapes of the input image in every frame; every character keeps the same number of arms and legs, attached to the body. Background figures keep their exact shape and colours. No new objects, no text, no letters, no hands or people entering the frame, no morphing, no colour change.",
+  "perso": true
+ },
+ "tcs18_05a": {
+  "image": "images/hfk2/tcs18_05a.jpg",
+  "prompt": "Heat lines rise from her red cheeks and she fans her face with her hand. the woman medium shot, glowing warm red cheeks, small wavy heat lines rising from her cheeks, plain soft pink background. Animate this exact image as a smooth flat 2D motion-design animation. The character stays in place: no walking, no sliding, feet stay planted on the ground. Big, clear, readable movement of the arms, head and face only, with a little overshoot. Camera still. Keep EXACTLY the flat vector art style, crisp clean colour areas with sharp edges, the same face shape, eyes and skin colour in every frame; same number of arms, hands and fingers. No new objects, no text, no letters, no hands or people entering the frame, no colour bleeding, no morphing.",
+  "perso": true,
+  "w": 704,
+  "h": 1280,
+  "steps": 20,
+  "cfg": 5.0
+ },
+ "tcs18_06a": {
+  "image": "images/hfk2/tcs18_06a.jpg",
+  "prompt": "The left tube swells wider while the right tube squeezes thinner. Two stylised blood vessel tubes side by side, the left one wide and glowing red, the right one narrow and thin, plain dark violet background. Animate this exact image as a smooth flat 2D motion-design animation: ONE clear main action as described. Smooth, readable, springy motion with a little overshoot. Camera nearly still. Keep EXACTLY the flat vector art style, colours, faces, skin colour and shapes of the input image in every frame; every character keeps the same number of arms and legs, attached to the body. Background figures keep their exact shape and colours. No new objects, no text, no letters, no hands or people entering the frame, no morphing, no colour change.",
+  "perso": false
+ },
+ "tcs18_07a": {
+  "image": "images/hfk2/tcs18_07a.jpg",
+  "prompt": "Her cheeks blink bright red like a neon sign and she smiles, surprised. the woman with glowing neon-red cheeks like a light sign, sparkles around, plain dark navy background. Animate this exact image as a smooth flat 2D motion-design animation. The character stays in place: no walking, no sliding, feet stay planted on the ground. Big, clear, readable movement of the arms, head and face only, with a little overshoot. Camera still. Keep EXACTLY the flat vector art style, crisp clean colour areas with sharp edges, the same face shape, eyes and skin colour in every frame; same number of arms, hands and fingers. No new objects, no text, no letters, no hands or people entering the frame, no colour bleeding, no morphing.",
+  "perso": true,
+  "w": 704,
+  "h": 1280,
+  "steps": 20,
+  "cfg": 5.0
+ },
+ "tcs18_08a": {
+  "image": "images/hfk2/tcs18_08a.jpg",
+  "prompt": "The woman bows her head shyly and the fox smiles and nods. the woman with red cheeks bowing her head shyly in front of the small orange fox, who smiles and nods, sunny park. Animate this exact image as a smooth flat 2D motion-design animation. The character stays in place: no walking, no sliding, feet stay planted on the ground. Big, clear, readable movement of the arms, head and face only, with a little overshoot. Camera still. Keep EXACTLY the flat vector art style, crisp clean colour areas with sharp edges, the same face shape, eyes and skin colour in every frame; same number of arms, hands and fingers. No new objects, no text, no letters, no hands or people entering the frame, no colour bleeding, no morphing.",
+  "perso": true,
+  "w": 704,
+  "h": 1280,
+  "steps": 20,
+  "cfg": 5.0
+ },
+ "tcs18_09a": {
+  "image": "images/hfk2/tcs18_09a.jpg",
+  "prompt": "The woman smiles shyly and gives a thumbs up. the woman with red cheeks giving a shy thumbs up and a smile, plain warm orange gradient background with sparkles. Animate this exact image as a smooth flat 2D motion-design animation. The character stays in place: no walking, no sliding, feet stay planted on the ground. Big, clear, readable movement of the arms, head and face only, with a little overshoot. Camera still. Keep EXACTLY the flat vector art style, crisp clean colour areas with sharp edges, the same face shape, eyes and skin colour in every frame; same number of arms, hands and fingers. No new objects, no text, no letters, no hands or people entering the frame, no colour bleeding, no morphing.",
+  "perso": true,
+  "w": 704,
+  "h": 1280,
+  "steps": 20,
+  "cfg": 5.0
+ },
+ "tcs19_hA": {
+  "image": "images/hfk2/tcs19_hA.jpg",
+  "src": "ref_TCS19H",
+  "hook": true,
+  "perso": true,
+  "w": 704,
+  "h": 1280,
+  "steps": 20,
+  "cfg": 5.0,
+  "prompt": "The muscle rope stretches and twists, the tiny cracks flash brightly one after another. A single glowing red striped muscle fibre bundle like a thick rope, with tiny bright cracks glowing on it. Centered on a near-black deep navy background with a few tiny stars, nothing else in the frame, strong glow and light halo around the subject, empty space at the top third for a title. Animate this exact image as a lively opening shot: LOTS of lively motion at once - the main action is big, fast and expressive, the hair bounces, the eyes and eyebrows move, the background shapes swirl and drift, the glowing dots and sparkle stars float and twinkle, a gentle push-in of the camera. Keep EXACTLY the flat vector art style, colours, face, skin colour and shapes of the input image in every frame; same number of arms and fingers, attached to the body. No new objects, no text, no letters, no words, no hands entering the frame, no morphing, no colour change."
+ },
+ "tcs19_hB": {
+  "image": "images/hfk2/tcs19_hB.jpg",
+  "src": "tcs19_h2",
+  "hook": true,
+  "perso": true,
+  "w": 704,
+  "h": 1280,
+  "steps": 20,
+  "cfg": 5.0,
+  "prompt": "The white blood cell mascots hammer and weld the rope, bright sparks fly everywhere. The same dark starry background as the first reference image: Several the cute white blood cell mascot from the white blood cell reference (soft wavy white-lilac blob, brave smile, small arms, small yellow bandage) wearing tiny yellow hard hats repairing the glowing red striped muscle rope with tiny tools, sparks flying. Centered on a near-black deep navy background with a few tiny stars, nothing else in the frame, strong glow and light halo around the subject, empty space at the top third for a title. Animate this exact image as a lively opening shot: LOTS of lively motion at once - the main action is big, fast and expressive, the hair bounces, the eyes and eyebrows move, the background shapes swirl and drift, the glowing dots and sparkle stars float and twinkle, a gentle push-in of the camera. Keep EXACTLY the flat vector art style, colours, face, skin colour and shapes of the input image in every frame; same number of arms and fingers, attached to the body. No new objects, no text, no letters, no words, no hands entering the frame, no morphing, no colour change."
+ },
+ "tcs19_01a": {
+  "image": "images/hfk2/tcs19_01a.jpg",
+  "prompt": "The man curls the dumbbell up and down with effort. the man lifting a dumbbell in a bright gym, determined face, sweat drops. Animate this exact image as a smooth flat 2D motion-design animation. The character stays in place: no walking, no sliding, feet stay planted on the ground. Big, clear, readable movement of the arms, head and face only, with a little overshoot. Camera still. Keep EXACTLY the flat vector art style, crisp clean colour areas with sharp edges, the same face shape, eyes and skin colour in every frame; same number of arms, hands and fingers. No new objects, no text, no letters, no hands or people entering the frame, no colour bleeding, no morphing.",
+  "perso": true,
+  "w": 704,
+  "h": 1280,
+  "steps": 20,
+  "cfg": 5.0
+ },
+ "tcs19_01b": {
+  "image": "images/hfk2/tcs19_01b.jpg",
+  "prompt": "The man grimaces and slowly bends one stiff knee while gripping the railing. the man standing at the top of a staircase gripping the railing, grimacing with stiff legs, funny face, morning light. Animate this exact image as a smooth flat 2D motion-design animation. The character stays in place: no walking, no sliding, feet stay planted on the ground. Big, clear, readable movement of the arms, head and face only, with a little overshoot. Camera still. Keep EXACTLY the flat vector art style, crisp clean colour areas with sharp edges, the same face shape, eyes and skin colour in every frame; same number of arms, hands and fingers. No new objects, no text, no letters, no hands or people entering the frame, no colour bleeding, no morphing.",
+  "perso": true,
+  "w": 704,
+  "h": 1280,
+  "steps": 20,
+  "cfg": 5.0
+ },
+ "tcs19_02a": {
+  "image": "images/hfk2/tcs19_02a.jpg",
+  "prompt": "The green bubbles shrink and pop one by one as the stopwatch hand turns. Small glowing green bubbles fading away next to a glowing stopwatch, plain violet background. Animate this exact image as a smooth flat 2D motion-design animation: ONE clear main action as described. Smooth, readable, springy motion with a little overshoot. Camera nearly still. Keep EXACTLY the flat vector art style, colours, faces, skin colour and shapes of the input image in every frame; every character keeps the same number of arms and legs, attached to the body. Background figures keep their exact shape and colours. No new objects, no text, no letters, no hands or people entering the frame, no morphing, no colour change.",
+  "perso": false
+ },
+ "tcs19_03a": {
+  "image": "images/hfk2/tcs19_03a.jpg",
+  "prompt": "Tiny cracks flicker and glow on the red ropes. Stylised muscle fibres as glowing red striped ropes side by side, a few tiny bright cracks on them, plain dark navy background. Animate this exact image as a smooth flat 2D motion-design animation: ONE clear main action as described. Smooth, readable, springy motion with a little overshoot. Camera nearly still. Keep EXACTLY the flat vector art style, colours, faces, skin colour and shapes of the input image in every frame; every character keeps the same number of arms and legs, attached to the body. Background figures keep their exact shape and colours. No new objects, no text, no letters, no hands or people entering the frame, no morphing, no colour change.",
+  "perso": false
+ },
+ "tcs19_04a": {
+  "image": "images/hfk2/tcs19_04a.jpg",
+  "prompt": "The man slowly lowers the dumbbell with control, his arm trembling a little. the man slowly lowering a heavy dumbbell with control, arm tense, bright gym. Animate this exact image as a smooth flat 2D motion-design animation. The character stays in place: no walking, no sliding, feet stay planted on the ground. Big, clear, readable movement of the arms, head and face only, with a little overshoot. Camera still. Keep EXACTLY the flat vector art style, crisp clean colour areas with sharp edges, the same face shape, eyes and skin colour in every frame; same number of arms, hands and fingers. No new objects, no text, no letters, no hands or people entering the frame, no colour bleeding, no morphing.",
+  "perso": true,
+  "w": 704,
+  "h": 1280,
+  "steps": 20,
+  "cfg": 5.0
+ },
+ "tcs19_05a": {
+  "image": "images/hfk2/tcs19_05a.jpg",
+  "prompt": "The white blood cell mascots float forward through the tunnel and wave. Several the cute white blood cell mascot from the white blood cell reference (soft wavy white-lilac blob, brave smile, small arms, small yellow bandage) wearing tiny yellow hard hats floating through a red blood vessel tunnel, plain red-pink glow. Animate this exact image as a smooth flat 2D motion-design animation: ONE clear main action as described. Smooth, readable, springy motion with a little overshoot. Camera nearly still. Keep EXACTLY the flat vector art style, colours, faces, skin colour and shapes of the input image in every frame; every character keeps the same number of arms and legs, attached to the body. Background figures keep their exact shape and colours. No new objects, no text, no letters, no hands or people entering the frame, no morphing, no colour change.",
+  "perso": true
+ },
+ "tcs19_06a": {
+  "image": "images/hfk2/tcs19_06a.jpg",
+  "prompt": "The muscle rope pulses red while the mascots sweep. A glowing red striped muscle rope with a soft red glow around it, the cute white blood cell mascot from the white blood cell reference (soft wavy white-lilac blob, brave smile, small arms, small yellow bandage) sweeping it with tiny brooms. Animate this exact image as a smooth flat 2D motion-design animation: ONE clear main action as described. Smooth, readable, springy motion with a little overshoot. Camera nearly still. Keep EXACTLY the flat vector art style, colours, faces, skin colour and shapes of the input image in every frame; every character keeps the same number of arms and legs, attached to the body. Background figures keep their exact shape and colours. No new objects, no text, no letters, no hands or people entering the frame, no morphing, no colour change.",
+  "perso": true
+ },
+ "tcs19_06b": {
+  "image": "images/hfk2/tcs19_06b.jpg",
+  "prompt": "The man rubs his thigh and winces. the man sitting on a gym bench rubbing his sore thigh, wincing, bright gym. Animate this exact image as a smooth flat 2D motion-design animation. The character stays in place: no walking, no sliding, feet stay planted on the ground. Big, clear, readable movement of the arms, head and face only, with a little overshoot. Camera still. Keep EXACTLY the flat vector art style, crisp clean colour areas with sharp edges, the same face shape, eyes and skin colour in every frame; same number of arms, hands and fingers. No new objects, no text, no letters, no hands or people entering the frame, no colour bleeding, no morphing.",
+  "perso": true,
+  "w": 704,
+  "h": 1280,
+  "steps": 20,
+  "cfg": 5.0
+ },
+ "tcs19_07a": {
+  "image": "images/hfk2/tcs19_07a.jpg",
+  "prompt": "The red ropes grow thicker and sparkle. Glowing red striped muscle ropes growing thicker and shinier, sparkles around, plain violet background. Animate this exact image as a smooth flat 2D motion-design animation: ONE clear main action as described. Smooth, readable, springy motion with a little overshoot. Camera nearly still. Keep EXACTLY the flat vector art style, colours, faces, skin colour and shapes of the input image in every frame; every character keeps the same number of arms and legs, attached to the body. Background figures keep their exact shape and colours. No new objects, no text, no letters, no hands or people entering the frame, no morphing, no colour change.",
+  "perso": false
+ },
+ "tcs19_08a": {
+  "image": "images/hfk2/tcs19_08a.jpg",
+  "prompt": "The man lifts the dumbbell easily and smiles. the man lifting the same dumbbell easily with a big smile, bright gym. Animate this exact image as a smooth flat 2D motion-design animation. The character stays in place: no walking, no sliding, feet stay planted on the ground. Big, clear, readable movement of the arms, head and face only, with a little overshoot. Camera still. Keep EXACTLY the flat vector art style, crisp clean colour areas with sharp edges, the same face shape, eyes and skin colour in every frame; same number of arms, hands and fingers. No new objects, no text, no letters, no hands or people entering the frame, no colour bleeding, no morphing.",
+  "perso": true,
+  "w": 704,
+  "h": 1280,
+  "steps": 20,
+  "cfg": 5.0
+ },
+ "tcs19_09a": {
+  "image": "images/hfk2/tcs19_09a.jpg",
+  "prompt": "The man flexes his arm and the fox gives a thumbs up. the man flexing his arm proudly next to the small orange fox wearing a tiny yellow hard hat, sunny gym. Animate this exact image as a smooth flat 2D motion-design animation. The character stays in place: no walking, no sliding, feet stay planted on the ground. Big, clear, readable movement of the arms, head and face only, with a little overshoot. Camera still. Keep EXACTLY the flat vector art style, crisp clean colour areas with sharp edges, the same face shape, eyes and skin colour in every frame; same number of arms, hands and fingers. No new objects, no text, no letters, no hands or people entering the frame, no colour bleeding, no morphing.",
+  "perso": true,
+  "w": 704,
+  "h": 1280,
+  "steps": 20,
+  "cfg": 5.0
+ },
+ "tcs20_hA": {
+  "image": "images/hfk2/tcs20_hA.jpg",
+  "src": "ref_TCS20H",
+  "hook": true,
+  "perso": true,
+  "w": 704,
+  "h": 1280,
+  "steps": 20,
+  "cfg": 5.0,
+  "prompt": "The snowflake spins fast, frost sparkles burst out around it. A single big glowing ice-blue snowflake, frosty sparkles around it. Centered on a near-black deep navy background with a few tiny stars, nothing else in the frame, strong glow and light halo around the subject, empty space at the top third for a title. Animate this exact image as a lively opening shot: LOTS of lively motion at once - the main action is big, fast and expressive, the hair bounces, the eyes and eyebrows move, the background shapes swirl and drift, the glowing dots and sparkle stars float and twinkle, a gentle push-in of the camera. Keep EXACTLY the flat vector art style, colours, face, skin colour and shapes of the input image in every frame; same number of arms and fingers, attached to the body. No new objects, no text, no letters, no words, no hands entering the frame, no morphing, no colour change."
+ },
+ "tcs20_hB": {
+  "image": "images/hfk2/tcs20_hB.jpg",
+  "src": "tcs20_h2",
+  "hook": true,
+  "perso": true,
+  "w": 704,
+  "h": 1280,
+  "steps": 20,
+  "cfg": 5.0,
+  "prompt": "The snowflake melts into the big shiny droplet, which wobbles and drips down. The same dark starry background as the first reference image: The glowing snowflake melting into a big shiny water droplet, small drops falling below it. Centered on a near-black deep navy background with a few tiny stars, nothing else in the frame, strong glow and light halo around the subject, empty space at the top third for a title. Animate this exact image as a lively opening shot: LOTS of lively motion at once - the main action is big, fast and expressive, the hair bounces, the eyes and eyebrows move, the background shapes swirl and drift, the glowing dots and sparkle stars float and twinkle, a gentle push-in of the camera. Keep EXACTLY the flat vector art style, colours, face, skin colour and shapes of the input image in every frame; same number of arms and fingers, attached to the body. No new objects, no text, no letters, no words, no hands entering the frame, no morphing, no colour change."
+ },
+ "tcs20_01a": {
+  "image": "images/hfk2/tcs20_01a.jpg",
+  "prompt": "The toddler sniffs and wipes his nose with his mitten as snowflakes fall. the toddler outside on a snowy street in a warm scarf and hat, red runny nose, sniffing, snowflakes falling. Animate this exact image as a smooth flat 2D motion-design animation. The character stays in place: no walking, no sliding, feet stay planted on the ground. Big, clear, readable movement of the arms, head and face only, with a little overshoot. Camera still. Keep EXACTLY the flat vector art style, crisp clean colour areas with sharp edges, the same face shape, eyes and skin colour in every frame; same number of arms, hands and fingers. No new objects, no text, no letters, no hands or people entering the frame, no colour bleeding, no morphing.",
+  "perso": true,
+  "w": 704,
+  "h": 1280,
+  "steps": 20,
+  "cfg": 5.0
+ },
+ "tcs20_02a": {
+  "image": "images/hfk2/tcs20_02a.jpg",
+  "prompt": "The toddler smiles and gives a thumbs up as snow falls. the toddler with a red nose giving a happy thumbs up, snowy park, snowflakes falling. Animate this exact image as a smooth flat 2D motion-design animation. The character stays in place: no walking, no sliding, feet stay planted on the ground. Big, clear, readable movement of the arms, head and face only, with a little overshoot. Camera still. Keep EXACTLY the flat vector art style, crisp clean colour areas with sharp edges, the same face shape, eyes and skin colour in every frame; same number of arms, hands and fingers. No new objects, no text, no letters, no hands or people entering the frame, no colour bleeding, no morphing.",
+  "perso": true,
+  "w": 704,
+  "h": 1280,
+  "steps": 20,
+  "cfg": 5.0
+ },
+ "tcs20_03a": {
+  "image": "images/hfk2/tcs20_03a.jpg",
+  "prompt": "Blue air streams flow in and turn orange as they move down to the lungs. Stylised side view of a cartoon nose with cold blue air streams entering and turning warm orange as they flow down toward a pair of pink lungs, plain navy background. Animate this exact image as a smooth flat 2D motion-design animation: ONE clear main action as described. Smooth, readable, springy motion with a little overshoot. Camera nearly still. Keep EXACTLY the flat vector art style, colours, faces, skin colour and shapes of the input image in every frame; every character keeps the same number of arms and legs, attached to the body. Background figures keep their exact shape and colours. No new objects, no text, no letters, no hands or people entering the frame, no morphing, no colour change.",
+  "perso": false
+ },
+ "tcs20_04a": {
+  "image": "images/hfk2/tcs20_04a.jpg",
+  "prompt": "Clear droplets multiply quickly on the walls. Stylised inside of a cartoon nose with many clear shiny droplets multiplying on its walls, plain teal background. Animate this exact image as a smooth flat 2D motion-design animation: ONE clear main action as described. Smooth, readable, springy motion with a little overshoot. Camera nearly still. Keep EXACTLY the flat vector art style, colours, faces, skin colour and shapes of the input image in every frame; every character keeps the same number of arms and legs, attached to the body. Background figures keep their exact shape and colours. No new objects, no text, no letters, no hands or people entering the frame, no morphing, no colour change.",
+  "perso": false
+ },
+ "tcs20_05a": {
+  "image": "images/hfk2/tcs20_05a.jpg",
+  "prompt": "The toddler breathes out and the white vapour cloud curls and drifts. the toddler in a warm scarf breathing out a small cloud of white vapour in cold air, snowy background. Animate this exact image as a smooth flat 2D motion-design animation. The character stays in place: no walking, no sliding, feet stay planted on the ground. Big, clear, readable movement of the arms, head and face only, with a little overshoot. Camera still. Keep EXACTLY the flat vector art style, crisp clean colour areas with sharp edges, the same face shape, eyes and skin colour in every frame; same number of arms, hands and fingers. No new objects, no text, no letters, no hands or people entering the frame, no colour bleeding, no morphing.",
+  "perso": true,
+  "w": 704,
+  "h": 1280,
+  "steps": 20,
+  "cfg": 5.0
+ },
+ "tcs20_06a": {
+  "image": "images/hfk2/tcs20_06a.jpg",
+  "prompt": "Fog spreads on the glass and small droplets slide down. A cold window glass with fog spreading and small droplets sliding down, cosy blue light. Animate this exact image as a smooth flat 2D motion-design animation: ONE clear main action as described. Smooth, readable, springy motion with a little overshoot. Camera nearly still. Keep EXACTLY the flat vector art style, colours, faces, skin colour and shapes of the input image in every frame; every character keeps the same number of arms and legs, attached to the body. Background figures keep their exact shape and colours. No new objects, no text, no letters, no hands or people entering the frame, no morphing, no colour change.",
+  "perso": false
+ },
+ "tcs20_07a": {
+  "image": "images/hfk2/tcs20_07a.jpg",
+  "prompt": "The drop at the tip of his nose slowly grows and wobbles while he looks at it cross-eyed. the toddler cross-eyed looking at a single shiny drop at the tip of his nose, funny face, snowy background. Animate this exact image as a smooth flat 2D motion-design animation. The character stays in place: no walking, no sliding, feet stay planted on the ground. Big, clear, readable movement of the arms, head and face only, with a little overshoot. Camera still. Keep EXACTLY the flat vector art style, crisp clean colour areas with sharp edges, the same face shape, eyes and skin colour in every frame; same number of arms, hands and fingers. No new objects, no text, no letters, no hands or people entering the frame, no colour bleeding, no morphing.",
+  "perso": true,
+  "w": 704,
+  "h": 1280,
+  "steps": 20,
+  "cfg": 5.0
+ },
+ "tcs20_08a": {
+  "image": "images/hfk2/tcs20_08a.jpg",
+  "prompt": "The toddler laughs and sniffs, snowflakes swirling around. the toddler sitting on a small red sled on a snowy hill, red runny nose, laughing. Animate this exact image as a smooth flat 2D motion-design animation. The character stays in place: no walking, no sliding, feet stay planted on the ground. Big, clear, readable movement of the arms, head and face only, with a little overshoot. Camera still. Keep EXACTLY the flat vector art style, crisp clean colour areas with sharp edges, the same face shape, eyes and skin colour in every frame; same number of arms, hands and fingers. No new objects, no text, no letters, no hands or people entering the frame, no colour bleeding, no morphing.",
+  "perso": true,
+  "w": 704,
+  "h": 1280,
+  "steps": 20,
+  "cfg": 5.0
+ },
+ "tcs20_09a": {
+  "image": "images/hfk2/tcs20_09a.jpg",
+  "prompt": "The fox hands over the tissue box and the toddler wipes his nose and smiles. the toddler holding a tissue with a big smile while the small orange fox hands him a tissue box, cosy warm room. Animate this exact image as a smooth flat 2D motion-design animation. The character stays in place: no walking, no sliding, feet stay planted on the ground. Big, clear, readable movement of the arms, head and face only, with a little overshoot. Camera still. Keep EXACTLY the flat vector art style, crisp clean colour areas with sharp edges, the same face shape, eyes and skin colour in every frame; same number of arms, hands and fingers. No new objects, no text, no letters, no hands or people entering the frame, no colour bleeding, no morphing.",
+  "perso": true,
+  "w": 704,
+  "h": 1280,
+  "steps": 20,
+  "cfg": 5.0
+ },
+ "tcs21_hA": {
+  "image": "images/hfk2/tcs21_hA.jpg",
+  "src": "ref_TCS21H",
+  "hook": true,
+  "perso": true,
+  "w": 704,
+  "h": 1280,
+  "steps": 20,
+  "cfg": 5.0,
+  "prompt": "The thermometer shivers, frost crystals spread over it and the level drops. A glowing ice-blue cartoon thermometer with its level dropping low, frost crystals around it. Centered on a near-black deep navy background with a few tiny stars, nothing else in the frame, strong glow and light halo around the subject, empty space at the top third for a title. Animate this exact image as a lively opening shot: LOTS of lively motion at once - the main action is big, fast and expressive, the hair bounces, the eyes and eyebrows move, the background shapes swirl and drift, the glowing dots and sparkle stars float and twinkle, a gentle push-in of the camera. Keep EXACTLY the flat vector art style, colours, face, skin colour and shapes of the input image in every frame; same number of arms and fingers, attached to the body. No new objects, no text, no letters, no words, no hands entering the frame, no morphing, no colour change."
+ },
+ "tcs21_hB": {
+  "image": "images/hfk2/tcs21_hB.jpg",
+  "src": "tcs21_h2",
+  "hook": true,
+  "perso": true,
+  "w": 704,
+  "h": 1280,
+  "steps": 20,
+  "cfg": 5.0,
+  "prompt": "Orange flames swirl around the thermometer and the level shoots up. The same dark starry background as the first reference image: The same cartoon thermometer surrounded by glowing orange warm flames, its level climbing back up. Centered on a near-black deep navy background with a few tiny stars, nothing else in the frame, strong glow and light halo around the subject, empty space at the top third for a title. Animate this exact image as a lively opening shot: LOTS of lively motion at once - the main action is big, fast and expressive, the hair bounces, the eyes and eyebrows move, the background shapes swirl and drift, the glowing dots and sparkle stars float and twinkle, a gentle push-in of the camera. Keep EXACTLY the flat vector art style, colours, face, skin colour and shapes of the input image in every frame; same number of arms and fingers, attached to the body. No new objects, no text, no letters, no words, no hands entering the frame, no morphing, no colour change."
+ },
+ "tcs21_01a": {
+  "image": "images/hfk2/tcs21_01a.jpg",
+  "prompt": "The boy shivers hard in his towel and his teeth chatter. the boy wrapped in a towel next to an outdoor swimming pool, wet hair, shivering, wind blowing leaves. Animate this exact image as a smooth flat 2D motion-design animation. The character stays in place: no walking, no sliding, feet stay planted on the ground. Big, clear, readable movement of the arms, head and face only, with a little overshoot. Camera still. Keep EXACTLY the flat vector art style, crisp clean colour areas with sharp edges, the same face shape, eyes and skin colour in every frame; same number of arms, hands and fingers. No new objects, no text, no letters, no hands or people entering the frame, no colour bleeding, no morphing.",
+  "perso": true,
+  "w": 704,
+  "h": 1280,
+  "steps": 20,
+  "cfg": 5.0
+ },
+ "tcs21_02a": {
+  "image": "images/hfk2/tcs21_02a.jpg",
+  "prompt": "The boy presses the big red button and it flashes. the boy wrapped in a towel pressing a big glowing red round button, plain dark blue background. Animate this exact image as a smooth flat 2D motion-design animation. The character stays in place: no walking, no sliding, feet stay planted on the ground. Big, clear, readable movement of the arms, head and face only, with a little overshoot. Camera still. Keep EXACTLY the flat vector art style, crisp clean colour areas with sharp edges, the same face shape, eyes and skin colour in every frame; same number of arms, hands and fingers. No new objects, no text, no letters, no hands or people entering the frame, no colour bleeding, no morphing.",
+  "perso": true,
+  "w": 704,
+  "h": 1280,
+  "steps": 20,
+  "cfg": 5.0
+ },
+ "tcs21_03a": {
+  "image": "images/hfk2/tcs21_03a.jpg",
+  "prompt": "The thermostat needle wobbles in the green zone and the brain watches carefully. the cute pink brain mascot from the brain reference (soft rounded pink folds, two dark round eyes, small smile, thin purple arms, small yellow bandage) with a small glowing round thermostat dial on its side, the needle in a green zone, plain navy background. Animate this exact image as a smooth flat 2D motion-design animation: ONE clear main action as described. Smooth, readable, springy motion with a little overshoot. Camera nearly still. Keep EXACTLY the flat vector art style, colours, faces, skin colour and shapes of the input image in every frame; every character keeps the same number of arms and legs, attached to the body. Background figures keep their exact shape and colours. No new objects, no text, no letters, no hands or people entering the frame, no morphing, no colour change.",
+  "perso": true
+ },
+ "tcs21_04a": {
+  "image": "images/hfk2/tcs21_04a.jpg",
+  "prompt": "The needle drops into blue and a glowing signal shoots down. the cute pink brain mascot from the brain reference (soft rounded pink folds, two dark round eyes, small smile, thin purple arms, small yellow bandage) with its thermostat needle dropping into the blue zone, a glowing blue signal shooting down along a nerve line, plain dark background. Animate this exact image as a smooth flat 2D motion-design animation: ONE clear main action as described. Smooth, readable, springy motion with a little overshoot. Camera nearly still. Keep EXACTLY the flat vector art style, colours, faces, skin colour and shapes of the input image in every frame; every character keeps the same number of arms and legs, attached to the body. Background figures keep their exact shape and colours. No new objects, no text, no letters, no hands or people entering the frame, no morphing, no colour change.",
+  "perso": true
+ },
+ "tcs21_04b": {
+  "image": "images/hfk2/tcs21_04b.jpg",
+  "prompt": "The neuron mascot passes a bright spark along its tail. the cute blue neuron mascot from the neuron reference (round blue body with branching arms, glowing tips, a long tail with yellow segments, small yellow bandage) passing a bright blue spark along its tail, plain violet background. Animate this exact image as a smooth flat 2D motion-design animation: ONE clear main action as described. Smooth, readable, springy motion with a little overshoot. Camera nearly still. Keep EXACTLY the flat vector art style, colours, faces, skin colour and shapes of the input image in every frame; every character keeps the same number of arms and legs, attached to the body. Background figures keep their exact shape and colours. No new objects, no text, no letters, no hands or people entering the frame, no morphing, no colour change.",
+  "perso": true
+ },
+ "tcs21_05a": {
+  "image": "images/hfk2/tcs21_05a.jpg",
+  "prompt": "The red ropes vibrate quickly back and forth. Stylised muscle as glowing red striped ropes vibrating fast with motion lines, plain dark navy background. Animate this exact image as a smooth flat 2D motion-design animation: ONE clear main action as described. Smooth, readable, springy motion with a little overshoot. Camera nearly still. Keep EXACTLY the flat vector art style, colours, faces, skin colour and shapes of the input image in every frame; every character keeps the same number of arms and legs, attached to the body. Background figures keep their exact shape and colours. No new objects, no text, no letters, no hands or people entering the frame, no morphing, no colour change.",
+  "perso": false
+ },
+ "tcs21_06a": {
+  "image": "images/hfk2/tcs21_06a.jpg",
+  "prompt": "Warm orange waves pulse out of the muscle rope. A glowing red striped muscle rope emitting warm orange heat waves and small sparks, plain violet background. Animate this exact image as a smooth flat 2D motion-design animation: ONE clear main action as described. Smooth, readable, springy motion with a little overshoot. Camera nearly still. Keep EXACTLY the flat vector art style, colours, faces, skin colour and shapes of the input image in every frame; every character keeps the same number of arms and legs, attached to the body. Background figures keep their exact shape and colours. No new objects, no text, no letters, no hands or people entering the frame, no morphing, no colour change.",
+  "perso": false
+ },
+ "tcs21_07a": {
+  "image": "images/hfk2/tcs21_07a.jpg",
+  "prompt": "The gauge fills from blue to orange and the boy smiles. A tall glowing gauge bar filling from blue to orange next to the boy wrapped in a towel, plain soft violet background. Animate this exact image as a smooth flat 2D motion-design animation. The character stays in place: no walking, no sliding, feet stay planted on the ground. Big, clear, readable movement of the arms, head and face only, with a little overshoot. Camera still. Keep EXACTLY the flat vector art style, crisp clean colour areas with sharp edges, the same face shape, eyes and skin colour in every frame; same number of arms, hands and fingers. No new objects, no text, no letters, no hands or people entering the frame, no colour bleeding, no morphing.",
+  "perso": true,
+  "w": 704,
+  "h": 1280,
+  "steps": 20,
+  "cfg": 5.0
+ },
+ "tcs21_08a": {
+  "image": "images/hfk2/tcs21_08a.jpg",
+  "prompt": "The boy's teeth chatter quickly and his jaw shakes. the boy medium close-up, teeth chattering with a funny face, small motion lines around his jaw, snowy blue background. Animate this exact image as a smooth flat 2D motion-design animation. The character stays in place: no walking, no sliding, feet stay planted on the ground. Big, clear, readable movement of the arms, head and face only, with a little overshoot. Camera still. Keep EXACTLY the flat vector art style, crisp clean colour areas with sharp edges, the same face shape, eyes and skin colour in every frame; same number of arms, hands and fingers. No new objects, no text, no letters, no hands or people entering the frame, no colour bleeding, no morphing.",
+  "perso": true,
+  "w": 704,
+  "h": 1280,
+  "steps": 20,
+  "cfg": 5.0
+ },
+ "tcs21_08b": {
+  "image": "images/hfk2/tcs21_08b.jpg",
+  "prompt": "The fox shivers and its teeth chatter. the small orange fox wrapped in a tiny scarf, shivering, snow around. Animate this exact image as a smooth flat 2D motion-design animation: ONE clear main action as described. Smooth, readable, springy motion with a little overshoot. Camera nearly still. Keep EXACTLY the flat vector art style, colours, faces, skin colour and shapes of the input image in every frame; every character keeps the same number of arms and legs, attached to the body. Background figures keep their exact shape and colours. No new objects, no text, no letters, no hands or people entering the frame, no morphing, no colour change.",
+  "perso": true
+ },
+ "tcs21_09a": {
+  "image": "images/hfk2/tcs21_09a.jpg",
+  "prompt": "The boy snuggles in the blanket and smiles as steam rises from the mug. the boy wrapped in a warm blanket holding a steaming mug, smiling, warm orange light. Animate this exact image as a smooth flat 2D motion-design animation. The character stays in place: no walking, no sliding, feet stay planted on the ground. Big, clear, readable movement of the arms, head and face only, with a little overshoot. Camera still. Keep EXACTLY the flat vector art style, crisp clean colour areas with sharp edges, the same face shape, eyes and skin colour in every frame; same number of arms, hands and fingers. No new objects, no text, no letters, no hands or people entering the frame, no colour bleeding, no morphing.",
+  "perso": true,
+  "w": 704,
+  "h": 1280,
+  "steps": 20,
+  "cfg": 5.0
+ }
+}

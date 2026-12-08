@@ -3,8 +3,7 @@ on:
   push:
     paths: ['scripts/kaggle_kernel.py']
   workflow_dispatch:
-  schedule:
-    - cron: '23 */3 * * *'
+  # schedule désactivé (8/12) : le 14B (kaggle-wan14) traite maintenant la file hfk3
 permissions:
   contents: write
 concurrency: {group: kaggle, cancel-in-progress: false}

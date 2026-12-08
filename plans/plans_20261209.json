@@ -1,0 +1,345 @@
+{
+ "tcs17": {
+  "hook": [
+   "tcsp/ref_TCS17H.jpg",
+   "tcsp/tcs17_h2.jpg"
+  ],
+  "lines": [
+   [
+    [
+     "tcsp/tcs17_01a.jpg",
+     "Rien"
+    ],
+    [
+     "tcsp/tcs17_01b.jpg",
+     null
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs17_02a.jpg",
+     "Cervelet"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs17_03a.jpg",
+     "1 Copie"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs17_04a.jpg",
+     "2 Comparaison"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs17_05a.jpg",
+     "3 Volume bas"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs17_06a.jpg",
+     "Surprise"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs17_07a.jpg",
+     null
+    ],
+    [
+     "tcsp/tcs17_07b.jpg",
+     "Fou rire"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs17_08a.jpg",
+     "Ignoré"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs17_09a.jpg",
+     null
+    ]
+   ]
+  ],
+  "hook_style": "k"
+ },
+ "tcs18": {
+  "hook": [
+   "tcsp/ref_TCS18H.jpg",
+   "tcsp/tcs18_h2.jpg"
+  ],
+  "lines": [
+   [
+    [
+     "tcsp/tcs18_01a.jpg",
+     "Oups !"
+    ],
+    [
+     "tcsp/tcs18_01b.jpg",
+     null
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs18_02a.jpg",
+     "1 Adrénaline"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs18_03a.jpg",
+     "2 Dans le sang"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs18_04a.jpg",
+     "3 Vaisseaux larges"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs18_05a.jpg",
+     "Joues chaudes"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs18_06a.jpg",
+     "Ailleurs : serrés"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs18_07a.jpg",
+     "Panneau lumineux"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs18_08a.jpg",
+     "Pardon"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs18_09a.jpg",
+     null
+    ]
+   ]
+  ],
+  "hook_style": "k"
+ },
+ "tcs19": {
+  "hook": [
+   "tcsp/ref_TCS19H.jpg",
+   "tcsp/tcs19_h2.jpg"
+  ],
+  "lines": [
+   [
+    [
+     "tcsp/tcs19_01a.jpg",
+     "Hier"
+    ],
+    [
+     "tcsp/tcs19_01b.jpg",
+     "Ce matin"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs19_02a.jpg",
+     "Pas l'acide"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs19_03a.jpg",
+     "1 Micro-fissures"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs19_04a.jpg",
+     "En freinant"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs19_05a.jpg",
+     "2 Réparation"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs19_06a.jpg",
+     "3 Nettoyage"
+    ],
+    [
+     "tcsp/tcs19_06b.jpg",
+     null
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs19_07a.jpg",
+     "Plus solide"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs19_08a.jpg",
+     "1 semaine après"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs19_09a.jpg",
+     null
+    ]
+   ]
+  ],
+  "hook_style": "k"
+ },
+ "tcs20": {
+  "hook": [
+   "tcsp/ref_TCS20H.jpg",
+   "tcsp/tcs20_h2.jpg"
+  ],
+  "lines": [
+   [
+    [
+     "tcsp/tcs20_01a.jpg",
+     "0 °C"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs20_02a.jpg",
+     "Pas malade"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs20_03a.jpg",
+     "1 Chauffage"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs20_04a.jpg",
+     "2 Mode turbo"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs20_05a.jpg",
+     "3 Vapeur"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs20_06a.jpg",
+     "Comme la buée"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs20_07a.jpg",
+     null
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs20_08a.jpg",
+     "Rhinite du skieur"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs20_09a.jpg",
+     null
+    ]
+   ]
+  ],
+  "hook_style": "k"
+ },
+ "tcs21": {
+  "hook": [
+   "tcsp/ref_TCS21H.jpg",
+   "tcsp/tcs21_h2.jpg"
+  ],
+  "lines": [
+   [
+    [
+     "tcsp/tcs21_01a.jpg",
+     "Brrr"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs21_02a.jpg",
+     "Chauffage d'urgence"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs21_03a.jpg",
+     "37 °C"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs21_04a.jpg",
+     "1 L'ordre"
+    ],
+    [
+     "tcsp/tcs21_04b.jpg",
+     null
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs21_05a.jpg",
+     "2 Contractions"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs21_06a.jpg",
+     "3 Chaleur"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs21_07a.jpg",
+     "Plus de chaleur"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs21_08a.jpg",
+     "Clac clac"
+    ],
+    [
+     "tcsp/tcs21_08b.jpg",
+     null
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs21_09a.jpg",
+     null
+    ]
+   ]
+  ],
+  "hook_style": "k"
+ }
+}

@@ -14,3 +14,8 @@
 - 20261207 tcs14 : plus grand le matin que le soir
 - 20261207k tcs15 : la tête qui tourne (oreille interne)
 - 20261208t tcs16 : pourquoi on a faim (ghréline, estomac, cerveau)
+- 20261209 tcs17 : pourquoi on ne peut pas se chatouiller soi-même (cervelet, prédiction)
+- 20261209 tcs18 : pourquoi on rougit (adrénaline, vaisseaux du visage)
+- 20261209 tcs19 : les courbatures après le sport (micro-fissures, réparation)
+- 20261209 tcs20 : le nez qui coule quand il fait froid (mucus, condensation)
+- 20261209 tcs21 : pourquoi on grelotte quand on a froid (thermostat, muscles, chaleur)

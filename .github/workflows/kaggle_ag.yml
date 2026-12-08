@@ -21,7 +21,7 @@ jobs:
           KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
           KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
           KAGGLE_OWNER: tktpas4
-          KAGGLE_ONLY: hfk3ag
+          KAGGLE_ONLY: hfk3
           KAGGLE_SLUG: tcs-wan14
           KAGGLE_KERNEL: scripts/kaggle_kernel_w14.py
           SKIP_WAIT: '1'

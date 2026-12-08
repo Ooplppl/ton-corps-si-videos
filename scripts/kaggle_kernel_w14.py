@@ -77,7 +77,7 @@ def run(j):
         img = Image.open(fi).convert('RGB').resize((448, 784), Image.LANCZOS)
         pe, ne = EMB[j['out']]
         kw = dict(negative_prompt_embeds=ne.to('cuda')) if CFG > 1 else {}
-        fr = p(image=img, prompt_embeds=pe.to('cuda'), width=448, height=784, num_frames=j.get('frames', 81), num_inference_steps=j.get('steps', STEPS), guidance_scale=CFG, guidance_scale_2=CFG2,
+        fr = p(image=img, prompt_embeds=pe.to('cuda'), width=448, height=784, num_frames=j.get('frames14', 65), num_inference_steps=j.get('steps14', STEPS), guidance_scale=CFG, guidance_scale_2=CFG2,
                   generator=torch.Generator().manual_seed(7), **kw).frames[0]
         d = f"/tmp/fr_{j['out']}"; os.makedirs(d, exist_ok=True)
         for f in os.listdir(d): os.remove(f'{d}/{f}')

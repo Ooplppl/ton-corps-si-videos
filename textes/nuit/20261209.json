@@ -1,0 +1,497 @@
+[
+ {
+  "sujet": "pourquoi on ne peut pas se chatouiller soi-même (cervelet, prédiction)",
+  "titre": "Pourquoi tu ne peux pas te chatouiller ?",
+  "hero": "C3",
+  "hook_style": "k",
+  "description": "Ton cerveau prévoit chacun de tes gestes, et c'est pour ça que tes propres chatouilles ne marchent pas. Voici le rôle secret du cervelet. #corpshumain #science #shorts #cerveau",
+  "voice": [
+   "Pourquoi tu ne peux pas te chatouiller toi-même ?",
+   "Essaie : passe tes doigts sous ton pied. Rien. Mais si ton copain le fait, tu hurles de rire.",
+   "Le secret se cache à l'arrière de ton crâne, dans une petite zone du cerveau : le cervelet.",
+   "Chaque fois que tu bouges, ton cerveau prépare une copie du mouvement, comme un plan.",
+   "Le cervelet compare ce plan avec ce que ta peau ressent vraiment, en quelques millièmes de seconde.",
+   "Si les deux sont identiques, il baisse le volume : ce n'est que toi, aucun danger.",
+   "Mais quand quelqu'un d'autre te chatouille, la sensation est une surprise totale.",
+   "Ton cerveau ne peut pas la prévoir, alors il réagit à fond : tu te tortilles et tu éclates de rire.",
+   "C'est aussi pour ça que tu ne sens presque plus tes vêtements de la journée : ton cerveau les ignore.",
+   "Bref, impossible de te surprendre toi-même. Ton cerveau a toujours le scénario en avance."
+  ],
+  "hook": [
+   "A single glowing white feather floating and swaying, soft sparkles around it. Centered on a near-black deep navy background with a few tiny stars, nothing else in the frame, strong glow and light halo around the subject, empty space at the top third for a title.",
+   "The same dark starry background as the first reference image: {BRAIN} holding up a small glowing round shield, the white feather bouncing off the shield, the brain looks proud. Centered on a near-black deep navy background with a few tiny stars, nothing else in the frame, strong glow and light halo around the subject, empty space at the top third for a title."
+  ],
+  "hook_motion": [
+   "The glowing feather swirls and spins in big loops, sparkles trail behind it.",
+   "The feather swoops at the brain and bounces off the shield, the brain grins proudly."
+  ],
+  "L": [
+   [
+    [
+     "{BOY} sitting on a carpet in a cosy living room, tickling the sole of his own bare foot with his fingers, bored face.",
+     "Rien",
+     "The boy wiggles his fingers under his own foot and shrugs, bored."
+    ],
+    [
+     "{BOY} on a sofa laughing hard while {FOX} tickles his bare foot with a white feather, cosy living room.",
+     null,
+     "The boy laughs and wriggles while the fox tickles his foot with the feather."
+    ]
+   ],
+   [
+    [
+     "{BRAIN} with only its lower back part glowing bright cyan, plain navy background with sparkles.",
+     "Cervelet",
+     "The small back part of the brain pulses with cyan light."
+    ]
+   ],
+   [
+    [
+     "{BOY} raising one hand, a glowing translucent blue copy of his hand appearing just ahead of it like a hologram, plain violet background.",
+     "1 Copie",
+     "The boy slowly raises his hand and the glowing blue copy moves just ahead of it."
+    ]
+   ],
+   [
+    [
+     "Two glowing hand shapes, one blue hologram and one orange, sliding together and overlapping perfectly, a glowing stopwatch beside them, plain dark blue background.",
+     "2 Comparaison",
+     "The two glowing hands slide toward each other and overlap, the stopwatch hand spins fast."
+    ]
+   ],
+   [
+    [
+     "{BRAIN} turning down a big glowing volume knob with a calm smile, plain soft teal gradient background.",
+     "3 Volume bas",
+     "The brain mascot turns the big volume knob down and relaxes."
+    ]
+   ],
+   [
+    [
+     "{BOY} sitting on a sofa with wide surprised eyes, a white feather coming from the edge of the frame toward his bare foot, cosy living room.",
+     "Surprise",
+     "The feather slides toward the boy's foot and he jumps in surprise."
+    ]
+   ],
+   [
+    [
+     "{BRAIN} with flashing yellow alarm lights and sparkles around it, eyes wide, plain violet background.",
+     null,
+     "The brain flashes yellow and bounces with surprise."
+    ],
+    [
+     "{BOY} curled up on a carpet laughing, eyes squeezed shut with joy, legs kicking, cosy living room.",
+     "Fou rire",
+     "The boy laughs and kicks his legs in the air."
+    ]
+   ],
+   [
+    [
+     "{BOY} standing calm in a sunny classroom wearing his hoodie, faint glowing lines on his sleeves slowly fading away.{CROWD}",
+     "Ignoré",
+     "The glowing lines on his sleeves slowly fade and he smiles calmly."
+    ]
+   ],
+   [
+    [
+     "{BOY} and {BRAIN} side by side, the brain holding a small closed glowing book with a blank cover, warm orange gradient background with sparkles.",
+     null,
+     "The brain mascot winks and the boy laughs."
+    ]
+   ]
+  ]
+ },
+ {
+  "sujet": "pourquoi on rougit (adrénaline, vaisseaux du visage)",
+  "titre": "Pourquoi tu rougis ?",
+  "hero": "C1",
+  "hook_style": "k",
+  "description": "Une petite gêne, et tes joues deviennent toutes rouges. Voici ce qui se passe dans ton corps quand tu rougis. #corpshumain #science #shorts #émotions",
+  "voice": [
+   "Pourquoi tu rougis quand tu es gêné ?",
+   "Tu trébuches devant tout le monde, et en une seconde, tes joues deviennent rouges comme une tomate.",
+   "Tout part de ton cerveau. Gêné, il déclenche une petite alarme et libère de l'adrénaline.",
+   "Cette hormone file dans ton sang et donne un ordre aux minuscules vaisseaux de ton visage.",
+   "Ils s'élargissent, et beaucoup plus de sang chaud arrive juste sous la peau de tes joues.",
+   "À cet endroit, ta peau est fine, alors on voit ce rouge à travers, et tes joues chauffent.",
+   "Le plus étrange : ailleurs dans la peau, l'adrénaline fait plutôt l'inverse, elle resserre les vaisseaux.",
+   "Ton visage est donc un véritable panneau lumineux, branché directement sur tes émotions.",
+   "Certains scientifiques pensent que rougir montre aux autres que tu regrettes, ce qui aide à se faire pardonner.",
+   "Donc la prochaine fois que tu rougis, pas de panique : ton visage s'excuse à ta place."
+  ],
+  "hook": [
+   "{HEART} glowing, beating fast with a nervous blushing face, small pulse lines around it. Centered on a near-black deep navy background with a few tiny stars, nothing else in the frame, strong glow and light halo around the subject, empty space at the top third for a title.",
+   "The same dark starry background as the first reference image: {HEART} sending glowing red waves upward, a big soft glowing pink-red blush cloud blooming above it. Centered on a near-black deep navy background with a few tiny stars, nothing else in the frame, strong glow and light halo around the subject, empty space at the top third for a title."
+  ],
+  "hook_motion": [
+   "The heart mascot beats fast and shakes, the pulse lines burst outward.",
+   "Red glowing waves rush upward from the heart and the pink-red cloud blooms and swirls."
+  ],
+  "L": [
+   [
+    [
+     "{BOY} stumbling in a bright laboratory, arms flailing, papers flying, colleagues in the background.{CROWD}",
+     "Oups !",
+     "The woman stumbles forward with her arms flailing and the papers fly up."
+    ],
+    [
+     "{BOY} medium close-up, her cheeks bright red, embarrassed smile, plain soft pink background.",
+     null,
+     "The woman blushes and covers her cheeks with her hands."
+    ]
+   ],
+   [
+    [
+     "{BRAIN} with a small red alarm light on top, releasing small glowing orange droplets, plain navy background.",
+     "1 Adrénaline",
+     "The alarm light blinks and small orange droplets pop out of the brain."
+    ]
+   ],
+   [
+    [
+     "Small glowing orange droplets riding a red river of blood through a stylised blood vessel tunnel, glowing.",
+     "2 Dans le sang",
+     "The orange droplets float quickly along the red river."
+    ]
+   ],
+   [
+    [
+     "Stylised view under the skin: thin red blood vessel tubes widening, {RBC} flowing in with many small red discs, soft pink background.",
+     "3 Vaisseaux larges",
+     "The red tubes swell wider and the red blood cells flow in."
+    ]
+   ],
+   [
+    [
+     "{BOY} medium shot, glowing warm red cheeks, small wavy heat lines rising from her cheeks, plain soft pink background.",
+     "Joues chaudes",
+     "Heat lines rise from her red cheeks and she fans her face with her hand."
+    ]
+   ],
+   [
+    [
+     "Two stylised blood vessel tubes side by side, the left one wide and glowing red, the right one narrow and thin, plain dark violet background.",
+     "Ailleurs : serrés",
+     "The left tube swells wider while the right tube squeezes thinner."
+    ]
+   ],
+   [
+    [
+     "{BOY} with glowing neon-red cheeks like a light sign, sparkles around, plain dark navy background.",
+     "Panneau lumineux",
+     "Her cheeks blink bright red like a neon sign and she smiles, surprised."
+    ]
+   ],
+   [
+    [
+     "{BOY} with red cheeks bowing her head shyly in front of {FOX}, who smiles and nods, sunny park.",
+     "Pardon",
+     "The woman bows her head shyly and the fox smiles and nods."
+    ]
+   ],
+   [
+    [
+     "{BOY} with red cheeks giving a shy thumbs up and a smile, plain warm orange gradient background with sparkles.",
+     null,
+     "The woman smiles shyly and gives a thumbs up."
+    ]
+   ]
+  ]
+ },
+ {
+  "sujet": "les courbatures après le sport (micro-fissures, réparation)",
+  "titre": "Pourquoi tu as des courbatures ?",
+  "hero": "C4",
+  "hook_style": "k",
+  "description": "Non, ce n'est pas l'acide lactique ! Voici ce qui se passe vraiment dans tes muscles le lendemain du sport. #corpshumain #science #shorts #sport",
+  "voice": [
+   "Pourquoi tu as des courbatures après le sport ?",
+   "Hier, grosse séance de sport. Ce matin, descendre l'escalier ressemble à une épreuve olympique.",
+   "Contrairement à ce qu'on croit souvent, ce n'est pas l'acide lactique : il disparaît en une heure environ.",
+   "Le vrai coupable, ce sont de minuscules fissures dans tes fibres musculaires.",
+   "Quand tu forces sur un mouvement inhabituel, surtout en freinant, comme en descente, les fibres s'abîment un tout petit peu.",
+   "Ton corps envoie alors une équipe de réparation : les globules blancs arrivent sur place.",
+   "Ils nettoient le chantier, et ce nettoyage rend le muscle sensible pendant un à trois jours.",
+   "Puis le muscle se reconstruit, un peu plus solide qu'avant, prêt pour la prochaine fois.",
+   "C'est pour ça que la même séance, refaite la semaine suivante, fait beaucoup moins mal.",
+   "Alors tes courbatures ne sont pas une punition : c'est ton muscle en plein chantier."
+  ],
+  "hook": [
+   "A single glowing red striped muscle fibre bundle like a thick rope, with tiny bright cracks glowing on it. Centered on a near-black deep navy background with a few tiny stars, nothing else in the frame, strong glow and light halo around the subject, empty space at the top third for a title.",
+   "The same dark starry background as the first reference image: Several {WBC} wearing tiny yellow hard hats repairing the glowing red striped muscle rope with tiny tools, sparks flying. Centered on a near-black deep navy background with a few tiny stars, nothing else in the frame, strong glow and light halo around the subject, empty space at the top third for a title."
+  ],
+  "hook_motion": [
+   "The muscle rope stretches and twists, the tiny cracks flash brightly one after another.",
+   "The white blood cell mascots hammer and weld the rope, bright sparks fly everywhere."
+  ],
+  "L": [
+   [
+    [
+     "{BOY} lifting a dumbbell in a bright gym, determined face, sweat drops.",
+     "Hier",
+     "The man curls the dumbbell up and down with effort."
+    ],
+    [
+     "{BOY} standing at the top of a staircase gripping the railing, grimacing with stiff legs, funny face, morning light.",
+     "Ce matin",
+     "The man grimaces and slowly bends one stiff knee while gripping the railing."
+    ]
+   ],
+   [
+    [
+     "Small glowing green bubbles fading away next to a glowing stopwatch, plain violet background.",
+     "Pas l'acide",
+     "The green bubbles shrink and pop one by one as the stopwatch hand turns."
+    ]
+   ],
+   [
+    [
+     "Stylised muscle fibres as glowing red striped ropes side by side, a few tiny bright cracks on them, plain dark navy background.",
+     "1 Micro-fissures",
+     "Tiny cracks flicker and glow on the red ropes."
+    ]
+   ],
+   [
+    [
+     "{BOY} slowly lowering a heavy dumbbell with control, arm tense, bright gym.",
+     "En freinant",
+     "The man slowly lowers the dumbbell with control, his arm trembling a little."
+    ]
+   ],
+   [
+    [
+     "Several {WBC} wearing tiny yellow hard hats floating through a red blood vessel tunnel, plain red-pink glow.",
+     "2 Réparation",
+     "The white blood cell mascots float forward through the tunnel and wave."
+    ]
+   ],
+   [
+    [
+     "A glowing red striped muscle rope with a soft red glow around it, {WBC} sweeping it with tiny brooms.",
+     "3 Nettoyage",
+     "The muscle rope pulses red while the mascots sweep."
+    ],
+    [
+     "{BOY} sitting on a gym bench rubbing his sore thigh, wincing, bright gym.",
+     null,
+     "The man rubs his thigh and winces."
+    ]
+   ],
+   [
+    [
+     "Glowing red striped muscle ropes growing thicker and shinier, sparkles around, plain violet background.",
+     "Plus solide",
+     "The red ropes grow thicker and sparkle."
+    ]
+   ],
+   [
+    [
+     "{BOY} lifting the same dumbbell easily with a big smile, bright gym.",
+     "1 semaine après",
+     "The man lifts the dumbbell easily and smiles."
+    ]
+   ],
+   [
+    [
+     "{BOY} flexing his arm proudly next to {FOX} wearing a tiny yellow hard hat, sunny gym.",
+     null,
+     "The man flexes his arm and the fox gives a thumbs up."
+    ]
+   ]
+  ]
+ },
+ {
+  "sujet": "le nez qui coule quand il fait froid (mucus, condensation)",
+  "titre": "Pourquoi ton nez coule quand il fait froid ?",
+  "hero": "C5",
+  "hook_style": "k",
+  "description": "Pas besoin d'être malade pour avoir le nez qui coule en hiver. Ton nez chauffe l'air pour toi, et voilà le résultat. #corpshumain #science #shorts #hiver",
+  "voice": [
+   "Pourquoi ton nez coule quand il fait froid ?",
+   "Tu sors en hiver, il fait zéro degré, et deux minutes plus tard, ton nez coule comme un robinet.",
+   "Pas de panique, tu n'es pas forcément malade. Ton nez fait simplement son travail.",
+   "Son rôle, c'est de réchauffer et d'humidifier l'air avant qu'il arrive dans tes poumons.",
+   "Quand l'air est froid et sec, il passe en mode turbo : il fabrique beaucoup plus de mucus.",
+   "En plus, l'air chaud et humide que tu souffles se refroidit au bout de ton nez.",
+   "La vapeur d'eau se transforme en gouttelettes, exactement comme la buée sur une vitre froide.",
+   "Toute cette eau en trop finit par couler, pile au bout de ton nez.",
+   "Ça a même un nom officiel : la rhinite du skieur. Si, si.",
+   "Donc ton nez ne te trahit pas : il chauffe l'air pour toi. Prends juste un mouchoir."
+  ],
+  "hook": [
+   "A single big glowing ice-blue snowflake, frosty sparkles around it. Centered on a near-black deep navy background with a few tiny stars, nothing else in the frame, strong glow and light halo around the subject, empty space at the top third for a title.",
+   "The same dark starry background as the first reference image: The glowing snowflake melting into a big shiny water droplet, small drops falling below it. Centered on a near-black deep navy background with a few tiny stars, nothing else in the frame, strong glow and light halo around the subject, empty space at the top third for a title."
+  ],
+  "hook_motion": [
+   "The snowflake spins fast, frost sparkles burst out around it.",
+   "The snowflake melts into the big shiny droplet, which wobbles and drips down."
+  ],
+  "L": [
+   [
+    [
+     "{BOY} outside on a snowy street in a warm scarf and hat, red runny nose, sniffing, snowflakes falling.",
+     "0 °C",
+     "The toddler sniffs and wipes his nose with his mitten as snowflakes fall."
+    ]
+   ],
+   [
+    [
+     "{BOY} with a red nose giving a happy thumbs up, snowy park, snowflakes falling.",
+     "Pas malade",
+     "The toddler smiles and gives a thumbs up as snow falls."
+    ]
+   ],
+   [
+    [
+     "Stylised side view of a cartoon nose with cold blue air streams entering and turning warm orange as they flow down toward a pair of pink lungs, plain navy background.",
+     "1 Chauffage",
+     "Blue air streams flow in and turn orange as they move down to the lungs."
+    ]
+   ],
+   [
+    [
+     "Stylised inside of a cartoon nose with many clear shiny droplets multiplying on its walls, plain teal background.",
+     "2 Mode turbo",
+     "Clear droplets multiply quickly on the walls."
+    ]
+   ],
+   [
+    [
+     "{BOY} in a warm scarf breathing out a small cloud of white vapour in cold air, snowy background.",
+     "3 Vapeur",
+     "The toddler breathes out and the white vapour cloud curls and drifts."
+    ]
+   ],
+   [
+    [
+     "A cold window glass with fog spreading and small droplets sliding down, cosy blue light.",
+     "Comme la buée",
+     "Fog spreads on the glass and small droplets slide down."
+    ]
+   ],
+   [
+    [
+     "{BOY} cross-eyed looking at a single shiny drop at the tip of his nose, funny face, snowy background.",
+     null,
+     "The drop at the tip of his nose slowly grows and wobbles while he looks at it cross-eyed."
+    ]
+   ],
+   [
+    [
+     "{BOY} sitting on a small red sled on a snowy hill, red runny nose, laughing.",
+     "Rhinite du skieur",
+     "The toddler laughs and sniffs, snowflakes swirling around."
+    ]
+   ],
+   [
+    [
+     "{BOY} holding a tissue with a big smile while {FOX} hands him a tissue box, cosy warm room.",
+     null,
+     "The fox hands over the tissue box and the toddler wipes his nose and smiles."
+    ]
+   ]
+  ]
+ },
+ {
+  "sujet": "pourquoi on grelotte quand on a froid (thermostat, muscles, chaleur)",
+  "titre": "Pourquoi tu grelottes quand tu as froid ?",
+  "hero": "C3",
+  "hook_style": "k",
+  "description": "Quand tu grelottes, tes muscles font du sport sans que tu bouges, juste pour te réchauffer. Voici le chauffage d'urgence de ton corps. #corpshumain #science #shorts #froid",
+  "voice": [
+   "Pourquoi tu grelottes quand tu as froid ?",
+   "Tu sors de la piscine, le vent souffle, et soudain tes dents claquent toutes seules.",
+   "Ce n'est pas un bug : c'est ton corps qui allume son chauffage d'urgence.",
+   "Ton corps veut rester autour de trente-sept degrés. Un thermostat dans ton cerveau surveille ça en permanence.",
+   "Dès que ta température baisse, ce thermostat envoie un ordre à tes muscles : contractez-vous, vite !",
+   "Tes muscles se serrent et se relâchent très vite, une dizaine de fois par seconde ou plus.",
+   "Chaque contraction brûle de l'énergie, et cette énergie se transforme en chaleur.",
+   "En grelottant, tu peux produire plusieurs fois plus de chaleur qu'au repos.",
+   "Et tes dents claquent simplement parce que les muscles de ta mâchoire font partie de la fête.",
+   "Bref, quand tu grelottes, tu fais du sport sans bouger. Le sport le plus paresseux du monde."
+  ],
+  "hook": [
+   "A glowing ice-blue cartoon thermometer with its level dropping low, frost crystals around it. Centered on a near-black deep navy background with a few tiny stars, nothing else in the frame, strong glow and light halo around the subject, empty space at the top third for a title.",
+   "The same dark starry background as the first reference image: The same cartoon thermometer surrounded by glowing orange warm flames, its level climbing back up. Centered on a near-black deep navy background with a few tiny stars, nothing else in the frame, strong glow and light halo around the subject, empty space at the top third for a title."
+  ],
+  "hook_motion": [
+   "The thermometer shivers, frost crystals spread over it and the level drops.",
+   "Orange flames swirl around the thermometer and the level shoots up."
+  ],
+  "L": [
+   [
+    [
+     "{BOY} wrapped in a towel next to an outdoor swimming pool, wet hair, shivering, wind blowing leaves.",
+     "Brrr",
+     "The boy shivers hard in his towel and his teeth chatter."
+    ]
+   ],
+   [
+    [
+     "{BOY} wrapped in a towel pressing a big glowing red round button, plain dark blue background.",
+     "Chauffage d'urgence",
+     "The boy presses the big red button and it flashes."
+    ]
+   ],
+   [
+    [
+     "{BRAIN} with a small glowing round thermostat dial on its side, the needle in a green zone, plain navy background.",
+     "37 °C",
+     "The thermostat needle wobbles in the green zone and the brain watches carefully."
+    ]
+   ],
+   [
+    [
+     "{BRAIN} with its thermostat needle dropping into the blue zone, a glowing blue signal shooting down along a nerve line, plain dark background.",
+     "1 L'ordre",
+     "The needle drops into blue and a glowing signal shoots down."
+    ],
+    [
+     "{NEURON} passing a bright blue spark along its tail, plain violet background.",
+     null,
+     "The neuron mascot passes a bright spark along its tail."
+    ]
+   ],
+   [
+    [
+     "Stylised muscle as glowing red striped ropes vibrating fast with motion lines, plain dark navy background.",
+     "2 Contractions",
+     "The red ropes vibrate quickly back and forth."
+    ]
+   ],
+   [
+    [
+     "A glowing red striped muscle rope emitting warm orange heat waves and small sparks, plain violet background.",
+     "3 Chaleur",
+     "Warm orange waves pulse out of the muscle rope."
+    ]
+   ],
+   [
+    [
+     "A tall glowing gauge bar filling from blue to orange next to {BOY} wrapped in a towel, plain soft violet background.",
+     "Plus de chaleur",
+     "The gauge fills from blue to orange and the boy smiles."
+    ]
+   ],
+   [
+    [
+     "{BOY} medium close-up, teeth chattering with a funny face, small motion lines around his jaw, snowy blue background.",
+     "Clac clac",
+     "The boy's teeth chatter quickly and his jaw shakes."
+    ],
+    [
+     "{FOX} wrapped in a tiny scarf, shivering, snow around.",
+     null,
+     "The fox shivers and its teeth chatter."
+    ]
+   ],
+   [
+    [
+     "{BOY} wrapped in a warm blanket holding a steaming mug, smiling, warm orange light.",
+     null,
+     "The boy snuggles in the blanket and smiles as steam rises from the mug."
+    ]
+   ]
+  ]
+ }
+]
