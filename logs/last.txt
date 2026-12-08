@@ -5,6 +5,15 @@ busy, retry 3
 busy, retry 4
 busy, retry 5
 busy, retry 6
+video task tcs16_08a {"id": "task_tp9p1e2l2YTY0ooeEX73DvMSrqa4zFcL", "video_id": "task_tp9p1e2l2YTY0ooeEX73DvMSrqa4zFcL", "task_id": "task_tp9p1e2l2YTY0ooeEX73DvMSrqa4zFcL", "object": "video", "model": "agnes-video-2.5-flash", "status": "queued", "progress": 0, "created_at": 1796709442, "seconds": "5", "size": "720P", "
+ok video videos/agv/tcs16_08a.mp4
+drop field aspect_ratio
+busy, retry 1
+busy, retry 2
+busy, retry 3
+busy, retry 4
+busy, retry 5
+busy, retry 6
 busy, retry 7
 busy, retry 8
 busy, retry 9
