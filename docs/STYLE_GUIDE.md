@@ -55,3 +55,13 @@ nos personnages et mascottes sont ceux de l'utilisateur (fiches ref_C*, ref_M_*,
    Montrer à l'utilisateur au moins le hook (étape d) avant de tout monter quand il est là.
 5. **Retouches ciblées** : un retour = un réglage précis (vitesse d'un zoom, style du titre, un clip à refaire avec une action plus simple), pas tout refaire. Un clip raté deux fois → image fixe animée en code (bad_clips.json).
 6. **Animation** : Wan 2.2 seulement (décision de l'utilisateur, 8/12) ; AnimeGen abandonné (trop lent sur le T4 gratuit). Jamais le nom d'une marque dans les consignes d'animation (le modèle l'écrit à l'écran).
+
+## Qualité d'animation (corrections du 8/12, après retours de l'utilisateur)
+Défauts constatés : couleurs qui bavent, personnages qui glissent sans marcher, visages déformés, gestes qui ne se font pas (il « mange » sans bouger la main).
+1. **Plans avec personnage → réglage HQ** : 704×1280 (résolution native de Wan 2.2 TI2V-5B), 20 étapes, CFG 5, pas d'accentuation après agrandissement. Plans sans personnage (organes, schémas) : 480×832, 12 étapes (plus rapide).
+2. **Consignes « sur place »** : le personnage ne marche jamais, ne se déplace pas ; pieds plantés ; seuls bras, tête et visage bougent. Pas de « walks », « runs », « steps out » dans les actions.
+3. **Gestes écrits en entier** : décrire le trajet de la main (« lève la fourchette de l'assiette jusqu'à sa bouche, mâche, la repose ») au lieu d'un verbe vague (« mange »).
+4. **Négatif renforcé** : smeared colors, deformed face, extra fingers, sliding feet, text, watermark.
+5. **Nettoyage « aplats » au montage** (gen7, FLAT=1) : lissage qui garde les bords + rapprochement doux des couleurs de la palette de l'image-clé → plus de bavures.
+6. **Coupe de fin** (clip_trim.json) quand un intrus n'entre qu'à la fin ; image fixe animée seulement après 2 échecs.
+Test du 8/12 (même image, ancien vs nouveau réglage) : le garçon porte enfin la fourchette et la cuillère à la bouche, se tient la tête en reniflant, aucun intrus, couleurs nettes. Coût : environ 4 fois plus de calcul par plan avec personnage.

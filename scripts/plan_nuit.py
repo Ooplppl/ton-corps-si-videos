@@ -47,6 +47,10 @@ HMOVE = (" Animate this exact image as a lively opening shot: LOTS of lively mot
          "the hair bounces, the eyes and eyebrows move, the background shapes swirl and drift, the glowing dots and sparkle stars float and twinkle, a gentle push-in of the camera. "
          "Keep EXACTLY the flat vector art style, colours, face, skin colour and shapes of the input image in every frame; same number of arms and fingers, attached to the body. No new objects, no text, no letters, no words, no hands entering the frame, no morphing, no colour change.")
 HDEF = ["He reacts strongly and expressively, his head moves, his eyes widen then squint.", "He reacts strongly with a big expressive face change, his head bounces."]
+MOVEP = (" Animate this exact image as a smooth flat 2D motion-design animation. The character stays in place: no walking, no sliding, feet stay planted on the ground. "
+         "Big, clear, readable movement of the arms, head and face only, with a little overshoot. Camera still. Keep EXACTLY the flat vector art style, crisp clean colour areas with sharp edges, "
+         "the same face shape, eyes and skin colour in every frame; same number of arms, hands and fingers. No new objects, no text, no letters, no hands or people entering the frame, no colour bleeding, no morphing.")
+HQ = {'w': 704, 'h': 1280, 'steps': 20, 'cfg': 5.0}   # plans avec personnage : 720p natif, 20 étapes, CFG 5 (test du 8/12 : vrais gestes, pas de bavure, pas d'intrus)
 D = sys.argv[1]; MODE = sys.argv[2] if len(sys.argv) > 2 else 'plan'
 os.chdir(R)
 MASC = {   # mascottes de l'utilisateur (Gemini, 7/12) : écrire {BRAIN}, {HEART}... dans les textes d'image
@@ -82,7 +86,7 @@ if MODE == 'plan':
         im[f'{v}_h2'] = {"prompt": h1 + masc_take(h1) + S, "refs": [v.upper() + 'H'] + ([HK] if BOY in h1 else []) + masc_refs(h1)}
         for k, (src, txt) in enumerate(((f'ref_{v.upper()}H', h0), (f'{v}_h2', h1))):   # hook clips: lots of motion (Kurzgesagt-like)
             act = (d.get('hook_motion') or HDEF)[k]
-            motion[f'{v}_h' + 'AB'[k]] = {"image": f'images/hfk2/{v}_h' + 'AB'[k] + '.jpg', "src": src, "hook": True, "perso": True,
+            motion[f'{v}_h' + 'AB'[k]] = {"image": f'images/hfk2/{v}_h' + 'AB'[k] + '.jpg', "src": src, "hook": True, "perso": True, **HQ,
                                           "prompt": act + ' ' + txt.replace(FACE, f'Extreme close-up of the {NAME}\'s face: ').replace(BOY, 'the ' + NAME) + HMOVE}
         shots = []
         for li, L in enumerate(d['L'], 1):
@@ -92,8 +96,9 @@ if MODE == 'plan':
                 refs = ([HK] if BOY in p else []) + (['FX'] if FOX in p else []) + masc_refs(p)
                 im[n] = {"prompt": p + (TAKE_B if BOY in p else '') + (TAKE_F if FOX in p else '') + masc_take(p) + S, "refs": refs}
                 row.append([f'tcsp/{n}.jpg', lab])
-                motion[n] = {"image": f'images/hfk2/{n}.jpg', "prompt": act + ' ' + p.replace(BOY, 'the ' + NAME).replace(FOX, 'the small orange fox') + MOVE,
-                             "perso": bool(refs) or 'people' in p or 'person' in p}
+                perso = bool(refs) or 'people' in p or 'person' in p; hum = BOY in p or 'people' in p or 'person' in p
+                motion[n] = {"image": f'images/hfk2/{n}.jpg', "prompt": act + ' ' + p.replace(BOY, 'the ' + NAME).replace(FOX, 'the small orange fox') + (MOVEP if hum else MOVE),
+                             "perso": perso, **(HQ if hum else {})}
             shots.append(row)
         plans[v] = {'hook': [f'tcsp/ref_{v.upper()}H.jpg', f'tcsp/{v}_h2.jpg'], 'lines': shots, **{k: d[k] for k in ('hook_style', 'hook_spin', 'hook_mask_top') if d.get(k)}}
     json.dump({"engine": "agnes", "size": [768, 1344], "style": "", "img_ver": "n1", "pause": 20, "chars": {}, "images": im}, open('prompts/tcsp.json', 'w'), indent=1, ensure_ascii=False)
@@ -112,7 +117,7 @@ elif MODE == 'motion':
         src = m.get('src', n)
         if not os.path.exists(f'images/tcsp/{src}.jpg'): miss.append(n); hk['videos'].pop(n, None) if hk['videos'].get(n) is None else 0; continue
         shutil.copy(f'images/tcsp/{src}.jpg', f'images/hfk2/{n}.jpg')
-        hk['videos'][n] = {'image': m['image'], 'prompt': m['prompt']}
+        hk['videos'][n] = {'image': m['image'], 'prompt': m['prompt'], **{k: m[k] for k in ('w', 'h', 'steps', 'cfg') if k in m}}
     json.dump(hk, open('prompts/hfk3.json', 'w'), indent=1, ensure_ascii=False)
     print('clips en file :', len(motion) - len(miss), '| images manquantes :', miss)
 elif MODE == 'redo':
