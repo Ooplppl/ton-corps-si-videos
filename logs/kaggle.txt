@@ -1053,3 +1053,4 @@ status raw: TKTPAS4/TCS-WAN5B HAS STATUS "KERNELWORKERSTATUS.COMPLETE"
 pending 2
 push Kernel version 4 successfully pushed.  Please check progress at https://www.kaggle.com/code/tktpas4/tcs-wan5b
  
+status CANNOT ACCESS KERNEL 'TKTPAS4/TCS-WAN5B' (PERMISSION 'KERNELS.GET' WAS DENIED). THE MOST LIKELY CAUSE IS A WRONG KERNEL 
