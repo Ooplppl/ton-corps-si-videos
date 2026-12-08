@@ -6,8 +6,7 @@ def get(u): return json.load(urllib.request.urlopen(u))
 ms = [m['name'] for m in get(f'{B}/models?key={K}&pageSize=200').get('models', []) if 'tts' in m['name']]
 print('modèles TTS :', ms, flush=True)
 MODEL = next((m for m in ms if 'flash-tts' in m and 'lite' not in m and 'preview' not in m), None) or next((m for m in ms if 'flash' in m), 'models/gemini-2.5-flash-preview-tts')
-STYLE = "Say in an upbeat, lively and expressive tone, like a French science YouTube narrator, at a brisk natural pace:
-"
+STYLE = "Say in an upbeat, lively and expressive tone, like a French science YouTube narrator, at a brisk natural pace:\n"
 def tts(text, voice, out):
     body = {'contents': [{'parts': [{'text': STYLE + text}]}],
             'generationConfig': {'responseModalities': ['AUDIO'], 'speechConfig': {'voiceConfig': {'prebuiltVoiceConfig': {'voiceName': voice}}}}}
