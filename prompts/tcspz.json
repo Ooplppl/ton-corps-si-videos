@@ -1,0 +1,38 @@
+{
+ "engine": "agnes",
+ "size": [
+  768,
+  1344
+ ],
+ "style": "",
+ "img_ver": "n1",
+ "pause": 20,
+ "chars": {},
+ "images": {
+  "walkA": {
+   "prompt": "The boy walking to the right, mid-stride: LEFT leg forward and RIGHT leg back, right arm swinging forward, left arm back, happy face. Take ONLY the look of the boy from the reference images (orange beanie, brown hair, pink skin, mustard-yellow hoodie, teal trousers with rolled cuffs, purple shoes); new pose exactly as described. Same flat vector character design, face, proportions, colours and soft shading as the reference images. Full body, side view facing right, plain solid pure white background, no shadow, no ground, nothing else, no text.",
+   "refs": [
+    "C3b",
+    "C3s"
+   ]
+  },
+  "walkB": {
+   "prompt": "The boy walking to the right, mid-stride: RIGHT leg forward and LEFT leg back, left arm swinging forward, right arm back, happy face. Take ONLY the look of the boy from the reference images (orange beanie, brown hair, pink skin, mustard-yellow hoodie, teal trousers with rolled cuffs, purple shoes); new pose exactly as described. Same flat vector character design, face, proportions, colours and soft shading as the reference images. Full body, side view facing right, plain solid pure white background, no shadow, no ground, nothing else, no text.",
+   "refs": [
+    "C3b",
+    "C3s"
+   ]
+  },
+  "walkC": {
+   "prompt": "The boy walking to the right, passing pose: both legs straight under the body, one foot slightly lifted, arms close to the body, happy face. Take ONLY the look of the boy from the reference images (orange beanie, brown hair, pink skin, mustard-yellow hoodie, teal trousers with rolled cuffs, purple shoes); new pose exactly as described. Same flat vector character design, face, proportions, colours and soft shading as the reference images. Full body, side view facing right, plain solid pure white background, no shadow, no ground, nothing else, no text.",
+   "refs": [
+    "C3b",
+    "C3s"
+   ]
+  },
+  "bg_street": {
+   "prompt": "Wide flat vector illustration background of a colourful sunny city street with simple rounded buildings, trees and a pavement, soft gradient sky, no people, no text, vertical 9:16, the pavement in the lower third.",
+   "refs": []
+  }
+ }
+}
