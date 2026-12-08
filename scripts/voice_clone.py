@@ -15,8 +15,8 @@ def say(t):
 arg = sys.argv[1]
 if arg == 'test':
     lines = json.load(open('voice_jobs/tcs17.json'))['lines'][:3]
-    out = np.concatenate([np.concatenate([say(l), np.zeros(int(SR * .15), dtype=np.float32)]) for l in lines])
-    sf.write('/tmp/c.wav', out, SR); subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', '/tmp/c.wav', '-af', 'silenceremove=stop_periods=-1:stop_duration=0.18:stop_threshold=-40dB,atempo=1.1', '-b:a', '128k', 'voices/clone_test.mp3'], check=True)
+    out = np.concatenate([np.concatenate([say(l), np.zeros(int(SR * .3), dtype=np.float32)]) for l in lines])
+    sf.write('/tmp/c.wav', out, SR); subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', '/tmp/c.wav', '-af', 'silenceremove=stop_periods=-1:stop_duration=0.45:stop_threshold=-50dB:stop_silence=0.3,atempo=1.08', '-b:a', '128k', 'voices/clone_test.mp3'], check=True)
 else:
     for i, l in enumerate(json.load(open(f'voice_jobs/{arg}.json'))['lines']):
         sf.write(f'voices/{arg}_clone_{i:02d}.wav', say(l), SR)
