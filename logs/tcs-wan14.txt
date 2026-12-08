@@ -171,3 +171,7 @@ pending 30
 push Kernel version 2 successfully pushed.  Please check progress at https://www.kaggle.com/code/tktpas4/tcs-wan14
  
 status TKTPAS4/TCS-WAN14 HAS STATUS "KERNELWORKERSTATUS.QUEUED"
+queued too long, replacing it
+pending 30
+push Kernel version 3 successfully pushed.  Please check progress at https://www.kaggle.com/code/tktpas4/tcs-wan14
+ 
