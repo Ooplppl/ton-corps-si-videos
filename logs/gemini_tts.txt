@@ -1,4 +1,4 @@
-modèles TTS : ['models/gemini-2.5-flash-preview-tts', 'models/gemini-2.5-pro-preview-tts', 'models/gemini-3.1-flash-tts-preview', 'models/gemini-3.8-flash-tts', 'models/gemini-3.8-flash-lite-tts']
-err Charon 400 b'{\n  "error": {\n    "code": 400,\n    "message": "Developer instruction is not enabled for this model",\n    "status": "INVALID_ARGUMENT"\n  }\n}\n'
-err Puck 400 b'{\n  "error": {\n    "code": 400,\n    "message": "Developer instruction is not enabled for this model",\n    "status": "INVALID_ARGUMENT"\n  }\n}\n'
-err Orus 400 b'{\n  "error": {\n    "code": 400,\n    "message": "Developer instruction is not enabled for this model",\n    "status": "INVALID_ARGUMENT"\n  }\n}\n'
+  File "/home/runner/work/ton-corps-si-videos/ton-corps-si-videos/scripts/gemini_tts.py", line 9
+    STYLE = "Say in an upbeat, lively and expressive tone, like a French science YouTube narrator, at a brisk natural pace:
+            ^
+SyntaxError: unterminated string literal (detected at line 9)
