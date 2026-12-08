@@ -46,7 +46,15 @@ if torch.cuda.device_count() > 1:   # T4 x2 : un expert par GPU, plus de va-et-v
     from accelerate.hooks import add_hook_to_module, AlignDevicesHook
     pipe.transformer.to('cuda:0'); pipe.transformer_2.to('cuda:1'); pipe.vae.to('cuda:1'); gc.collect(); torch.cuda.empty_cache()
     add_hook_to_module(pipe.transformer_2, AlignDevicesHook(execution_device='cuda:1', io_same_device=True))
-    add_hook_to_module(pipe.vae, AlignDevicesHook(execution_device='cuda:1', io_same_device=True))
+    _enc, _dec = pipe.vae.encode, pipe.vae.decode   # le VAE vit sur cuda:1 : on y déplace ses entrées puis on ramène le résultat
+    def _mv(o, dev):
+        if torch.is_tensor(o): return o.to(dev)
+        if hasattr(o, 'latent_dist'): o.latent_dist.parameters = o.latent_dist.parameters.to(dev); o.latent_dist.mean = o.latent_dist.mean.to(dev); o.latent_dist.std = o.latent_dist.std.to(dev); o.latent_dist.var = o.latent_dist.var.to(dev); o.latent_dist.logvar = o.latent_dist.logvar.to(dev); return o
+        if hasattr(o, 'sample') and torch.is_tensor(o.sample): o.sample = o.sample.to(dev); return o
+        if isinstance(o, tuple): return tuple(_mv(x, dev) for x in o)
+        return o
+    pipe.vae.encode = lambda x, *a, **k: _mv(_enc(x.to('cuda:1'), *a, **k), x.device)
+    pipe.vae.decode = lambda z, *a, **k: _mv(_dec(z.to('cuda:1'), *a, **k), z.device)
     L('2 GPU mode')
 else:
     pipe.enable_model_cpu_offload()
