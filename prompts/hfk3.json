@@ -2,7 +2,7 @@
  "videos": {
   "tcs17_hA": {
    "image": "images/hfk2/tcs17_hA.jpg",
-   "prompt": "The glowing white feather gently sways left and right and slowly rotates, sparkles drift around it; it stays a feather, no person appears. A single glowing white feather floating and swaying, soft sparkles around it. Centered on a near-black deep navy background with a few tiny stars, nothing else in the frame, strong glow and light halo around the subject, empty space at the top third for a title. Animate this exact image as a smooth flat 2D motion-design animation: ONE clear main action as described. Smooth, readable, springy motion with a little overshoot. Camera nearly still. Keep EXACTLY the flat vector art style, colours, faces, skin colour and shapes of the input image in every frame; every character keeps the same number of arms and legs, attached to the body. Background figures keep their exact shape and colours. No new objects, no text, no letters, no hands or people entering the frame, no morphing, no colour change.",
+   "prompt": "The glowing feather swirls and spins in big loops, sparkles trail behind it. A single glowing white feather floating and swaying, soft sparkles around it. Centered on a near-black deep navy background with a few tiny stars, nothing else in the frame, strong glow and light halo around the subject, empty space at the top third for a title. Animate this exact image as a lively opening shot: LOTS of lively motion at once - the main action is big, fast and expressive, the hair bounces, the eyes and eyebrows move, the background shapes swirl and drift, the glowing dots and sparkle stars float and twinkle, a gentle push-in of the camera. Keep EXACTLY the flat vector art style, colours, face, skin colour and shapes of the input image in every frame; same number of arms and fingers, attached to the body. No new objects, no text, no letters, no words, no hands entering the frame, no morphing, no colour change.",
    "w": 704,
    "h": 1280,
    "steps": 20,
@@ -34,7 +34,7 @@
   },
   "tcs19_hA": {
    "image": "images/hfk2/tcs19_hA.jpg",
-   "prompt": "The muscle rope stretches and twists, the tiny cracks flash brightly one after another. A single glowing red striped muscle fibre bundle like a thick rope, with tiny bright cracks glowing on it. Centered on a near-black deep navy background with a few tiny stars, nothing else in the frame, strong glow and light halo around the subject, empty space at the top third for a title. Animate this exact image as a lively opening shot: LOTS of lively motion at once - the main action is big, fast and expressive, the hair bounces, the eyes and eyebrows move, the background shapes swirl and drift, the glowing dots and sparkle stars float and twinkle, a gentle push-in of the camera. Keep EXACTLY the flat vector art style, colours, face, skin colour and shapes of the input image in every frame; same number of arms and fingers, attached to the body. No new objects, no text, no letters, no words, no hands entering the frame, no morphing, no colour change.",
+   "prompt": "The muscle rope stretches and twists, the tiny cracks flash brightly one after another. A single short thick tube made of a few smooth glowing red stripes, like a soft cartoon rope, with tiny bright cracks glowing on it. Simple flat cartoon diagram, no person, no human body, no face, no anatomy figure. Centered on a near-black deep navy background with a few tiny stars, nothing else in the frame, strong glow and light halo around the subject, empty space at the top third for a title. Animate this exact image as a lively opening shot: LOTS of lively motion at once - the main action is big, fast and expressive, the hair bounces, the eyes and eyebrows move, the background shapes swirl and drift, the glowing dots and sparkle stars float and twinkle, a gentle push-in of the camera. Keep EXACTLY the flat vector art style, colours, face, skin colour and shapes of the input image in every frame; same number of arms and fingers, attached to the body. No new objects, no text, no letters, no words, no hands entering the frame, no morphing, no colour change.",
    "w": 704,
    "h": 1280,
    "steps": 20,
@@ -1112,7 +1112,11 @@
   },
   "tcs19_03a": {
    "image": "images/hfk2/tcs19_03a.jpg",
-   "prompt": "Tiny cracks flicker and glow on the red ropes. Stylised muscle fibres as glowing red striped ropes side by side, a few tiny bright cracks on them, plain dark navy background. Animate this exact image as a smooth flat 2D motion-design animation: ONE clear main action as described. Smooth, readable, springy motion with a little overshoot. Camera nearly still. Keep EXACTLY the flat vector art style, colours, faces, skin colour and shapes of the input image in every frame; every character keeps the same number of arms and legs, attached to the body. Background figures keep their exact shape and colours. No new objects, no text, no letters, no hands or people entering the frame, no morphing, no colour change."
+   "prompt": "Tiny cracks flicker and glow on the red ropes. Three smooth glowing red striped tubes side by side like soft cartoon ropes, a few tiny bright cracks on them, plain dark navy background. Simple flat cartoon diagram, no person, no human body, no face, no anatomy figure. Animate this exact image as a smooth flat 2D motion-design animation. The character stays in place: no walking, no sliding, feet stay planted on the ground. Big, clear, readable movement of the arms, head and face only, with a little overshoot. Camera still. Keep EXACTLY the flat vector art style, crisp clean colour areas with sharp edges, the same face shape, eyes and skin colour in every frame; same number of arms, hands and fingers. No new objects, no text, no letters, no hands or people entering the frame, no colour bleeding, no morphing.",
+   "w": 704,
+   "h": 1280,
+   "steps": 20,
+   "cfg": 5.0
   },
   "tcs19_04a": {
    "image": "images/hfk2/tcs19_04a.jpg",
@@ -1136,7 +1140,11 @@
   },
   "tcs19_07a": {
    "image": "images/hfk2/tcs19_07a.jpg",
-   "prompt": "The red ropes grow thicker and sparkle. Glowing red striped muscle ropes growing thicker and shinier, sparkles around, plain violet background. Animate this exact image as a smooth flat 2D motion-design animation: ONE clear main action as described. Smooth, readable, springy motion with a little overshoot. Camera nearly still. Keep EXACTLY the flat vector art style, colours, faces, skin colour and shapes of the input image in every frame; every character keeps the same number of arms and legs, attached to the body. Background figures keep their exact shape and colours. No new objects, no text, no letters, no hands or people entering the frame, no morphing, no colour change."
+   "prompt": "The red ropes grow thicker and sparkle. Three smooth glowing red striped tubes like soft cartoon ropes growing thicker and shinier, sparkles around, plain violet background. Simple flat cartoon diagram, no person, no human body, no face, no anatomy figure. Animate this exact image as a smooth flat 2D motion-design animation. The character stays in place: no walking, no sliding, feet stay planted on the ground. Big, clear, readable movement of the arms, head and face only, with a little overshoot. Camera still. Keep EXACTLY the flat vector art style, crisp clean colour areas with sharp edges, the same face shape, eyes and skin colour in every frame; same number of arms, hands and fingers. No new objects, no text, no letters, no hands or people entering the frame, no colour bleeding, no morphing.",
+   "w": 704,
+   "h": 1280,
+   "steps": 20,
+   "cfg": 5.0
   },
   "tcs19_08a": {
    "image": "images/hfk2/tcs19_08a.jpg",
@@ -1220,11 +1228,19 @@
   },
   "tcs21_05a": {
    "image": "images/hfk2/tcs21_05a.jpg",
-   "prompt": "The red ropes vibrate quickly back and forth. Stylised muscle as glowing red striped ropes vibrating fast with motion lines, plain dark navy background. Animate this exact image as a smooth flat 2D motion-design animation: ONE clear main action as described. Smooth, readable, springy motion with a little overshoot. Camera nearly still. Keep EXACTLY the flat vector art style, colours, faces, skin colour and shapes of the input image in every frame; every character keeps the same number of arms and legs, attached to the body. Background figures keep their exact shape and colours. No new objects, no text, no letters, no hands or people entering the frame, no morphing, no colour change."
+   "prompt": "The red ropes vibrate quickly back and forth. Three smooth glowing red striped tubes like soft cartoon ropes vibrating fast with small motion lines, plain dark navy background. Simple flat cartoon diagram, no person, no human body, no face, no anatomy figure. Animate this exact image as a smooth flat 2D motion-design animation. The character stays in place: no walking, no sliding, feet stay planted on the ground. Big, clear, readable movement of the arms, head and face only, with a little overshoot. Camera still. Keep EXACTLY the flat vector art style, crisp clean colour areas with sharp edges, the same face shape, eyes and skin colour in every frame; same number of arms, hands and fingers. No new objects, no text, no letters, no hands or people entering the frame, no colour bleeding, no morphing.",
+   "w": 704,
+   "h": 1280,
+   "steps": 20,
+   "cfg": 5.0
   },
   "tcs21_06a": {
    "image": "images/hfk2/tcs21_06a.jpg",
-   "prompt": "Warm orange waves pulse out of the muscle rope. A glowing red striped muscle rope emitting warm orange heat waves and small sparks, plain violet background. Animate this exact image as a smooth flat 2D motion-design animation: ONE clear main action as described. Smooth, readable, springy motion with a little overshoot. Camera nearly still. Keep EXACTLY the flat vector art style, colours, faces, skin colour and shapes of the input image in every frame; every character keeps the same number of arms and legs, attached to the body. Background figures keep their exact shape and colours. No new objects, no text, no letters, no hands or people entering the frame, no morphing, no colour change."
+   "prompt": "Warm orange waves pulse out of the muscle rope. One smooth glowing red striped tube like a soft cartoon rope giving off warm orange heat waves and small sparks, plain violet background. Simple flat cartoon diagram, no person, no human body, no face, no anatomy figure. Animate this exact image as a smooth flat 2D motion-design animation. The character stays in place: no walking, no sliding, feet stay planted on the ground. Big, clear, readable movement of the arms, head and face only, with a little overshoot. Camera still. Keep EXACTLY the flat vector art style, crisp clean colour areas with sharp edges, the same face shape, eyes and skin colour in every frame; same number of arms, hands and fingers. No new objects, no text, no letters, no hands or people entering the frame, no colour bleeding, no morphing.",
+   "w": 704,
+   "h": 1280,
+   "steps": 20,
+   "cfg": 5.0
   },
   "tcs21_07a": {
    "image": "images/hfk2/tcs21_07a.jpg",
@@ -1256,7 +1272,11 @@
   },
   "tcs19_06a": {
    "image": "images/hfk2/tcs19_06a.jpg",
-   "prompt": "The muscle rope pulses red while the mascots sweep. A glowing red striped muscle rope with a soft red glow around it, the cute white blood cell mascot from the white blood cell reference (soft wavy white-lilac blob, brave smile, small arms, small yellow bandage) sweeping it with tiny brooms. Animate this exact image as a smooth flat 2D motion-design animation: ONE clear main action as described. Smooth, readable, springy motion with a little overshoot. Camera nearly still. Keep EXACTLY the flat vector art style, colours, faces, skin colour and shapes of the input image in every frame; every character keeps the same number of arms and legs, attached to the body. Background figures keep their exact shape and colours. No new objects, no text, no letters, no hands or people entering the frame, no morphing, no colour change."
+   "prompt": "The muscle rope pulses red while the mascots sweep. One smooth glowing red striped tube like a soft cartoon rope with a soft red glow, the cute white blood cell mascot from the white blood cell reference (soft wavy white-lilac blob, brave smile, small arms, small yellow bandage) sweeping it with a tiny broom, plain violet background. Simple flat cartoon diagram, no person, no human body, no face, no anatomy figure. Animate this exact image as a smooth flat 2D motion-design animation. The character stays in place: no walking, no sliding, feet stay planted on the ground. Big, clear, readable movement of the arms, head and face only, with a little overshoot. Camera still. Keep EXACTLY the flat vector art style, crisp clean colour areas with sharp edges, the same face shape, eyes and skin colour in every frame; same number of arms, hands and fingers. No new objects, no text, no letters, no hands or people entering the frame, no colour bleeding, no morphing.",
+   "w": 704,
+   "h": 1280,
+   "steps": 20,
+   "cfg": 5.0
   },
   "tcs19_09a": {
    "image": "images/hfk2/tcs19_09a.jpg",
