@@ -1070,3 +1070,4 @@ push Kernel version 2 successfully pushed.  Please check progress at https://www
  ⚠ Warning: 'NvidiaTeslaP100' is retired.
   Sessions run on the default GPU (NvidiaTeslaT4) instead.
 
+status TKTPAS4/TCS-WAN5B HAS STATUS "KERNELWORKERSTATUS.RUNNING"
