@@ -175,3 +175,9 @@ queued too long, replacing it
 pending 30
 push Kernel version 3 successfully pushed.  Please check progress at https://www.kaggle.com/code/tktpas4/tcs-wan14
  
+previous run still going TKTPAS4/TCS-WAN14 HAS STATUS "KERNELWORKERSTATUS.RUNNING"
+previous run still going TKTPAS4/TCS-WAN14 HAS STATUS "KERNELWORKERSTATUS.RUNNING"
+status raw: CANNOT ACCESS KERNEL 'TKTPAS4/TCS-WAN14' (PERMISSION 'KERNELS.GET' WAS DENIED). THE MOST LIKELY CAUSE IS A WRONG KERNEL SLUG. THE BENCHMARK_TASK_SLUG RETURNED BY GET_BENCHMARK_LEADERBOARD DIFFERS FROM THE ACTUAL KERNEL SLUG — USE THE SLUG FROM THE NOTEBOOK URL (KAGGLE.COM/CODE/OWNER/KERNEL-SLUG), NOT FROM THE LEADERBOARD. IT CAN ALSO OCCUR IF THE NOTEBOOK IS PRIVATE.
+pending 15
+push Kernel version 1 successfully pushed.  Please check progress at https://www.kaggle.com/code/tktpas4/tcs-wan14
+ 
