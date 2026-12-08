@@ -139,3 +139,34 @@ Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
 
 total clips 20 1442 s soit 72 s par clip
 
+previous run TKTPAS4/TCS-WAN14 HAS STATUS "KERNELWORKERSTATUS.COMPLETE"
+ok hfk3 tcs18_hB
+ok hfk3 tcs18_hA
+ok hfk3 tcs17_hB
+skip old output tcs17_hA
+kernel log tail: a'), width=448, height=784, num_frames=j.get('frames14', 65), num_inference_steps=j.get('steps14', STEPS), guidance_scale=CFG, guidance_scale_2=CFG2,
+                                    ~~~~~^^^^^^^^
+torch.AcceleratorError: CUDA error: an illegal memory access was encountered
+Search for `cudaErrorIllegalAddress' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+
+err hfk3__tcs17_08a Traceback (most recent call last):
+  File "/kaggle/src/script.py", line 80, in run
+    fr = p(image=img, prompt_embeds=pe.to('cuda'), width=448, height=784, num_frames=j.get('frames14', 65), num_inference_steps=j.get('steps14', STEPS), guidance_scale=CFG, guidance_scale_2=CFG2,
+                                    ~~~~~^^^^^^^^
+torch.AcceleratorError: CUDA error: an illegal memory access was encountered
+Search for `cudaErrorIllegalAddress' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+
+total clips 20 1442 s soit 72 s par clip
+
+status raw: TKTPAS4/TCS-WAN14 HAS STATUS "KERNELWORKERSTATUS.COMPLETE"
+pending 30
+push Kernel version 2 successfully pushed.  Please check progress at https://www.kaggle.com/code/tktpas4/tcs-wan14
+ 
