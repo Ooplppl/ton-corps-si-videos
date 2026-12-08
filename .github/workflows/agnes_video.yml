@@ -1,0 +1,24 @@
+name: agnes-video
+on:
+  push:
+    paths: ['prompts/agv.json']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: {group: agnes-video, cancel-in-progress: false}
+jobs:
+  v:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+      - name: agnes video
+        env:
+          AGNES_API_KEY: ${{ secrets.AGNES_API_KEY }}
+        run: ONLY=agv python3 scripts/gen.py || true
+      - name: commit
+        run: |
+          git config user.email "actions@github.com"; git config user.name "agnes-bot"
+          git add videos logs || true
+          git commit -m "agnes videos" || exit 0
+          for i in 1 2 3; do git pull --rebase -X theirs && git push && break; sleep 5; done
