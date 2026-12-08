@@ -84,9 +84,11 @@ def clip(p, n=None):
             if not ok: break
             fr.append(cv2.cvtColor(cv2.resize(x, (W, H)), cv2.COLOR_BGR2RGB))
         ref = np.array(Image.open(R + 'images/' + p).convert('RGB').resize((W, H)))
+        if n in TRIM: fr = fr[:max(8, int(len(fr) * TRIM[n]))]   # coupe la fin d'un clip où un intrus entre dans l'image
         CLIPS[n] = [(lambda L: np.stack([L[c][x[..., c]] for c in range(3)], -1))(lut_to(x[::4, ::4], ref[::4, ::4])) for x in fr]   # colour lock frame by frame (skin never drifts)
     return CLIPS[n]
 BAD = set()
+TRIM = json.load(open(R + 'clip_trim.json')) if os.path.exists(R + 'clip_trim.json') else {}
 for _b in ('/home/claude/tcs/bad_clips.json', R + 'bad_clips.json'):
     if os.path.exists(_b): BAD |= set(json.load(open(_b)))
 MOVES = [(1.00, 1.08, 0, 0), (1.10, 1.02, 0, 0), (1.04, 1.06, 0, -70), (1.05, 1.05, 60, 0), (1.04, 1.10, 0, 30), (1.08, 1.03, -50, 0)]
