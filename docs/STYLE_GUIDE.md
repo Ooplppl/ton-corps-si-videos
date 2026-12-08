@@ -51,7 +51,7 @@ nos personnages et mascottes sont ceux de l'utilisateur (fiches ref_C*, ref_M_*,
 3. **Extraire un style** : 1 à 5 vidéos du même style ; mesurer durée, coupes (ffmpeg scene > 0.3), planche des 4 premières secondes (3 img/s) et planche générale (1 img/4 s) ; noter hook, titres, sous-titres, étiquettes, transitions, ton, son ; mettre à jour CE guide plutôt que tout réexpliquer.
 4. **Appliquer par étapes, en validant à chaque fois** :
    a. texte + découpage (D.json) → b. images-clés (planche des images avec personnages) → c. clips (planche 4 images/clip : visage, membres, texte parasite, mains qui entrent) → d. aperçu des 3 premières secondes (hook) → e. montage complet → f. compression < 7,5 Mo → g. programmation.
-   CONTRÔLE OBLIGATOIRE à chaque génération (demande de l'utilisateur) : planche des images-clés, planche des clips, puis planche de la vidéo finale (1 image / 2,5 s). Tout ce qui n'est pas bon est refait avant d'envoyer.
+   CONTRÔLE OBLIGATOIRE à chaque génération (demande de l'utilisateur) : planche des clips puis planche de la vidéo finale (PAS les images-clés : trop de crédits) (1 image / 2,5 s). Tout ce qui n'est pas bon est refait avant d'envoyer.
    Montrer à l'utilisateur au moins le hook (étape d) avant de tout monter quand il est là.
 5. **Retouches ciblées** : un retour = un réglage précis (vitesse d'un zoom, style du titre, un clip à refaire avec une action plus simple), pas tout refaire. Un clip raté deux fois → image fixe animée en code (bad_clips.json).
 6. **Animation** : Wan 2.2 seulement (décision de l'utilisateur, 8/12) ; AnimeGen abandonné (trop lent sur le T4 gratuit). Jamais le nom d'une marque dans les consignes d'animation (le modèle l'écrit à l'écran).
