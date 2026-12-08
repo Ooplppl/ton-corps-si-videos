@@ -126,6 +126,7 @@ if AK:
     try:
         for pf in sorted(glob.glob('prompts/*.json')):
             b = os.path.splitext(os.path.basename(pf))[0]
+            if os.environ.get('ONLY') and b != os.environ['ONLY']: continue   # ne pas relancer les vidéos Agnes à chaque lot d'images
             J = json.load(open(pf))
             for name, v in (J.get('videos', {}) if J.get('video_engine') == 'agnes' else {}).items():
                 out = f'videos/{b}/{name}.mp4'
