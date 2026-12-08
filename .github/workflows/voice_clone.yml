@@ -1,0 +1,24 @@
+name: voice-clone
+on:
+  workflow_dispatch:
+    inputs:
+      what: {default: 'test'}
+permissions:
+  contents: write
+jobs:
+  v:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: |
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q voxcpm
+          sudo apt-get -qq install -y ffmpeg >/dev/null
+          python3 scripts/voice_clone.py ${{ inputs.what }} 2>&1 | tee logs/voice_clone.txt
+      - run: |
+          git config user.email "actions@github.com"; git config user.name "voice-bot"
+          git add voices logs; git commit -m "voix clonée" || exit 0
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep 5; done
