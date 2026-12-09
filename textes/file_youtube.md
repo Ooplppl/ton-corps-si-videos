@@ -1,1 +1,2 @@
 - 2026-12-07 : Buffer limite YouTube à 3/jour → tcs13 programmé le 08/12 12 h, tcs14 le 08/12 14 h 30 (YouTube). Le 08/12 il ne reste qu'1 créneau YouTube Buffer.
+- 2026-12-09 : tcs17-19 YouTube via vidIQ (12 h, 14 h 30, 17 h) ; tcs20-21 YouTube via Buffer (19 h 30, 21 h) ; 5 TikTok via Buffer aux mêmes heures. Brouillons vidIQ de tcs20/21 laissés en brouillon (ne pas publier : doublon).
