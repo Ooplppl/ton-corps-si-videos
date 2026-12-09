@@ -31,23 +31,26 @@ La police est dans scripts/fonts/baloo.ttf ; gen7.py lit tous les plans/plans*.j
    hook[1] = la même scène transformée (un objet arrive, le sujet change). gen7 : spirale qui tourne derrière (seulement sur le fond sombre), titre lettre par lettre qui rebondit en 3D,
    la 2e scène tombe d'en haut avec rebond + bouffée de fumée + flash, sortie zoom-blur. Le hook = une transformation continue, pas un simple changement d'image.
    Champs aussi : sujet, titre (≤ 60 car.), description (2 phrases + 3-5 hashtags FR, ex. #corpshumain #science #shorts).
-3. `python3 scripts/plan_nuit.py D` puis commit + push → les workflows assets (images Agnes) et voices (Rémy) démarrent seuls.
+3. `python3 scripts/plan_nuit.py D` puis commit + push → les workflows assets (images Agnes) et voices (voix Gemini « Puck », 1 requête par vidéo puis découpe par phrase ; secret GEMINI_API_KEY) démarrent seuls.
 
 ## Étape 2 (~23 h 35) : images-clés
 1. `git pull`. Vérifier que toutes les images de plans/motion_D.json existent dans images/tcsp (sinon `gh workflow run assets.yml` et reprogrammer +45 min).
 2. Contrôle visuel UNIQUEMENT des images avec personnages ("perso": true) : UNE planche groupée (vignettes ~300 px). Raté (visage, yeux, membres, couleur de peau, objet humanisé) → simplifier le prompt dans textes/nuit/D.json, supprimer l'image, relancer plan_nuit.py D + push.
-3. `python3 scripts/plan_nuit.py D motion`, commit + push, puis `gh workflow run kaggle.yml` (la file Kaggle tourne aussi toutes les 3 h).
+3. `python3 scripts/plan_nuit.py D motion`, commit + push, puis lancer le 14B sur 2 sessions Kaggle : `gh api -X POST repos/ooplppl/ton-corps-si-videos/actions/workflows/kaggle_ag.yml/dispatches -f ref=main -f 'inputs[slug]=tcs-wan14' -f 'inputs[part]=0/2'` et la même avec `slug=tcs-wan14b part=1/2` (~8 min par clip, quota 30 h/semaine ; le 5B kaggle.yml n'est plus utilisé).
 
 ## Étape 3 (~4 h 15) : contrôle des clips
 1. `git pull`. `python3 scripts/qa_clips.py videos/hfk3` sur tous les plans du lot.
 2. Contrôle visuel seulement des clips avec personnages + des clips signalés : planches groupées (6 images par clip), visages, yeux, membres, peau, foule du fond.
-3. Raté → `python3 scripts/plan_nuit.py D redo <nom> "<action plus simple>"`, push, `gh workflow run kaggle.yml`.
+3. Raté → `python3 scripts/plan_nuit.py D redo <nom> "<action plus simple>"`, push, relancer kaggle_ag.yml (une seule fois ; ensuite bad_clips.json).
 
 ## Étape 4 (~7 h 45) : montage + publication
 1. `git pull`. Clips relancés encore ratés (ou absents) → leur nom dans bad_clips.json (gen7 anime alors l'image fixe dans le code).
-2. Pour chaque vidéo : `python3 scripts/gen7.py tcsNN` → /home/claude/out7/tcsNN_v7.mp4. Regarder 6-8 images par vidéo (planche groupée).
+2. Pour chaque vidéo : `FLAT=0 python3 scripts/gen7.py tcsNN` → /home/claude/out7/tcsNN_v7.mp4. Regarder 6-8 images par vidéo (planche groupée).
 3. Compresser sous 7,5 Mo (ffmpeg, 2 passes si besoin), copier dans publish/, commit + push.
 4. Google Drive : envoyer, partager par lien.
-5. Buffer : les 5 vidéos sur YouTube (Short, titre + description FR, catégorie 27 Éducation) ET sur TikTok — l'utilisateur veut 5 YouTube par jour.
-   Créneaux du jour D : 12 h, 14 h 30, 17 h, 19 h 30, 21 h. Si Buffer refuse un YouTube (limite), vidIQ seulement si c'est gratuit, sinon noter dans textes/file_youtube.md et reprogrammer au premier créneau possible.
+5. Programmation (créneaux du jour D : 12 h, 14 h 30, 17 h, 19 h 30, 21 h) — Buffer et vidIQ gratuits sont chacun limités à 3 YouTube/jour :
+   YouTube = 3 vidéos via vidIQ (vidiq_video_upload → vidiq_social_post_draft_create, public, catégorie 27 → vidiq_social_post_publish, compte @toncorpsi UC9Ynidg7gGoSo5iX9bRQ4HQ ; le compteur vidIQ repart à 9 h Paris)
+   + 2 vidéos via Buffer (channel YouTube 6b03cbd08541f09ecb70a509, type short, catégorie 27).
+   TikTok = les 5 via Buffer (channel 6b0f619b8541f09ecb1340e1 « ton.corps.si »). Les comptes TikTok lnc.* de vidIQ ne sont PAS ceux de la chaîne.
+   Vidéos uploadées depuis https://raw.githubusercontent.com/ooplppl/ton-corps-si-videos/main/publish/tcsNN.mp4 (upload_asset Buffer / vidiq_video_upload).
 6. Ne jamais rien payer ; ne jamais toucher aux vidéos déjà publiées. Envoyer un court bilan à l'utilisateur.

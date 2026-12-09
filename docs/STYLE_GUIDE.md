@@ -54,9 +54,9 @@ nos personnages et mascottes sont ceux de l'utilisateur (fiches ref_C*, ref_M_*,
    CONTRÔLE OBLIGATOIRE à chaque génération (demande de l'utilisateur) : planche des clips puis planche de la vidéo finale (PAS les images-clés : trop de crédits) (1 image / 2,5 s). Tout ce qui n'est pas bon est refait avant d'envoyer.
    Montrer à l'utilisateur au moins le hook (étape d) avant de tout monter quand il est là.
 5. **Retouches ciblées** : un retour = un réglage précis (vitesse d'un zoom, style du titre, un clip à refaire avec une action plus simple), pas tout refaire. Un clip raté deux fois → image fixe animée en code (bad_clips.json).
-6. **Animation** : Wan 2.2 seulement (décision de l'utilisateur, 8/12) ; AnimeGen abandonné (trop lent sur le T4 gratuit). Jamais le nom d'une marque dans les consignes d'animation (le modèle l'écrit à l'écran).
+6. **Animation** : Wan 2.2 14B (I2V A14B GGUF Q4 + LoRA Lightning, 4 étapes, 65 images, kaggle_kernel_w14.py, 2 sessions Kaggle en parallèle, ~8 min par clip) depuis le 9/12 ; le 5B est abandonné (visages qui disparaissent). Wan seulement (décision de l'utilisateur, 8/12) ; AnimeGen abandonné (trop lent sur le T4 gratuit). Jamais le nom d'une marque dans les consignes d'animation (le modèle l'écrit à l'écran).
 
-## Qualité d'animation (corrections du 8/12, après retours de l'utilisateur)
+## Qualité d'animation (corrections du 8/12 sur le 5B — historique ; le réglage HQ et le nettoyage FLAT sont abandonnés : montage avec FLAT=0)
 Défauts constatés : couleurs qui bavent, personnages qui glissent sans marcher, visages déformés, gestes qui ne se font pas (il « mange » sans bouger la main).
 1. **Plans avec personnage → réglage HQ** : 704×1280 (résolution native de Wan 2.2 TI2V-5B), 20 étapes, CFG 5, pas d'accentuation après agrandissement. Plans sans personnage (organes, schémas) : 480×832, 12 étapes (plus rapide).
 2. **Consignes « sur place »** : le personnage ne marche jamais, ne se déplace pas ; pieds plantés ; seuls bras, tête et visage bougent. Pas de « walks », « runs », « steps out » dans les actions.
@@ -76,3 +76,8 @@ teintes dominantes CYAN/TURQUOISE 22 % et VIOLET 32 % (nous : cyan 4 %, beaucoup
 5. Ne plus écrire « sparkles », « glowing », « glitter » dans les textes d'images (textes/nuit/D.json) ; le suffixe de style S de plan_nuit le dit déjà.
 6. gen7 : plus de points/paillettes ajoutés par-dessus les plans ; étalonnage final saturation ×1,18, contraste ×1,06.
 7. Kaggle 14B : tuile VAE pleine largeur (sinon coupure verticale avec deux teintes, vu sur tcs19) ; négatif « grainy, blotchy, painterly ».
+
+## Voix (9/12)
+Voix de la chaîne : Gemini « Puck », modèle gemini-3.8-flash-tts SANS consigne de style (ce modèle lit la consigne à voix haute), choix de l'utilisateur.
+Tout le texte d'une vidéo en 1 requête (intonation continue) puis découpe par phrase (scripts/gemini_tts.py make, lancé par voices.yml) ; 10 requêtes/jour par modèle, bascule auto sur les 3 autres modèles.
+Puck parle vite : ~45 s pour 150 mots → viser ~190-210 mots par vidéo pour revenir vers 55 s.
