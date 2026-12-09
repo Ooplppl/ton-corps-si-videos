@@ -10,9 +10,10 @@ usage :
   python3 scripts/plan_nuit.py <date> redo nom "action plus simple"  -> supprime le clip raté et relance avec une action plus simple"""
 import json, os, sys, glob, re, shutil
 R = '/home/claude/ton-corps-si-videos/'
-S = (" Kurzgesagt-like vertical 9:16 science-explainer illustration: flat vector colour fills with one darker cel-shading tone, soft glows and light halos around important elements, "
-     "gentle gradients in the background, tiny glowing dots and four-pointed sparkle stars, rich saturated colours (deep navy and violet, coral pink, orange, pale yellow, mint, cyan), "
-     "the main subject BIG in the frame, at most two main characters with big clear faces, every limb clearly separated from the body, no thin objects sticking out, never pure black, no outlines, no text, no letters, no numbers, no watermark.")
+S = (" Vertical 9:16 science-explainer illustration in a clean flat vector style: pure solid colour fills only, no gradients, no textures, no grain, no painterly shading, at most one flat darker shadow tone, "
+     "simple geometric shapes, lots of empty space, ONE big subject, background = one big solid colour field (bright cyan, turquoise, mint, hot pink) or a deep purple-violet night, "
+     "limited bold saturated palette: deep purple and violet, bright cyan and turquoise, hot pink and magenta, warm yellow-orange accents, very little brown or beige, "
+     "no sparkles, no glitter, no bokeh, no soft glow halos, at most two main characters with big clear faces, every limb clearly separated from the body, never pure black, no outlines, no text, no letters, no numbers, no watermark.")
 CROWD = " In the background, a few simple flat background people of medium size (never tiny), well separated, faces made only of two dot eyes, solid colours."
 BOY = "the boy from the character reference (dark curly hair, warm dark brown skin, mustard-yellow sweater, teal trousers, red sneakers, big round eyes, pink blush)"
 FOX = "the small orange fox mascot from the fox reference (bright orange fur, white chest and white tail tip, big plain white round eyes, dark navy nose and paws, big pointed ears)"

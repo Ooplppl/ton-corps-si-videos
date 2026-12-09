@@ -17,7 +17,7 @@ def L(*a): print(*a, flush=True); print(*a, file=log, flush=True)
 L('gpu', torch.cuda.is_available(), torch.cuda.device_count(), torch.cuda.get_device_name(0) if torch.cuda.is_available() else '')
 BASE = 'Wan-AI/Wan2.2-I2V-A14B-Diffusers'; GG = 'https://huggingface.co/QuantStack/Wan2.2-I2V-A14B-GGUF/blob/main/{0}Noise/Wan2.2-I2V-A14B-{0}Noise-Q4_K_M.gguf'
 DT = torch.float16
-NEG = 'text, letters, watermark, color shift, oversaturated, blurry, deformed, morphing, extra limbs, flicker, 3D render, thick outlines'
+NEG = 'text, letters, watermark, color shift, blurry, deformed, morphing, extra limbs, flicker, 3D render, thick outlines, grainy, noisy texture, blotchy colours, painterly, watercolor, sparkles'
 t0 = time.time()
 def tr(kind, sub):
     return WanTransformer3DModel.from_single_file(GG.format(kind), quantization_config=GGUFQuantizationConfig(compute_dtype=DT), config=BASE, subfolder=sub, torch_dtype=DT)
@@ -68,7 +68,7 @@ if torch.cuda.device_count() > 1:   # T4 x2 : un expert par GPU, plus de va-et-v
     NT = 1; L('2 GPU mode (clips un par un : la version 2 clips à la fois plantait, CUDA illegal memory access)')
 else:
     pipe.enable_model_cpu_offload(); NT = 1
-pipe.vae.enable_tiling()
+pipe.vae.enable_tiling(tile_sample_min_height=800, tile_sample_min_width=464, tile_sample_stride_height=768, tile_sample_stride_width=448)   # 9/12 : une seule tuile en largeur (les tuiles gauche/droite donnaient deux teintes différentes, coupure au milieu)
 L('steps', STEPS)
 def run(j):
     t = time.time(); p = copy.copy(pipe); object.__setattr__(p, 'scheduler', copy.deepcopy(pipe.scheduler))   # planificateur propre à chaque clip

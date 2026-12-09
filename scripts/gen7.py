@@ -303,6 +303,7 @@ def hook_k(t):
         for q in range(1, 5): acc += cam(a.astype(np.uint8), 1 + .06 * q * v, 0, 0).astype(np.float32)
         f = Image.fromarray((acc / 5).astype(np.uint8)).convert('RGBA'); f.alpha_composite(Image.new('RGBA', (W, H), (255, 255, 255, int(120 * v))))
     return f
+PILL_Y = int(H * .685)   # les visages sont dans la moitié haute : l'étiquette ne les cache plus
 def frame(t):
     if t < T_HOOK: f = hook(t)
     else:
@@ -316,8 +317,8 @@ def frame(t):
             src = (a_ * (1 - m_) + b_ * m_).astype(np.uint8); z = 1.0 + .03 * e + .06 * (1 - back_out((t - t0) / .4, 2.2))
             f = Image.fromarray(cam(src, z, 0, 0)).convert('RGBA')
         else: f = Image.fromarray(cam(get(p), z, dx * e + 5 * math.sin(t * 1.3), dy * e + 4 * math.cos(t * 1.1))).convert('RGBA')
-        dots(f, t, mi + 3, 18); twinkles(f, t, mi + 11, 7)
-        if lab: pill(f, lab, W / 2, 300, t0 + .25, t, mi); burst(f, W / 2, 300, t, t0 + .25, 120, 12)
+        # 9/12 : plus de paillettes ni de points par-dessus les plans (les références sont en aplats nets) ; étiquette sous les visages, au-dessus des sous-titres
+        if lab: pill(f, lab, W / 2, PILL_Y, t0 + .25, t, mi); burst(f, W / 2, PILL_Y, t, t0 + .25, 120, 12)
         if mi % 3 == 1 and 0 <= t - t0 < 8 / FPS and mi > 0:   # Kurzgesagt-like loupe reveal: the new shot opens in a growing ringed circle
             prev = SHOTS[mi - 1]; pz = MOVES[(mi - 1) % len(MOVES)]
             base = Image.fromarray(cam(get(prev[2]), pz[1], pz[2], pz[3])).convert('RGBA'); q = sine_io((t - t0) * FPS / 8); r = 40 + 1250 * q
@@ -363,6 +364,6 @@ if __name__ == '__main__':
     else:
         wav = f'/tmp/pp/{V}.wav'; audio(wav); out = f'/home/claude/out7/{V}_v7.mp4'
         p = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-i', wav,
-                              '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '21', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '160k', '-af', 'loudnorm=I=-14:TP=-1.5', '-shortest', out + '.tmp.mp4'], stdin=subprocess.PIPE)
+                              '-vf', 'eq=saturation=1.18:contrast=1.06', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '21', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '160k', '-af', 'loudnorm=I=-14:TP=-1.5', '-shortest', out + '.tmp.mp4'], stdin=subprocess.PIPE)
         for i in range(int(T_END * FPS)): p.stdin.write(np.asarray(frame(i / FPS)).tobytes())
         p.stdin.close(); p.wait(); os.replace(out + '.tmp.mp4', out); os.remove(wav); print('video ok', out, round(T_END, 1))

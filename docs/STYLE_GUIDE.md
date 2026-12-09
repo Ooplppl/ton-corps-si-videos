@@ -65,3 +65,14 @@ Défauts constatés : couleurs qui bavent, personnages qui glissent sans marcher
 5. **Nettoyage « aplats » au montage** (gen7, FLAT=1) : lissage qui garde les bords + rapprochement doux des couleurs de la palette de l'image-clé → plus de bavures.
 6. **Coupe de fin** (clip_trim.json) quand un intrus n'entre qu'à la fin ; image fixe animée seulement après 2 échecs.
 Test du 8/12 (même image, ancien vs nouveau réglage) : le garçon porte enfin la fourchette et la cuillère à la bouche, se tient la tête en reniflant, aucun intrus, couleurs nettes. Coût : environ 4 fois plus de calcul par plan avec personnage.
+
+## Couleurs et ambiance (analyse du 9/12 : 3 shorts de référence vs nos tcs17-21)
+Mesures (40 images par vidéo) : références saturation moyenne 0,71 (nous 0,60), 23 % de pixels sombres (nous 13 %),
+teintes dominantes CYAN/TURQUOISE 22 % et VIOLET 32 % (nous : cyan 4 %, beaucoup d'orange/rouge/brun 19 %).
+1. Aplats purs : pas de dégradés, pas de texture, pas de grain, pas de paillettes, pas de halos partout (nos images en avaient sur chaque plan).
+2. Fond = un grand aplat (cyan vif, turquoise, menthe, rose vif) ou une nuit violet profond ; beaucoup de vide, UN seul sujet.
+3. Palette : violet/pourpre + cyan/turquoise + rose/magenta, accents jaune-orangé ; très peu de brun/beige.
+4. Étiquettes petites, près de l'objet, jamais sur un visage (gen7 : PILL_Y = 68,5 % de la hauteur, juste au-dessus des sous-titres).
+5. Ne plus écrire « sparkles », « glowing », « glitter » dans les textes d'images (textes/nuit/D.json) ; le suffixe de style S de plan_nuit le dit déjà.
+6. gen7 : plus de points/paillettes ajoutés par-dessus les plans ; étalonnage final saturation ×1,18, contraste ×1,06.
+7. Kaggle 14B : tuile VAE pleine largeur (sinon coupure verticale avec deux teintes, vu sur tcs19) ; négatif « grainy, blotchy, painterly ».
