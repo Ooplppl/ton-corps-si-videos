@@ -181,3 +181,47 @@ status raw: CANNOT ACCESS KERNEL 'TKTPAS4/TCS-WAN14' (PERMISSION 'KERNELS.GET' W
 pending 15
 push Kernel version 1 successfully pushed.  Please check progress at https://www.kaggle.com/code/tktpas4/tcs-wan14
  
+previous run TKTPAS4/TCS-WAN14 HAS STATUS "KERNELWORKERSTATUS.COMPLETE"
+ok hfk3 tcs17_05a
+ok hfk3 tcs17_01b
+ok hfk3 tcs18_06a
+ok hfk3 tcs18_02a
+ok hfk3 tcs19_08a
+ok hfk3 tcs20_hB
+ok hfk3 tcs21_08a
+ok hfk3 tcs20_06a
+ok hfk3 tcs19_01a
+ok hfk3 tcs21_04b
+ok hfk3 tcs21_01a
+ok hfk3 tcs19_04a
+ok hfk3 tcs17_08a
+ok hfk3 tcs17_hA
+ok hfk3 tcs19_09a
+kernel log tail: gpu True 2 Tesla T4
+base loaded 77 s
+prompts encoded 15
+experts loaded 245 s
+lightning lora ok (2 experts) 4
+2 GPU mode (clips un par un : la version 2 clips à la fois plantait, CUDA illegal memory access)
+steps 4
+ok hfk3__tcs17_hA 469 s mean 0.282
+ok hfk3__tcs20_hB 476 s mean 0.161
+ok hfk3__tcs17_01b 474 s mean 0.376
+ok hfk3__tcs17_05a 481 s mean 0.571
+ok hfk3__tcs17_08a 476 s mean 0.732
+ok hfk3__tcs18_02a 469 s mean 0.247
+ok hfk3__tcs18_06a 483 s mean 0.328
+ok hfk3__tcs19_01a 470 s mean 0.739
+ok hfk3__tcs19_04a 478 s mean 0.751
+ok hfk3__tcs19_08a 472 s mean 0.722
+ok hfk3__tcs20_06a 498 s mean 0.393
+ok hfk3__tcs21_01a 487 s mean 0.421
+ok hfk3__tcs21_04b 472 s mean 0.503
+ok hfk3__tcs21_08a 480 s mean 0.505
+ok hfk3__tcs19_09a 475 s mean 0.731
+total clips 15 7169 s soit 478 s par clip
+
+status raw: TKTPAS4/TCS-WAN14 HAS STATUS "KERNELWORKERSTATUS.COMPLETE"
+pending 10
+push Kernel version 2 successfully pushed.  Please check progress at https://www.kaggle.com/code/tktpas4/tcs-wan14
+ 
