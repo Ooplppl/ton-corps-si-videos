@@ -81,3 +81,4 @@ teintes dominantes CYAN/TURQUOISE 22 % et VIOLET 32 % (nous : cyan 4 %, beaucoup
 Voix de la chaîne : Gemini « Puck », modèle gemini-3.8-flash-tts SANS consigne de style (ce modèle lit la consigne à voix haute), choix de l'utilisateur.
 Tout le texte d'une vidéo en 1 requête (intonation continue) puis découpe par phrase (scripts/gemini_tts.py make, lancé par voices.yml) ; 10 requêtes/jour par modèle, bascule auto sur les 3 autres modèles.
 Puck parle vite : ~45 s pour 150 mots → viser ~190-210 mots par vidéo pour revenir vers 55 s.
+8. (9/12) Les personnages ne parlent JAMAIS (la voix est un narrateur) : bouche fermée, pas de mouvement des lèvres ; les yeux gardent leur forme et leur regard (consignes MOVE/MOVEP/HMOVE + négatif du 14B). Les plans « réaction » décrivent un geste (bras, tête), pas une parole.

@@ -17,7 +17,7 @@ def L(*a): print(*a, flush=True); print(*a, file=log, flush=True)
 L('gpu', torch.cuda.is_available(), torch.cuda.device_count(), torch.cuda.get_device_name(0) if torch.cuda.is_available() else '')
 BASE = 'Wan-AI/Wan2.2-I2V-A14B-Diffusers'; GG = 'https://huggingface.co/QuantStack/Wan2.2-I2V-A14B-GGUF/blob/main/{0}Noise/Wan2.2-I2V-A14B-{0}Noise-Q4_K_M.gguf'
 DT = torch.float16
-NEG = 'text, letters, watermark, color shift, blurry, deformed, morphing, extra limbs, flicker, 3D render, thick outlines, grainy, noisy texture, blotchy colours, painterly, watercolor, sparkles'
+NEG = 'text, letters, watermark, color shift, blurry, deformed, morphing, extra limbs, flicker, 3D render, thick outlines, grainy, noisy texture, blotchy colours, painterly, watercolor, sparkles, talking, speaking, lip sync, mouth moving, cross-eyed, distorted eyes, mismatched eyes, wandering pupils'
 t0 = time.time()
 def tr(kind, sub):
     return WanTransformer3DModel.from_single_file(GG.format(kind), quantization_config=GGUFQuantizationConfig(compute_dtype=DT), config=BASE, subfolder=sub, torch_dtype=DT)
