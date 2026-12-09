@@ -331,3 +331,51 @@ total clips 17 8411 s soit 495 s par clip
 
 status raw: TKTPAS4/TCS-WAN14B HAS STATUS "KERNELWORKERSTATUS.COMPLETE"
 pending 0
+previous run TKTPAS4/TCS-WAN14B HAS STATUS "KERNELWORKERSTATUS.COMPLETE"
+ok hfk3 tcs21_06a
+ok hfk3 tcs20_hB
+ok hfk3 tcs19_08a
+ok hfk3 tcs18_06a
+ok hfk3 tcs21_04b
+skip old output tcs19_03a
+ok hfk3 tcs19_hA
+ok hfk3 tcs19_06b
+ok hfk3 tcs18_02a
+ok hfk3 tcs19_01a
+ok hfk3 tcs20_06a
+ok hfk3 tcs21_01a
+ok hfk3 tcs21_09a
+ok hfk3 tcs17_08a
+ok hfk3 tcs19_09a
+ok hfk3 tcs17_05a
+ok hfk3 tcs17_01b
+kernel log tail: gpu True 2 Tesla T4
+base loaded 82 s
+prompts encoded 17
+experts loaded 245 s
+lightning lora ok (2 experts) 4
+2 GPU mode (clips un par un : la version 2 clips à la fois plantait, CUDA illegal memory access)
+steps 4
+ok hfk3__tcs19_hA 493 s mean 0.178
+ok hfk3__tcs20_hB 498 s mean 0.161
+ok hfk3__tcs17_01b 493 s mean 0.376
+ok hfk3__tcs17_05a 497 s mean 0.571
+ok hfk3__tcs17_08a 494 s mean 0.732
+ok hfk3__tcs18_02a 489 s mean 0.247
+ok hfk3__tcs18_06a 498 s mean 0.328
+ok hfk3__tcs19_01a 487 s mean 0.739
+ok hfk3__tcs19_03a 497 s mean 0.312
+ok hfk3__tcs19_06b 489 s mean 0.681
+ok hfk3__tcs19_08a 490 s mean 0.722
+ok hfk3__tcs20_06a 513 s mean 0.393
+ok hfk3__tcs21_01a 498 s mean 0.421
+ok hfk3__tcs21_04b 487 s mean 0.503
+ok hfk3__tcs21_06a 495 s mean 0.307
+ok hfk3__tcs21_09a 493 s mean 0.31
+ok hfk3__tcs19_09a 490 s mean 0.731
+total clips 17 8411 s soit 495 s par clip
+
+status raw: TKTPAS4/TCS-WAN14B HAS STATUS "KERNELWORKERSTATUS.COMPLETE"
+pending 7
+push Kernel version 2 successfully pushed.  Please check progress at https://www.kaggle.com/code/tktpas4/tcs-wan14b
+ 
