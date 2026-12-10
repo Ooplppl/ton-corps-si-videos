@@ -230,3 +230,41 @@ pending 8
 push Kernel version 1 successfully pushed.  Please check progress at https://www.kaggle.com/code/tktpas4/tcs-wan14
  
 status TKTPAS4/TCS-WAN14 HAS STATUS "KERNELWORKERSTATUS.RUNNING"
+previous run TKTPAS4/TCS-WAN14 HAS STATUS "KERNELWORKERSTATUS.COMPLETE"
+ok hfk3 tcs24_01a
+ok hfk3 tcs24_09a
+ok hfk3 tcs26_08a
+ok hfk3 tcs22_09a
+ok hfk3 tcs25_07a
+ok hfk3 tcs24_07a
+ok hfk3 tcs22_03a
+ok hfk3 tcs23_02a
+ok hfk3 tcs22_05a
+ok hfk3 tcs25_09a
+ok hfk3 tcs23_08a
+ok hfk3 tcs25_02a
+ok hfk3 tcs26_02a
+kernel log tail: gpu True 2 Tesla T4
+base loaded 81 s
+prompts encoded 13
+experts loaded 234 s
+lightning lora ok (2 experts) 4
+2 GPU mode (clips un par un : la version 2 clips à la fois plantait, CUDA illegal memory access)
+steps 4
+ok hfk3__tcs22_03a 383 s mean 0.609
+ok hfk3__tcs22_05a 398 s mean 0.518
+ok hfk3__tcs22_09a 383 s mean 0.565
+ok hfk3__tcs23_02a 387 s mean 0.589
+ok hfk3__tcs23_08a 390 s mean 0.494
+ok hfk3__tcs24_01a 385 s mean 0.807
+ok hfk3__tcs24_07a 384 s mean 0.669
+ok hfk3__tcs24_09a 388 s mean 0.82
+ok hfk3__tcs25_02a 383 s mean 0.633
+ok hfk3__tcs25_07a 390 s mean 0.621
+ok hfk3__tcs25_09a 388 s mean 0.702
+ok hfk3__tcs26_02a 384 s mean 0.62
+ok hfk3__tcs26_08a 390 s mean 0.382
+total clips 13 5041 s soit 388 s par clip
+
+status raw: TKTPAS4/TCS-WAN14 HAS STATUS "KERNELWORKERSTATUS.COMPLETE"
+pending 0
