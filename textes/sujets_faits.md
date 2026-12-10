@@ -19,3 +19,8 @@
 - 20261209 tcs19 : les courbatures après le sport (micro-fissures, réparation)
 - 20261209 tcs20 : le nez qui coule quand il fait froid (mucus, condensation)
 - 20261209 tcs21 : pourquoi on grelotte quand on a froid (thermostat, muscles, chaleur)
+- 20261210 tcs22 : les crampes musculaires (muscle contracté qui ne se relâche plus)
+- 20261210 tcs23 : éternuer en regardant le soleil (réflexe photique)
+- 20261210 tcs24 : pourquoi ta voix enregistrée sonne bizarre (conduction osseuse)
+- 20261210 tcs25 : se réveiller juste avant son réveil (horloge interne, cortisol)
+- 20261210 tcs26 : le mal des transports (oreille interne vs yeux)

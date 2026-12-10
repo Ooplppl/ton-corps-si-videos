@@ -1,0 +1,18 @@
+{
+ "voice": "fr-FR-RemyMultilingualNeural",
+ "rate": "-2%",
+ "engine": "gemini",
+ "gvoice": "Puck",
+ "lines": [
+  "Pourquoi tu as des crampes ?",
+  "Tu dors tranquillement, et soudain ton mollet se transforme en pierre. Impossible de le bouger, et ça fait vraiment mal.",
+  "Une crampe, c'est un muscle qui se contracte tout seul, très fort, et qui refuse de se relâcher.",
+  "Normalement, ton cerveau envoie un signal au muscle par un nerf : contracte-toi, puis relâche-toi.",
+  "Mais quand le muscle est très fatigué, les nerfs deviennent nerveux et envoient des signaux en rafale, sans arrêt.",
+  "Le muscle reçoit l'ordre de se serrer encore et encore, comme un interrupteur bloqué sur marche.",
+  "Les scientifiques pensent que la fatigue, la chaleur et le manque d'eau jouent un rôle, mais tout n'est pas encore compris.",
+  "La bonne nouvelle : pour la faire passer, il suffit souvent d'étirer doucement le muscle dans l'autre sens.",
+  "En tirant la pointe du pied vers toi, tu envoies au muscle un message contraire : allez, on se détend.",
+  "Bref, une crampe, c'est ton muscle qui fait un excès de zèle. Il travaille trop, même quand tu ne lui demandes rien."
+ ]
+}

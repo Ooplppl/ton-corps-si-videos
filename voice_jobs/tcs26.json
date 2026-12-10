@@ -1,0 +1,18 @@
+{
+ "voice": "fr-FR-RemyMultilingualNeural",
+ "rate": "-2%",
+ "engine": "gemini",
+ "gvoice": "Puck",
+ "lines": [
+  "Pourquoi tu as mal au cœur en voiture ?",
+  "Tu lis un livre à l'arrière de la voiture, et peu à peu tu deviens tout pâle. Ton ventre fait des vagues.",
+  "C'est le mal des transports, et la cause se trouve dans ton cerveau, qui reçoit deux messages qui se contredisent.",
+  "Le premier vient de ton oreille interne : de petits tubes remplis de liquide qui sentent chaque virage et chaque secousse.",
+  "Eux disent clairement : attention, on bouge, on tourne, on freine !",
+  "Le second message vient de tes yeux. Eux regardent le livre, ou l'intérieur de la voiture, qui reste parfaitement immobile.",
+  "Tes yeux disent donc l'inverse : tout est calme, on ne bouge pas.",
+  "Ton cerveau ne sait plus qui croire. Et dans le doute, il déclenche une alarme qui te donne la nausée.",
+  "L'astuce : regarde loin devant, par le pare-brise. Tes yeux voient enfin le mouvement, et les deux messages s'accordent.",
+  "Bref, en voiture, ton cerveau fait l'arbitre entre tes yeux et tes oreilles. Et quand il hésite, c'est ton ventre qui paie."
+ ]
+}

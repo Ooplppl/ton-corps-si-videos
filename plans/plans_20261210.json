@@ -1,0 +1,317 @@
+{
+ "tcs22": {
+  "hook": [
+   "tcsp/ref_TCS22H.jpg",
+   "tcsp/tcs22_h2.jpg"
+  ],
+  "lines": [
+   [
+    [
+     "tcsp/tcs22_01a.jpg",
+     "Aïe !"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs22_02a.jpg",
+     "Contraction"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs22_03a.jpg",
+     "1 Le signal"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs22_04a.jpg",
+     "2 En rafale"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs22_05a.jpg",
+     "3 Bloqué"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs22_06a.jpg",
+     null
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs22_07a.jpg",
+     "Étirer"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs22_08a.jpg",
+     "Détente"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs22_09a.jpg",
+     null
+    ]
+   ]
+  ],
+  "hook_style": "k"
+ },
+ "tcs23": {
+  "hook": [
+   "tcsp/ref_TCS23H.jpg",
+   "tcsp/tcs23_h2.jpg"
+  ],
+  "lines": [
+   [
+    [
+     "tcsp/tcs23_01a.jpg",
+     "Atchoum !"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs23_02a.jpg",
+     "1 sur 4"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs23_03a.jpg",
+     "Réflexe photique"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs23_04a.jpg",
+     "1 Deux fils"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs23_05a.jpg",
+     "2 La pupille"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs23_06a.jpg",
+     "3 Débordement"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs23_07a.jpg",
+     "Fausse alerte"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs23_08a.jpg",
+     "En famille"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs23_09a.jpg",
+     null
+    ]
+   ]
+  ],
+  "hook_style": "k"
+ },
+ "tcs24": {
+  "hook": [
+   "tcsp/ref_TCS24H.jpg",
+   "tcsp/tcs24_h2.jpg"
+  ],
+  "lines": [
+   [
+    [
+     "tcsp/tcs24_01a.jpg",
+     "Moi ?!"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs24_02a.jpg",
+     "La vraie voix"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs24_03a.jpg",
+     "1 Par l'air"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs24_04a.jpg",
+     "2 Par les os"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs24_05a.jpg",
+     "Plus grave"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs24_06a.jpg",
+     "3 Enregistré"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs24_07a.jpg",
+     "Trop aigu"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs24_08a.jpg",
+     null
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs24_09a.jpg",
+     null
+    ]
+   ]
+  ],
+  "hook_style": "k"
+ },
+ "tcs25": {
+  "hook": [
+   "tcsp/ref_TCS25H.jpg",
+   "tcsp/tcs25_h2.jpg"
+  ],
+  "lines": [
+   [
+    [
+     "tcsp/tcs25_01a.jpg",
+     "6 h 59"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs25_02a.jpg",
+     "Horloge interne"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs25_03a.jpg",
+     "1 Minuscule"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs25_04a.jpg",
+     "2 L'habitude"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs25_05a.jpg",
+     "3 Température"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs25_06a.jpg",
+     "Cortisol"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs25_07a.jpg",
+     "Sommeil léger"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs25_08a.jpg",
+     "Week-end"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs25_09a.jpg",
+     null
+    ]
+   ]
+  ],
+  "hook_style": "k"
+ },
+ "tcs26": {
+  "hook": [
+   "tcsp/ref_TCS26H.jpg",
+   "tcsp/tcs26_h2.jpg"
+  ],
+  "lines": [
+   [
+    [
+     "tcsp/tcs26_01a.jpg",
+     "Mal au cœur"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs26_02a.jpg",
+     "Deux messages"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs26_03a.jpg",
+     "1 Oreille interne"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs26_04a.jpg",
+     "On bouge !"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs26_05a.jpg",
+     "2 Les yeux"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs26_06a.jpg",
+     "Contradiction"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs26_07a.jpg",
+     "3 Alarme"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs26_08a.jpg",
+     "Regarde loin"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs26_09a.jpg",
+     null
+    ]
+   ]
+  ],
+  "hook_style": "k"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "voice": "fr-FR-RemyMultilingualNeural",
+ "rate": "-2%",
+ "engine": "gemini",
+ "gvoice": "Puck",
+ "lines": [
+  "Pourquoi ta voix est bizarre enregistrée ?",
+  "Tu écoutes un message vocal que tu as envoyé et tu te dis : ce n'est pas possible, je ne parle pas comme ça !",
+  "Pourtant si. C'est exactement la voix que tout le monde entend quand tu parles.",
+  "Quand tu parles, le son sort de ta bouche et voyage dans l'air jusqu'à tes oreilles, comme pour les autres.",
+  "Mais en même temps, tes cordes vocales font vibrer les os de ton crâne, et ces vibrations arrivent directement à ton oreille interne.",
+  "Les os transmettent mieux les sons graves. Dans ta tête, ta voix te paraît donc plus grave et plus ronde.",
+  "Sur un enregistrement, ce chemin par les os disparaît. Il ne reste que le son passé par l'air.",
+  "Résultat : ta voix te semble plus aiguë, plus fine, presque celle d'un inconnu.",
+  "Et comme ton cerveau n'a pas l'habitude de cette version, il la trouve bizarre, voire gênante.",
+  "Bref, la voix de l'enregistrement, c'est la vraie. Celle que tu entends dans ta tête, c'est ta version deluxe."
+ ]
+}

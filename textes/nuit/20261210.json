@@ -1,0 +1,462 @@
+[
+ {
+  "sujet": "les crampes musculaires (muscle contracté qui ne se relâche plus)",
+  "titre": "Pourquoi tu as des crampes ?",
+  "hero": "C4",
+  "hook_style": "k",
+  "description": "Ton mollet se bloque d'un coup et ça fait un mal de chien : voici ce qui se passe vraiment pendant une crampe, et comment la faire passer. #corpshumain #science #shorts #sport",
+  "voice": [
+   "Pourquoi tu as des crampes ?",
+   "Tu dors tranquillement, et soudain ton mollet se transforme en pierre. Impossible de le bouger, et ça fait vraiment mal.",
+   "Une crampe, c'est un muscle qui se contracte tout seul, très fort, et qui refuse de se relâcher.",
+   "Normalement, ton cerveau envoie un signal au muscle par un nerf : contracte-toi, puis relâche-toi.",
+   "Mais quand le muscle est très fatigué, les nerfs deviennent nerveux et envoient des signaux en rafale, sans arrêt.",
+   "Le muscle reçoit l'ordre de se serrer encore et encore, comme un interrupteur bloqué sur marche.",
+   "Les scientifiques pensent que la fatigue, la chaleur et le manque d'eau jouent un rôle, mais tout n'est pas encore compris.",
+   "La bonne nouvelle : pour la faire passer, il suffit souvent d'étirer doucement le muscle dans l'autre sens.",
+   "En tirant la pointe du pied vers toi, tu envoies au muscle un message contraire : allez, on se détend.",
+   "Bref, une crampe, c'est ton muscle qui fait un excès de zèle. Il travaille trop, même quand tu ne lui demandes rien."
+  ],
+  "hook": [
+   "A single big cartoon red muscle shaped like a simple striped rope, tied in a tight knot, a few small yellow lightning bolts around it. Centered on a plain deep purple-violet background, nothing else in the frame, the subject big and clear, empty space at the top third for a title.",
+   "The same plain deep purple-violet background as the first reference image: The same tight red muscle knot slowly loosening into a relaxed smooth rope, small blue calm waves around it. Centered on a plain deep purple-violet background, nothing else in the frame, the subject big and clear, empty space at the top third for a title."
+  ],
+  "hook_motion": [
+   "The red muscle knot squeezes tighter and trembles, the yellow lightning bolts flash.",
+   "The knot slowly unties and the rope relaxes, the blue waves ripple gently."
+  ],
+  "L": [
+   [
+    [
+     "{BOY} lying in bed at night in a simple bedroom, his eyes wide open in surprise, holding his calf with both hands.",
+     "Aïe !",
+     "The man grabs his calf with both hands and his face tenses."
+    ]
+   ],
+   [
+    [
+     "A simple cartoon red muscle shaped like a striped rope, squeezed very tight and short, plain cyan background.",
+     "Contraction",
+     "The red muscle squeezes shorter and trembles."
+    ]
+   ],
+   [
+    [
+     "{BRAIN} sending a glowing yellow signal along a long blue nerve line down to a red muscle, plain cyan background.",
+     "1 Le signal",
+     "A yellow spark travels quickly down the nerve line to the muscle."
+    ]
+   ],
+   [
+    [
+     "{NEURON} firing many yellow sparks in a fast burst, plain purple background.",
+     "2 En rafale",
+     "The neuron mascot shakes and shoots many sparks one after another."
+    ]
+   ],
+   [
+    [
+     "A big cartoon light switch stuck in the ON position with a small red muscle icon next to it, plain cyan background.",
+     "3 Bloqué",
+     "The switch wobbles but stays stuck on, flashing."
+    ]
+   ],
+   [
+    [
+     "A simple sun, a water drop and a tired battery icon floating side by side on a plain pink background.",
+     null,
+     "The sun pulses, the water drop shrinks and the battery icon blinks low."
+    ]
+   ],
+   [
+    [
+     "{BOY} sitting on the floor of a bright gym, gently pulling the tip of his foot toward him with a towel, calm face.",
+     "Étirer",
+     "The man slowly pulls the towel and his foot bends toward him."
+    ]
+   ],
+   [
+    [
+     "A simple cartoon red striped muscle rope stretching long and relaxed, small blue calm waves, plain cyan background.",
+     "Détente",
+     "The red rope slowly stretches longer and the blue waves ripple."
+    ]
+   ],
+   [
+    [
+     "{BOY} standing in a bright gym giving a thumbs up next to {FOX}, who stretches its leg funnily.",
+     null,
+     "The man gives a thumbs up and the fox stretches one leg."
+    ]
+   ]
+  ]
+ },
+ {
+  "sujet": "éternuer en regardant le soleil (réflexe photique)",
+  "titre": "Pourquoi le soleil te fait éternuer ?",
+  "hero": "C3",
+  "hook_style": "k",
+  "description": "Une personne sur quatre environ éternue en sortant au soleil. Ce n'est pas une allergie : c'est un mélange de fils dans ton cerveau ! #corpshumain #science #shorts #cerveau",
+  "voice": [
+   "Pourquoi le soleil te fait éternuer ?",
+   "Tu sors d'un endroit sombre, la lumière te frappe les yeux, et atchoum ! Tu éternues sans raison.",
+   "Si ça t'arrive, tu n'es pas seul : on estime qu'environ une personne sur quatre a ce réflexe.",
+   "Ça s'appelle le réflexe photique, et ce n'est pas une allergie au soleil.",
+   "Dans ton visage passe un gros nerf qui transporte les sensations du nez, mais aussi des messages près des yeux.",
+   "Quand une lumière vive arrive d'un coup, ton œil envoie un message puissant au cerveau pour que la pupille se resserre.",
+   "Chez certaines personnes, ce message déborde un peu sur le nerf voisin, celui du nez.",
+   "Le cerveau croit alors que quelque chose chatouille ton nez, et il lance un éternuement pour le nettoyer.",
+   "Ce réflexe se transmet souvent dans les familles : si tes parents éternuent au soleil, toi aussi, peut-être.",
+   "Bref, ce n'est pas le soleil qui te chatouille le nez : ce sont juste deux fils un peu trop proches dans ta tête."
+  ],
+  "hook": [
+   "A single big bright yellow cartoon sun with simple round rays. Centered on a plain deep purple-violet background, nothing else in the frame, the subject big and clear, empty space at the top third for a title.",
+   "The same plain deep purple-violet background as the first reference image: The same bright yellow sun with a big white puff of sneeze cloud bursting next to it. Centered on a plain deep purple-violet background, nothing else in the frame, the subject big and clear, empty space at the top third for a title."
+  ],
+  "hook_motion": [
+   "The sun rays spin and pulse brighter and brighter.",
+   "The white sneeze cloud bursts out and spreads with a bounce."
+  ],
+  "L": [
+   [
+    [
+     "{BOY} stepping out of a dark doorway into a sunny street, squinting at the bright light, about to sneeze.",
+     "Atchoum !",
+     "The boy squints, his head tilts back and he sneezes with a big jolt."
+    ]
+   ],
+   [
+    [
+     "Four simple flat cartoon people icons in a row, one of them highlighted in yellow, plain cyan background.",
+     "1 sur 4",
+     "The highlighted yellow icon bounces once."
+    ]
+   ],
+   [
+    [
+     "A simple cartoon eye looking at a bright yellow sun, a small white sneeze puff, plain pink background.",
+     "Réflexe photique",
+     "The eye blinks and the sneeze puff pops out."
+    ]
+   ],
+   [
+    [
+     "A simple side view of a cartoon head with two glowing lines, one blue going to the nose and one yellow going to the eye, plain purple background.",
+     "1 Deux fils",
+     "The two lines pulse one after the other."
+    ]
+   ],
+   [
+    [
+     "A simple cartoon eye with its pupil shrinking, a bright yellow ray of light entering it, plain cyan background.",
+     "2 La pupille",
+     "The pupil shrinks quickly as the light ray enters."
+    ]
+   ],
+   [
+    [
+     "Two glowing lines side by side, a yellow spark jumping from the yellow line to the blue line, plain purple background.",
+     "3 Débordement",
+     "The yellow spark jumps across to the blue line and runs along it."
+    ]
+   ],
+   [
+    [
+     "{BRAIN} with a puzzled face holding a small feather near a cartoon nose icon, plain cyan background.",
+     "Fausse alerte",
+     "The brain mascot tilts its head and the feather wiggles."
+    ]
+   ],
+   [
+    [
+     "{BOY} sneezing in a sunny park next to a woman and a man, simple family members, all squinting at the sun.",
+     "En famille",
+     "The boy and his parents sneeze one after the other."
+    ]
+   ],
+   [
+    [
+     "{BOY} wearing sunglasses in a sunny park, smiling and giving a thumbs up, {FOX} next to him also wearing tiny sunglasses.",
+     null,
+     "The boy gives a thumbs up and the fox pushes up its sunglasses."
+    ]
+   ]
+  ]
+ },
+ {
+  "sujet": "pourquoi ta voix enregistrée sonne bizarre (conduction osseuse)",
+  "titre": "Pourquoi ta voix est bizarre enregistrée ?",
+  "hero": "C1",
+  "hook_style": "k",
+  "description": "Tu détestes ta voix sur une vidéo ? Normal : d'habitude, tu l'entends aussi à travers tes os. Voici pourquoi elle te semble si étrange. #corpshumain #science #shorts #son",
+  "voice": [
+   "Pourquoi ta voix est bizarre enregistrée ?",
+   "Tu écoutes un message vocal que tu as envoyé et tu te dis : ce n'est pas possible, je ne parle pas comme ça !",
+   "Pourtant si. C'est exactement la voix que tout le monde entend quand tu parles.",
+   "Quand tu parles, le son sort de ta bouche et voyage dans l'air jusqu'à tes oreilles, comme pour les autres.",
+   "Mais en même temps, tes cordes vocales font vibrer les os de ton crâne, et ces vibrations arrivent directement à ton oreille interne.",
+   "Les os transmettent mieux les sons graves. Dans ta tête, ta voix te paraît donc plus grave et plus ronde.",
+   "Sur un enregistrement, ce chemin par les os disparaît. Il ne reste que le son passé par l'air.",
+   "Résultat : ta voix te semble plus aiguë, plus fine, presque celle d'un inconnu.",
+   "Et comme ton cerveau n'a pas l'habitude de cette version, il la trouve bizarre, voire gênante.",
+   "Bref, la voix de l'enregistrement, c'est la vraie. Celle que tu entends dans ta tête, c'est ta version deluxe."
+  ],
+  "hook": [
+   "A single big simple cartoon sound wave shape in bright cyan. Centered on a plain deep purple-violet background, nothing else in the frame, the subject big and clear, empty space at the top third for a title.",
+   "The same plain deep purple-violet background as the first reference image: The same cyan sound wave splitting into two waves, one deep blue and wide, one thin and pink. Centered on a plain deep purple-violet background, nothing else in the frame, the subject big and clear, empty space at the top third for a title."
+  ],
+  "hook_motion": [
+   "The cyan sound wave ripples and pulses in big waves.",
+   "The wave splits in two and the two waves wiggle at different speeds."
+  ],
+  "L": [
+   [
+    [
+     "{BOY} in a bright simple room listening to her phone with a shocked face, her hand on her cheek.",
+     "Moi ?!",
+     "The woman listens to the phone and her eyes widen in shock."
+    ]
+   ],
+   [
+    [
+     "{BOY} standing in a bright classroom, a few simple listeners nodding, small cyan sound waves coming from her.{CROWD}",
+     "La vraie voix",
+     "The listeners nod gently as the sound waves ripple."
+    ]
+   ],
+   [
+    [
+     "A simple side view of a cartoon head with cyan sound waves leaving the mouth and curving back through the air into the ear, plain pink background.",
+     "1 Par l'air",
+     "The cyan waves travel from the mouth around to the ear."
+    ]
+   ],
+   [
+    [
+     "A simple side view of a cartoon head with a light grey skull shape inside, blue vibration lines going from the throat through the skull to the ear, plain cyan background.",
+     "2 Par les os",
+     "The blue vibration lines pulse through the skull to the ear."
+    ]
+   ],
+   [
+    [
+     "Two sound waves side by side, a big wide deep blue wave and a small thin pink wave, plain purple background.",
+     "Plus grave",
+     "The big blue wave grows and the pink wave shrinks."
+    ]
+   ],
+   [
+    [
+     "A simple cartoon smartphone with only a thin pink sound wave coming out of it, plain cyan background.",
+     "3 Enregistré",
+     "The thin pink wave wiggles out of the phone."
+    ]
+   ],
+   [
+    [
+     "{BOY} covering her ears with a funny embarrassed face, a phone in front of her playing a pink sound wave, plain pink background.",
+     "Trop aigu",
+     "The woman scrunches her face and covers her ears."
+    ]
+   ],
+   [
+    [
+     "{BRAIN} with a confused face and a big question mark above it, plain purple background.",
+     null,
+     "The brain mascot tilts its head and the question mark bounces."
+    ]
+   ],
+   [
+    [
+     "{BOY} smiling and holding her phone, {FOX} next to her wearing tiny headphones, bright simple room.",
+     null,
+     "The woman smiles and the fox bobs its head with the headphones."
+    ]
+   ]
+  ]
+ },
+ {
+  "sujet": "se réveiller juste avant son réveil (horloge interne, cortisol)",
+  "titre": "Pourquoi tu te réveilles avant ton réveil ?",
+  "hero": "C3",
+  "hook_style": "k",
+  "description": "Tu ouvres les yeux une minute avant que ton réveil sonne ? Ce n'est pas de la magie : ton corps a sa propre horloge. #corpshumain #science #shorts #sommeil",
+  "voice": [
+   "Pourquoi tu te réveilles avant ton réveil ?",
+   "Il est six heures cinquante-neuf. Tu ouvres les yeux… et une minute plus tard, ton réveil sonne. Incroyable.",
+   "Ce n'est pas un super-pouvoir : c'est ton horloge interne, cachée au milieu de ton cerveau.",
+   "Elle est minuscule, plus petite qu'un grain de riz, et elle règle presque tout ton corps sur environ vingt-quatre heures.",
+   "Si tu te lèves souvent à la même heure, elle apprend ton horaire, un peu comme une habitude.",
+   "Environ une heure avant ton réveil, elle prépare ton corps : ta température remonte doucement.",
+   "Elle fait aussi monter une hormone qui donne de l'énergie, le cortisol, pour que tu sois prêt à démarrer.",
+   "Ton sommeil devient alors plus léger, et le moindre petit bruit suffit à te réveiller.",
+   "Le week-end, si tu changes complètement d'horaire, ton horloge se dérègle, un peu comme après un voyage.",
+   "Bref, ton réveil sonne pour rien : ton cerveau était déjà réveillé avant lui. Il est juste trop poli pour le dire."
+  ],
+  "hook": [
+   "A single big simple cartoon alarm clock with two bells, the hands near seven. Centered on a plain deep purple-violet background, nothing else in the frame, the subject big and clear, empty space at the top third for a title.",
+   "The same plain deep purple-violet background as the first reference image: The same alarm clock with a small cartoon brain face inside its clock face, smiling. Centered on a plain deep purple-violet background, nothing else in the frame, the subject big and clear, empty space at the top third for a title."
+  ],
+  "hook_motion": [
+   "The alarm clock shakes and its bells wobble, the hands tick forward.",
+   "The clock face turns into the brain face, which winks and smiles."
+  ],
+  "L": [
+   [
+    [
+     "{BOY} lying in bed in a simple bedroom at dawn, his eyes wide open, an alarm clock on the nightstand showing almost seven.",
+     "6 h 59",
+     "The boy opens his eyes and looks at the clock, then the clock starts ringing."
+    ]
+   ],
+   [
+    [
+     "{BRAIN} with a small round clock glowing in its middle, plain cyan background.",
+     "Horloge interne",
+     "The small clock in the brain ticks and glows."
+    ]
+   ],
+   [
+    [
+     "A tiny grain of rice next to a tiny glowing clock of the same size, plain pink background.",
+     "1 Minuscule",
+     "The tiny clock ticks while the rice grain stays still."
+    ]
+   ],
+   [
+    [
+     "A simple calendar of seven days with the same small sun icon at the same spot each day, plain purple background.",
+     "2 L'habitude",
+     "The sun icons pop up one after another, day after day."
+    ]
+   ],
+   [
+    [
+     "A simple cartoon thermometer next to a bed, its level slowly rising, plain cyan background.",
+     "3 Température",
+     "The thermometer level rises slowly."
+    ]
+   ],
+   [
+    [
+     "Small glowing orange drops flowing up into {BRAIN}, which smiles with energy, plain purple background.",
+     "Cortisol",
+     "The orange drops flow up and the brain mascot bounces with energy."
+    ]
+   ],
+   [
+    [
+     "{BOY} sleeping lightly in his bed, a small bird singing on the windowsill, his eyes starting to open.",
+     "Sommeil léger",
+     "The bird sings and the boy slowly opens his eyes."
+    ]
+   ],
+   [
+    [
+     "{BOY} sleeping late in bed on a weekend, the sun high in the window, a messy clock spinning above him.",
+     "Week-end",
+     "The clock above him spins and wobbles."
+    ]
+   ],
+   [
+    [
+     "{BOY} sitting up in bed, stretching with a big smile, {FOX} on the bed holding the silent alarm clock.",
+     null,
+     "The boy stretches and the fox shakes the alarm clock and shrugs."
+    ]
+   ]
+  ]
+ },
+ {
+  "sujet": "le mal des transports (oreille interne vs yeux)",
+  "titre": "Pourquoi tu as mal au cœur en voiture ?",
+  "hero": "C5",
+  "hook_style": "k",
+  "description": "Tes yeux disent « on ne bouge pas », ton oreille interne dit « on bouge » : ton cerveau ne sait plus qui croire. Voici le secret du mal des transports. #corpshumain #science #shorts #voyage",
+  "voice": [
+   "Pourquoi tu as mal au cœur en voiture ?",
+   "Tu lis un livre à l'arrière de la voiture, et peu à peu tu deviens tout pâle. Ton ventre fait des vagues.",
+   "C'est le mal des transports, et la cause se trouve dans ton cerveau, qui reçoit deux messages qui se contredisent.",
+   "Le premier vient de ton oreille interne : de petits tubes remplis de liquide qui sentent chaque virage et chaque secousse.",
+   "Eux disent clairement : attention, on bouge, on tourne, on freine !",
+   "Le second message vient de tes yeux. Eux regardent le livre, ou l'intérieur de la voiture, qui reste parfaitement immobile.",
+   "Tes yeux disent donc l'inverse : tout est calme, on ne bouge pas.",
+   "Ton cerveau ne sait plus qui croire. Et dans le doute, il déclenche une alarme qui te donne la nausée.",
+   "L'astuce : regarde loin devant, par le pare-brise. Tes yeux voient enfin le mouvement, et les deux messages s'accordent.",
+   "Bref, en voiture, ton cerveau fait l'arbitre entre tes yeux et tes oreilles. Et quand il hésite, c'est ton ventre qui paie."
+  ],
+  "hook": [
+   "A single big simple cartoon car seen from the side, bouncing on a wavy road line. Centered on a plain deep purple-violet background, nothing else in the frame, the subject big and clear, empty space at the top third for a title.",
+   "The same plain deep purple-violet background as the first reference image: The same cartoon car with big green wavy lines swirling around it, like a feeling of sickness. Centered on a plain deep purple-violet background, nothing else in the frame, the subject big and clear, empty space at the top third for a title."
+  ],
+  "hook_motion": [
+   "The car bounces up and down along the wavy road.",
+   "The green wavy lines swirl around the car and it wobbles."
+  ],
+  "L": [
+   [
+    [
+     "{BOY} sitting in a child seat in the back of a simple car, holding a picture book, his face turning a little pale green.",
+     "Mal au cœur",
+     "The toddler looks up from the book and his cheeks puff."
+    ]
+   ],
+   [
+    [
+     "{BRAIN} with two arrows pointing at it from opposite sides, one blue and one yellow, plain cyan background.",
+     "Deux messages",
+     "The two arrows push toward the brain and it wobbles."
+    ]
+   ],
+   [
+    [
+     "A simple cartoon inner ear shape made of three curved tubes filled with blue liquid, plain pink background.",
+     "1 Oreille interne",
+     "The blue liquid sloshes inside the curved tubes."
+    ]
+   ],
+   [
+    [
+     "The same three curved tubes with the blue liquid tilting strongly to one side, small motion arrows, plain purple background.",
+     "On bouge !",
+     "The liquid sloshes to one side and the arrows flash."
+    ]
+   ],
+   [
+    [
+     "A simple cartoon eye looking at an open book that stays perfectly still, plain cyan background.",
+     "2 Les yeux",
+     "The eye blinks while the book stays still."
+    ]
+   ],
+   [
+    [
+     "A big cartoon eye and a cartoon inner ear facing each other with a small lightning bolt between them, plain pink background.",
+     "Contradiction",
+     "The lightning bolt flashes between the eye and the ear."
+    ]
+   ],
+   [
+    [
+     "{STOMACH} turning green with wavy lines around it, a small red alarm light on top, plain purple background.",
+     "3 Alarme",
+     "The stomach mascot wobbles and the red light flashes."
+    ]
+   ],
+   [
+    [
+     "{BOY} sitting in the back of a simple car, looking far ahead through the windscreen at a road and hills, calmer face.",
+     "Regarde loin",
+     "The toddler looks far ahead and his face relaxes."
+    ]
+   ],
+   [
+    [
+     "{BOY} smiling in his car seat next to {FOX}, who looks out of the window happily, sunny road outside.",
+     null,
+     "The toddler smiles and the fox looks out of the window, its ears flapping."
+    ]
+   ]
+  ]
+ }
+]

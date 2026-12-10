@@ -1,0 +1,18 @@
+{
+ "voice": "fr-FR-RemyMultilingualNeural",
+ "rate": "-2%",
+ "engine": "gemini",
+ "gvoice": "Puck",
+ "lines": [
+  "Pourquoi le soleil te fait éternuer ?",
+  "Tu sors d'un endroit sombre, la lumière te frappe les yeux, et atchoum ! Tu éternues sans raison.",
+  "Si ça t'arrive, tu n'es pas seul : on estime qu'environ une personne sur quatre a ce réflexe.",
+  "Ça s'appelle le réflexe photique, et ce n'est pas une allergie au soleil.",
+  "Dans ton visage passe un gros nerf qui transporte les sensations du nez, mais aussi des messages près des yeux.",
+  "Quand une lumière vive arrive d'un coup, ton œil envoie un message puissant au cerveau pour que la pupille se resserre.",
+  "Chez certaines personnes, ce message déborde un peu sur le nerf voisin, celui du nez.",
+  "Le cerveau croit alors que quelque chose chatouille ton nez, et il lance un éternuement pour le nettoyer.",
+  "Ce réflexe se transmet souvent dans les familles : si tes parents éternuent au soleil, toi aussi, peut-être.",
+  "Bref, ce n'est pas le soleil qui te chatouille le nez : ce sont juste deux fils un peu trop proches dans ta tête."
+ ]
+}

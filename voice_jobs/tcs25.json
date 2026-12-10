@@ -1,0 +1,18 @@
+{
+ "voice": "fr-FR-RemyMultilingualNeural",
+ "rate": "-2%",
+ "engine": "gemini",
+ "gvoice": "Puck",
+ "lines": [
+  "Pourquoi tu te réveilles avant ton réveil ?",
+  "Il est six heures cinquante-neuf. Tu ouvres les yeux… et une minute plus tard, ton réveil sonne. Incroyable.",
+  "Ce n'est pas un super-pouvoir : c'est ton horloge interne, cachée au milieu de ton cerveau.",
+  "Elle est minuscule, plus petite qu'un grain de riz, et elle règle presque tout ton corps sur environ vingt-quatre heures.",
+  "Si tu te lèves souvent à la même heure, elle apprend ton horaire, un peu comme une habitude.",
+  "Environ une heure avant ton réveil, elle prépare ton corps : ta température remonte doucement.",
+  "Elle fait aussi monter une hormone qui donne de l'énergie, le cortisol, pour que tu sois prêt à démarrer.",
+  "Ton sommeil devient alors plus léger, et le moindre petit bruit suffit à te réveiller.",
+  "Le week-end, si tu changes complètement d'horaire, ton horloge se dérègle, un peu comme après un voyage.",
+  "Bref, ton réveil sonne pour rien : ton cerveau était déjà réveillé avant lui. Il est juste trop poli pour le dire."
+ ]
+}
