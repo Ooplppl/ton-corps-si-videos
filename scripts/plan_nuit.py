@@ -16,9 +16,9 @@ S = (" Vertical 9:16 science-explainer illustration in a clean flat vector style
      "no sparkles, no glitter, no bokeh, no soft glow halos, at most two main characters with big clear faces, every limb clearly separated from the body, never pure black, no outlines, no text, no letters, no numbers, no watermark.")
 DREF = {   # 9/12 : décors SIMPLES de l'utilisateur (peu d'objets, gros aplats, proches des références) — images/tcsp/ref_D_S_*.jpg, choisis par mots-clés
  'S_chambre': ('bedroom', 'bed ', 'desk', 'homework'), 'S_piece_chaude': ('kitchen', 'plate', 'food', 'bowl', 'soup', 'eating', 'table', 'living room', 'sofa', 'room'),
- 'S_labo_tube': ('laboratory', 'lab ', 'tank', 'capsule', 'experiment'), 'S_labo_capsule': ('machine', 'control panel', 'reactor', 'energy'),
+ 'S_labo_tube': ('laboratory', 'lab ', 'tank', 'capsule', 'experiment'), 'S_labo_capsule': ('machine', 'control panel', 'reactor'),
  'S_espace': ('space', 'planet', 'moon', 'rocket', 'stars'), 'S_dehors': ('street', 'park', 'garden', 'outside', 'city', 'grass', 'sunny'),
- 'S_mer': ('sea', 'ocean', 'underwater', 'swimming', 'pool', 'water')}
+ 'S_mer': ('sea', 'ocean', 'underwater', 'swimming', 'pool')}
 def dref(p):
     q = ' ' + re.sub(r'[^a-z ]', ' ', p.lower()) + ' '; return next((k for k, ws in DREF.items() if any(' ' + w.strip() + ' ' in q for w in ws)), None)   # mots entiers (« sparks » ne doit pas donner « park »)
 DSTYLE = (" Draw it in exactly the same illustration style as the decor reference image: clean flat vector illustration, only 3 to 5 big simple objects, big solid colour areas, "
@@ -106,9 +106,9 @@ if MODE == 'plan':
         for li, L in enumerate(d['L'], 1):
             row = []
             for si, (p, lab, act) in enumerate(L):
-                p = sub(p); n = f'{v}_{li:02d}{"ab"[si]}'
+                raw = p; p = sub(p); n = f'{v}_{li:02d}{"ab"[si]}'
                 refs = ([HK] if BOY in p else []) + (['FX'] if FOX in p else []) + masc_refs(p)
-                dk = dref(p)
+                dk = None if 'plain ' in raw.lower() else dref(raw)   # lieu cherché dans le texte de la scène seulement (pas dans la fiche du personnage : « lab coat ») ; fond uni = pas de décor
                 if dk: sty, tail = ['D_' + dk], DSTYLE   # un lieu reconnu -> le décor de référence de l'utilisateur
                 else: sty, tail = ([] if BOY in p else ['PAL', 'DECOR1' if (li % 2) else 'DECOR2']), ((STYLE_REF if BOY not in p else '') + S)   # schémas/fonds simples
                 im[n] = {"prompt": p + (TAKE_B if BOY in p else '') + (TAKE_F if FOX in p else '') + masc_take(p) + tail, "refs": refs + sty}
