@@ -14,15 +14,15 @@ S = (" Vertical 9:16 science-explainer illustration in a clean flat vector style
      "simple geometric shapes, lots of empty space, ONE big subject, background = one big solid colour field (bright cyan, turquoise, mint, hot pink) or a deep purple-violet night, "
      "limited bold saturated palette: deep purple and violet, bright cyan and turquoise, hot pink and magenta, warm yellow-orange accents, very little brown or beige, "
      "no sparkles, no glitter, no bokeh, no soft glow halos, at most two main characters with big clear faces, every limb clearly separated from the body, never pure black, no outlines, no text, no letters, no numbers, no watermark.")
-DREF = {   # 9/12 : décors de référence faits par l'utilisateur (images/tcsp/ref_D_*.jpg) choisis par mots-clés du texte de l'image
- 'chambre_labo': ('bedroom', 'desk', 'microscope', 'homework', 'bed '), 'cuisine_serre': ('kitchen', 'plate', 'food', 'bowl', 'soup', 'eating', 'table'),
- 'labo_cuves': ('laboratory', 'lab ', 'tank', 'machine', 'experiment'), 'station_spatiale': ('space', 'planet', 'earth', 'moon', 'rocket'),
- 'ville_futur': ('city', 'street', 'town', 'building'), 'salon_vaisseau': ('living room', 'sofa', 'couch', 'carpet'),
- 'grenier_observatoire': ('attic', 'library', 'books', 'telescope'), 'salle_reacteur': ('reactor', 'energy', 'power', 'battery')}
+DREF = {   # 9/12 : décors SIMPLES de l'utilisateur (peu d'objets, gros aplats, proches des références) — images/tcsp/ref_D_S_*.jpg, choisis par mots-clés
+ 'S_chambre': ('bedroom', 'bed ', 'desk', 'homework'), 'S_piece_chaude': ('kitchen', 'plate', 'food', 'bowl', 'soup', 'eating', 'table', 'living room', 'sofa', 'room'),
+ 'S_labo_tube': ('laboratory', 'lab ', 'tank', 'capsule', 'experiment'), 'S_labo_capsule': ('machine', 'control panel', 'reactor', 'energy'),
+ 'S_espace': ('space', 'planet', 'moon', 'rocket', 'stars'), 'S_dehors': ('street', 'park', 'garden', 'outside', 'city', 'grass', 'sunny'),
+ 'S_mer': ('sea', 'ocean', 'underwater', 'swimming', 'pool', 'water')}
 def dref(p):
     q = p.lower(); return next((k for k, ws in DREF.items() if any(w in q for w in ws)), None)
-DSTYLE = (" Draw it in exactly the same illustration style as the decor reference image: clean flat vector illustration, purple-violet palette with cyan and turquoise lights, "
-          "pink and warm orange accents, soft simple shading, tidy details. Use the decor reference only for the style, colours and kind of objects; the layout is new. "
+DSTYLE = (" Draw it in exactly the same illustration style as the decor reference image: clean flat vector illustration, only 3 to 5 big simple objects, big solid colour areas, "
+          "no small details, no glowing lights, bright clear colours with the same palette as the reference. Use the decor reference only for the style, colours and kind of objects; the layout is new. "
           "Vertical 9:16, at most two main characters, every limb clearly separated from the body, no text, no letters, no numbers, no watermark.")
 STYLE_REF = (" The LAST two reference images are style guides only, never content: the colour-stripe card gives the exact palette to use (very dark violet-navy, bright cyan, deep purple, "
              "coral pink, pale cyan, violet, pale lavender, steel blue, pale yellow, orange, in roughly that order of quantity); the flat illustration shows the clean flat vector look "
