@@ -1,5 +1,4 @@
 modèles TTS : ['models/gemini-2.5-flash-preview-tts', 'models/gemini-2.5-pro-preview-tts', 'models/gemini-3.1-flash-tts-preview', 'models/gemini-3.8-flash-tts', 'models/gemini-3.8-flash-lite-tts']
-err Puck models/gemini-3.8-flash-tts 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do'
-ok voices/tcs19/gemini_full.wav models/gemini-3.8-flash-tts
-Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-découpé tcs19 [0.0, np.float64(2.2), np.float64(8.4), np.float64(12.8), np.float64(17.0), np.float64(23.0), np.float64(27.1), np.float64(32.4), np.float64(36.6), np.float64(40.8), 44.8]
+modèles image : ['models/gemini-2.5-flash-image', 'models/gemini-3-pro-image-preview', 'models/gemini-3-pro-image', 'models/gemini-3.1-flash-image-preview', 'models/gemini-3.1-flash-image', 'models/gemini-3.1-flash-lite-image']
+refus models/gemini-2.5-flash-image 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede'
+refus models/gemini-3.1-flash-image-preview 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede'
