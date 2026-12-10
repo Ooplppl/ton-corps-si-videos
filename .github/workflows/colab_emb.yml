@@ -1,0 +1,23 @@
+name: colab-emb
+on:
+  push:
+    paths: ['colab_jobs.json']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  e:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: |
+          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -q diffusers transformers accelerate sentencepiece ftfy
+          python3 scripts/colab_emb.py
+      - run: |
+          git config user.email "actions@github.com"; git config user.name "colab-bot"
+          git add colab/emb.pt; git commit -m "embeddings Colab" || exit 0
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep 5; done

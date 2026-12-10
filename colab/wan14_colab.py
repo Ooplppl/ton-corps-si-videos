@@ -6,7 +6,6 @@ subprocess.run([sys.executable, '-m', 'pip', 'install', '-q', '-U', 'diffusers',
 os.environ['PYTORCH_CUDA_ALLOC_CONF'] = 'expandable_segments:True'
 import torch, numpy as np
 from PIL import Image, ImageFilter
-from transformers import UMT5EncoderModel
 from diffusers import WanImageToVideoPipeline, WanTransformer3DModel, GGUFQuantizationConfig
 import imageio_ffmpeg
 FF = imageio_ffmpeg.get_ffmpeg_exe()
@@ -31,13 +30,11 @@ BASE = 'Wan-AI/Wan2.2-I2V-A14B-Diffusers'; GG = 'https://huggingface.co/QuantSta
 DT = torch.float16; W_, H_, NF = 448, 784, 65
 NEG = 'text, letters, watermark, color shift, blurry, deformed, morphing, extra limbs, flicker, 3D render, thick outlines, grainy, noisy texture, blotchy colours, painterly, watercolor, sparkles, talking, speaking, lip sync, mouth moving, cross-eyed, distorted eyes, mismatched eyes, wandering pupils'
 t0 = time.time()
-# 1) textes -> embeddings (encodeur chargé directement sur la carte, peu de RAM)
-te = UMT5EncoderModel.from_pretrained(BASE, subfolder='text_encoder', torch_dtype=DT, device_map='cuda')
-pipe = WanImageToVideoPipeline.from_pretrained(BASE, transformer=None, transformer_2=None, text_encoder=te, torch_dtype=DT)
-EMB = {}
-with torch.no_grad():
-    for j in JOBS: EMB[j['out']] = pipe.encode_prompt(prompt=j['prompt'], negative_prompt=NEG, do_classifier_free_guidance=False, device='cuda')[0].cpu()
-pipe.text_encoder = None; del te; gc.collect(); torch.cuda.empty_cache(); pipe.vae.to('cuda'); pipe.vae.enable_tiling(tile_sample_min_height=800, tile_sample_min_width=464, tile_sample_stride_height=768, tile_sample_stride_width=448)
+# 1) textes : déjà encodés sur GitHub (colab/emb.pt), Colab gratuit n'a pas assez de RAM pour le gros encodeur de texte
+urllib.request.urlretrieve(REPO + 'colab/emb.pt', '/tmp/emb.pt'); EMB = torch.load('/tmp/emb.pt')
+JOBS = [j for j in JOBS if j['out'] in EMB]; print('textes prêts pour', len(JOBS), 'clips', flush=True)
+pipe = WanImageToVideoPipeline.from_pretrained(BASE, transformer=None, transformer_2=None, text_encoder=None, torch_dtype=DT)
+pipe.vae.to('cuda'); pipe.vae.enable_tiling(tile_sample_min_height=800, tile_sample_min_width=464, tile_sample_stride_height=768, tile_sample_stride_width=448)
 print('textes encodés', round(time.time() - t0), 's', flush=True)
 def expert(kind, sub, lora):
     m = WanTransformer3DModel.from_single_file(GG.format(kind), quantization_config=GGUFQuantizationConfig(compute_dtype=DT), config=BASE, subfolder=sub, torch_dtype=DT)
