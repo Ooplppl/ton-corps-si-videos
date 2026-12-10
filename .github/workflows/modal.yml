@@ -1,0 +1,31 @@
+name: modal-wan14
+on:
+  workflow_dispatch:
+    inputs:
+      names: {default: ''}
+      max: {default: '20'}
+permissions:
+  contents: write
+concurrency: {group: modal, cancel-in-progress: false}
+jobs:
+  m:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: |
+          pip install -q modal
+          python3 scripts/modal_jobs.py
+          modal run scripts/modal_wan14.py --jobs /tmp/jobs.json
+        env:
+          MODAL_TOKEN_ID: ${{ secrets.MODAL_TOKEN_ID }}
+          MODAL_TOKEN_SECRET: ${{ secrets.MODAL_TOKEN_SECRET }}
+          MODAL_NAMES: ${{ inputs.names }}
+          MODAL_MAX: ${{ inputs.max }}
+      - if: always()
+        run: |
+          git config user.email "actions@github.com"; git config user.name "modal-bot"
+          git add videos logs; git commit -m "modal clips" || exit 0
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep 5; done
