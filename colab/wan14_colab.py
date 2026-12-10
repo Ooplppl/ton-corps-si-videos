@@ -1,0 +1,74 @@
+# Wan 2.2 14B sur Google Colab GRATUIT (1 seule carte T4 16 Go) — clips de « Ton Corps Si… »
+# Les 2 « experts » du 14B ne tiennent pas ensemble sur un T4 : on fait la 1re moitié (mouvement) de TOUS les clips avec l'expert 1,
+# puis on le décharge et on finit tous les clips avec l'expert 2. Même réglage que Kaggle : GGUF Q4 + LoRA Lightning, 4 étapes, 65 images.
+import subprocess, sys, os, json, time, gc, copy, urllib.request, zipfile
+subprocess.run([sys.executable, '-m', 'pip', 'install', '-q', '-U', 'diffusers', 'transformers', 'accelerate', 'peft', 'gguf', 'sentencepiece', 'ftfy', 'imageio', 'imageio-ffmpeg'], check=False)
+os.environ['PYTORCH_CUDA_ALLOC_CONF'] = 'expandable_segments:True'
+import torch, numpy as np
+from PIL import Image, ImageFilter
+from transformers import UMT5EncoderModel
+from diffusers import WanImageToVideoPipeline, WanTransformer3DModel, GGUFQuantizationConfig
+import imageio_ffmpeg
+FF = imageio_ffmpeg.get_ffmpeg_exe(); OUT = '/content/clips'; os.makedirs(OUT, exist_ok=True)
+REPO = 'https://raw.githubusercontent.com/ooplppl/ton-corps-si-videos/main/'
+JOBS = json.load(urllib.request.urlopen(REPO + 'colab_jobs.json'))[:MAX_CLIPS]
+if not JOBS:   # rien en attente : petit test sur 2 images
+    P = json.load(urllib.request.urlopen(REPO + 'prompts/hfk3ag.json'))['videos']
+    JOBS = [{'url': REPO + P[k]['image'], 'prompt': P[k]['prompt'], 'out': 'test__colab_' + k} for k in ('w14_eat', 'w14_walk')]
+JOBS = [j for j in JOBS if not os.path.exists(f"{OUT}/{j['out']}.mp4")]
+print('clips à faire :', len(JOBS), flush=True)
+BASE = 'Wan-AI/Wan2.2-I2V-A14B-Diffusers'; GG = 'https://huggingface.co/QuantStack/Wan2.2-I2V-A14B-GGUF/blob/main/{0}Noise/Wan2.2-I2V-A14B-{0}Noise-Q4_K_M.gguf'
+DT = torch.float16; W_, H_, NF = 448, 784, 65
+NEG = 'text, letters, watermark, color shift, blurry, deformed, morphing, extra limbs, flicker, 3D render, thick outlines, grainy, noisy texture, blotchy colours, painterly, watercolor, sparkles, talking, speaking, lip sync, mouth moving, cross-eyed, distorted eyes, mismatched eyes, wandering pupils'
+t0 = time.time()
+# 1) textes -> embeddings (encodeur chargé directement sur la carte, peu de RAM)
+te = UMT5EncoderModel.from_pretrained(BASE, subfolder='text_encoder', torch_dtype=DT, device_map='cuda')
+pipe = WanImageToVideoPipeline.from_pretrained(BASE, transformer=None, transformer_2=None, text_encoder=te, torch_dtype=DT)
+EMB = {}
+with torch.no_grad():
+    for j in JOBS: EMB[j['out']] = pipe.encode_prompt(prompt=j['prompt'], negative_prompt=NEG, do_classifier_free_guidance=False, device='cuda')[0].cpu()
+pipe.text_encoder = None; del te; gc.collect(); torch.cuda.empty_cache(); pipe.vae.to('cuda'); pipe.vae.enable_tiling(tile_sample_min_height=800, tile_sample_min_width=464, tile_sample_stride_height=768, tile_sample_stride_width=448)
+print('textes encodés', round(time.time() - t0), 's', flush=True)
+def expert(kind, sub, lora):
+    m = WanTransformer3DModel.from_single_file(GG.format(kind), quantization_config=GGUFQuantizationConfig(compute_dtype=DT), config=BASE, subfolder=sub, torch_dtype=DT)
+    pipe.transformer = m; pipe.transformer_2 = None
+    try: pipe.load_lora_weights('lightx2v/Wan2.2-Lightning', weight_name=f'Wan2.2-I2V-A14B-4steps-lora-rank64-Seko-V1/{lora}_noise_model.safetensors', adapter_name=lora)
+    except Exception as e: print('LoRA', lora, 'non chargée :', str(e)[:200])
+    m.to('cuda'); return m
+STEPS = 4; BOUND = pipe.config.boundary_ratio * pipe.scheduler.config.num_train_timesteps if pipe.config.boundary_ratio else 875
+def step_loop(model, st, low):
+    lat, cond, sch = st['lat'].cuda(), st['cond'].cuda(), st['sch']
+    with torch.no_grad():
+        for t in sch.timesteps[st['i']:]:
+            if (t < BOUND) != low: break
+            x = torch.cat([lat, cond], dim=1).to(DT)
+            n = model(hidden_states=x, timestep=t.expand(lat.shape[0]).cuda(), encoder_hidden_states=EMB[st['out']].cuda(), return_dict=False)[0]
+            lat = sch.step(n, t, lat, return_dict=False)[0]; st['i'] += 1
+    st['lat'], st['cond'] = lat.cpu(), cond.cpu()
+# 2) expert 1 (mouvement) pour tous les clips
+m = expert('High', 'transformer', 'high'); print('expert 1 chargé', round(time.time() - t0), 's', flush=True); S = []
+for j in JOBS:
+    t = time.time(); urllib.request.urlretrieve(j['url'], '/tmp/in.jpg'); img = Image.open('/tmp/in.jpg').convert('RGB').resize((W_, H_), Image.LANCZOS)
+    sch = copy.deepcopy(pipe.scheduler); sch.set_timesteps(STEPS, device='cuda')
+    with torch.no_grad():
+        im = pipe.video_processor.preprocess(img, height=H_, width=W_).to('cuda', dtype=torch.float32)
+        lat, cond = pipe.prepare_latents(im, 1, pipe.vae.config.z_dim, H_, W_, NF, torch.float32, 'cuda', torch.Generator('cuda').manual_seed(7))[:2]
+    st = {'out': j['out'], 'lat': lat, 'cond': cond, 'sch': sch, 'i': 0}; step_loop(m, st, False); S.append(st); print('1/2', j['out'], round(time.time() - t), 's', flush=True)
+del m; pipe.transformer = None; gc.collect(); torch.cuda.empty_cache()
+# 3) expert 2 (détails) pour tous les clips, puis décodage
+m = expert('Low', 'transformer_2', 'low'); print('expert 2 chargé', round(time.time() - t0), 's', flush=True)
+for st in S:
+    t = time.time(); step_loop(m, st, True)
+    with torch.no_grad():
+        lat = st['lat'].to('cuda', pipe.vae.dtype); c = pipe.vae.config
+        lat = lat / (1.0 / torch.tensor(c.latents_std).view(1, c.z_dim, 1, 1, 1).to(lat)) + torch.tensor(c.latents_mean).view(1, c.z_dim, 1, 1, 1).to(lat)
+        fr = pipe.video_processor.postprocess_video(pipe.vae.decode(lat, return_dict=False)[0], output_type='np')[0]
+    d = '/tmp/fr'; os.makedirs(d, exist_ok=True); [os.remove(f'{d}/{f}') for f in os.listdir(d)]
+    for i, f in enumerate(fr):
+        Image.fromarray((np.clip(f, 0, 1) * 255).astype('uint8')).resize((1108, 1920), Image.LANCZOS).filter(ImageFilter.UnsharpMask(radius=2, percent=80, threshold=2)).crop((14, 0, 1094, 1920)).save(f'{d}/{i:04d}.png')
+    subprocess.run([FF, '-y', '-loglevel', 'error', '-framerate', '16', '-i', f'{d}/%04d.png', '-c:v', 'libx264', '-crf', '16', '-pix_fmt', 'yuv420p', f"{OUT}/{st['out']}.mp4"], check=True)
+    print('2/2', st['out'], round(time.time() - t), 's', flush=True); torch.cuda.empty_cache()
+z = '/content/clips_tcs.zip'
+with zipfile.ZipFile(z, 'w') as Z:
+    for f in os.listdir(OUT): Z.write(f'{OUT}/{f}', f)
+print('FINI :', len(S), 'clips en', round((time.time() - t0) / 60), 'min. Télécharge clips_tcs.zip et envoie-le à Claude.', flush=True)
