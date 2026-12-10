@@ -20,11 +20,11 @@ def print(*a, **k):
     except Exception: pass
 print('--- nouvelle session ---')
 REPO = 'https://raw.githubusercontent.com/ooplppl/ton-corps-si-videos/main/'
-JOBS = json.load(urllib.request.urlopen(REPO + 'colab_jobs.json'))[:MAX_CLIPS]
+JOBS = json.load(urllib.request.urlopen(REPO + 'colab_jobs.json'))
 if not JOBS:   # rien en attente : petit test sur 2 images
     P = json.load(urllib.request.urlopen(REPO + 'prompts/hfk3ag.json'))['videos']
     JOBS = [{'url': REPO + P[k]['image'], 'prompt': P[k]['prompt'], 'out': 'test__colab_' + k} for k in ('w14_eat', 'w14_walk')]
-JOBS = [j for j in JOBS if not os.path.exists(f"{OUT}/{j['out']}.mp4")]
+JOBS = [j for j in JOBS if not os.path.exists(f"{OUT}/{j['out']}.mp4")][:MAX_CLIPS]   # les clips déjà dans Drive sont sautés : chaque session prend les suivants
 print('clips à faire :', len(JOBS), flush=True)
 BASE = 'Wan-AI/Wan2.2-I2V-A14B-Diffusers'; GG = 'https://huggingface.co/QuantStack/Wan2.2-I2V-A14B-GGUF/blob/main/{0}Noise/Wan2.2-I2V-A14B-{0}Noise-Q4_K_M.gguf'
 DT = torch.float16; W_, H_, NF = 448, 784, 65

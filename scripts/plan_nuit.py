@@ -20,7 +20,7 @@ DREF = {   # 9/12 : décors SIMPLES de l'utilisateur (peu d'objets, gros aplats,
  'S_espace': ('space', 'planet', 'moon', 'rocket', 'stars'), 'S_dehors': ('street', 'park', 'garden', 'outside', 'city', 'grass', 'sunny'),
  'S_mer': ('sea', 'ocean', 'underwater', 'swimming', 'pool', 'water')}
 def dref(p):
-    q = p.lower(); return next((k for k, ws in DREF.items() if any(w in q for w in ws)), None)
+    q = ' ' + re.sub(r'[^a-z ]', ' ', p.lower()) + ' '; return next((k for k, ws in DREF.items() if any(' ' + w.strip() + ' ' in q for w in ws)), None)   # mots entiers (« sparks » ne doit pas donner « park »)
 DSTYLE = (" Draw it in exactly the same illustration style as the decor reference image: clean flat vector illustration, only 3 to 5 big simple objects, big solid colour areas, "
           "no small details, no glowing lights, bright clear colours with the same palette as the reference. Use the decor reference only for the style, colours and kind of objects; the layout is new. "
           "Vertical 9:16, at most two main characters, every limb clearly separated from the body, no text, no letters, no numbers, no watermark.")
