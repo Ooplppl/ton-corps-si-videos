@@ -55,12 +55,18 @@ def step_loop(model, st, low):
 # 2) expert 1 (mouvement) pour tous les clips
 m = expert('High', 'transformer', 'high'); print('expert 1 chargé', round(time.time() - t0), 's', flush=True); S = []
 for j in JOBS:
+    f1 = f"{OUT}/etape1_{j['out']}.pt"
+    if os.path.exists(f1):   # partie 1 déjà faite lors d'une session qui a planté
+        d1 = torch.load(f1); sch = copy.deepcopy(pipe.scheduler); sch.set_timesteps(STEPS, device='cuda')
+        S.append({'out': j['out'], 'lat': d1['lat'], 'cond': d1['cond'], 'sch': sch, 'i': d1['i'], 'resume': True}); print('1/2 repris', j['out'], flush=True); continue
     t = time.time(); urllib.request.urlretrieve(j['url'], '/tmp/in.jpg'); img = Image.open('/tmp/in.jpg').convert('RGB').resize((W_, H_), Image.LANCZOS)
     sch = copy.deepcopy(pipe.scheduler); sch.set_timesteps(STEPS, device='cuda')
     with torch.no_grad():
         im = pipe.video_processor.preprocess(img, height=H_, width=W_).to('cuda', dtype=torch.float32)
         lat, cond = pipe.prepare_latents(im, 1, pipe.vae.config.z_dim, H_, W_, NF, torch.float32, 'cuda', torch.Generator('cuda').manual_seed(7))[:2]
-    st = {'out': j['out'], 'lat': lat, 'cond': cond, 'sch': sch, 'i': 0}; step_loop(m, st, False); S.append(st); print('1/2', j['out'], round(time.time() - t), 's', flush=True)
+    st = {'out': j['out'], 'lat': lat, 'cond': cond, 'sch': sch, 'i': 0}; step_loop(m, st, False); S.append(st)
+    torch.save({k: st[k] for k in ('lat', 'cond', 'i')}, f"{OUT}/etape1_{j['out']}.pt")   # sauvegarde dans Drive : si ça plante, la partie 1 n'est pas à refaire
+    print('1/2', j['out'], round(time.time() - t), 's', flush=True)
 del m; pipe.transformer = None; gc.collect(); torch.cuda.empty_cache()
 # 3) expert 2 (détails) pour tous les clips, puis décodage
 m = expert('Low', 'transformer_2', 'low'); print('expert 2 chargé', round(time.time() - t0), 's', flush=True)
@@ -75,6 +81,8 @@ for st in S:
         Image.fromarray((np.clip(f, 0, 1) * 255).astype('uint8')).resize((1108, 1920), Image.LANCZOS).filter(ImageFilter.UnsharpMask(radius=2, percent=80, threshold=2)).crop((14, 0, 1094, 1920)).save(f'{d}/{i:04d}.png')
     subprocess.run([FF, '-y', '-loglevel', 'error', '-framerate', '16', '-i', f'{d}/%04d.png', '-c:v', 'libx264', '-crf', '16', '-pix_fmt', 'yuv420p', f"{OUT}/{st['out']}.mp4"], check=True)
     print('2/2', st['out'], round(time.time() - t), 's', flush=True); torch.cuda.empty_cache()
+    try: os.remove(f"{OUT}/etape1_{st['out']}.pt")
+    except Exception: pass
 z = '/content/clips_tcs.zip'   # aussi en copie dans le zip pour l'envoyer à Claude
 with zipfile.ZipFile(z, 'w') as Z:
     for f in os.listdir(OUT):
