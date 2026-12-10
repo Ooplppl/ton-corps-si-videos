@@ -3,6 +3,7 @@ on:
   workflow_dispatch:
     inputs:
       names: {default: ''}
+      probe: {default: ''}
       max: {default: '20'}
 permissions:
   contents: write
@@ -17,6 +18,7 @@ jobs:
         with: {python-version: '3.11'}
       - run: |
           pip install -q modal
+          if [ -n "${{ inputs.probe }}" ]; then modal run scripts/modal_probe.py 2>&1 | grep -E '^(OK|NON)' | tee logs/modal_probe.txt; exit 0; fi
           python3 scripts/modal_jobs.py
           modal run scripts/modal_wan14.py --jobs /tmp/jobs.json
         env:
@@ -27,5 +29,5 @@ jobs:
       - if: always()
         run: |
           git config user.email "actions@github.com"; git config user.name "modal-bot"
-          git add videos logs; git commit -m "modal clips" || exit 0
+          git add videos logs; git reset -q scripts/__pycache__ 2>/dev/null; git commit -m "modal clips" || exit 0
           for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep 5; done
