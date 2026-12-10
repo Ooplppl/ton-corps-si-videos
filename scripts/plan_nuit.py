@@ -14,6 +14,16 @@ S = (" Vertical 9:16 science-explainer illustration in a clean flat vector style
      "simple geometric shapes, lots of empty space, ONE big subject, background = one big solid colour field (bright cyan, turquoise, mint, hot pink) or a deep purple-violet night, "
      "limited bold saturated palette: deep purple and violet, bright cyan and turquoise, hot pink and magenta, warm yellow-orange accents, very little brown or beige, "
      "no sparkles, no glitter, no bokeh, no soft glow halos, at most two main characters with big clear faces, every limb clearly separated from the body, never pure black, no outlines, no text, no letters, no numbers, no watermark.")
+DREF = {   # 9/12 : décors de référence faits par l'utilisateur (images/tcsp/ref_D_*.jpg) choisis par mots-clés du texte de l'image
+ 'chambre_labo': ('bedroom', 'desk', 'microscope', 'homework', 'bed '), 'cuisine_serre': ('kitchen', 'plate', 'food', 'bowl', 'soup', 'eating', 'table'),
+ 'labo_cuves': ('laboratory', 'lab ', 'tank', 'machine', 'experiment'), 'station_spatiale': ('space', 'planet', 'earth', 'moon', 'rocket'),
+ 'ville_futur': ('city', 'street', 'town', 'building'), 'salon_vaisseau': ('living room', 'sofa', 'couch', 'carpet'),
+ 'grenier_observatoire': ('attic', 'library', 'books', 'telescope'), 'salle_reacteur': ('reactor', 'energy', 'power', 'battery')}
+def dref(p):
+    q = p.lower(); return next((k for k, ws in DREF.items() if any(w in q for w in ws)), None)
+DSTYLE = (" Draw it in exactly the same illustration style as the decor reference image: clean flat vector illustration, purple-violet palette with cyan and turquoise lights, "
+          "pink and warm orange accents, soft simple shading, tidy details. Use the decor reference only for the style, colours and kind of objects; the layout is new. "
+          "Vertical 9:16, at most two main characters, every limb clearly separated from the body, no text, no letters, no numbers, no watermark.")
 STYLE_REF = (" The LAST two reference images are style guides only, never content: the colour-stripe card gives the exact palette to use (very dark violet-navy, bright cyan, deep purple, "
              "coral pink, pale cyan, violet, pale lavender, steel blue, pale yellow, orange, in roughly that order of quantity); the flat illustration shows the clean flat vector look "
              "(pure solid shapes, no gradients, no texture, no sparkles). Draw the new scene described above with that palette and that flat look; do not copy any object from them.")
@@ -80,7 +90,7 @@ if MODE == 'plan':
         ids = [f'tcs{last + 1 + k:02d}' for k in range(len(spec))]
     im, plans, motion = {}, {}, {}
     for k, pr in REFGEN.items(): im[k] = {"prompt": pr + S, "refs": ['A']}
-    for k in ('ref_B2', 'ref_G2', 'ref_C1', 'ref_C2', 'ref_C3', 'ref_C3b', 'ref_C4', 'ref_C4b', 'ref_C5', 'ref_C1s', 'ref_C3s', 'ref_C4s', 'ref_C5s', 'ref_PAL', 'ref_DECOR1', 'ref_DECOR2') + tuple('ref_' + k for _, k in MASC.values()):   # fiches simplifiées (déjà générées), gardées dans le lot
+    for k in ('ref_B2', 'ref_G2', 'ref_C1', 'ref_C2', 'ref_C3', 'ref_C3b', 'ref_C4', 'ref_C4b', 'ref_C5', 'ref_C1s', 'ref_C3s', 'ref_C4s', 'ref_C5s', 'ref_PAL', 'ref_DECOR1', 'ref_DECOR2') + tuple('ref_D_' + k for k in DREF) + tuple('ref_' + k for _, k in MASC.values()):   # fiches simplifiées (déjà générées), gardées dans le lot
         if os.path.exists(f'images/tcsp/{k}.jpg'): im[k] = {"prompt": "kept", "refs": []}
     for v, d in zip(ids, spec):
         set_hero(d.get('hero', 'C3'))
@@ -98,8 +108,10 @@ if MODE == 'plan':
             for si, (p, lab, act) in enumerate(L):
                 p = sub(p); n = f'{v}_{li:02d}{"ab"[si]}'
                 refs = ([HK] if BOY in p else []) + (['FX'] if FOX in p else []) + masc_refs(p)
-                sty = [] if BOY in p else ['PAL', 'DECOR1' if (li % 2) else 'DECOR2']   # 9/12 : décors et schémas -> carte de palette + un de nos décors validés
-                im[n] = {"prompt": p + (TAKE_B if BOY in p else '') + (TAKE_F if FOX in p else '') + masc_take(p) + (STYLE_REF if sty else '') + S, "refs": refs + sty}
+                dk = dref(p)
+                if dk: sty, tail = ['D_' + dk], DSTYLE   # un lieu reconnu -> le décor de référence de l'utilisateur
+                else: sty, tail = ([] if BOY in p else ['PAL', 'DECOR1' if (li % 2) else 'DECOR2']), ((STYLE_REF if BOY not in p else '') + S)   # schémas/fonds simples
+                im[n] = {"prompt": p + (TAKE_B if BOY in p else '') + (TAKE_F if FOX in p else '') + masc_take(p) + tail, "refs": refs + sty}
                 row.append([f'tcsp/{n}.jpg', lab])
                 perso = bool(refs) or 'people' in p or 'person' in p; hum = BOY in p or 'people' in p or 'person' in p
                 motion[n] = {"image": f'images/hfk2/{n}.jpg', "prompt": act + ' ' + p.replace(BOY, 'the ' + NAME).replace(FOX, 'the small orange fox') + (MOVEP if hum else MOVE),
