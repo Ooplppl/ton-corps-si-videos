@@ -8,6 +8,30 @@ busy, retry 6
 busy, retry 7
 busy, retry 8
 busy, retry 9
+video task tcs16_05b {"id": "task_IkViHy4g3uHT0MOyWkV7GaHBuycF0kcH", "video_id": "task_IkViHy4g3uHT0MOyWkV7GaHBuycF0kcH", "task_id": "task_IkViHy4g3uHT0MOyWkV7GaHBuycF0kcH", "object": "video", "model": "agnes-video-2.5-flash", "status": "queued", "progress": 0, "created_at": 1796933072, "seconds": "5", "size": "720P", "
+ok video videos/agv/tcs16_05b.mp4
+drop field aspect_ratio
+busy, retry 1
+busy, retry 2
+busy, retry 3
+busy, retry 4
+busy, retry 5
+busy, retry 6
+busy, retry 7
+busy, retry 8
+busy, retry 9
+video task tcs16_01a {"id": "task_npug5f6Zv7p4Fk69tVZL4WnlDomydEwT", "video_id": "task_npug5f6Zv7p4Fk69tVZL4WnlDomydEwT", "task_id": "task_npug5f6Zv7p4Fk69tVZL4WnlDomydEwT", "object": "video", "model": "agnes-video-2.5-flash", "status": "queued", "progress": 0, "created_at": 1796934045, "seconds": "5", "size": "720P", "
+ok video videos/agv/tcs16_01a.mp4
+drop field aspect_ratio
+busy, retry 1
+busy, retry 2
+busy, retry 3
+busy, retry 4
+busy, retry 5
+busy, retry 6
+busy, retry 7
+busy, retry 8
+busy, retry 9
 busy, retry 10
 busy, retry 11
 busy, retry 12
@@ -17,6 +41,5 @@ busy, retry 15
 busy, retry 16
 busy, retry 17
 busy, retry 18
-busy, retry 19
-agnes video queue still full, leaving the rest to Kaggle/HF
-queue full
+video task walk_C3 {"id": "task_dBYOgEFJmcQgUY4yUG4PhR9l0bwroCsV", "video_id": "task_dBYOgEFJmcQgUY4yUG4PhR9l0bwroCsV", "task_id": "task_dBYOgEFJmcQgUY4yUG4PhR9l0bwroCsV", "object": "video", "model": "agnes-video-2.5-flash", "status": "queued", "progress": 0, "created_at": 1796935600, "seconds": "5", "size": "720P", "
+ok video videos/agv/walk_C3.mp4
