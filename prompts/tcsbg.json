@@ -9,29 +9,18 @@
  "pause": 20,
  "chars": {},
  "images": {
-  "bg1_classe": {
-   "prompt": "A simple flat school classroom: a few desks and a board, big bright cyan wall, a purple floor, one window. Background only, no character, no person, no animal. Vertical 9:16 science-explainer illustration in a clean flat vector style: pure solid colour fills only, no gradients, no textures, no grain, no painterly shading, at most one flat darker shadow tone, simple geometric shapes, lots of empty space, ONE big subject, background = one big solid colour field (bright cyan, turquoise, mint, hot pink) or a deep purple-violet night, limited bold saturated palette: deep purple and violet, bright cyan and turquoise, hot pink and magenta, warm yellow-orange accents, very little brown or beige, no sparkles, no glitter, no bokeh, no soft glow halos, at most two main characters with big clear faces, every limb clearly separated from the body, never pure black, no outlines, no text, no letters, no numbers, no watermark.",
-   "refs": []
+  "ex1_garcon_labo": {
+   "prompt": "the boy from the character reference (flat vector style, coral-orange beanie, brown hair, pink skin and cheeks, mustard-yellow hoodie, teal trousers with rolled cuffs, purple shoes) sits at a desk in his bedroom-laboratory at night, looking into a microscope with a curious smile; shelves with colourful flasks, a small telescope by the window, planets hanging from the ceiling. Take ONLY the look of the boy from the character reference; his pose and the room are new. Draw it in exactly the same illustration style as the decor reference image: clean flat vector illustration, purple-violet night palette with cyan and turquoise lights, pink and warm orange accents, soft simple shading, cosy science-lab mood, rich but tidy details. Use the decor reference only for the style, colours and kind of objects; the room layout is new. Vertical 9:16 composition, no text, no letters, no numbers, no watermark.",
+   "refs": [
+    "C3b",
+    "D_chambre_labo"
+   ]
   },
-  "bg2_salon_nuit": {
-   "prompt": "A cosy living room at night: a sofa, a lamp, a window showing the night sky, deep purple and violet walls, one warm yellow-orange lamp accent. Background only, no character, no person, no animal. Vertical 9:16 science-explainer illustration in a clean flat vector style: pure solid colour fills only, no gradients, no textures, no grain, no painterly shading, at most one flat darker shadow tone, simple geometric shapes, lots of empty space, ONE big subject, background = one big solid colour field (bright cyan, turquoise, mint, hot pink) or a deep purple-violet night, limited bold saturated palette: deep purple and violet, bright cyan and turquoise, hot pink and magenta, warm yellow-orange accents, very little brown or beige, no sparkles, no glitter, no bokeh, no soft glow halos, at most two main characters with big clear faces, every limb clearly separated from the body, never pure black, no outlines, no text, no letters, no numbers, no watermark.",
-   "refs": []
-  },
-  "bg3_rue": {
-   "prompt": "A sunny city street: a few simple rounded houses in pink, cyan and violet, a turquoise sky, a pale road. Background only, no character, no person, no animal. Vertical 9:16 science-explainer illustration in a clean flat vector style: pure solid colour fills only, no gradients, no textures, no grain, no painterly shading, at most one flat darker shadow tone, simple geometric shapes, lots of empty space, ONE big subject, background = one big solid colour field (bright cyan, turquoise, mint, hot pink) or a deep purple-violet night, limited bold saturated palette: deep purple and violet, bright cyan and turquoise, hot pink and magenta, warm yellow-orange accents, very little brown or beige, no sparkles, no glitter, no bokeh, no soft glow halos, at most two main characters with big clear faces, every limb clearly separated from the body, never pure black, no outlines, no text, no letters, no numbers, no watermark.",
-   "refs": []
-  },
-  "bg4_vaisseau": {
-   "prompt": "Inside a stylised blood vessel: a curved tunnel of hot pink and magenta flat bands, a few simple round red blood cells, a deep purple centre. Background only, no character, no person, no animal. Vertical 9:16 science-explainer illustration in a clean flat vector style: pure solid colour fills only, no gradients, no textures, no grain, no painterly shading, at most one flat darker shadow tone, simple geometric shapes, lots of empty space, ONE big subject, background = one big solid colour field (bright cyan, turquoise, mint, hot pink) or a deep purple-violet night, limited bold saturated palette: deep purple and violet, bright cyan and turquoise, hot pink and magenta, warm yellow-orange accents, very little brown or beige, no sparkles, no glitter, no bokeh, no soft glow halos, at most two main characters with big clear faces, every limb clearly separated from the body, never pure black, no outlines, no text, no letters, no numbers, no watermark.",
-   "refs": []
-  },
-  "bg5_scene_cerveau": {
-   "prompt": "An empty stage for a science diagram: deep purple-violet night background with one big flat cyan circle in the centre, a few small flat cyan and pink geometric shapes. Background only, no character, no person, no animal. Vertical 9:16 science-explainer illustration in a clean flat vector style: pure solid colour fills only, no gradients, no textures, no grain, no painterly shading, at most one flat darker shadow tone, simple geometric shapes, lots of empty space, ONE big subject, background = one big solid colour field (bright cyan, turquoise, mint, hot pink) or a deep purple-violet night, limited bold saturated palette: deep purple and violet, bright cyan and turquoise, hot pink and magenta, warm yellow-orange accents, very little brown or beige, no sparkles, no glitter, no bokeh, no soft glow halos, at most two main characters with big clear faces, every limb clearly separated from the body, never pure black, no outlines, no text, no letters, no numbers, no watermark.",
-   "refs": []
-  },
-  "bg6_cuisine": {
-   "prompt": "A simple flat kitchen: counter, shelves with bowls, a cooker hood, mint and hot pink walls, yellow-orange accents. Background only, no character, no person, no animal. Vertical 9:16 science-explainer illustration in a clean flat vector style: pure solid colour fills only, no gradients, no textures, no grain, no painterly shading, at most one flat darker shadow tone, simple geometric shapes, lots of empty space, ONE big subject, background = one big solid colour field (bright cyan, turquoise, mint, hot pink) or a deep purple-violet night, limited bold saturated palette: deep purple and violet, bright cyan and turquoise, hot pink and magenta, warm yellow-orange accents, very little brown or beige, no sparkles, no glitter, no bokeh, no soft glow halos, at most two main characters with big clear faces, every limb clearly separated from the body, never pure black, no outlines, no text, no letters, no numbers, no watermark.",
-   "refs": []
+  "ex2_labo_digestion": {
+   "prompt": "A futuristic science lab for explaining digestion: one big glass tank in the centre containing a giant cartoon stomach floating in turquoise liquid, control panels with simple coloured buttons, robotic arms, pipes. Background only, no person. Draw it in exactly the same illustration style as the decor reference image: clean flat vector illustration, purple-violet night palette with cyan and turquoise lights, pink and warm orange accents, soft simple shading, cosy science-lab mood, rich but tidy details. Use the decor reference only for the style, colours and kind of objects; the room layout is new. Vertical 9:16 composition, no text, no letters, no numbers, no watermark.",
+   "refs": [
+    "D_labo_cuves"
+   ]
   }
  }
 }
