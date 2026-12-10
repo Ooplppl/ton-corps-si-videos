@@ -17,5 +17,5 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       - run: |
           git config user.email "actions@github.com"; git config user.name "voice-bot"
-          git add voices logs; git commit -m "voix gemini" || exit 0
+          git add voices logs images; git commit -m "voix gemini" || exit 0
           for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep 5; done

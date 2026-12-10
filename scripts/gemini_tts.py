@@ -66,6 +66,18 @@ if sys.argv[1] == 'make':
             tts(' '.join(J['lines']), J.get('gvoice', 'Puck'), wav, style=False)
             if not os.path.exists(wav): print('pas de voix (quota ?) pour', vid); continue
         split(vid, J['lines'], wav)
+if sys.argv[1] == 'img':   # essai gratuit de génération d'image (Nano Banana) : si Google refuse ou demande la facturation, on s'arrête
+    im = [m['name'] for m in get(f'{B}/models?key={K}&pageSize=200').get('models', []) if 'image' in m['name']]
+    print('modèles image :', im, flush=True)
+    p0 = json.load(open('prompts/tcsbg.json'))['images']['bg1_classe']['prompt']
+    for m in [x for x in im if 'flash' in x][:2]:
+        body = {'contents': [{'parts': [{'text': 'Generate a 9:16 vertical image. ' + p0}]}], 'generationConfig': {'responseModalities': ['IMAGE', 'TEXT']}}
+        r = urllib.request.Request(f'{B}/{m}:generateContent?key={K}', data=json.dumps(body).encode(), headers={'Content-Type': 'application/json'})
+        try: d = json.load(urllib.request.urlopen(r, timeout=300))
+        except urllib.error.HTTPError as e: print('refus', m, e.code, e.read()[:300], flush=True); continue
+        for part in d['candidates'][0]['content']['parts']:
+            if 'inlineData' in part:
+                os.makedirs('images/tcsbg', exist_ok=True); open(f'images/tcsbg/gem_{m.split("/")[-1]}.png', 'wb').write(base64.b64decode(part['inlineData']['data'])); print('ok image', m, flush=True)
 if sys.argv[1] == 'test2':   # le modèle 3.8 lit la consigne à voix haute : on essaie sans consigne, et l'ancien modèle 2.5 avec consigne
     txt = ' '.join(json.load(open('voice_jobs/tcs17.json'))['lines'][:3])
     tts(txt, 'Puck', 'voices/gem_Puck_sans_consigne.wav', style=False)
