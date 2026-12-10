@@ -1,0 +1,4 @@
+✓ Initialized. View run at 
+https://modal.com/apps/ooplppl/main/ap-1gNFdOtsH0DSJfiRpT2Dyx
+Stopping app - uncaught exception raised locally: InvalidError('Please add a payment method to use T4 GPU functions.').
+Error: Please add a payment method to use T4 GPU functions.
