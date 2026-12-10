@@ -9,7 +9,17 @@ from PIL import Image, ImageFilter
 from transformers import UMT5EncoderModel
 from diffusers import WanImageToVideoPipeline, WanTransformer3DModel, GGUFQuantizationConfig
 import imageio_ffmpeg
-FF = imageio_ffmpeg.get_ffmpeg_exe(); OUT = '/content/clips'; os.makedirs(OUT, exist_ok=True)
+FF = imageio_ffmpeg.get_ffmpeg_exe()
+try:   # journal + clips dans ton Google Drive (dossier tcs_colab) : Claude peut lire l'avancement à distance
+    from google.colab import drive; drive.mount('/content/drive'); OUT = '/content/drive/MyDrive/tcs_colab'
+except Exception as e: print('Drive non monté :', e); OUT = '/content/clips'
+os.makedirs(OUT, exist_ok=True)
+import builtins, datetime; _p = builtins.print
+def print(*a, **k):
+    _p(*a, **k)
+    try: open(f'{OUT}/journal.txt', 'a').write(datetime.datetime.now().strftime('%H:%M:%S ') + ' '.join(str(x) for x in a) + '\n')
+    except Exception: pass
+print('--- nouvelle session ---')
 REPO = 'https://raw.githubusercontent.com/ooplppl/ton-corps-si-videos/main/'
 JOBS = json.load(urllib.request.urlopen(REPO + 'colab_jobs.json'))[:MAX_CLIPS]
 if not JOBS:   # rien en attente : petit test sur 2 images
@@ -68,7 +78,8 @@ for st in S:
         Image.fromarray((np.clip(f, 0, 1) * 255).astype('uint8')).resize((1108, 1920), Image.LANCZOS).filter(ImageFilter.UnsharpMask(radius=2, percent=80, threshold=2)).crop((14, 0, 1094, 1920)).save(f'{d}/{i:04d}.png')
     subprocess.run([FF, '-y', '-loglevel', 'error', '-framerate', '16', '-i', f'{d}/%04d.png', '-c:v', 'libx264', '-crf', '16', '-pix_fmt', 'yuv420p', f"{OUT}/{st['out']}.mp4"], check=True)
     print('2/2', st['out'], round(time.time() - t), 's', flush=True); torch.cuda.empty_cache()
-z = '/content/clips_tcs.zip'
+z = '/content/clips_tcs.zip'   # aussi en copie dans le zip pour l'envoyer à Claude
 with zipfile.ZipFile(z, 'w') as Z:
-    for f in os.listdir(OUT): Z.write(f'{OUT}/{f}', f)
+    for f in os.listdir(OUT):
+        if f.endswith('.mp4'): Z.write(f'{OUT}/{f}', f)
 print('FINI :', len(S), 'clips en', round((time.time() - t0) / 60), 'min. Télécharge clips_tcs.zip et envoie-le à Claude.', flush=True)
