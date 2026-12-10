@@ -18,7 +18,7 @@ jobs:
         with: {python-version: '3.11'}
       - run: |
           pip install -q modal
-          if [ -n "${{ inputs.probe }}" ]; then modal run scripts/modal_probe.py 2>&1 | grep -E '^(OK|NON)' | tee logs/modal_probe.txt; exit 0; fi
+          if [ -n "${{ inputs.probe }}" ]; then modal run scripts/modal_probe.py 2>&1 | tail -30 | tee logs/modal_probe.txt; exit 0; fi
           python3 scripts/modal_jobs.py
           modal run scripts/modal_wan14.py --jobs /tmp/jobs.json
         env:
