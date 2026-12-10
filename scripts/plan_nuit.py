@@ -110,7 +110,7 @@ if MODE == 'plan':
                 refs = ([HK] if BOY in p else []) + (['FX'] if FOX in p else []) + masc_refs(p)
                 dk = None if 'plain ' in raw.lower() else dref(raw)   # lieu cherché dans le texte de la scène seulement (pas dans la fiche du personnage : « lab coat ») ; fond uni = pas de décor
                 if dk: sty, tail = ['D_' + dk], DSTYLE   # un lieu reconnu -> le décor de référence de l'utilisateur
-                else: sty, tail = ([] if BOY in p else ['PAL', 'DECOR1' if (li % 2) else 'DECOR2']), ((STYLE_REF if BOY not in p else '') + S)   # schémas/fonds simples
+                else: sty, tail = [], S   # 10/12 : plus de carte de palette en référence (Agnes dessinait une femme en robe à la place des schémas) ; la palette reste décrite dans S
                 im[n] = {"prompt": p + (TAKE_B if BOY in p else '') + (TAKE_F if FOX in p else '') + masc_take(p) + tail, "refs": refs + sty}
                 row.append([f'tcsp/{n}.jpg', lab])
                 perso = bool(refs) or 'people' in p or 'person' in p; hum = BOY in p or 'people' in p or 'person' in p
