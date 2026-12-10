@@ -37,11 +37,11 @@ pipe = WanImageToVideoPipeline.from_pretrained(BASE, transformer=None, transform
 pipe.vae.to('cuda'); pipe.vae.enable_tiling(tile_sample_min_height=800, tile_sample_min_width=464, tile_sample_stride_height=768, tile_sample_stride_width=448)
 print('textes encodés', round(time.time() - t0), 's', flush=True)
 def expert(kind, sub, lora):
-    m = WanTransformer3DModel.from_single_file(GG.format(kind), quantization_config=GGUFQuantizationConfig(compute_dtype=DT), config=BASE, subfolder=sub, torch_dtype=DT)
-    pipe.transformer = m; pipe.transformer_2 = None
+    m = WanTransformer3DModel.from_single_file(GG.format(kind), quantization_config=GGUFQuantizationConfig(compute_dtype=DT), config=BASE, subfolder=sub, torch_dtype=DT, device='cuda')   # chargé directement sur la carte : la RAM de Colab (12 Go) ne suffit pas pour passer par elle
+    gc.collect(); pipe.transformer = m; pipe.transformer_2 = None
     try: pipe.load_lora_weights('lightx2v/Wan2.2-Lightning', weight_name=f'Wan2.2-I2V-A14B-4steps-lora-rank64-Seko-V1/{lora}_noise_model.safetensors', adapter_name=lora)
     except Exception as e: print('LoRA', lora, 'non chargée :', str(e)[:200])
-    m.to('cuda'); return m
+    return m
 STEPS = 4; BOUND = pipe.config.boundary_ratio * pipe.scheduler.config.num_train_timesteps if pipe.config.boundary_ratio else 875
 def step_loop(model, st, low):
     lat, cond, sch = st['lat'].cuda(), st['cond'].cuda(), st['sch']
