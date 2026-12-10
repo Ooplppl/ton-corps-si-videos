@@ -21,17 +21,20 @@ YEL, WHITE, CY = (247, 228, 119), (255, 255, 255), (166, 239, 240)
 # ---------------------------------------------------------------- voice + word timings
 SR = 16000; GAP = .55   # method v2: ~10 real pauses/min, reading pauses
 def dec(f, sr=SR): return np.frombuffer(subprocess.check_output(['ffmpeg', '-v', '0', '-i', f, '-f', 'f32le', '-ac', '1', '-ar', str(sr), '-']), np.float32).copy()
+def vfile(i):   # voix Gemini : morceaux .wav contigus (sans blanc ajouté ni coupé) ; sinon l'ancien .mp3 par phrase
+    w = f'{R}voices/{V}/{i:02d}.wav'; return w if os.path.exists(w) else f'{R}voices/{V}/{i:02d}.mp3'
+CONT = os.path.exists(f'{R}voices/{V}/cuts.json')   # une seule prise continue découpée : on la remet bout à bout, sans pause entre les phrases
 cache = f'/home/claude/tcs/words_{V}.json'
 if os.path.exists(cache): WT = json.load(open(cache))
 else:
     from faster_whisper import WhisperModel
     m = WhisperModel('small', device='cpu', compute_type='int8'); WT = []
     for i in range(len(LINES)):
-        a = dec(f'{R}voices/{V}/{i:02d}.mp3'); segs, _ = m.transcribe(a, language='fr', word_timestamps=True)
+        a = dec(vfile(i)); segs, _ = m.transcribe(a, language='fr', word_timestamps=True)
         WT.append({'dur': len(a) / SR, 'w': [[x.word.strip(), x.start, x.end] for s in segs for x in s.words]})
     json.dump(WT, open(cache, 'w'))
 T0 = []; t = .15
-for i, wt in enumerate(WT): T0.append(t); t += wt['dur'] + GAP + (.35 if i == 0 else 0)
+for i, wt in enumerate(WT): T0.append(t); t += wt['dur'] + (0 if CONT else GAP) + (.35 if i == 0 else 0)   # 9/12 : sans GAP la prise Gemini reste continue (plus de coupures entre les plans)
 T_END = t + .6
 WORDS = []   # script words with times (proportional alignment on whisper tokens)
 for i, wt in enumerate(WT):
@@ -338,7 +341,7 @@ def audio(path):
     from pad import pad_mood, ambience, SR as ASR
     n = int(T_END * ASR); voice = np.zeros(n); mix = np.zeros(n); rng = np.random.RandomState(1)
     for i in range(len(WT)):
-        a = dec(f'{R}voices/{V}/{i:02d}.mp3', ASR); k = int(T0[i] * ASR); e = min(n, k + len(a)); voice[k:e] += a[:e - k]
+        a = dec(vfile(i), ASR); k = int(T0[i] * ASR); e = min(n, k + len(a)); voice[k:e] += a[:e - k]
     env = np.convolve(np.abs(voice), np.ones(int(.25 * ASR)) / int(.25 * ASR), 'same'); duck = np.convolve(np.where(env > .01, .045, .085), np.ones(int(.2 * ASR)) / int(.2 * ASR), 'same')
     bed = pad_mood(T_END + 1, 'curieux')[:n] * duck + ambience(T_END + 1, 'vent')[:n] * duck * .25
     def add(t, s_):

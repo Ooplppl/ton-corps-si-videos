@@ -49,9 +49,10 @@ def split(vid, lines, wav):
     cuts.append(len(full) / sr)
     for i, l in enumerate(lines):
         seg = full[int(cuts[i] * sr):int(cuts[i + 1] * sr)]
-        sf.write('/tmp/seg.wav', seg, sr)
-        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', '/tmp/seg.wav', '-af', 'silenceremove=start_periods=1:start_threshold=-50dB,areverse,silenceremove=start_periods=1:start_threshold=-50dB,areverse', '-b:a', '128k', f'voices/{vid}/{i:02d}.mp3'], check=True)
+        sf.write(f'voices/{vid}/{i:02d}.wav', seg, sr)   # 9/12 : morceaux contigus, rien n'est coupé (les blancs retirés faisaient des coupures audibles)
+        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', f'voices/{vid}/{i:02d}.wav', '-b:a', '128k', f'voices/{vid}/{i:02d}.mp3'], check=True)
         open(f'voices/{vid}/{i:02d}.txt', 'w').write(l + 'gemini-Puck')
+    json.dump([float(c) for c in cuts], open(f'voices/{vid}/cuts.json', 'w'))
     print('découpé', vid, [round(c, 1) for c in cuts], flush=True)
 if sys.argv[1] == 'make':
     import glob
