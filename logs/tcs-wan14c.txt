@@ -71,3 +71,27 @@ ok hfk3__tcs23_09a 417 s mean 0.776
 ok hfk3__tcs25_07a 406 s mean 0.621
 total clips 6 2495 s soit 416 s par clip
 
+previous run TKTPAS4/TCS-WAN14C HAS STATUS "KERNELWORKERSTATUS.COMPLETE"
+ok hfk3 tcs26_hB
+ok hfk3 tcs24_hA
+ok hfk3 tcs23_09a
+ok hfk3 tcs23_01a
+ok hfk3 tcs25_07a
+ok hfk3 tcs22_hB
+kernel log tail: gpu True 2 Tesla T4
+base loaded 81 s
+prompts encoded 6
+experts loaded 233 s
+lightning lora ok (2 experts) 4
+2 GPU mode (clips un par un : la version 2 clips à la fois plantait, CUDA illegal memory access)
+steps 4
+ok hfk3__tcs22_hB 407 s mean 0.291
+ok hfk3__tcs24_hA 410 s mean 0.205
+ok hfk3__tcs26_hB 442 s mean 0.265
+ok hfk3__tcs23_01a 408 s mean 0.481
+ok hfk3__tcs23_09a 417 s mean 0.776
+ok hfk3__tcs25_07a 406 s mean 0.621
+total clips 6 2495 s soit 416 s par clip
+
+status raw: TKTPAS4/TCS-WAN14C HAS STATUS "KERNELWORKERSTATUS.COMPLETE"
+pending 0
