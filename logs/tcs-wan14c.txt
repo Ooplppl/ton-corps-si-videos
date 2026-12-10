@@ -23,3 +23,4 @@ pending 6
 push Kernel version 1 successfully pushed.  Please check progress at https://www.kaggle.com/code/tktpas4/tcs-wan14c
  
 status TKTPAS4/TCS-WAN14C HAS STATUS "KERNELWORKERSTATUS.RUNNING"
+running TKTPAS4/TCS-WAN14C HAS STATUS "KERNELWORKERSTATUS.RUNNING"
