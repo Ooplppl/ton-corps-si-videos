@@ -40,7 +40,7 @@ for pf in sorted(glob.glob('prompts/*.json')):
         jobs.append((f'images/{b}/ref_{k}.jpg', cp, [KEYP] if J.get('style_key') else []))
     for name, pr in J.get('images', {}).items():
         if isinstance(pr, dict):
-            jobs.append((f'images/{b}/{name}.jpg', pr['prompt'], [f'images/{b}/ref_{k}.jpg' for k in pr.get('refs', [])] + ([KEYP] if J.get('style_key') else [])))
+            jobs.append((f'images/{b}/{name}.jpg', pr['prompt'], [(f'images/{b}/{k[1:]}.jpg' if k.startswith('@') else f'images/{b}/ref_{k}.jpg') for k in pr.get('refs', [])] + ([KEYP] if J.get('style_key') else [])))
         else:
             jobs.append((f'images/{b}/{name}.jpg', pr, None))
     for out, pr, refs in jobs:

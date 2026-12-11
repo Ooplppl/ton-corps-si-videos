@@ -306,23 +306,64 @@ def hook_k(t):
         for q in range(1, 5): acc += cam(a.astype(np.uint8), 1 + .06 * q * v, 0, 0).astype(np.float32)
         f = Image.fromarray((acc / 5).astype(np.uint8)).convert('RGBA'); f.alpha_composite(Image.new('RGBA', (W, H), (255, 255, 255, int(120 * v))))
     return f
-PILL_Y = int(H * .685)   # les visages sont dans la moitié haute : l'étiquette ne les cache plus
+PILL_Y = int(H * .13)   # 11/12 (analyse Kurzgesagt) : l'étiquette est un badge en haut de l'image, au-dessus du sujet
+NUMW = {'deux': 2, 'trois': 3, 'quatre': 4, 'cinq': 5, 'six': 6, 'sept': 7, 'huit': 8, 'neuf': 9, 'dix': 10, 'onze': 11, 'douze': 12, 'quinze': 15, 'vingt': 20, 'trente': 30,
+        'cinquante': 50, 'cent': 100, 'mille': 1000, 'million': 1000000, 'millions': 1000000, 'milliard': 10 ** 9, 'milliards': 10 ** 9}
+UNITS = ('secondes', 'seconde', 'minutes', 'minute', 'heures', 'heure', 'h', '%', 'fois', 'ans', 'jours', 'kilos', 'kg', 'mètres', 'mètre', 'km', 'litres', 'litre', 'degrés', '°c', 'muscles', 'os', 'battements', 'cellules', 'personnes', 'mots', 'gouttes', 'grammes', 'g', 'cm', 'mm')
+def _num(w):
+    w = w.lower().strip('.,!?:;«»"\u00a0 ')
+    if any(c.isdigit() for c in w): return w
+    return str(NUMW[w]) if w in NUMW else None
+NUMS = []   # (temps, texte) : un badge chiffré qui saute au moment où le chiffre est dit (rythme Kurzgesagt : un élément nouveau toutes les 1-2 s)
+for k, (li, w, tw) in enumerate(WORDS):
+    if li == 0: continue
+    n_ = _num(w)
+    if not n_ or (NUMS and tw - NUMS[-1][0] < 1.6): continue
+    nxt = WORDS[k + 1][1].lower().strip('.,!?:;\u00a0') if k + 1 < len(WORDS) and WORDS[k + 1][0] == li else ''
+    NUMS.append((tw, n_ + (' ' + nxt if nxt in UNITS else '')))
+def num_badge(f, t, lab_has_num):
+    for t0, txt in NUMS:
+        u = t - t0
+        if not 0 <= u < 1.9 or lab_has_num: continue
+        k = pop(t, t0, 8); a = 1 - clamp01((u - 1.6) / .3)
+        digits = ''.join(c for c in txt.split(' ')[0] if c.isdigit())
+        shown = txt
+        if digits and len(digits) <= 7 and u < .5:   # le chiffre « compte » jusqu'à sa valeur
+            val = int(int(digits) * sine_io(u / .5)); shown = txt.replace(digits, str(val), 1)
+        d = ImageDraw.Draw(f); size = 110 * k; ft = F(size); tw = d.textlength(shown, font=ft); x, y = W / 2, H * .24
+        pw, ph = tw + 80 * k, size * 1.35
+        lay = Image.new('RGBA', (W, H), (0, 0, 0, 0)); dl = ImageDraw.Draw(lay)
+        dl.rounded_rectangle((x - pw / 2 + 8, y - ph / 2 + 10, x + pw / 2 + 8, y + ph / 2 + 10), radius=ph * .3, fill=(20, 8, 50, int(255 * a)))
+        dl.rounded_rectangle((x - pw / 2, y - ph / 2, x + pw / 2, y + ph / 2), radius=ph * .3, fill=(255, 170, 40, int(255 * a)))
+        dl.text((x - tw / 2, y - ph / 2 + size * .12), shown, font=ft, fill=(40, 14, 60, int(255 * a)))
+        f.alpha_composite(lay.rotate(-4 * (1 - k) + 2, center=(x, y)))
+SIM = {}
+def similar(i):   # deux plans qui se suivent avec la même composition (scène « SAME ») : fondu doux au lieu d'une coupe
+    if i <= 0: return False
+    if i not in SIM:
+        a = cv2.resize(get(SHOTS[i - 1][2]), (54, 96)).astype(np.float32); b = cv2.resize(get(SHOTS[i][2]), (54, 96)).astype(np.float32)
+        SIM[i] = float(np.abs(a - b).mean()) < 28
+    return SIM[i]
 def frame(t):
     if t < T_HOOK: f = hook(t)
     else:
         s = [x for x in SHOTS if x[0] <= t][-1]; t0, t1, p, lab, mi = s; u = (t - t0) / max(.1, t1 - t0)
         z0, z1, dx, dy = MOVES[mi % len(MOVES)]; e = sine_io(u)
-        z = z0 + (z1 - z0) * e + .10 * (1 - back_out((t - t0) / .4, 2.2))   # punch-in at the cut
+        pk = 0 if similar(mi) else 1; z = z0 + (z1 - z0) * e + .10 * pk * (1 - back_out((t - t0) / .4, 2.2))   # punch-in at the cut (pas dans une même scène)
         cl = clip(p)
         if cl is not None:   # real animation: play the clip (slowed to fill the shot), camera almost still
             n_ = len(cl); ph = ((t - t0) * 24 * .85) % (2 * n_ - 2); k = ph if ph < n_ - 1 else 2 * n_ - 2 - ph   # ping-pong at 0.85x: lively, never frozen
             a_, b_ = cl[int(k)], cl[min(n_ - 1, int(k) + 1)]; m_ = k - int(k)
-            src = (a_ * (1 - m_) + b_ * m_).astype(np.uint8); z = 1.0 + .03 * e + .06 * (1 - back_out((t - t0) / .4, 2.2))
+            src = (a_ * (1 - m_) + b_ * m_).astype(np.uint8); z = 1.0 + .03 * e + .06 * pk * (1 - back_out((t - t0) / .4, 2.2))
             f = Image.fromarray(cam(src, z, 0, 0)).convert('RGBA')
         else: f = Image.fromarray(cam(get(p), z, dx * e + 5 * math.sin(t * 1.3), dy * e + 4 * math.cos(t * 1.1))).convert('RGBA')
         # 9/12 : plus de paillettes ni de points par-dessus les plans (les références sont en aplats nets) ; étiquette sous les visages, au-dessus des sous-titres
         if lab: pill(f, lab, W / 2, PILL_Y, t0 + .25, t, mi); burst(f, W / 2, PILL_Y, t, t0 + .25, 120, 12)
-        if mi % 3 == 1 and 0 <= t - t0 < 8 / FPS and mi > 0:   # Kurzgesagt-like loupe reveal: the new shot opens in a growing ringed circle
+        num_badge(f, t, bool(lab) and any(c.isdigit() for c in lab))
+        if similar(mi) and 0 <= t - t0 < 10 / FPS:   # même scène : l'image « évolue » (fondu de 0,33 s), sans coupe ni flash
+            prev = SHOTS[mi - 1]; pz = MOVES[(mi - 1) % len(MOVES)]; q = sine_io((t - t0) * FPS / 10)
+            old = Image.fromarray(cam(get(prev[2]), pz[1], pz[2], pz[3])).convert('RGBA'); f = Image.blend(old, f, q)
+        elif mi % 3 == 1 and 0 <= t - t0 < 8 / FPS and mi > 0:   # Kurzgesagt-like loupe reveal: the new shot opens in a growing ringed circle
             prev = SHOTS[mi - 1]; pz = MOVES[(mi - 1) % len(MOVES)]
             base = Image.fromarray(cam(get(prev[2]), pz[1], pz[2], pz[3])).convert('RGBA'); q = sine_io((t - t0) * FPS / 8); r = 40 + 1250 * q
             cx, cy = W / 2, H * .5; m = Image.new('L', (W, H), 0); ImageDraw.Draw(m).ellipse((cx - r, cy - r, cx + r, cy + r), fill=255)

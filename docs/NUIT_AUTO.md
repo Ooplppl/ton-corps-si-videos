@@ -54,3 +54,19 @@ La police est dans scripts/fonts/baloo.ttf ; gen7.py lit tous les plans/plans*.j
    TikTok = les 5 via Buffer (channel 6b0f619b8541f09ecb1340e1 « ton.corps.si »). Les comptes TikTok lnc.* de vidIQ ne sont PAS ceux de la chaîne.
    Vidéos uploadées depuis https://raw.githubusercontent.com/ooplppl/ton-corps-si-videos/main/publish/tcsNN.mp4 (upload_asset Buffer / vidiq_video_upload).
 6. Ne jamais rien payer ; ne jamais toucher aux vidéos déjà publiées. Envoyer un court bilan à l'utilisateur.
+
+## Règles du 11/12 (analyse de 9 Shorts Kurzgesagt + guides Wan 2.2)
+- TEXTE : passer les 10 phrases au skill « humanizer » de l'utilisateur s'il est disponible dans la session (Skill humanizer). Sinon appliquer ses règles à la main :
+  pas de « ce n'est pas X, c'est Y », pas de phrase de chute toute faite, pas d'ouverture mise en scène, pas de listes de trois forcées, pas de tirets partout,
+  pas d'exagération ni de ton pub, pas de mots « IA » (fascinant, incroyable, véritable, crucial…). Écrire comme on parle à un pote, phrases simples.
+  Les chiffres dits en mots ou en chiffres (deux, 25 %, 1 sur 4…) deviennent des badges qui comptent dans gen7 : en mettre 2 ou 3 par vidéo.
+- MISE EN SCÈNE : 3 ou 4 « scènes » par vidéo au lieu d'une image différente à chaque plan. Dans une scène, les plans suivants commencent par « SAME: »
+  suivi du SEUL changement (l'organe s'allume, une flèche apparaît, le personnage réagit) : plan_nuit donne le plan précédent en référence à Agnes
+  (même cadrage, même fond, même pose) et gen7 fait un fondu doux au lieu d'une coupe. Le personnage {BOY} JOUE (réagit, bulle de pensée, petit gag).
+  Vue « rayons X » souvent : le corps de {BOY} en silhouette translucide, l'organe qui brille dedans.
+- COULEURS : environ 2 plans sur 3 sur fond bleu nuit / violet foncé presque noir avec une lueur ronde derrière le sujet ; sinon bleu ciel ou lavande doux en dégradé.
+  Jamais de cyan fluo, de gris, ni de vrai décor réaliste (parc, rue, chambre détaillée). Sujet lumineux (rose, magenta, jaune-orange). Décrit dans S de plan_nuit.
+- PERSONNAGES : on garde ceux de l'utilisateur, un "hero" différent d'une vidéo à l'autre selon le sujet.
+- WAN 2.2 (I2V) : l'action de chaque plan = UNE action courte et précise (verbe + ce qui bouge + direction), ex. « The heart squeezes twice and pumps red dots up the tube ».
+  plan_nuit ne redécrit plus l'image : il ajoute caméra + nombre exact de personnages + « nobody enters or leaves the frame » (avec CFG 1 le négatif ne sert à rien).
+- ÉTIQUETTES : badge en haut de l'image (gen7, PILL_Y = 13 % de la hauteur) : laisser le tiers haut des images assez vide.

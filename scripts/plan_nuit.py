@@ -10,10 +10,12 @@ usage :
   python3 scripts/plan_nuit.py <date> redo nom "action plus simple"  -> supprime le clip raté et relance avec une action plus simple"""
 import json, os, sys, glob, re, shutil
 R = '/home/claude/ton-corps-si-videos/'
-S = (" Vertical 9:16 science-explainer illustration in a clean flat vector style: pure solid colour fills only, no gradients, no textures, no grain, no painterly shading, at most one flat darker shadow tone, "
-     "simple geometric shapes, lots of empty space, ONE big subject, background = one big solid colour field (bright cyan, turquoise, mint, hot pink) or a deep purple-violet night, "
-     "limited bold saturated palette: deep purple and violet, bright cyan and turquoise, hot pink and magenta, warm yellow-orange accents, very little brown or beige, "
-     "no sparkles, no glitter, no bokeh, no soft glow halos, at most two main characters with big clear faces, every limb clearly separated from the body, never pure black, no outlines, no text, no letters, no numbers, no watermark.")
+S = (" Vertical 9:16 science-explainer illustration in a clean flat vector motion-design style: big simple geometric shapes, clean solid colour areas with only soft smooth gradients, no textures, no grain, no painterly shading, no outlines, "
+     "ONE big subject with lots of empty space around it. Background (about 2 times out of 3): a deep dark navy-violet or near-black blue night with a soft round glow of light behind the subject; "
+     "otherwise a soft sky blue or soft lavender with a gentle smooth gradient. Never neon cyan, never grey, never a realistic place (no park, no street, no detailed room): at most 2 or 3 simple shapes suggest the place. "
+     "The subject is bright and luminous (hot pink, magenta, warm yellow-orange, light cyan) and glows softly against the dark background; the important organ or object has a soft light halo. "
+     "When the inside of the body matters, show a cutaway: the character's body is a soft translucent silhouette and the glowing organ is visible inside it. "
+     "No sparkles, no glitter, no bokeh, at most two main characters with big simple faces, every limb clearly separated from the body, never pure black, no text, no letters, no numbers, no watermark.")
 DREF = {   # 9/12 : décors SIMPLES de l'utilisateur (peu d'objets, gros aplats, proches des références) — images/tcsp/ref_D_S_*.jpg, choisis par mots-clés
  'S_chambre': ('bedroom', 'bed ', 'desk', 'homework'), 'S_piece_chaude': ('kitchen', 'plate', 'food', 'bowl', 'soup', 'eating', 'table', 'living room', 'sofa', 'room'),
  'S_labo_tube': ('laboratory', 'lab ', 'tank', 'capsule', 'experiment'), 'S_labo_capsule': ('machine', 'control panel', 'reactor'),
@@ -60,10 +62,17 @@ MOVE = (" Animate this exact image as a smooth flat 2D motion-design animation: 
 HMOVE = (" Animate this exact image as a lively opening shot. No person, no face and no character appears unless already in the image; objects never turn into people: LOTS of lively motion at once - the main action is big, fast and expressive, "
          "the hair bounces, the eyes and eyebrows move, the background shapes swirl and drift, the glowing dots and sparkle stars float and twinkle, a gentle push-in of the camera. "
          "Keep EXACTLY the flat vector art style, colours, face, skin colour and shapes of the input image in every frame; same number of arms and fingers, attached to the body. No new objects, no text, no letters, no words, no hands entering the frame, no morphing, no colour change. Nobody talks: every mouth stays closed or keeps the same expression, no lip movement, no speaking. The eyes keep exactly their original cartoon design, shape, size and position in every frame (simple round dots or plain ovals as drawn): never realistic eyes, no iris detail, no eyelashes, no white eyeballs added; both eyes look the same way, blinking at most once.")
+SAMEP = "Keep EXACTLY the same composition, camera framing, background, colours, character, pose and position as the FIRST reference image (the previous shot): it is the same scene a moment later, and ONLY this changes: "
 MOVEO = (" Animate this exact image as a smooth flat 2D motion-design animation: ONE simple motion as described, only the objects already drawn move. Camera still. "
          "This image has NO people: no person, no face, no body, no crowd and no character ever appears, nothing turns into a person, nothing new appears. "
          "The background stays exactly the same plain flat colour in every frame. Keep EXACTLY the flat vector art style, colours and shapes of the input image; no text, no letters, no morphing, no colour change.")
 PERSO_W = re.compile(r"\b(man|woman|boy|girl|kid|child|person|people|character|face|eyes?|he|she|his|her|mascot|crowd|friends?)\b", re.I)
+def wan_prompt(act, nb, hum):   # 11/12 : guides Wan 2.2 I2V (Alibaba, VEED…) : seulement mouvement + caméra, court, UNE action, limites dites en positif (CFG 1 = pas de négatif)
+    who = ("Only objects, no characters: exactly the shapes already drawn, nothing turns into a person." if nb == 0 else
+           f"Exactly {nb} character{'s' if nb > 1 else ''}, the same as in the image; nobody enters or leaves the frame. Mouths stay closed, eyes keep their simple cartoon shape.")
+    cam = "Static camera." if hum else "Camera almost still, very slow push-in."
+    return (act.rstrip('. ') + ", smooth springy motion with a little overshoot, then it settles. " + cam + " " + who +
+            " Flat 2D motion-design animation, same colours and same background in every frame.")
 HDEF = ["He reacts strongly and expressively, his head moves, his eyes widen then squint.", "He reacts strongly with a big expressive face change, his head bounces."]
 MOVEP = (" Animate this exact image as a smooth flat 2D motion-design animation. The character stays in place: no walking, no sliding, feet stay planted on the ground. "
          "Big, clear, readable movement of the arms, head and face only, with a little overshoot. Camera still. Keep EXACTLY the flat vector art style, crisp clean colour areas with sharp edges, "
@@ -106,19 +115,23 @@ if MODE == 'plan':
             act = (d.get('hook_motion') or HDEF)[k]
             motion[f'{v}_h' + 'AB'[k]] = {"image": f'images/hfk2/{v}_h' + 'AB'[k] + '.jpg', "src": src, "hook": True, "perso": True, **HQ,
                                           "prompt": act + ' ' + txt.replace(FACE, f'Extreme close-up of the {NAME}\'s face: ').replace(BOY, 'the ' + NAME) + HMOVE}
-        shots = []
+        shots = []; prev_n = None
         for li, L in enumerate(d['L'], 1):
             row = []
             for si, (p, lab, act) in enumerate(L):
                 raw = p; p = sub(p); n = f'{v}_{li:02d}{"ab"[si]}'
+                same = raw.upper().startswith('SAME'); p = re.sub(r'^SAME[:,]?\s*', '', p, flags=re.I) if same else p
                 refs = ([HK] if BOY in p else []) + (['FX'] if FOX in p else []) + masc_refs(p)
                 dk = None if 'plain ' in raw.lower() else dref(raw)   # lieu cherché dans le texte de la scène seulement (pas dans la fiche du personnage : « lab coat ») ; fond uni = pas de décor
                 if dk: sty, tail = ['D_' + dk], DSTYLE   # un lieu reconnu -> le décor de référence de l'utilisateur
                 else: sty, tail = [], S   # 10/12 : plus de carte de palette en référence (Agnes dessinait une femme en robe à la place des schémas) ; la palette reste décrite dans S
-                im[n] = {"prompt": p + (TAKE_B if BOY in p else '') + (TAKE_F if FOX in p else '') + masc_take(p) + tail, "refs": refs + sty}
+                if same and prev_n: p = SAMEP + p; sty, tail = [], S   # même scène : le plan précédent sert de référence (décor compris)
+                im[n] = {"prompt": p + (TAKE_B if BOY in p else '') + (TAKE_F if FOX in p else '') + masc_take(p) + tail, "refs": (['@' + prev_n] if same and prev_n else []) + refs + sty}
+                prev_n = n
                 row.append([f'tcsp/{n}.jpg', lab])
                 perso = bool(refs) or 'people' in p or 'person' in p; hum = BOY in p or 'people' in p or 'person' in p
-                motion[n] = {"image": f'images/hfk2/{n}.jpg', "prompt": act + ' ' + p.replace(BOY, 'the ' + NAME).replace(FOX, 'the small orange fox') + (MOVEP if hum else MOVE if (refs or PERSO_W.search(raw)) else MOVEO),
+                nb = len([r for r in refs if r not in sty]) or (1 if (hum or PERSO_W.search(raw)) else 0)
+                motion[n] = {"image": f'images/hfk2/{n}.jpg', "prompt": wan_prompt(act, nb, hum),
                              "perso": perso, **(HQ if hum else {})}
             shots.append(row)
         plans[v] = {'hook': [f'tcsp/ref_{v.upper()}H.jpg', f'tcsp/{v}_h2.jpg'], 'lines': shots, **{k: d[k] for k in ('hook_style', 'hook_spin', 'hook_mask_top') if d.get(k)}}
