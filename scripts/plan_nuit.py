@@ -60,6 +60,10 @@ MOVE = (" Animate this exact image as a smooth flat 2D motion-design animation: 
 HMOVE = (" Animate this exact image as a lively opening shot. No person, no face and no character appears unless already in the image; objects never turn into people: LOTS of lively motion at once - the main action is big, fast and expressive, "
          "the hair bounces, the eyes and eyebrows move, the background shapes swirl and drift, the glowing dots and sparkle stars float and twinkle, a gentle push-in of the camera. "
          "Keep EXACTLY the flat vector art style, colours, face, skin colour and shapes of the input image in every frame; same number of arms and fingers, attached to the body. No new objects, no text, no letters, no words, no hands entering the frame, no morphing, no colour change. Nobody talks: every mouth stays closed or keeps the same expression, no lip movement, no speaking. The eyes keep exactly their original cartoon design, shape, size and position in every frame (simple round dots or plain ovals as drawn): never realistic eyes, no iris detail, no eyelashes, no white eyeballs added; both eyes look the same way, blinking at most once.")
+MOVEO = (" Animate this exact image as a smooth flat 2D motion-design animation: ONE simple motion as described, only the objects already drawn move. Camera still. "
+         "This image has NO people: no person, no face, no body, no crowd and no character ever appears, nothing turns into a person, nothing new appears. "
+         "The background stays exactly the same plain flat colour in every frame. Keep EXACTLY the flat vector art style, colours and shapes of the input image; no text, no letters, no morphing, no colour change.")
+PERSO_W = re.compile(r"\b(man|woman|boy|girl|kid|child|person|people|character|face|eyes?|he|she|his|her|mascot|crowd|friends?)\b", re.I)
 HDEF = ["He reacts strongly and expressively, his head moves, his eyes widen then squint.", "He reacts strongly with a big expressive face change, his head bounces."]
 MOVEP = (" Animate this exact image as a smooth flat 2D motion-design animation. The character stays in place: no walking, no sliding, feet stay planted on the ground. "
          "Big, clear, readable movement of the arms, head and face only, with a little overshoot. Camera still. Keep EXACTLY the flat vector art style, crisp clean colour areas with sharp edges, "
@@ -114,7 +118,7 @@ if MODE == 'plan':
                 im[n] = {"prompt": p + (TAKE_B if BOY in p else '') + (TAKE_F if FOX in p else '') + masc_take(p) + tail, "refs": refs + sty}
                 row.append([f'tcsp/{n}.jpg', lab])
                 perso = bool(refs) or 'people' in p or 'person' in p; hum = BOY in p or 'people' in p or 'person' in p
-                motion[n] = {"image": f'images/hfk2/{n}.jpg', "prompt": act + ' ' + p.replace(BOY, 'the ' + NAME).replace(FOX, 'the small orange fox') + (MOVEP if hum else MOVE),
+                motion[n] = {"image": f'images/hfk2/{n}.jpg', "prompt": act + ' ' + p.replace(BOY, 'the ' + NAME).replace(FOX, 'the small orange fox') + (MOVEP if hum else MOVE if (refs or PERSO_W.search(raw)) else MOVEO),
                              "perso": perso, **(HQ if hum else {})}
             shots.append(row)
         plans[v] = {'hook': [f'tcsp/ref_{v.upper()}H.jpg', f'tcsp/{v}_h2.jpg'], 'lines': shots, **{k: d[k] for k in ('hook_style', 'hook_spin', 'hook_mask_top') if d.get(k)}}
