@@ -3,13 +3,16 @@ on:
   workflow_dispatch:
     inputs:
       id: {required: true}
+permissions:
+  contents: write
 jobs:
   get:
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v4
       - run: |
           pip install -q gdown
-          gdown "${{ inputs.id }}" -O c.zip
-          mkdir out && unzip -q -j c.zip -d out && ls -la out
-      - uses: actions/upload-artifact@v4
-        with: {name: clips, path: out}
+          gdown "${{ inputs.id }}" -O /tmp/c.zip
+          mkdir -p videos/drive_in && unzip -o -q -j /tmp/c.zip -d videos/drive_in && ls -la videos/drive_in
+          git config user.name bot; git config user.email bot@users.noreply.github.com
+          git add videos/drive_in && git commit -qm "clips depuis Drive" && for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
