@@ -56,7 +56,7 @@ La police est dans scripts/fonts/baloo.ttf ; gen7.py lit tous les plans/plans*.j
 6. Ne jamais rien payer ; ne jamais toucher aux vidéos déjà publiées. Envoyer un court bilan à l'utilisateur.
 
 ## Règles du 11/12 (analyse de 9 Shorts Kurzgesagt + guides Wan 2.2)
-- TEXTE : passer les 10 phrases au skill « humanizer » de l'utilisateur s'il est disponible dans la session (Skill humanizer). Sinon appliquer ses règles à la main :
+- TEXTE : passer les 10 phrases au skill de l'utilisateur anthropic-skills:humanizer (outil Skill). Sinon appliquer ses règles à la main :
   pas de « ce n'est pas X, c'est Y », pas de phrase de chute toute faite, pas d'ouverture mise en scène, pas de listes de trois forcées, pas de tirets partout,
   pas d'exagération ni de ton pub, pas de mots « IA » (fascinant, incroyable, véritable, crucial…). Écrire comme on parle à un pote, phrases simples.
   Les chiffres dits en mots ou en chiffres (deux, 25 %, 1 sur 4…) deviennent des badges qui comptent dans gen7 : en mettre 2 ou 3 par vidéo.
