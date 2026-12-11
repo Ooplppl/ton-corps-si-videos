@@ -9,7 +9,7 @@ jobs:
     steps:
       - run: |
           pip install -q gdown
-          gdown --fuzzy "https://drive.google.com/file/d/${{ inputs.id }}/view" -O c.zip
+          gdown "${{ inputs.id }}" -O c.zip
           mkdir out && unzip -q -j c.zip -d out && ls -la out
       - uses: actions/upload-artifact@v4
         with: {name: clips, path: out}
