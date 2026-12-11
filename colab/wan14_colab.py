@@ -11,7 +11,7 @@ import imageio_ffmpeg
 FF = imageio_ffmpeg.get_ffmpeg_exe()
 try:   # journal + clips dans ton Google Drive (dossier tcs_colab) : Claude peut lire l'avancement à distance
     from google.colab import drive; drive.mount('/content/drive'); OUT = '/content/drive/MyDrive/tcs_colab'
-except Exception as e: print('Drive non monté :', e); OUT = '/content/clips'
+except Exception as e: raise SystemExit('⛔ Google Drive non connecté : relance et accepte l\'accès avec le compte mettaiayoub05@gmail.com')
 os.makedirs(OUT, exist_ok=True)
 import builtins, datetime; _p = builtins.print
 def print(*a, **k):
@@ -20,7 +20,7 @@ def print(*a, **k):
     except Exception: pass
 print('--- nouvelle session ---')
 REPO = 'https://raw.githubusercontent.com/ooplppl/ton-corps-si-videos/main/'
-JOBS = json.load(urllib.request.urlopen(REPO + 'colab_jobs.json'))
+JOBS = json.load(urllib.request.urlopen(REPO + 'colab_jobs.json?t=%d' % time.time()))
 if not JOBS:   # rien en attente : petit test sur 2 images
     P = json.load(urllib.request.urlopen(REPO + 'prompts/hfk3ag.json'))['videos']
     JOBS = [{'url': REPO + P[k]['image'], 'prompt': P[k]['prompt'], 'out': 'test__colab_' + k} for k in ('w14_eat', 'w14_walk')]
@@ -31,8 +31,9 @@ DT = torch.float16; W_, H_, NF = 448, 784, 65
 NEG = 'text, letters, watermark, color shift, blurry, deformed, morphing, extra limbs, flicker, 3D render, thick outlines, grainy, noisy texture, blotchy colours, painterly, watercolor, sparkles, talking, speaking, lip sync, mouth moving, cross-eyed, distorted eyes, mismatched eyes, wandering pupils'
 t0 = time.time()
 # 1) textes : déjà encodés sur GitHub (colab/emb.pt), Colab gratuit n'a pas assez de RAM pour le gros encodeur de texte
-urllib.request.urlretrieve(REPO + 'colab/emb.pt', '/tmp/emb.pt'); EMB = torch.load('/tmp/emb.pt')
+urllib.request.urlretrieve(REPO + 'colab/emb.pt?t=%d' % time.time(), '/tmp/emb.pt'); EMB = torch.load('/tmp/emb.pt')
 JOBS = [j for j in JOBS if j['out'] in EMB]; print('textes prêts pour', len(JOBS), 'clips', flush=True)
+if not JOBS: raise SystemExit('⛔ 0 clip à faire : préviens Claude (rien n\'a été calculé)')
 pipe = WanImageToVideoPipeline.from_pretrained(BASE, transformer=None, transformer_2=None, text_encoder=None, torch_dtype=DT)
 pipe.vae.to('cuda'); pipe.vae.enable_tiling(tile_sample_min_height=800, tile_sample_min_width=464, tile_sample_stride_height=768, tile_sample_stride_width=448)
 print('textes encodés', round(time.time() - t0), 's', flush=True)
@@ -83,8 +84,4 @@ for st in S:
     print('2/2', st['out'], round(time.time() - t), 's', flush=True); torch.cuda.empty_cache()
     try: os.remove(f"{OUT}/etape1_{st['out']}.pt")
     except Exception: pass
-z = '/content/clips_tcs.zip'   # aussi en copie dans le zip pour l'envoyer à Claude
-with zipfile.ZipFile(z, 'w') as Z:
-    for f in os.listdir(OUT):
-        if f.endswith('.mp4'): Z.write(f'{OUT}/{f}', f)
-print('FINI :', len(S), 'clips en', round((time.time() - t0) / 60), 'min. Télécharge clips_tcs.zip et envoie-le à Claude.', flush=True)
+print('✅ FINI :', len(S), 'clips en', round((time.time() - t0) / 60), 'min. Ils sont sur ton Drive (tcs_colab) : dis juste « fini » à Claude.', flush=True)
