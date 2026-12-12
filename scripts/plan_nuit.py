@@ -15,7 +15,7 @@ S = (" Vertical 9:16 science-explainer illustration in a clean flat vector motio
      "otherwise a soft sky blue or soft lavender with a gentle smooth gradient. Never neon cyan, never grey, never a realistic place (no park, no street, no detailed room): at most 2 or 3 simple shapes suggest the place. "
      "The subject is bright and luminous (hot pink, magenta, warm yellow-orange, light cyan) and glows softly against the dark background; the important organ or object has a soft light halo. "
      "When the inside of the body matters, show a cutaway: the character's body is a soft translucent silhouette and the glowing organ is visible inside it. "
-     "No sparkles, no glitter, no bokeh, at most two main characters with big simple faces, every limb clearly separated from the body, never pure black, no text, no letters, no numbers, no watermark.")
+     "No sparkles, no glitter, no bokeh, at most two main characters; faces drawn exactly like the character reference sheet (same simple eyes, same simple features), objects and organs never get eyes unless they are a mascot from a reference; every limb clearly separated from the body, never pure black, no text, no letters, no numbers, no watermark.")
 DREF = {   # 9/12 : décors SIMPLES de l'utilisateur (peu d'objets, gros aplats, proches des références) — images/tcsp/ref_D_S_*.jpg, choisis par mots-clés
  'S_chambre': ('bedroom', 'bed ', 'desk', 'homework'), 'S_piece_chaude': ('kitchen', 'plate', 'food', 'bowl', 'soup', 'eating', 'table', 'living room', 'sofa', 'room'),
  'S_labo_tube': ('laboratory', 'lab ', 'tank', 'capsule', 'experiment'), 'S_labo_capsule': ('machine', 'control panel', 'reactor'),
@@ -71,7 +71,7 @@ def wan_prompt(act, nb, hum):   # 11/12 : guides Wan 2.2 I2V (Alibaba, VEED…) 
     who = ("Only objects, no characters: exactly the shapes already drawn, nothing turns into a person." if nb == 0 else
            f"Exactly {nb} character{'s' if nb > 1 else ''}, the same as in the image; nobody enters or leaves the frame. Mouths stay closed, eyes keep their simple cartoon shape.")
     cam = "Static camera." if hum else "Camera almost still, very slow push-in."
-    return (act.rstrip('. ') + ", smooth springy motion with a little overshoot, then it settles. " + cam + " " + who +
+    return (act.rstrip('. ') + ", quick lively motion at normal speed (not slow motion) with a little overshoot. " + cam + " " + who +
             " Flat 2D motion-design animation, same colours and same background in every frame.")
 HDEF = ["He reacts strongly and expressively, his head moves, his eyes widen then squint.", "He reacts strongly with a big expressive face change, his head bounces."]
 MOVEP = (" Animate this exact image as a smooth flat 2D motion-design animation. The character stays in place: no walking, no sliding, feet stay planted on the ground. "

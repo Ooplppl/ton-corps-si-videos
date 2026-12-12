@@ -73,7 +73,8 @@ def lut_to(src, ref):
         hs = np.bincount(src[..., c].ravel(), minlength=256).cumsum() / src[..., c].size
         hr = np.bincount(ref[..., c].ravel(), minlength=256).cumsum() / ref[..., c].size
         L[c] = np.clip(np.searchsorted(hr, hs), 0, 255)
-    return L
+    idt = np.arange(256)   # 12/12 : correction limitée (±24) : un clip dont le cadrage change ne doit plus virer au vert/rouge (lune « solarisée »)
+    return np.clip(idt + np.clip(L.astype(int) - idt, -24, 24), 0, 255).astype(np.uint8)
 FLAT = os.environ.get('FLAT', '1') == '1'   # nettoyage « aplats » : supprime les couleurs qui bavent
 _PAL = {}
 def flatten(img, ref, k=None):
@@ -201,7 +202,7 @@ def hclip(t, i):
     """hook clip (videos/hfk3/<V>_hA|hB.mp4) frame at local time t, played 1.15x, ping-pong; None if no clip"""
     cl = clip(PL['hook'][i], f'{V}_h' + 'AB'[i])
     if cl is None: return None
-    n_ = len(cl); ph = (max(0, t) * 24 * 1.15) % (2 * n_ - 2); k = int(ph if ph < n_ - 1 else 2 * n_ - 2 - ph)
+    n_ = len(cl); ph = (max(0, t) * 30) % (2 * n_ - 2); k = int(ph if ph < n_ - 1 else 2 * n_ - 2 - ph)
     return np.ascontiguousarray(cl[k])
 def rays(f, t, x, y, n=14, a=38):
     L = Image.new('RGBA', (W, H)); d = ImageDraw.Draw(L); r = 2200
@@ -352,7 +353,7 @@ def frame(t):
         pk = 0 if similar(mi) else 1; z = z0 + (z1 - z0) * e + .10 * pk * (1 - back_out((t - t0) / .4, 2.2))   # punch-in at the cut (pas dans une même scène)
         cl = clip(p)
         if cl is not None:   # real animation: play the clip (slowed to fill the shot), camera almost still
-            n_ = len(cl); ph = ((t - t0) * 24 * .85) % (2 * n_ - 2); k = ph if ph < n_ - 1 else 2 * n_ - 2 - ph   # ping-pong at 0.85x: lively, never frozen
+            n_ = len(cl); ph = ((t - t0) * 26) % (2 * n_ - 2); k = ph if ph < n_ - 1 else 2 * n_ - 2 - ph   # ping-pong at 0.85x: lively, never frozen
             a_, b_ = cl[int(k)], cl[min(n_ - 1, int(k) + 1)]; m_ = k - int(k)
             src = (a_ * (1 - m_) + b_ * m_).astype(np.uint8); z = 1.0 + .03 * e + .06 * pk * (1 - back_out((t - t0) / .4, 2.2))
             f = Image.fromarray(cam(src, z, 0, 0)).convert('RGBA')
