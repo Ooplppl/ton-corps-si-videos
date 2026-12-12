@@ -308,3 +308,77 @@ status raw: TKTPAS4/TCS-WAN14 HAS STATUS "KERNELWORKERSTATUS.COMPLETE"
 pending 30
 push Kernel version 3 successfully pushed.  Please check progress at https://www.kaggle.com/code/tktpas4/tcs-wan14
  
+previous run TKTPAS4/TCS-WAN14 HAS STATUS "KERNELWORKERSTATUS.COMPLETE"
+ok hfk3 tcs30_03a
+ok hfk3 tcs29_08a
+ok hfk3 tcs31_02a
+ok hfk3 tcs29_04b
+ok hfk3 tcs28_04a
+ok hfk3 tcs27_02a
+ok hfk3 tcs28_02a
+ok hfk3 tcs29_01a
+ok hfk3 tcs27_07a
+ok hfk3 tcs27_06a
+ok hfk3 tcs26_06a
+skip old output tcs31_hA
+ok hfk3 tcs29_03a
+ok hfk3 tcs31_01a
+ok hfk3 tcs24_03a
+ok hfk3 tcs31_04a
+ok hfk3 tcs27_08b
+ok hfk3 tcs28_08a
+ok hfk3 tcs29_06a
+skip old output tcs30_hA
+ok hfk3 tcs28_hA
+ok hfk3 tcs27_hA
+ok hfk3 tcs27_04a
+skip old output tcs30_08b
+skip old output tcs30_01a
+ok hfk3 tcs28_01a
+ok hfk3 tcs30_07a
+ok hfk3 tcs29_hA
+ok hfk3 tcs30_05a
+ok hfk3 tcs28_06a
+kernel log tail: gpu True 2 Tesla T4
+base loaded 79 s
+prompts encoded 30
+experts loaded 244 s
+lightning lora ok (2 experts) 4
+2 GPU mode (clips un par un : la version 2 clips à la fois plantait, CUDA illegal memory access)
+steps 4
+ok hfk3__tcs27_hA 495 s mean 0.124
+ok hfk3__tcs28_hA 515 s mean 0.1
+ok hfk3__tcs29_hA 521 s mean 0.22
+ok hfk3__tcs30_hA 519 s mean 0.101
+ok hfk3__tcs31_hA 535 s mean 0.136
+ok hfk3__tcs24_03a 525 s mean 0.325
+ok hfk3__tcs26_06a 514 s mean 0.277
+ok hfk3__tcs27_02a 523 s mean 0.226
+ok hfk3__tcs27_04a 523 s mean 0.259
+ok hfk3__tcs27_06a 508 s mean 0.22
+ok hfk3__tcs27_07a 511 s mean 0.153
+ok hfk3__tcs27_08b 520 s mean 0.252
+ok hfk3__tcs28_01a 509 s mean 0.246
+ok hfk3__tcs28_02a 500 s mean 0.171
+ok hfk3__tcs28_04a 512 s mean 0.228
+ok hfk3__tcs28_06a 513 s mean 0.229
+ok hfk3__tcs28_08a 531 s mean 0.586
+ok hfk3__tcs29_01a 540 s mean 0.206
+ok hfk3__tcs29_03a 501 s mean 0.194
+ok hfk3__tcs29_04b 496 s mean 0.151
+ok hfk3__tcs29_06a 497 s mean 0.244
+ok hfk3__tcs29_08a 492 s mean 0.23
+ok hfk3__tcs30_01a 489 s mean 0.165
+ok hfk3__tcs30_03a 505 s mean 0.274
+ok hfk3__tcs30_05a 430 s mean 0.267
+ok hfk3__tcs30_07a 425 s mean 0.169
+ok hfk3__tcs30_08b 422 s mean 0.367
+ok hfk3__tcs31_01a 414 s mean 0.149
+ok hfk3__tcs31_02a 475 s mean 0.141
+ok hfk3__tcs31_04a 491 s mean 0.172
+total clips 30 14975 s soit 499 s par clip
+
+status raw: TKTPAS4/TCS-WAN14 HAS STATUS "KERNELWORKERSTATUS.COMPLETE"
+pending 8
+push Kernel version 4 successfully pushed.  Please check progress at https://www.kaggle.com/code/tktpas4/tcs-wan14
+ 
