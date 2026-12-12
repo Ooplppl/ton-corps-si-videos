@@ -485,3 +485,4 @@ status raw: TKTPAS4/TCS-WAN14B HAS STATUS "KERNELWORKERSTATUS.COMPLETE"
 pending 30
 push Kernel version 4 successfully pushed.  Please check progress at https://www.kaggle.com/code/tktpas4/tcs-wan14b
  
+status TKTPAS4/TCS-WAN14B HAS STATUS "KERNELWORKERSTATUS.RUNNING"
