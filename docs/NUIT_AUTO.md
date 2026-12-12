@@ -70,3 +70,9 @@ La police est dans scripts/fonts/baloo.ttf ; gen7.py lit tous les plans/plans*.j
 - WAN 2.2 (I2V) : l'action de chaque plan = UNE action courte et précise (verbe + ce qui bouge + direction), ex. « The heart squeezes twice and pumps red dots up the tube ».
   plan_nuit ne redécrit plus l'image : il ajoute caméra + nombre exact de personnages + « nobody enters or leaves the frame » (avec CFG 1 le négatif ne sert à rien).
 - ÉTIQUETTES : badge en haut de l'image (gen7, PILL_Y = 13 % de la hauteur) : laisser le tiers haut des images assez vide.
+- 12/12 (retours de l'utilisateur sur tcs27-31) :
+  - Couleurs bizarres sur certains clips (lune verte et rouge) : venait de la correction de couleur image par image de gen7 (lut_to), trop forte quand le cadrage du clip change. Limitée à ±24 niveaux.
+  - Ralenti : le 14B avec Lightning bouge lentement. gen7 lit maintenant les clips à 26 i/s (ouvertures à 30) et les prompts Wan demandent « quick lively motion at normal speed (not slow motion) ».
+  - Yeux différents de la DA : c'est l'image Agnes. S impose maintenant des visages « exactement comme la fiche du personnage » et aucun œil sur les objets ou organes (sauf mascotte).
+  - Texte dans l'image (« SAVE » sur le cerveau) : ne pas écrire dans les prompts d'image d'objets qui portent du texte (bouton « save », panneau, écran) ; décrire une icône (disquette, flèche, coche).
+  - Ouvertures : objets symboliques qui ressemblent à une silhouette (cheveu en boucle, lune avec bulle) → Wan en fait des personnages. Choisir des objets bien ronds et simples.
