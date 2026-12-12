@@ -11,7 +11,7 @@ usage :
 import json, os, sys, glob, re, shutil
 R = '/home/claude/ton-corps-si-videos/'
 S = (" Vertical 9:16 science-explainer illustration in a clean flat vector motion-design style: big simple geometric shapes, clean solid colour areas with only soft smooth gradients, no textures, no grain, no painterly shading, no outlines, "
-     "ONE big subject with lots of empty space around it. Background (about 2 times out of 3): a deep dark navy-violet or near-black blue night with a soft round glow of light behind the subject; "
+     "ONE big subject with lots of empty space around it, the top fifth of the image kept empty (plain background only). Background (about 2 times out of 3): a deep dark navy-violet or near-black blue night with a soft round glow of light behind the subject; "
      "otherwise a soft sky blue or soft lavender with a gentle smooth gradient. Never neon cyan, never grey, never a realistic place (no park, no street, no detailed room): at most 2 or 3 simple shapes suggest the place. "
      "The subject is bright and luminous (hot pink, magenta, warm yellow-orange, light cyan) and glows softly against the dark background; the important organ or object has a soft light halo. "
      "When the inside of the body matters, show a cutaway: the character's body is a soft translucent silhouette and the glowing organ is visible inside it. "

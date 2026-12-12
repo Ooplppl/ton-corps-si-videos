@@ -309,7 +309,7 @@ def hook_k(t):
 PILL_Y = int(H * .13)   # 11/12 (analyse Kurzgesagt) : l'étiquette est un badge en haut de l'image, au-dessus du sujet
 NUMW = {'deux': 2, 'trois': 3, 'quatre': 4, 'cinq': 5, 'six': 6, 'sept': 7, 'huit': 8, 'neuf': 9, 'dix': 10, 'onze': 11, 'douze': 12, 'quinze': 15, 'vingt': 20, 'trente': 30,
         'cinquante': 50, 'cent': 100, 'mille': 1000, 'million': 1000000, 'millions': 1000000, 'milliard': 10 ** 9, 'milliards': 10 ** 9}
-UNITS = ('secondes', 'seconde', 'minutes', 'minute', 'heures', 'heure', 'h', '%', 'fois', 'ans', 'jours', 'kilos', 'kg', 'mètres', 'mètre', 'km', 'litres', 'litre', 'degrés', '°c', 'muscles', 'os', 'battements', 'cellules', 'personnes', 'mots', 'gouttes', 'grammes', 'g', 'cm', 'mm')
+UNITS = ('secondes', 'seconde', 'minutes', 'minute', 'heures', 'heure', 'h', '%', 'fois', 'ans', 'jours', 'kilos', 'kg', 'mètres', 'mètre', 'km', 'litres', 'litre', 'degrés', '°c', 'muscles', 'os', 'battements', 'cellules', 'personnes', 'mots', 'gouttes', 'grammes', 'g', 'cm', 'mm', 'mille', 'millions', 'milliards', 'centimètre', 'centimètres')
 def _num(w):
     w = w.lower().strip('.,!?:;«»"\u00a0 ')
     if any(c.isdigit() for c in w): return w

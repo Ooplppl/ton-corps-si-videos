@@ -1,0 +1,18 @@
+{
+ "voice": "fr-FR-RemyMultilingualNeural",
+ "rate": "-2%",
+ "engine": "gemini",
+ "gvoice": "Puck",
+ "lines": [
+  "Pourquoi tes oreilles sifflent après un gros bruit ?",
+  "Le feu d'artifice est fini, tout est calme, mais dans tes oreilles un petit sifflement continue.",
+  "Personne d'autre ne l'entend, parce que c'est ton oreille qui le fabrique.",
+  "Tout au fond de ton oreille, il y a un petit tube enroulé comme une coquille d'escargot, rempli de liquide.",
+  "Dedans, environ quinze mille cellules portent de minuscules poils qui bougent quand un son arrive.",
+  "Chaque mouvement envoie un message au cerveau, et ton cerveau le transforme en son.",
+  "Un bruit très fort secoue ces poils comme une tempête. Ils se plient, s'épuisent, puis envoient des messages au hasard.",
+  "Ton cerveau entend alors un sifflement qui n'existe pas. En général, il disparaît en quelques heures, au plus tard le lendemain.",
+  "Ces cellules ne repoussent pas. Si les gros bruits reviennent souvent, certaines s'abîment pour de bon.",
+  "Pour le prochain feu d'artifice, regarde de loin ou mets des bouchons d'oreille. Tes petits poils te diront merci."
+ ]
+}

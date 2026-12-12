@@ -1,0 +1,341 @@
+{
+ "tcs27": {
+  "hook": [
+   "tcsp/ref_TCS27H.jpg",
+   "tcsp/tcs27_h2.jpg"
+  ],
+  "lines": [
+   [
+    [
+     "tcsp/tcs27_01a.jpg",
+     "Les larmes"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs27_02a.jpg",
+     "Défense"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs27_03a.jpg",
+     "Le mélange"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs27_04a.jpg",
+     "Le gaz"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs27_05a.jpg",
+     "1 La cornée"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs27_06a.jpg",
+     "2 Alerte"
+    ],
+    [
+     "tcsp/tcs27_06b.jpg",
+     "3 Rinçage"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs27_07a.jpg",
+     "Pas touche"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs27_08a.jpg",
+     "Au frigo"
+    ],
+    [
+     "tcsp/tcs27_08b.jpg",
+     "Bien aiguisé"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs27_09a.jpg",
+     null
+    ]
+   ]
+  ],
+  "hook_style": "k"
+ },
+ "tcs28": {
+  "hook": [
+   "tcsp/ref_TCS28H.jpg",
+   "tcsp/tcs28_h2.jpg"
+  ],
+  "lines": [
+   [
+    [
+     "tcsp/tcs28_01a.jpg",
+     "En plein rêve"
+    ],
+    [
+     "tcsp/tcs28_01b.jpg",
+     null
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs28_02a.jpg",
+     "Yeux rapides"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs28_03a.jpg",
+     null
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs28_04a.jpg",
+     "Sauvegarder"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs28_05a.jpg",
+     "1 L'hippocampe"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs28_06a.jpg",
+     "2 Presque rien"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs28_07a.jpg",
+     "Effacé"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs28_08a.jpg",
+     "Le carnet"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs28_09a.jpg",
+     null
+    ]
+   ]
+  ],
+  "hook_style": "k"
+ },
+ "tcs29": {
+  "hook": [
+   "tcsp/ref_TCS29H.jpg",
+   "tcsp/tcs29_h2.jpg"
+  ],
+  "lines": [
+   [
+    [
+     "tcsp/tcs29_01a.jpg",
+     "Avant le match"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs29_02a.jpg",
+     "Pas chaud"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs29_03a.jpg",
+     "Mode alerte"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs29_04a.jpg",
+     "1 Le cœur"
+    ],
+    [
+     "tcsp/tcs29_04b.jpg",
+     "2 Les mains"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs29_05a.jpg",
+     "Glandes à sueur"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs29_06a.jpg",
+     "Ça accroche"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs29_07a.jpg",
+     "Faux danger"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs29_08a.jpg",
+     "Respire"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs29_09a.jpg",
+     null
+    ]
+   ]
+  ],
+  "hook_style": "k"
+ },
+ "tcs30": {
+  "hook": [
+   "tcsp/ref_TCS30H.jpg",
+   "tcsp/tcs30_h2.jpg"
+  ],
+  "lines": [
+   [
+    [
+     "tcsp/tcs30_01a.jpg",
+     "Le premier"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs30_02a.jpg",
+     "La mélanine"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs30_03a.jpg",
+     "1 La racine"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs30_04a.jpg",
+     null
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs30_05a.jpg",
+     "2 Plus de couleur"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs30_06a.jpg",
+     "Transparent"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs30_07a.jpg",
+     "Le stress"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs30_08a.jpg",
+     "Un seul"
+    ],
+    [
+     "tcsp/tcs30_08b.jpg",
+     null
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs30_09a.jpg",
+     null
+    ]
+   ]
+  ],
+  "hook_style": "k"
+ },
+ "tcs31": {
+  "hook": [
+   "tcsp/ref_TCS31H.jpg",
+   "tcsp/tcs31_h2.jpg"
+  ],
+  "lines": [
+   [
+    [
+     "tcsp/tcs31_01a.jpg",
+     "Fini ?"
+    ],
+    [
+     "tcsp/tcs31_01b.jpg",
+     "Sifflement"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs31_02a.jpg",
+     "Dans l'oreille"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs31_03a.jpg",
+     "1 L'escargot"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs31_04a.jpg",
+     "2 Les poils"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs31_05a.jpg",
+     "Message"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs31_06a.jpg",
+     "Tempête"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs31_07a.jpg",
+     "Faux son"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs31_08a.jpg",
+     "Ne repoussent pas"
+    ]
+   ],
+   [
+    [
+     "tcsp/tcs31_09a.jpg",
+     null
+    ]
+   ]
+  ],
+  "hook_style": "k"
+ }
+}

@@ -24,3 +24,8 @@
 - 20261210 tcs24 : pourquoi ta voix enregistrée sonne bizarre (conduction osseuse)
 - 20261210 tcs25 : se réveiller juste avant son réveil (horloge interne, cortisol)
 - 20261210 tcs26 : le mal des transports (oreille interne vs yeux)
+- 20261212 tcs27 : pleurer en coupant un oignon (gaz qui pique les yeux, larmes)
+- 20261212 tcs28 : oublier ses rêves au réveil (sommeil paradoxal, hippocampe)
+- 20261212 tcs29 : les mains moites quand on stresse (mode alerte, glandes à sueur)
+- 20261212 tcs30 : pourquoi les cheveux deviennent blancs (mélanine, cellules de la racine)
+- 20261212 tcs31 : les oreilles qui sifflent après un bruit fort (cellules ciliées de la cochlée)

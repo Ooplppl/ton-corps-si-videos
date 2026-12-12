@@ -1,0 +1,18 @@
+{
+ "voice": "fr-FR-RemyMultilingualNeural",
+ "rate": "-2%",
+ "engine": "gemini",
+ "gvoice": "Puck",
+ "lines": [
+  "Pourquoi les cheveux deviennent blancs ?",
+  "Un matin, devant le miroir, ta grand-mère a trouvé son premier cheveu blanc. Un jour, ce sera ton tour.",
+  "La couleur de tes cheveux vient d'un pigment, la mélanine, le même qui colore ta peau et tes yeux.",
+  "Au pied de chaque cheveu, de petites cellules fabriquent ce pigment et le versent dans le cheveu pendant qu'il pousse.",
+  "Un cheveu pousse d'environ 1 centimètre par mois, donc ces cellules travaillent sans arrêt pendant des années.",
+  "Avec l'âge, elles fatiguent puis s'arrêtent, et le nouveau cheveu pousse sans couleur.",
+  "En fait, il est transparent. Il paraît blanc parce que la lumière rebondit dedans, comme sur la neige.",
+  "Le stress joue peut-être aussi : chez la souris, des chercheurs ont vu qu'un gros stress vide la réserve de ces cellules.",
+  "Et non, arracher un cheveu blanc n'en fait pas pousser deux. Il en repousse un seul, toujours blanc.",
+  "Le jour où tu trouves le tien, laisse-le tranquille et dis que c'est un reflet."
+ ]
+}

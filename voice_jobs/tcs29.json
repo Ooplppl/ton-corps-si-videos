@@ -1,0 +1,18 @@
+{
+ "voice": "fr-FR-RemyMultilingualNeural",
+ "rate": "-2%",
+ "engine": "gemini",
+ "gvoice": "Puck",
+ "lines": [
+  "Pourquoi tes mains transpirent quand tu stresses ?",
+  "Juste avant un match important, tu serres la main de l'arbitre et tu sens que tes paumes sont toutes mouillées.",
+  "Il ne fait pas chaud, tu n'as pas couru, et tu transpires quand même.",
+  "Le responsable, c'est le mode alerte de ton corps, celui qui se lance quand ton cerveau sent un danger ou un défi.",
+  "Ce mode accélère ton cœur et allume aussi les glandes à sueur de tes mains et de tes pieds.",
+  "Tu as environ trois millions de glandes à sueur, et sur tes paumes elles sont serrées par centaines sur chaque centimètre.",
+  "Une piste des scientifiques : une peau à peine humide accroche mieux, un peu comme quand tu mouilles ton doigt pour tourner une page.",
+  "Le souci, c'est que ton cerveau lance ce mode même pour un exposé ou un match, comme s'il y avait un vrai danger.",
+  "Pour calmer tout ça, respire lentement : inspire quatre secondes, puis souffle encore plus longtemps. Ça dit à ton corps que tout va bien.",
+  "Et si l'arbitre fait une grimace en te serrant la main, rassure-toi, lui aussi a sûrement les mains moites."
+ ]
+}

@@ -1,0 +1,492 @@
+[
+ {
+  "sujet": "pleurer en coupant un oignon (gaz qui pique les yeux, larmes)",
+  "titre": "Pourquoi tu pleures en coupant un oignon ?",
+  "hero": "C3",
+  "hook_style": "k",
+  "description": "Tu coupes un oignon et tes yeux piquent au bout de quelques secondes. L'oignon se défend avec un gaz, et ton œil se rince comme il peut. #corpshumain #science #shorts #cuisine",
+  "voice": [
+   "Pourquoi tu pleures en coupant un oignon ?",
+   "Tu coupes un oignon pour le dîner, et au bout de quelques secondes tes yeux piquent et les larmes coulent.",
+   "L'oignon ne t'a rien fait, mais il cache un système de défense dans ses cellules.",
+   "Quand ton couteau les écrase, deux produits qui étaient rangés chacun dans leur coin se mélangent.",
+   "Ce mélange fabrique en quelques secondes un gaz très léger qui monte vers ton visage.",
+   "En touchant tes yeux, le gaz réveille les petits nerfs qui surveillent ta cornée, la vitre transparente devant ton œil.",
+   "Ces nerfs donnent l'alerte au cerveau, qui ouvre les robinets : tes glandes à larmes coulent pour rincer l'œil.",
+   "Ce gaz sert sûrement à décourager les animaux qui voudraient croquer l'oignon.",
+   "Pour pleurer moins, mets l'oignon trente minutes au frigo, le froid ralentit le mélange. Un couteau bien aiguisé écrase aussi moins de cellules.",
+   "Et si tu pleures quand même, dis que c'est l'émotion. Personne ne vérifie."
+  ],
+  "hook": [
+   "A single big glowing purple onion. Centered on a near-black deep navy starry background with a soft round glow behind it, nothing else in the frame, the subject big and clear, empty space at the top third for a title.",
+   "The same near-black deep navy starry background as the first reference image: the same glowing purple onion cut in half, with big blue tear drops flying out of it in a ring. Centered on a near-black deep navy starry background with a soft round glow behind it, nothing else in the frame, the subject big and clear, empty space at the top third for a title."
+  ],
+  "hook_motion": [
+   "The onion spins slowly and glows brighter.",
+   "The blue tear drops burst out of the onion in a ring."
+  ],
+  "L": [
+   [
+    [
+     "{BOY} standing at a simple cutting board cutting a big purple onion, one tear on his cheek, deep navy background with a soft glow behind him.",
+     "Les larmes",
+     "The boy cuts the onion and a tear rolls down his cheek."
+    ]
+   ],
+   [
+    [
+     "A big cartoon onion cut in half, glowing softly, its inside made of small round cells like a honeycomb, a small shield icon floating next to it, deep navy background.",
+     "Défense",
+     "The onion half glows and the small shield pulses."
+    ]
+   ],
+   [
+    [
+     "SAME: inside the cells, small blue dots and small yellow dots swirl together and turn green.",
+     "Le mélange",
+     "The blue and yellow dots swirl together and turn green."
+    ]
+   ],
+   [
+    [
+     "The cut onion on the cutting board with a pale green wavy gas cloud rising from it toward the top, deep navy background.",
+     "Le gaz",
+     "The pale green gas rises in a slow wavy line."
+    ]
+   ],
+   [
+    [
+     "Cutaway side view of {BOY}'s face as a soft translucent silhouette, the eye in front with thin glowing nerve lines behind it, a wisp of pale green gas touching the eye, deep navy background.",
+     "1 La cornée",
+     "The green gas drifts onto the eye and the thin nerve lines light up."
+    ]
+   ],
+   [
+    [
+     "{BRAIN} pressing a big red alarm button, deep navy background with a soft glow.",
+     "2 Alerte",
+     "The brain mascot presses the red button and it flashes."
+    ],
+    [
+     "A big simple cartoon eye with a small tap above it, a steady stream of blue tears flowing down, soft lavender gradient background.",
+     "3 Rinçage",
+     "Tears flow down from the eye in a steady stream."
+    ]
+   ],
+   [
+    [
+     "A small cute white cartoon rabbit sniffing a wild onion, then leaning back with a disgusted face, deep navy background with a soft glow.",
+     "Pas touche",
+     "The rabbit sniffs the onion and jumps back."
+    ]
+   ],
+   [
+    [
+     "A purple onion inside a simple light-blue fridge shape, small snowflakes around it, soft sky blue gradient background.",
+     "Au frigo",
+     "Small snowflakes fall slowly around the onion."
+    ],
+    [
+     "A shiny sharp knife slicing cleanly through a purple onion, a small light glint on the blade, deep navy background.",
+     "Bien aiguisé",
+     "The knife slides down through the onion and the blade glints."
+    ]
+   ],
+   [
+    [
+     "{BOY} cutting an onion with tears on his cheeks but smiling and giving a thumbs up, {FOX} next to him holding up a tissue, soft lavender gradient background.",
+     null,
+     "The boy smiles through his tears and the fox holds up a tissue."
+    ]
+   ]
+  ]
+ },
+ {
+  "sujet": "oublier ses rêves au réveil (sommeil paradoxal, hippocampe)",
+  "titre": "Pourquoi tu oublies tes rêves au réveil ?",
+  "hero": "C2",
+  "hook_style": "k",
+  "description": "Tu fais quatre ou cinq rêves par nuit, et tu en oublies presque tout en quelques minutes. Pendant le rêve, ta mémoire enregistre très mal. #corpshumain #science #shorts #sommeil",
+  "voice": [
+   "Pourquoi tu oublies tes rêves au réveil ?",
+   "Tu te réveilles en plein rêve, tu te souviens de tout, et deux minutes plus tard il ne reste presque rien.",
+   "Chaque nuit, tu rêves plusieurs fois, surtout pendant une phase du sommeil où tes yeux bougent très vite sous tes paupières.",
+   "Cette phase revient à peu près toutes les 90 minutes, donc tu fais en général quatre ou cinq rêves par nuit.",
+   "Pour garder un souvenir, ton cerveau doit l'enregistrer, un peu comme quand tu appuies sur sauvegarder.",
+   "Le centre de la mémoire s'appelle l'hippocampe, et pendant le rêve, il enregistre très mal.",
+   "Les scientifiques pensent qu'une substance qui aide à fixer les souvenirs est presque absente du cerveau pendant les rêves.",
+   "Le rêve se joue donc sans que personne appuie sur sauvegarder, et au réveil il s'efface en quelques minutes.",
+   "Pour en garder un, reste immobile les yeux fermés en te le racontant, puis note-le tout de suite dans un carnet.",
+   "Ceux qui font ça chaque matin se souviennent de beaucoup plus de rêves. Ton carnet risque de devenir très bizarre."
+  ],
+  "hook": [
+   "A single big glowing yellow crescent moon with a small white dream bubble next to it. Centered on a near-black deep navy starry background with a soft round glow behind it, nothing else in the frame, the subject big and clear, empty space at the top third for a title.",
+   "The same near-black deep navy starry background as the first reference image: the same glowing crescent moon, the dream bubble bursting into many small glowing dots. Centered on a near-black deep navy starry background with a soft round glow behind it, nothing else in the frame, the subject big and clear, empty space at the top third for a title."
+  ],
+  "hook_motion": [
+   "The moon rocks gently and the dream bubble grows.",
+   "The dream bubble bursts into many small glowing dots."
+  ],
+  "L": [
+   [
+    [
+     "{BOY} sleeping in a simple bed, a big dream bubble above her showing a small rocket among stars, deep navy background with a soft glow.",
+     "En plein rêve",
+     "The rocket in the dream bubble flies in a small circle."
+    ],
+    [
+     "SAME: the dream bubble is fading and almost empty, and the girl is now sitting up in bed, awake and confused.",
+     null,
+     "The dream bubble fades away and the girl scratches her head."
+    ]
+   ],
+   [
+    [
+     "Cutaway side view of {BOY} sleeping as a soft translucent silhouette, her closed eyes with small motion lines, a small glowing moon above, deep navy background.",
+     "Yeux rapides",
+     "Small motion lines flicker under the girl's closed eyelids."
+    ]
+   ],
+   [
+    [
+     "A big simple glowing clock face with four small dream bubbles placed around it in a circle, deep navy background.",
+     null,
+     "The clock hand turns and the dream bubbles light up one after another."
+    ]
+   ],
+   [
+    [
+     "{BRAIN} with a big glowing round save button on top of it, deep navy background with a soft glow.",
+     "Sauvegarder",
+     "The brain mascot presses the big save button and it glows."
+    ]
+   ],
+   [
+    [
+     "SAME: inside the brain mascot, a small glowing seahorse-shaped part looks sleepy and dim.",
+     "1 L'hippocampe",
+     "The small seahorse-shaped part yawns and dims."
+    ]
+   ],
+   [
+    [
+     "SAME: a few small yellow glowing dots float away from the brain mascot, almost none are left.",
+     "2 Presque rien",
+     "The last yellow dots drift away from the brain."
+    ]
+   ],
+   [
+    [
+     "A big dream bubble with a rocket inside, slowly breaking apart into small glowing dots, deep navy background.",
+     "Effacé",
+     "The dream bubble breaks into small dots that drift away."
+    ]
+   ],
+   [
+    [
+     "{BOY} sitting in bed writing in a small notebook with a pencil, eyes half closed, soft lavender gradient background.",
+     "Le carnet",
+     "The girl writes quickly in her notebook."
+    ]
+   ],
+   [
+    [
+     "{BOY} holding up an open notebook full of drawings of rockets and stars, smiling, {FOX} next to her tilting its head, soft sky blue gradient background.",
+     null,
+     "The girl shows the notebook and the fox tilts its head."
+    ]
+   ]
+  ]
+ },
+ {
+  "sujet": "les mains moites quand on stresse (mode alerte, glandes à sueur)",
+  "titre": "Pourquoi tes mains transpirent quand tu stresses ?",
+  "hero": "C4",
+  "hook_style": "k",
+  "description": "Il ne fait pas chaud et tu n'as pas couru, mais tes mains sont mouillées avant le match. Ton corps passe en mode alerte. #corpshumain #science #shorts #stress",
+  "voice": [
+   "Pourquoi tes mains transpirent quand tu stresses ?",
+   "Juste avant un match important, tu serres la main de l'arbitre et tu sens que tes paumes sont toutes mouillées.",
+   "Il ne fait pas chaud, tu n'as pas couru, et tu transpires quand même.",
+   "Le responsable, c'est le mode alerte de ton corps, celui qui se lance quand ton cerveau sent un danger ou un défi.",
+   "Ce mode accélère ton cœur et allume aussi les glandes à sueur de tes mains et de tes pieds.",
+   "Tu as environ trois millions de glandes à sueur, et sur tes paumes elles sont serrées par centaines sur chaque centimètre.",
+   "Une piste des scientifiques : une peau à peine humide accroche mieux, un peu comme quand tu mouilles ton doigt pour tourner une page.",
+   "Le souci, c'est que ton cerveau lance ce mode même pour un exposé ou un match, comme s'il y avait un vrai danger.",
+   "Pour calmer tout ça, respire lentement : inspire quatre secondes, puis souffle encore plus longtemps. Ça dit à ton corps que tout va bien.",
+   "Et si l'arbitre fait une grimace en te serrant la main, rassure-toi, lui aussi a sûrement les mains moites."
+  ],
+  "hook": [
+   "A single big glowing cartoon hand, palm facing us, with shiny water drops on the palm. Centered on a near-black deep navy starry background with a soft round glow behind it, nothing else in the frame, the subject big and clear, empty space at the top third for a title.",
+   "The same near-black deep navy starry background as the first reference image: the same glowing cartoon hand with many water drops bursting out of the palm like a small fountain. Centered on a near-black deep navy starry background with a soft round glow behind it, nothing else in the frame, the subject big and clear, empty space at the top third for a title."
+  ],
+  "hook_motion": [
+   "The hand opens wide and the drops shine.",
+   "The water drops burst out of the palm like a fountain."
+  ],
+  "L": [
+   [
+    [
+     "{BOY} shaking hands with a referee in a black and white striped shirt on a simple green field, a few round stadium lights, deep navy night background.",
+     "Avant le match",
+     "The two shake hands and small drops fly from their hands."
+    ]
+   ],
+   [
+    [
+     "{BOY} standing next to a big cartoon thermometer that shows a low level, a drop of sweat on his hand, soft sky blue gradient background.",
+     "Pas chaud",
+     "A drop of sweat slides down his hand while the thermometer stays low."
+    ]
+   ],
+   [
+    [
+     "{BRAIN} with a red flashing alarm light on top and small lightning bolts around it, deep navy background with a soft glow.",
+     "Mode alerte",
+     "The red alarm light on the brain flashes."
+    ]
+   ],
+   [
+    [
+     "{BOY} seen as a soft translucent glowing silhouette, a bright red heart glowing in his chest, deep navy background.",
+     "1 Le cœur",
+     "The glowing heart beats fast and light travels down the arms."
+    ],
+    [
+     "SAME: the palms of the translucent silhouette now glow bright blue with small sweat drops on them.",
+     "2 Les mains",
+     "The palms glow and small blue drops appear on them."
+    ]
+   ],
+   [
+    [
+     "A giant cartoon hand palm seen up close, covered with many tiny round sweat glands drawn as small blue dots, soft lavender gradient background.",
+     "Glandes à sueur",
+     "The tiny blue dots on the palm light up one after another."
+    ]
+   ],
+   [
+    [
+     "A cartoon finger turning the page of a big open book, a small shiny water drop on the fingertip, deep navy background with a soft glow.",
+     "Ça accroche",
+     "The finger turns the page with a small wet shine."
+    ]
+   ],
+   [
+    [
+     "{BOY} standing in front of a small whiteboard, big wobbly yellow lightning bolts around his head, deep navy background.",
+     "Faux danger",
+     "The lightning bolts wobble around his head."
+    ]
+   ],
+   [
+    [
+     "{BOY} breathing slowly with eyes closed, a soft glowing circle in front of his chest, soft lavender gradient background.",
+     "Respire",
+     "The glowing circle grows slowly and shrinks again as he breathes."
+    ]
+   ],
+   [
+    [
+     "{BOY} and a referee in a black and white striped shirt shaking hands, both smiling a little awkwardly, deep navy background with a soft glow.",
+     null,
+     "The referee grimaces then laughs, and they shake hands."
+    ]
+   ]
+  ]
+ },
+ {
+  "sujet": "pourquoi les cheveux deviennent blancs (mélanine, cellules de la racine)",
+  "titre": "Pourquoi les cheveux deviennent blancs ?",
+  "hero": "C1",
+  "hook_style": "k",
+  "description": "Un cheveu blanc n'a plus de pigment : il est transparent et la lumière le fait paraître blanc. Et l'arracher n'en fait pas pousser deux. #corpshumain #science #shorts #cheveux",
+  "voice": [
+   "Pourquoi les cheveux deviennent blancs ?",
+   "Un matin, devant le miroir, ta grand-mère a trouvé son premier cheveu blanc. Un jour, ce sera ton tour.",
+   "La couleur de tes cheveux vient d'un pigment, la mélanine, le même qui colore ta peau et tes yeux.",
+   "Au pied de chaque cheveu, de petites cellules fabriquent ce pigment et le versent dans le cheveu pendant qu'il pousse.",
+   "Un cheveu pousse d'environ 1 centimètre par mois, donc ces cellules travaillent sans arrêt pendant des années.",
+   "Avec l'âge, elles fatiguent puis s'arrêtent, et le nouveau cheveu pousse sans couleur.",
+   "En fait, il est transparent. Il paraît blanc parce que la lumière rebondit dedans, comme sur la neige.",
+   "Le stress joue peut-être aussi : chez la souris, des chercheurs ont vu qu'un gros stress vide la réserve de ces cellules.",
+   "Et non, arracher un cheveu blanc n'en fait pas pousser deux. Il en repousse un seul, toujours blanc.",
+   "Le jour où tu trouves le tien, laisse-le tranquille et dis que c'est un reflet."
+  ],
+  "hook": [
+   "A single glowing hair strand curled in a big loop. Centered on a near-black deep navy starry background with a soft round glow behind it, nothing else in the frame, the subject big and clear, empty space at the top third for a title.",
+   "The same near-black deep navy starry background as the first reference image: the same glowing hair strand curled in a loop, half of it turning from brown to bright white with a glow. Centered on a near-black deep navy starry background with a soft round glow behind it, nothing else in the frame, the subject big and clear, empty space at the top third for a title."
+  ],
+  "hook_motion": [
+   "The hair loop turns slowly and glows.",
+   "The white colour spreads along the hair strand."
+  ],
+  "L": [
+   [
+    [
+     "{BOY} holding up a single glowing white hair between two fingers, looking surprised, a simple round mirror shape next to her, deep navy background with a soft glow.",
+     "Le premier",
+     "She holds up the white hair and her eyebrows rise."
+    ]
+   ],
+   [
+    [
+     "A small glowing brown dot in the middle, with a brown hair strand, a round skin patch and a cartoon eye around it, all glowing softly, deep navy background.",
+     "La mélanine",
+     "The brown dot in the middle pulses and the icons glow brown."
+    ]
+   ],
+   [
+    [
+     "Cutaway of a single hair growing out of the skin, the round root at the bottom with small round pigment cells pouring brown colour up into the hair, soft lavender gradient background.",
+     "1 La racine",
+     "The small cells pour brown colour up into the hair."
+    ]
+   ],
+   [
+    [
+     "SAME: the brown hair is now much taller and a small ruler stands next to it.",
+     null,
+     "The hair grows slowly upward along the ruler."
+    ]
+   ],
+   [
+    [
+     "SAME: the small pigment cells in the root are sleeping and the new part of the hair above the skin is white.",
+     "2 Plus de couleur",
+     "The cells close their eyes and the new hair grows white."
+    ]
+   ],
+   [
+    [
+     "A single big clear transparent hair tube with white light rays bouncing inside it, glowing, deep navy background.",
+     "Transparent",
+     "Light rays bounce back and forth inside the clear hair."
+    ]
+   ],
+   [
+    [
+     "A small cute white cartoon mouse with a small grey storm cloud above its head, deep navy background with a soft glow.",
+     "Le stress",
+     "The small storm cloud rumbles and the mouse shivers."
+    ]
+   ],
+   [
+    [
+     "{BOY} pulling one white hair with tweezers, looking at it, soft sky blue gradient background.",
+     "Un seul",
+     "She pulls the hair out and frowns at it."
+    ],
+    [
+     "SAME: one single new white hair pops back up at the same spot on her head.",
+     null,
+     "A single white hair pops back up on her head."
+    ]
+   ],
+   [
+    [
+     "{BOY} smiling at a round mirror with one hand on her hair, {FOX} next to her wearing small sunglasses, soft lavender gradient background.",
+     null,
+     "She smiles and the fox lowers its sunglasses."
+    ]
+   ]
+  ]
+ },
+ {
+  "sujet": "les oreilles qui sifflent après un bruit fort (cellules ciliées de la cochlée)",
+  "titre": "Pourquoi tes oreilles sifflent après un gros bruit ?",
+  "hero": "G",
+  "hook_style": "k",
+  "description": "Après un feu d'artifice, ce petit sifflement vient de ton oreille interne. Ses cellules à poils sont fatiguées, et elles ne repoussent pas. #corpshumain #science #shorts #oreille",
+  "voice": [
+   "Pourquoi tes oreilles sifflent après un gros bruit ?",
+   "Le feu d'artifice est fini, tout est calme, mais dans tes oreilles un petit sifflement continue.",
+   "Personne d'autre ne l'entend, parce que c'est ton oreille qui le fabrique.",
+   "Tout au fond de ton oreille, il y a un petit tube enroulé comme une coquille d'escargot, rempli de liquide.",
+   "Dedans, environ quinze mille cellules portent de minuscules poils qui bougent quand un son arrive.",
+   "Chaque mouvement envoie un message au cerveau, et ton cerveau le transforme en son.",
+   "Un bruit très fort secoue ces poils comme une tempête. Ils se plient, s'épuisent, puis envoient des messages au hasard.",
+   "Ton cerveau entend alors un sifflement qui n'existe pas. En général, il disparaît en quelques heures, au plus tard le lendemain.",
+   "Ces cellules ne repoussent pas. Si les gros bruits reviennent souvent, certaines s'abîment pour de bon.",
+   "Pour le prochain feu d'artifice, regarde de loin ou mets des bouchons d'oreille. Tes petits poils te diront merci."
+  ],
+  "hook": [
+   "A single big glowing cartoon ear with yellow zigzag whistle lines next to it. Centered on a near-black deep navy starry background with a soft round glow behind it, nothing else in the frame, the subject big and clear, empty space at the top third for a title.",
+   "The same near-black deep navy starry background as the first reference image: the same glowing cartoon ear with a big colourful firework burst exploding next to it. Centered on a near-black deep navy starry background with a soft round glow behind it, nothing else in the frame, the subject big and clear, empty space at the top third for a title."
+  ],
+  "hook_motion": [
+   "The yellow zigzag lines vibrate next to the ear.",
+   "The firework bursts open next to the ear."
+  ],
+  "L": [
+   [
+    [
+     "{BOY} standing outside at night looking up at a big simple firework burst in the dark navy sky, her hands near her ears.",
+     "Fini ?",
+     "The firework fades and the girl lowers her hands slowly."
+    ],
+    [
+     "SAME: the sky is now empty and dark, and small wavy lines come out of her ears.",
+     "Sifflement",
+     "Small wavy lines pulse out of her ears."
+    ]
+   ],
+   [
+    [
+     "Side view of {BOY}'s head as a soft translucent silhouette, the inner ear glowing yellow inside it, deep navy background.",
+     "Dans l'oreille",
+     "The inner ear glows brighter and pulses."
+    ]
+   ],
+   [
+    [
+     "A big glowing snail-shell shaped spiral tube filled with blue liquid, deep navy background with a soft glow.",
+     "1 L'escargot",
+     "The blue liquid ripples inside the spiral tube."
+    ]
+   ],
+   [
+    [
+     "SAME: rows of tiny pink cells with little hairs on top now line the inside of the spiral tube.",
+     "2 Les poils",
+     "The tiny hairs sway gently like grass."
+    ]
+   ],
+   [
+    [
+     "A row of tiny pink cells with little hairs on top, a soft sound wave arriving from the left, a glowing dot travelling up a thin line toward the top, deep navy background.",
+     "Message",
+     "The sound wave arrives, the hairs sway and a glowing dot travels up the line."
+    ]
+   ],
+   [
+    [
+     "SAME: a big red jagged sound wave hits the little hairs and they bend down flat.",
+     "Tempête",
+     "The big red wave hits and the hairs bend down flat."
+    ]
+   ],
+   [
+    [
+     "{BRAIN} looking puzzled with a thin yellow whistle line coming toward it and a big question mark above, deep navy background.",
+     "Faux son",
+     "The brain mascot tilts and the question mark pops up."
+    ]
+   ],
+   [
+    [
+     "A row of tiny cells with little hairs, a few of them bent and grey, the others pink and standing, soft lavender gradient background.",
+     "Ne repoussent pas",
+     "The grey bent hairs droop while the pink ones sway."
+    ]
+   ],
+   [
+    [
+     "{BOY} sitting on a small round hill far away from a firework burst, wearing small orange earplugs, {FOX} next to her wearing small earmuffs, deep navy night background.",
+     null,
+     "The firework bursts far away and the girl and the fox smile."
+    ]
+   ]
+  ]
+ }
+]

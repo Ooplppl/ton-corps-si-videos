@@ -1,0 +1,18 @@
+{
+ "voice": "fr-FR-RemyMultilingualNeural",
+ "rate": "-2%",
+ "engine": "gemini",
+ "gvoice": "Puck",
+ "lines": [
+  "Pourquoi tu pleures en coupant un oignon ?",
+  "Tu coupes un oignon pour le dîner, et au bout de quelques secondes tes yeux piquent et les larmes coulent.",
+  "L'oignon ne t'a rien fait, mais il cache un système de défense dans ses cellules.",
+  "Quand ton couteau les écrase, deux produits qui étaient rangés chacun dans leur coin se mélangent.",
+  "Ce mélange fabrique en quelques secondes un gaz très léger qui monte vers ton visage.",
+  "En touchant tes yeux, le gaz réveille les petits nerfs qui surveillent ta cornée, la vitre transparente devant ton œil.",
+  "Ces nerfs donnent l'alerte au cerveau, qui ouvre les robinets : tes glandes à larmes coulent pour rincer l'œil.",
+  "Ce gaz sert sûrement à décourager les animaux qui voudraient croquer l'oignon.",
+  "Pour pleurer moins, mets l'oignon trente minutes au frigo, le froid ralentit le mélange. Un couteau bien aiguisé écrase aussi moins de cellules.",
+  "Et si tu pleures quand même, dis que c'est l'émotion. Personne ne vérifie."
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "voice": "fr-FR-RemyMultilingualNeural",
+ "rate": "-2%",
+ "engine": "gemini",
+ "gvoice": "Puck",
+ "lines": [
+  "Pourquoi tu oublies tes rêves au réveil ?",
+  "Tu te réveilles en plein rêve, tu te souviens de tout, et deux minutes plus tard il ne reste presque rien.",
+  "Chaque nuit, tu rêves plusieurs fois, surtout pendant une phase du sommeil où tes yeux bougent très vite sous tes paupières.",
+  "Cette phase revient à peu près toutes les 90 minutes, donc tu fais en général quatre ou cinq rêves par nuit.",
+  "Pour garder un souvenir, ton cerveau doit l'enregistrer, un peu comme quand tu appuies sur sauvegarder.",
+  "Le centre de la mémoire s'appelle l'hippocampe, et pendant le rêve, il enregistre très mal.",
+  "Les scientifiques pensent qu'une substance qui aide à fixer les souvenirs est presque absente du cerveau pendant les rêves.",
+  "Le rêve se joue donc sans que personne appuie sur sauvegarder, et au réveil il s'efface en quelques minutes.",
+  "Pour en garder un, reste immobile les yeux fermés en te le racontant, puis note-le tout de suite dans un carnet.",
+  "Ceux qui font ça chaque matin se souviennent de beaucoup plus de rêves. Ton carnet risque de devenir très bizarre."
+ ]
+}
