@@ -10,7 +10,7 @@
   },
   "tcs27_hB": {
    "image": "images/hfk2/tcs27_hB.jpg",
-   "prompt": "The blue tear drops burst out of the onion in a ring. The same near-black deep navy starry background as the first reference image: the same glowing purple onion cut in half, with big blue tear drops flying out of it in a ring. Centered on a near-black deep navy starry background with a soft round glow behind it, nothing else in the frame, the subject big and clear, empty space at the top third for a title. Animate this exact image as a lively opening shot. No person, no face and no character appears unless already in the image; objects never turn into people: LOTS of lively motion at once - the main action is big, fast and expressive, the hair bounces, the eyes and eyebrows move, the background shapes swirl and drift, the glowing dots and sparkle stars float and twinkle, a gentle push-in of the camera. Keep EXACTLY the flat vector art style, colours, face, skin colour and shapes of the input image in every frame; same number of arms and fingers, attached to the body. No new objects, no text, no letters, no words, no hands entering the frame, no morphing, no colour change. Nobody talks: every mouth stays closed or keeps the same expression, no lip movement, no speaking. The eyes keep exactly their original cartoon design, shape, size and position in every frame (simple round dots or plain ovals as drawn): never realistic eyes, no iris detail, no eyelashes, no white eyeballs added; both eyes look the same way, blinking at most once.",
+   "prompt": "The blue tear drops burst out of the onion half in a ring, big lively motion, smooth springy motion with a little overshoot, then it settles. Camera almost still, very slow push-in. Only objects, no characters: exactly the shapes already drawn, nothing turns into a person. Flat 2D motion-design animation, same colours and same background in every frame.",
    "w": 704,
    "h": 1280,
    "steps": 20,
@@ -26,7 +26,7 @@
   },
   "tcs28_hB": {
    "image": "images/hfk2/tcs28_hB.jpg",
-   "prompt": "The dream bubble bursts into many small glowing dots. The same near-black deep navy starry background as the first reference image: the same glowing crescent moon, the dream bubble bursting into many small glowing dots. Centered on a near-black deep navy starry background with a soft round glow behind it, nothing else in the frame, the subject big and clear, empty space at the top third for a title. Animate this exact image as a lively opening shot. No person, no face and no character appears unless already in the image; objects never turn into people: LOTS of lively motion at once - the main action is big, fast and expressive, the hair bounces, the eyes and eyebrows move, the background shapes swirl and drift, the glowing dots and sparkle stars float and twinkle, a gentle push-in of the camera. Keep EXACTLY the flat vector art style, colours, face, skin colour and shapes of the input image in every frame; same number of arms and fingers, attached to the body. No new objects, no text, no letters, no words, no hands entering the frame, no morphing, no colour change. Nobody talks: every mouth stays closed or keeps the same expression, no lip movement, no speaking. The eyes keep exactly their original cartoon design, shape, size and position in every frame (simple round dots or plain ovals as drawn): never realistic eyes, no iris detail, no eyelashes, no white eyeballs added; both eyes look the same way, blinking at most once.",
+   "prompt": "The dream bubble bursts into many small glowing dots that drift around the moon, big lively motion, smooth springy motion with a little overshoot, then it settles. Camera almost still, very slow push-in. Only objects, no characters: exactly the shapes already drawn, nothing turns into a person. Flat 2D motion-design animation, same colours and same background in every frame.",
    "w": 704,
    "h": 1280,
    "steps": 20,
@@ -50,7 +50,7 @@
   },
   "tcs30_hA": {
    "image": "images/hfk2/tcs30_hA.jpg",
-   "prompt": "The hair loop turns slowly and glows. A single glowing hair strand curled in a big loop. Centered on a near-black deep navy starry background with a soft round glow behind it, nothing else in the frame, the subject big and clear, empty space at the top third for a title. Animate this exact image as a lively opening shot. No person, no face and no character appears unless already in the image; objects never turn into people: LOTS of lively motion at once - the main action is big, fast and expressive, the hair bounces, the eyes and eyebrows move, the background shapes swirl and drift, the glowing dots and sparkle stars float and twinkle, a gentle push-in of the camera. Keep EXACTLY the flat vector art style, colours, face, skin colour and shapes of the input image in every frame; same number of arms and fingers, attached to the body. No new objects, no text, no letters, no words, no hands entering the frame, no morphing, no colour change. Nobody talks: every mouth stays closed or keeps the same expression, no lip movement, no speaking. The eyes keep exactly their original cartoon design, shape, size and position in every frame (simple round dots or plain ovals as drawn): never realistic eyes, no iris detail, no eyelashes, no white eyeballs added; both eyes look the same way, blinking at most once.",
+   "prompt": "The glowing hair loop turns slowly in space, big lively motion, smooth springy motion with a little overshoot, then it settles. Camera almost still, very slow push-in. Only objects, no characters: exactly the shapes already drawn, nothing turns into a person. Flat 2D motion-design animation, same colours and same background in every frame.",
    "w": 704,
    "h": 1280,
    "steps": 20,
@@ -58,7 +58,7 @@
   },
   "tcs30_hB": {
    "image": "images/hfk2/tcs30_hB.jpg",
-   "prompt": "The white colour spreads along the hair strand. The same near-black deep navy starry background as the first reference image: the same glowing hair strand curled in a loop, half of it turning from brown to bright white with a glow. Centered on a near-black deep navy starry background with a soft round glow behind it, nothing else in the frame, the subject big and clear, empty space at the top third for a title. Animate this exact image as a lively opening shot. No person, no face and no character appears unless already in the image; objects never turn into people: LOTS of lively motion at once - the main action is big, fast and expressive, the hair bounces, the eyes and eyebrows move, the background shapes swirl and drift, the glowing dots and sparkle stars float and twinkle, a gentle push-in of the camera. Keep EXACTLY the flat vector art style, colours, face, skin colour and shapes of the input image in every frame; same number of arms and fingers, attached to the body. No new objects, no text, no letters, no words, no hands entering the frame, no morphing, no colour change. Nobody talks: every mouth stays closed or keeps the same expression, no lip movement, no speaking. The eyes keep exactly their original cartoon design, shape, size and position in every frame (simple round dots or plain ovals as drawn): never realistic eyes, no iris detail, no eyelashes, no white eyeballs added; both eyes look the same way, blinking at most once.",
+   "prompt": "The white colour spreads along the glowing hair strand from one end to the other, big lively motion, smooth springy motion with a little overshoot, then it settles. Camera almost still, very slow push-in. Only objects, no characters: exactly the shapes already drawn, nothing turns into a person. Flat 2D motion-design animation, same colours and same background in every frame.",
    "w": 704,
    "h": 1280,
    "steps": 20,
@@ -66,7 +66,7 @@
   },
   "tcs31_hA": {
    "image": "images/hfk2/tcs31_hA.jpg",
-   "prompt": "The yellow zigzag lines vibrate next to the ear. A single big glowing cartoon ear with yellow zigzag whistle lines next to it. Centered on a near-black deep navy starry background with a soft round glow behind it, nothing else in the frame, the subject big and clear, empty space at the top third for a title. Animate this exact image as a lively opening shot. No person, no face and no character appears unless already in the image; objects never turn into people: LOTS of lively motion at once - the main action is big, fast and expressive, the hair bounces, the eyes and eyebrows move, the background shapes swirl and drift, the glowing dots and sparkle stars float and twinkle, a gentle push-in of the camera. Keep EXACTLY the flat vector art style, colours, face, skin colour and shapes of the input image in every frame; same number of arms and fingers, attached to the body. No new objects, no text, no letters, no words, no hands entering the frame, no morphing, no colour change. Nobody talks: every mouth stays closed or keeps the same expression, no lip movement, no speaking. The eyes keep exactly their original cartoon design, shape, size and position in every frame (simple round dots or plain ovals as drawn): never realistic eyes, no iris detail, no eyelashes, no white eyeballs added; both eyes look the same way, blinking at most once.",
+   "prompt": "The yellow zigzag lines vibrate quickly next to the ear, big lively motion, smooth springy motion with a little overshoot, then it settles. Camera almost still, very slow push-in. Only objects, no characters: exactly the shapes already drawn, nothing turns into a person. Flat 2D motion-design animation, same colours and same background in every frame.",
    "w": 704,
    "h": 1280,
    "steps": 20,
@@ -1728,7 +1728,7 @@
   },
   "tcs27_03a": {
    "image": "images/hfk2/tcs27_03a.jpg",
-   "prompt": "The blue and yellow dots swirl together and turn green, smooth springy motion with a little overshoot, then it settles. Camera almost still, very slow push-in. Only objects, no characters: exactly the shapes already drawn, nothing turns into a person. Flat 2D motion-design animation, same colours and same background in every frame."
+   "prompt": "The small dots inside the onion slowly change colour from blue and yellow to green, smooth springy motion with a little overshoot, then it settles. Camera almost still, very slow push-in. Only objects, no characters: exactly the shapes already drawn, nothing turns into a person. Flat 2D motion-design animation, same colours and same background in every frame."
   },
   "tcs27_04a": {
    "image": "images/hfk2/tcs27_04a.jpg",
@@ -1748,7 +1748,7 @@
   },
   "tcs27_06b": {
    "image": "images/hfk2/tcs27_06b.jpg",
-   "prompt": "Tears flow down from the eye in a steady stream, smooth springy motion with a little overshoot, then it settles. Camera almost still, very slow push-in. Exactly 1 character, the same as in the image; nobody enters or leaves the frame. Mouths stay closed, eyes keep their simple cartoon shape. Flat 2D motion-design animation, same colours and same background in every frame."
+   "prompt": "The blue water stream flows down steadily from under the eye while the eye stays wide open, smooth springy motion with a little overshoot, then it settles. Camera almost still, very slow push-in. Only objects, no characters: exactly the shapes already drawn, nothing turns into a person. Flat 2D motion-design animation, same colours and same background in every frame."
   },
   "tcs27_07a": {
    "image": "images/hfk2/tcs27_07a.jpg",
@@ -1792,7 +1792,7 @@
   },
   "tcs28_03a": {
    "image": "images/hfk2/tcs28_03a.jpg",
-   "prompt": "The clock hand turns and the dream bubbles light up one after another, smooth springy motion with a little overshoot, then it settles. Camera almost still, very slow push-in. Exactly 1 character, the same as in the image; nobody enters or leaves the frame. Mouths stay closed, eyes keep their simple cartoon shape. Flat 2D motion-design animation, same colours and same background in every frame."
+   "prompt": "The clock hand turns once around and the four bubbles glow one after another, smooth springy motion with a little overshoot, then it settles. Camera almost still, very slow push-in. Only objects, no characters: exactly the shapes already drawn, nothing turns into a person. Flat 2D motion-design animation, same colours and same background in every frame."
   },
   "tcs28_04a": {
    "image": "images/hfk2/tcs28_04a.jpg",
@@ -1892,7 +1892,7 @@
   },
   "tcs30_01a": {
    "image": "images/hfk2/tcs30_01a.jpg",
-   "prompt": "She holds up the white hair and her eyebrows rise, smooth springy motion with a little overshoot, then it settles. Static camera. Exactly 1 character, the same as in the image; nobody enters or leaves the frame. Mouths stay closed, eyes keep their simple cartoon shape. Flat 2D motion-design animation, same colours and same background in every frame.",
+   "prompt": "She lifts the single white hair a little higher while her own dark hair stays dark, smooth springy motion with a little overshoot, then it settles. Static camera. Exactly 1 character, the same as in the image; nobody enters or leaves the frame. Mouths stay closed, eyes keep their simple cartoon shape. Flat 2D motion-design animation, same colours and same background in every frame.",
    "w": 704,
    "h": 1280,
    "steps": 20,
@@ -1900,7 +1900,7 @@
   },
   "tcs30_02a": {
    "image": "images/hfk2/tcs30_02a.jpg",
-   "prompt": "The brown dot in the middle pulses and the icons glow brown, smooth springy motion with a little overshoot, then it settles. Camera almost still, very slow push-in. Exactly 1 character, the same as in the image; nobody enters or leaves the frame. Mouths stay closed, eyes keep their simple cartoon shape. Flat 2D motion-design animation, same colours and same background in every frame."
+   "prompt": "The small brown dot pulses softly and glows brighter, smooth springy motion with a little overshoot, then it settles. Camera almost still, very slow push-in. Only objects, no characters: exactly the shapes already drawn, nothing turns into a person. Flat 2D motion-design animation, same colours and same background in every frame."
   },
   "tcs30_03a": {
    "image": "images/hfk2/tcs30_03a.jpg",
@@ -1932,7 +1932,7 @@
   },
   "tcs30_08b": {
    "image": "images/hfk2/tcs30_08b.jpg",
-   "prompt": "A single white hair pops back up on her head, smooth springy motion with a little overshoot, then it settles. Camera almost still, very slow push-in. Exactly 1 character, the same as in the image; nobody enters or leaves the frame. Mouths stay closed, eyes keep their simple cartoon shape. Flat 2D motion-design animation, same colours and same background in every frame."
+   "prompt": "One single thin white hair pops up on top of her dark hair while the rest of her hair stays dark, smooth springy motion with a little overshoot, then it settles. Static camera. Exactly 1 character, the same as in the image; nobody enters or leaves the frame. Mouths stay closed, eyes keep their simple cartoon shape. Flat 2D motion-design animation, same colours and same background in every frame."
   },
   "tcs30_09a": {
    "image": "images/hfk2/tcs30_09a.jpg",
