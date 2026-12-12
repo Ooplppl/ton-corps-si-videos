@@ -114,7 +114,7 @@ if MODE == 'plan':
         for k, (src, txt) in enumerate(((f'ref_{v.upper()}H', h0), (f'{v}_h2', h1))):   # hook clips: lots of motion (Kurzgesagt-like)
             act = (d.get('hook_motion') or HDEF)[k]
             motion[f'{v}_h' + 'AB'[k]] = {"image": f'images/hfk2/{v}_h' + 'AB'[k] + '.jpg', "src": src, "hook": True, "perso": True, **HQ,
-                                          "prompt": act + ' ' + txt.replace(FACE, f'Extreme close-up of the {NAME}\'s face: ').replace(BOY, 'the ' + NAME) + HMOVE}
+                                          "prompt": wan_prompt(act + ', big lively motion', 1 if (BOY in txt or FACE in txt) else 0, False)}   # 12/12 : l'ancien HMOVE (« les yeux bougent… ») faisait pousser des visages sur les objets
         shots = []; prev_n = None
         for li, L in enumerate(d['L'], 1):
             row = []
