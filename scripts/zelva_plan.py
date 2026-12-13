@@ -23,7 +23,7 @@ LAB = "A 1984 hospital research lab at night: wooden benches, a brass microscope
 SHOTS = [
  ("Il avale un verre rempli de bactéries. Exprès.", "Extreme close-up of {BARRY} drinking a glass of cloudy green liquid in one go, tiny green spiral bacteria swimming in the glass, eyes squeezed shut, warm lamp light from the side, navy lab behind.", ['BARRY', '@loc_lab'],
   "He tilts the glass and gulps the cloudy green liquid, his eyes squeeze shut. Fast push-in toward his face."),
- ("Tous les médecins du monde lui disent qu'il a tort.", "A crowd of old doctors in suits in a wooden lecture hall, all pointing and shaking their heads toward the camera, {DOC} in front, golden light shafts from high windows.", ['DOC'],
+ ("Tous les médecins du monde lui disent qu'il a tort.", "{DOC} alone in front, pointing at the camera and shaking his head; behind him a crowd of very different doctors (men and women, young and old, thin and fat, varied hair colours, all in suits, none of them bald or looking like him) sitting in a wooden lecture hall, golden light shafts from high windows.", ['DOC'],
   "The doctors shake their heads and wag their fingers. The camera tracks quickly from left to right along the crowd."),
  ("C'est un jeune médecin, en Australie. Nous sommes en 1984.", "A low 1980s hospital building in Australia at sunset with eucalyptus trees and a red-orange sky, {BARRY} small in front walking with a briefcase.", ['BARRY'],
   "He walks toward the hospital door with his briefcase. The camera cranes up from the trees to the sky."),
