@@ -3,11 +3,13 @@ usage : python3 scripts/zelva_plan.py           -> prompts/tcszv.json (images Ag
         python3 scripts/zelva_plan.py motion    -> ajoute les clips dans prompts/hfk3.json (Kaggle)"""
 import json, os, sys
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); os.chdir(R)
-LOOK = ("2D hand-inked cartoon animation frame: caricature characters with thick black ink outlines, flat colour fills, round blush on the cheeks, tiny freckle dots, "
-        "small black dot pupils in white eyes, exaggerated caricature heads and noses, near-natural body proportions, placed in a richly painted cinematic environment "
-        "with real depth, deep navy-blue shadows, one warm key light (golden lamp, sunset or window light), soft volumetric light shafts and drifting dust. "
+LOOK = ("Hand-drawn 2D animated film still in a modern European comic style: fine dark-brown ink linework, clean cel shading with crisp flat shadow shapes, "
+        "fine pen hatching on faces and clothes. Characters are detailed adult caricatures with realistic body proportions (never chibi, never babies): slightly big heads, "
+        "strong individual noses, small eyes, rosy pink skin, ruddy cheeks and nose. Environments are clean painted architecture with real perspective and depth, "
+        "limited palette of periwinkle and cobalt blue shadows with warm peach-orange light; strong low sunlight shafts cast sharp geometric patches of light on walls and floor. "
+        "Cinematic film framing. Only one of each character in the image. Objects, food and germs never have faces or eyes. "
         "Not 3D, not Pixar, not anime, not photographic. Vertical 9:16. No text, no letters, no numbers, no watermark.")
-SHEET = " Character design sheet: front view medium close-up and full-body view side by side on a plain cream background, neutral expression, nothing else."
+SHEET = " Single waist-up portrait of this one person facing the camera, neutral expression, plain pale blue background, only one person, no other views."
 KEY = ("A style key for a 2D animated film: a young doctor in a white lab coat at a wooden lab bench with a microscope and glass bottles at night, warm desk lamp, navy window. " + LOOK)
 CHARS = {
  'BARRY': "A young doctor in his early thirties from 1984: tall and thin, big dark wavy hair, large square glasses, long nose, friendly stubborn smile, white lab coat over a brown knitted vest, beige shirt and a thin dark tie, brown trousers.",
@@ -68,15 +70,17 @@ SHOTS = [
 ]
 def sub(t): return t.replace('{BARRY}', 'the young doctor from the character reference').replace('{OLDB}', 'the older man from the character reference').replace('{DOC}', 'the bald old doctor from the character reference').replace('{WIFE}', 'the woman from the character reference')
 mode = sys.argv[1] if len(sys.argv) > 1 else 'plan'
-if mode == 'plan':
+PICK = {1, 3, 6, 10, 13}
+if mode in ('plan', 'sample'):
     im = {'loc_lab': {'prompt': LAB + ' Empty, no people. ' + LOOK, 'refs': []}}
     for i, (say, img, refs, act) in enumerate(SHOTS, 1):
-        take = ' Keep the characters exactly as drawn in their character sheets (reference images); they are sheets, not frames: use only their look.' if any(not r.startswith('@') for r in refs) else ''
+        take = ' Each person looks exactly like their reference portrait (face, hair, clothes, adult proportions); use only their look, not the pose or background, and draw each person once.' if any(not r.startswith('@') for r in refs) else ''
+        if mode == 'sample' and i not in PICK: continue
         im[f'zv_{i:02d}'] = {'prompt': sub(img) + take + ' ' + LOOK, 'refs': refs}
     J = {"engine": "agnes", "size": [768, 1344], "style": "", "img_ver": "n1", "pause": 20,
          "chars": {k: v + SHEET + ' ' + LOOK for k, v in CHARS.items()}, "images": im}
-    json.dump(J, open('prompts/tcszv.json', 'w'), indent=1, ensure_ascii=False)
-    json.dump([{'n': f'zv_{i:02d}', 'say': s} for i, (s, *_ ) in enumerate(SHOTS, 1)], open('plans/zelva_zv1.json', 'w'), indent=1, ensure_ascii=False)
+    json.dump(J, open('prompts/tcszw.json' if mode == 'sample' else 'prompts/tcszv.json', 'w'), indent=1, ensure_ascii=False)
+    if mode == 'plan': json.dump([{'n': f'zv_{i:02d}', 'say': s} for i, (s, *_ ) in enumerate(SHOTS, 1)], open('plans/zelva_zv1.json', 'w'), indent=1, ensure_ascii=False)
     print(len(im), 'images +', len(CHARS), 'fiches + clé de style')
 else:
     H = json.load(open('prompts/hfk3.json'))
