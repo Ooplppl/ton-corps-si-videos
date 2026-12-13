@@ -137,160 +137,44 @@
    ],
    [
     [
-     "tcsp/tcs34_02a_bg.jpg",
-     "Le sel",
-     {
-      "items": [
-       {
-        "a": "rain",
-        "x": 0.5,
-        "y": 0.5,
-        "s": 0.1,
-        "n": 9,
-        "img": "tcsp/tcs34_02a_i0.jpg"
-       },
-       {
-        "a": "drift",
-        "x": 0.3,
-        "y": 0.55,
-        "s": 0.22,
-        "img": "tcsp/tcs34_02a_i1.jpg"
-       }
-      ]
-     }
+     "tcsp/tcs34_02a.jpg",
+     "Le sel"
     ]
    ],
    [
     [
-     "tcsp/tcs34_03a_bg.jpg",
-     "L'eau sort",
-     {
-      "items": [
-       {
-        "a": "pulse",
-        "x": 0.5,
-        "y": 0.55,
-        "s": 0.55,
-        "img": "tcsp/tcs34_03a_i0.jpg"
-       },
-       {
-        "a": "out",
-        "x": 0.5,
-        "y": 0.55,
-        "s": 0.09,
-        "n": 6,
-        "img": "tcsp/tcs34_03a_i1.jpg"
-       }
-      ]
-     }
+     "tcsp/tcs34_03a.jpg",
+     "L'eau sort"
     ]
    ],
    [
     [
-     "tcsp/tcs34_04a_bg.jpg",
-     "Ça rétrécit",
-     {
-      "items": [
-       {
-        "a": "shrink",
-        "x": 0.5,
-        "y": 0.55,
-        "s": 0.55,
-        "img": "tcsp/tcs34_04a_i0.jpg"
-       }
-      ]
-     }
+     "tcsp/tcs34_04a.jpg",
+     "Ça rétrécit"
     ]
    ],
    [
     [
-     "tcsp/tcs34_05a_bg.jpg",
-     "1 Le détecteur",
-     {
-      "items": [
-       {
-        "a": "pulse",
-        "x": 0.5,
-        "y": 0.5,
-        "s": 0.18,
-        "img": "tcsp/tcs34_05a_i0.jpg"
-       },
-       {
-        "a": "pop",
-        "x": 0.68,
-        "y": 0.36,
-        "s": 0.16,
-        "img": "tcsp/tcs34_05a_i1.jpg"
-       }
-      ]
-     }
+     "tcsp/tcs34_05a.jpg",
+     "1 Le détecteur"
     ]
    ],
    [
     [
-     "tcsp/tcs34_06a_bg.jpg",
-     null,
-     {
-      "items": [
-       {
-        "a": "grow",
-        "x": 0.5,
-        "y": 0.58,
-        "s": 0.5,
-        "img": "tcsp/tcs34_06a_i0.jpg"
-       }
-      ]
-     }
+     "tcsp/tcs34_06a.jpg",
+     null
     ]
    ],
    [
     [
-     "tcsp/tcs34_07a_bg.jpg",
-     "2 Les reins",
-     {
-      "items": [
-       {
-        "a": "pulse",
-        "x": 0.5,
-        "y": 0.55,
-        "s": 0.45,
-        "img": "tcsp/tcs34_07a_i0.jpg"
-       },
-       {
-        "a": "in",
-        "x": 0.5,
-        "y": 0.55,
-        "s": 0.09,
-        "n": 6,
-        "img": "tcsp/tcs34_07a_i1.jpg"
-       }
-      ]
-     }
+     "tcsp/tcs34_07a.jpg",
+     "2 Les reins"
     ]
    ],
    [
     [
-     "tcsp/tcs34_08a_bg.jpg",
-     "On boit",
-     {
-      "items": [
-       {
-        "a": "swell",
-        "x": 0.5,
-        "y": 0.55,
-        "s": 0.55,
-        "img": "tcsp/tcs34_08a_i0.jpg"
-       },
-       {
-        "a": "in",
-        "x": 0.5,
-        "y": 0.55,
-        "s": 0.09,
-        "n": 6,
-        "img": "tcsp/tcs34_08a_i1.jpg"
-       }
-      ]
-     }
+     "tcsp/tcs34_08a.jpg",
+     "On boit"
     ]
    ],
    [

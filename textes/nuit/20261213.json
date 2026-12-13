@@ -217,167 +217,51 @@
    ],
    [
     [
-     {
-      "bg": "A soft glowing horizontal blood vessel tube crossing the middle of the frame, deep navy background with a soft glow",
-      "items": [
-       {
-        "d": "a single small white salt crystal cube with a soft glow",
-        "a": "rain",
-        "x": 0.5,
-        "y": 0.5,
-        "s": 0.1,
-        "n": 9
-       },
-       {
-        "d": "a single round red blood cell with a soft glow",
-        "a": "drift",
-        "x": 0.3,
-        "y": 0.55,
-        "s": 0.22
-       }
-      ]
-     },
+     "A soft glowing blood vessel tube crossing the frame with small white salt crystal cubes falling into it and a round red blood cell inside, deep navy background with a soft glow.",
      "Le sel",
-     ""
+     "The salt crystals fall into the tube and the red blood cell floats along."
     ]
    ],
    [
     [
-     {
-      "bg": "Plain deep navy background with a soft round glow in the middle",
-      "items": [
-       {
-        "d": "a single big round soft pink cell with a darker pink nucleus, soft glow",
-        "a": "pulse",
-        "x": 0.5,
-        "y": 0.55,
-        "s": 0.55
-       },
-       {
-        "d": "a single small blue water drop with a soft glow",
-        "a": "out",
-        "x": 0.5,
-        "y": 0.55,
-        "s": 0.09,
-        "n": 6
-       }
-      ]
-     },
+     "A big round soft pink cell with a darker pink nucleus, small blue water drops leaving the cell outward, deep navy background with a soft glow.",
      "L'eau sort",
-     ""
+     "The small blue drops move out of the cell."
     ]
    ],
    [
     [
-     {
-      "bg": "Plain deep navy background with a soft round glow in the middle",
-      "items": [
-       {
-        "d": "a single big round soft pink cell with a darker pink nucleus, soft glow",
-        "a": "shrink",
-        "x": 0.5,
-        "y": 0.55,
-        "s": 0.55
-       }
-      ]
-     },
+     "SAME: the pink cell is now smaller and slightly wrinkled.",
      "Ça rétrécit",
-     ""
+     "The pink cell shrinks a little."
     ]
    ],
    [
     [
-     {
-      "bg": "A soft translucent glowing side view of a big head silhouette, deep navy background",
-      "items": [
-       {
-        "d": "a single small glowing orange round sensor shaped like a tiny bean",
-        "a": "pulse",
-        "x": 0.5,
-        "y": 0.5,
-        "s": 0.18
-       },
-       {
-        "d": "a single yellow alarm bell icon with a soft glow",
-        "a": "pop",
-        "x": 0.68,
-        "y": 0.36,
-        "s": 0.16
-       }
-      ]
-     },
+     "Side view of a soft translucent glowing head silhouette with a small glowing orange bean-shaped spot deep inside the brain and a small yellow bell icon next to it, deep navy background with a soft glow.",
      "1 Le détecteur",
-     ""
+     "The orange spot pulses and the bell icon shakes."
     ]
    ],
    [
     [
-     {
-      "bg": "Plain deep navy background with a soft round glow in the middle",
-      "items": [
-       {
-        "d": "a single glowing vertical gauge with a blue scale and a red tip",
-        "a": "grow",
-        "x": 0.5,
-        "y": 0.58,
-        "s": 0.5
-       }
-      ]
-     },
+     "A big glowing vertical gauge with a blue scale and a red tip, the level near the top, deep navy background with a soft glow.",
      null,
-     ""
+     "The level in the gauge rises to the red tip."
     ]
    ],
    [
     [
-     {
-      "bg": "Plain soft lavender gradient background",
-      "items": [
-       {
-        "d": "a single pair of cute bean-shaped pink kidneys with a soft glow",
-        "a": "pulse",
-        "x": 0.5,
-        "y": 0.55,
-        "s": 0.45
-       },
-       {
-        "d": "a single small blue water drop with a soft glow",
-        "a": "in",
-        "x": 0.5,
-        "y": 0.55,
-        "s": 0.09,
-        "n": 6
-       }
-      ]
-     },
+     "A pair of cute bean-shaped pink kidneys glowing, small blue water drops moving into them, soft lavender gradient background.",
      "2 Les reins",
-     ""
+     "The small blue drops move into the kidneys."
     ]
    ],
    [
     [
-     {
-      "bg": "Plain deep navy background with a soft round glow in the middle",
-      "items": [
-       {
-        "d": "a single big round soft pink cell with a darker pink nucleus, soft glow",
-        "a": "swell",
-        "x": 0.5,
-        "y": 0.55,
-        "s": 0.55
-       },
-       {
-        "d": "a single small blue water drop with a soft glow",
-        "a": "in",
-        "x": 0.5,
-        "y": 0.55,
-        "s": 0.09,
-        "n": 6
-       }
-      ]
-     },
+     "A big round soft pink cell with a darker pink nucleus swelling back up, small blue water drops entering it, deep navy background with a soft glow.",
      "On boit",
-     ""
+     "The blue drops move into the cell and it swells up."
     ]
    ],
    [
