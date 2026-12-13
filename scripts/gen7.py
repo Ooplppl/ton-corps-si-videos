@@ -52,12 +52,15 @@ def img(p, z=1.12):
     im = Image.open(R + 'images/' + p).convert('RGB'); s = max(W / im.width, H / im.height) * z
     return np.array(im.resize((int(im.width * s), int(im.height * s)), Image.LANCZOS))
 SHOTS = []   # (t0, t1, image path, label, move index)
+LAYERS = {}   # 13/12 plans « calques » : index du plan -> objets découpés animés en code (méthode Nik Popov)
 for li, row in enumerate(PL['lines'], 1):
     a, b = T0[li] - GAP / 2, (T0[li + 1] - GAP / 2) if li + 1 < len(T0) else T_END
     if len(row) == 1: cuts = [a, b]
     else:   # cut at the word nearest the middle of the line
         ws = [x[2] for x in WORDS if x[0] == li]; mid = (a + b) / 2; c = min(ws[1:], key=lambda x: abs(x - mid)) - .08 if len(ws) > 1 else mid; cuts = [a, c, b]
-    for k, (p, lab) in enumerate(row): SHOTS.append((cuts[k], cuts[k + 1], p, lab, len(SHOTS)))
+    for k, sh in enumerate(row):
+        if len(sh) > 2 and sh[2]: LAYERS[len(SHOTS)] = sh[2]
+        SHOTS.append((cuts[k], cuts[k + 1], sh[0], sh[1], len(SHOTS)))
 T_HOOK = SHOTS[0][0]
 CACHE = {}
 def get(p):
@@ -307,6 +310,57 @@ def hook_k(t):
         for q in range(1, 5): acc += cam(a.astype(np.uint8), 1 + .06 * q * v, 0, 0).astype(np.float32)
         f = Image.fromarray((acc / 5).astype(np.uint8)).convert('RGBA'); f.alpha_composite(Image.new('RGBA', (W, H), (255, 255, 255, int(120 * v))))
     return f
+
+SPR = {}
+def sprite(p, w):
+    """objet dessiné seul par Agnes, détouré (rembg, gardé en cache), redimensionné à la largeur w"""
+    key = (p, int(w))
+    if key in SPR: return SPR[key]
+    cp = R + 'images/cut/' + os.path.basename(p)[:-4] + '.png'
+    if not os.path.exists(cp):
+        from rembg import remove, new_session
+        global _RS
+        try: _RS
+        except NameError: _RS = new_session('u2net')
+        os.makedirs(os.path.dirname(cp), exist_ok=True); remove(Image.open(R + 'images/' + p).convert('RGB'), session=_RS).save(cp)
+    im = Image.open(cp).convert('RGBA'); bb = im.getbbox() or (0, 0, im.width, im.height); im = im.crop(bb)
+    h = max(2, int(im.height * w / max(1, im.width))); im = im.resize((max(2, int(w)), h), Image.LANCZOS)
+    a = np.asarray(im.split()[-1]).astype(np.float32); halo = cv2.GaussianBlur(a, (0, 0), max(4, w * .06))   # lueur douce derrière l'objet (style néon)
+    pad = int(w * .15); g = np.zeros((h + 2 * pad, int(w) + 2 * pad, 4), np.uint8); g[..., :3] = 255
+    g[..., 3] = np.clip(cv2.copyMakeBorder(halo, pad, pad, pad, pad, cv2.BORDER_CONSTANT, value=0) * .45, 0, 255).astype(np.uint8)
+    out = Image.fromarray(g, 'RGBA'); out.alpha_composite(im, (pad, pad)); SPR[key] = out
+    if len(SPR) > 40: SPR.pop(next(iter(SPR)))
+    return out
+def put(f, spr, x, y, sc=1.0, rot=0.0, alpha=1.0):
+    if sc <= .02 or alpha <= .01: return
+    s_ = spr if abs(sc - 1) < .01 and not rot else spr.resize((max(2, int(spr.width * sc)), max(2, int(spr.height * sc))), Image.BILINEAR)
+    if rot: s_ = s_.rotate(rot, resample=Image.BILINEAR, expand=True)
+    if alpha < 1: s_ = s_.copy(); s_.putalpha(s_.split()[-1].point(lambda v: int(v * alpha)))
+    f.alpha_composite(s_, (int(x - s_.width / 2), int(y - s_.height / 2)))
+def layered(mi, t, t0, t1):
+    sp = LAYERS[mi]; u = t - t0; d = max(.5, t1 - t0); e = clamp01(u / d)
+    f = Image.fromarray(cam(get(SHOTS[mi][2]), 1.0 + .07 * sine_io(e), 0, 0)).convert('RGBA')   # le fond avance doucement, les objets restent : effet de profondeur
+    for k, it in enumerate(sp['items']):
+        a_ = it.get('a', 'pop'); sp_ = sprite(it['img'], it.get('s', .4) * W); x, y = it.get('x', .5) * W, it.get('y', .55) * H; ti = .2 + .45 * k   # un objet nouveau toutes les ~0,5 s
+        k_ = back_out((u - ti) * FPS / 10) if u > ti else 0.0; n = it.get('n', 6); rng = np.random.default_rng(mi * 7 + k)
+        if a_ in ('rain', 'out', 'in'):
+            ph = rng.random(n); ang = rng.random(n) * 6.283; xs = rng.uniform(.15, .85, n)
+            for j in range(n):
+                q = ((u - ti) * .6 + ph[j]) % 1.0 if u > ti else -1
+                if q < 0: continue
+                if a_ == 'rain': put(f, sp_, xs[j] * W, -60 + q * (H * .75), 1.0, 0, min(1, (1 - q) * 3))
+                else:
+                    r = (q if a_ == 'out' else 1 - q) * W * .45; put(f, sp_, x + math.cos(ang[j]) * r, y + math.sin(ang[j]) * r, 1.0, 0, min(1, (1 - q) * 2.5) if a_ == 'out' else min(1, q * 4))
+            continue
+        sc, dx, dy, rot = k_, 0.0, 6 * math.sin(u * 2.2 + k), 0.0
+        if a_ == 'pulse': sc *= 1 + .06 * math.sin(u * 7.5)
+        elif a_ == 'grow': sc *= .35 + .65 * sine_io(e)
+        elif a_ == 'shrink': sc *= 1 - .3 * sine_io(e); rot = 3 * math.sin(u * 9) * e
+        elif a_ == 'swell': sc *= .72 + .33 * sine_io(e)
+        elif a_ == 'drift': dx = (e - .5) * W * .5
+        elif a_ == 'spin': rot = u * 40
+        put(f, sp_, x + dx, y + dy, sc, rot)
+    return np.asarray(f.convert('RGB'))
 PILL_Y = int(H * .13)   # 11/12 (analyse Kurzgesagt) : l'étiquette est un badge en haut de l'image, au-dessus du sujet
 NUMW = {'deux': 2, 'trois': 3, 'quatre': 4, 'cinq': 5, 'six': 6, 'sept': 7, 'huit': 8, 'neuf': 9, 'dix': 10, 'onze': 11, 'douze': 12, 'quinze': 15, 'vingt': 20, 'trente': 30,
         'cinquante': 50, 'cent': 100, 'mille': 1000, 'million': 1000000, 'millions': 1000000, 'milliard': 10 ** 9, 'milliards': 10 ** 9}
@@ -351,8 +405,9 @@ def frame(t):
         s = [x for x in SHOTS if x[0] <= t][-1]; t0, t1, p, lab, mi = s; u = (t - t0) / max(.1, t1 - t0)
         z0, z1, dx, dy = MOVES[mi % len(MOVES)]; e = sine_io(u)
         pk = 0 if similar(mi) else 1; z = z0 + (z1 - z0) * e + .10 * pk * (1 - back_out((t - t0) / .4, 2.2))   # punch-in at the cut (pas dans une même scène)
-        cl = clip(p)
-        if cl is not None:   # real animation: play the clip (slowed to fill the shot), camera almost still
+        cl = None if mi in LAYERS else clip(p)
+        if mi in LAYERS: f = Image.fromarray(layered(mi, t, t0, t1)).convert('RGBA')
+        elif cl is not None:   # real animation: play the clip (slowed to fill the shot), camera almost still
             n_ = len(cl); ph = ((t - t0) * 26) % (2 * n_ - 2); k = ph if ph < n_ - 1 else 2 * n_ - 2 - ph   # ping-pong at 0.85x: lively, never frozen
             a_, b_ = cl[int(k)], cl[min(n_ - 1, int(k) + 1)]; m_ = k - int(k)
             src = (a_ * (1 - m_) + b_ * m_).astype(np.uint8); z = 1.0 + .03 * e + .06 * pk * (1 - back_out((t - t0) / .4, 2.2))
