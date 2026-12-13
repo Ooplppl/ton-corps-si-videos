@@ -2,3 +2,4 @@ status raw: CANNOT ACCESS KERNEL 'TKTPAS4/TCS-ZV0' (PERMISSION 'KERNELS.GET' WAS
 pending 12
 push Kernel version 1 successfully pushed.  Please check progress at https://www.kaggle.com/code/tktpas4/tcs-zv0
  
+status TKTPAS4/TCS-ZV0 HAS STATUS "KERNELWORKERSTATUS.RUNNING"
