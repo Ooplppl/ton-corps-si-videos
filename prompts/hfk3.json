@@ -2297,6 +2297,34 @@
    "h": 1280,
    "steps": 20,
    "cfg": 5.0
+  },
+  "tcs34_02a": {
+   "image": "images/hfk2/tcs34_02a.jpg",
+   "prompt": "The salt crystals fall into the tube and the red blood cell floats along, quick lively motion at normal speed (not slow motion) with a little overshoot. Camera almost still, very slow push-in. Only objects, no characters: exactly the shapes already drawn, nothing turns into a person. Flat 2D motion-design animation, same colours and same background in every frame."
+  },
+  "tcs34_03a": {
+   "image": "images/hfk2/tcs34_03a.jpg",
+   "prompt": "The small blue drops move out of the cell, quick lively motion at normal speed (not slow motion) with a little overshoot. Camera almost still, very slow push-in. Only objects, no characters: exactly the shapes already drawn, nothing turns into a person. Flat 2D motion-design animation, same colours and same background in every frame."
+  },
+  "tcs34_04a": {
+   "image": "images/hfk2/tcs34_04a.jpg",
+   "prompt": "The pink cell shrinks a little, quick lively motion at normal speed (not slow motion) with a little overshoot. Camera almost still, very slow push-in. Only objects, no characters: exactly the shapes already drawn, nothing turns into a person. Flat 2D motion-design animation, same colours and same background in every frame."
+  },
+  "tcs34_05a": {
+   "image": "images/hfk2/tcs34_05a.jpg",
+   "prompt": "The orange spot pulses and the bell icon shakes, quick lively motion at normal speed (not slow motion) with a little overshoot. Camera almost still, very slow push-in. Only objects, no characters: exactly the shapes already drawn, nothing turns into a person. Flat 2D motion-design animation, same colours and same background in every frame."
+  },
+  "tcs34_06a": {
+   "image": "images/hfk2/tcs34_06a.jpg",
+   "prompt": "The level in the gauge rises to the red tip, quick lively motion at normal speed (not slow motion) with a little overshoot. Camera almost still, very slow push-in. Only objects, no characters: exactly the shapes already drawn, nothing turns into a person. Flat 2D motion-design animation, same colours and same background in every frame."
+  },
+  "tcs34_07a": {
+   "image": "images/hfk2/tcs34_07a.jpg",
+   "prompt": "The small blue drops move into the kidneys, quick lively motion at normal speed (not slow motion) with a little overshoot. Camera almost still, very slow push-in. Only objects, no characters: exactly the shapes already drawn, nothing turns into a person. Flat 2D motion-design animation, same colours and same background in every frame."
+  },
+  "tcs34_08a": {
+   "image": "images/hfk2/tcs34_08a.jpg",
+   "prompt": "The blue drops move into the cell and it swells up, quick lively motion at normal speed (not slow motion) with a little overshoot. Camera almost still, very slow push-in. Only objects, no characters: exactly the shapes already drawn, nothing turns into a person. Flat 2D motion-design animation, same colours and same background in every frame."
   }
  }
 }
