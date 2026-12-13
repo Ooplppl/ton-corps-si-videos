@@ -76,3 +76,8 @@ La police est dans scripts/fonts/baloo.ttf ; gen7.py lit tous les plans/plans*.j
   - Yeux différents de la DA : c'est l'image Agnes. S impose maintenant des visages « exactement comme la fiche du personnage » et aucun œil sur les objets ou organes (sauf mascotte).
   - Texte dans l'image (« SAVE » sur le cerveau) : ne pas écrire dans les prompts d'image d'objets qui portent du texte (bouton « save », panneau, écran) ; décrire une icône (disquette, flèche, coche).
   - Ouvertures : objets symboliques qui ressemblent à une silhouette (cheveu en boucle, lune avec bulle) → Wan en fait des personnages. Choisir des objets bien ronds et simples.
+- 13/12 (retours sur tcs32-36, lot raté) :
+  - TOUJOURS la méthode complète : TOUS les plans en Wan 14B (ouvertures comprises), Kaggle 2 sessions lancées tôt + Colab en renfort. Jamais d'images fixes pour gagner du temps, jamais de test « calques » (méthode Nik Popov rejetée par l'utilisateur : « trop moche »).
+  - Ouverture : une vraie mini-histoire (objet → transformation) animée par Wan ; les images d'ouverture ne doivent contenir AUCUNE personne. Plus de « bouffée de fumée » blanche dans gen7 (supprimée).
+  - Contrôle des clips : planches avec des images d'au moins 160 px de large et 4 images par clip, regarder chaque visage (un enfant a pris une tête de chien dans tcs33_03a, raté au contrôle).
+  - Contrôle des images : TOUTES les images, pas seulement celles avec personnages (un doigt avait un visage dans tcs32_03a).

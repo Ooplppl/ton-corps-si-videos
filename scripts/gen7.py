@@ -301,7 +301,7 @@ def hook_k(t):
         dy = int(-H * (1 - back_out(u / .32, 1.3))); top = Image.fromarray(cam(src, z, 0, 0, 0, .55)).convert('RGBA')
         f.paste(top, (0, dy))   # plain shift, no mirrored border
     spiral(f, t); bokeh(f, t)
-    puff(f, t, T_REACT + .28); burst(f, W / 2, H * .5, t, T_REACT + .3, 300, 18, CY)
+    burst(f, W / 2, H * .5, t, T_REACT + .3, 300, 18, CY)
     if 0 <= u - .3 < 3 / FPS: f.alpha_composite(Image.new('RGBA', (W, H), (255, 255, 255, 90)))
     dots(f, t * 3, 9); bouncy_title(f, t, 1 - clamp01((t - (T_HOOK - .45)) / .3))
     v = (t - (T_HOOK - .22)) / .22
