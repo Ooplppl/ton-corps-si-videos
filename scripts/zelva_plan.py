@@ -76,7 +76,8 @@ if mode in ('plan', 'sample'):
     for i, (say, img, refs, act) in enumerate(SHOTS, 1):
         take = ' Each person looks exactly like their reference portrait (face, hair, clothes, adult proportions); use only their look, not the pose or background, and draw each person once.' if any(not r.startswith('@') for r in refs) else ''
         if mode == 'sample' and i not in PICK: continue
-        im[f'zv_{i:02d}'] = {'prompt': sub(img) + take + ' ' + LOOK, 'refs': refs}
+        look = LOOK if '{' in img or any(not r.startswith('@') for r in refs) else LOOK.split(' Characters are')[0] + ' Environments' + LOOK.split(' Environments', 1)[1] + ' No people in this shot.'
+        im[f'zv_{i:02d}'] = {'prompt': sub(img) + take + ' ' + look, 'refs': refs}
     J = {"engine": "agnes", "size": [768, 1344], "style": "", "img_ver": "n1", "pause": 20,
          "chars": {k: v + SHEET + ' ' + LOOK for k, v in CHARS.items()}, "images": im}
     json.dump(J, open('prompts/tcszw.json' if mode == 'sample' else 'prompts/tcszv.json', 'w'), indent=1, ensure_ascii=False)
