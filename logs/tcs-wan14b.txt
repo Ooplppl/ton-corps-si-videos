@@ -560,3 +560,31 @@ status raw: TKTPAS4/TCS-WAN14B HAS STATUS "KERNELWORKERSTATUS.COMPLETE"
 pending 7
 push Kernel version 5 successfully pushed.  Please check progress at https://www.kaggle.com/code/tktpas4/tcs-wan14b
  
+previous run TKTPAS4/TCS-WAN14B HAS STATUS "KERNELWORKERSTATUS.COMPLETE"
+ok hfk3 tcs30_02a
+ok hfk3 tcs28_hB
+ok hfk3 tcs30_hB
+ok hfk3 tcs28_03a
+ok hfk3 tcs31_08a
+ok hfk3 tcs27_03a
+ok hfk3 tcs31_06a
+kernel log tail: gpu True 2 Tesla T4
+base loaded 79 s
+prompts encoded 7
+experts loaded 233 s
+lightning lora ok (2 experts) 4
+2 GPU mode (clips un par un : la version 2 clips à la fois plantait, CUDA illegal memory access)
+steps 4
+ok hfk3__tcs28_hB 428 s mean 0.113
+ok hfk3__tcs30_hB 438 s mean 0.115
+ok hfk3__tcs27_03a 438 s mean 0.239
+ok hfk3__tcs28_03a 430 s mean 0.135
+ok hfk3__tcs30_02a 435 s mean 0.103
+ok hfk3__tcs31_06a 439 s mean 0.103
+ok hfk3__tcs31_08a 435 s mean 0.179
+total clips 7 3046 s soit 435 s par clip
+
+status raw: TKTPAS4/TCS-WAN14B HAS STATUS "KERNELWORKERSTATUS.COMPLETE"
+pending 7
+push Kernel version 6 successfully pushed.  Please check progress at https://www.kaggle.com/code/tktpas4/tcs-wan14b
+ 
