@@ -324,7 +324,9 @@ def sprite(p, w):
         except NameError: _RS = new_session('u2net')
         os.makedirs(os.path.dirname(cp), exist_ok=True); remove(Image.open(R + 'images/' + p).convert('RGB'), session=_RS).save(cp)
     im = Image.open(cp).convert('RGBA'); bb = im.getbbox() or (0, 0, im.width, im.height); im = im.crop(bb)
-    h = max(2, int(im.height * w / max(1, im.width))); im = im.resize((max(2, int(w)), h), Image.LANCZOS)
+    h = max(2, int(im.height * w / max(1, im.width)))
+    if h > H * .5: w = w * H * .5 / h; h = int(H * .5)   # objet très haut (jauge) : on limite sa hauteur
+    im = im.resize((max(2, int(w)), h), Image.LANCZOS)
     a = np.asarray(im.split()[-1]).astype(np.float32); halo = cv2.GaussianBlur(a, (0, 0), max(4, w * .06))   # lueur douce derrière l'objet (style néon)
     pad = int(w * .15); g = np.zeros((h + 2 * pad, int(w) + 2 * pad, 4), np.uint8); g[..., :3] = 255
     g[..., 3] = np.clip(cv2.copyMakeBorder(halo, pad, pad, pad, pad, cv2.BORDER_CONSTANT, value=0) * .45, 0, 255).astype(np.uint8)
@@ -394,7 +396,7 @@ def num_badge(f, t, lab_has_num):
         f.alpha_composite(lay.rotate(-4 * (1 - k) + 2, center=(x, y)))
 SIM = {}
 def similar(i):   # deux plans qui se suivent avec la même composition (scène « SAME ») : fondu doux au lieu d'une coupe
-    if i <= 0: return False
+    if i <= 0 or i in LAYERS or (i - 1) in LAYERS: return False   # plans calques : pas de fondu sur le fond nu
     if i not in SIM:
         a = cv2.resize(get(SHOTS[i - 1][2]), (54, 96)).astype(np.float32); b = cv2.resize(get(SHOTS[i][2]), (54, 96)).astype(np.float32)
         SIM[i] = float(np.abs(a - b).mean()) < 28
