@@ -1,0 +1,18 @@
+{
+ "voice": "fr-FR-RemyMultilingualNeural",
+ "rate": "-2%",
+ "engine": "gemini",
+ "gvoice": "Puck",
+ "lines": [
+  "Pourquoi ton cœur bat vite quand tu cours ?",
+  "Tu pars en courant pour attraper le bus, et au bout de quelques secondes ton cœur tape fort dans ta poitrine.",
+  "Tes muscles de jambes viennent de se mettre au travail, et pour bouger ils brûlent du sucre avec de l'oxygène.",
+  "Cet oxygène, c'est ton sang qui le transporte, accroché aux globules rouges.",
+  "Au repos, ton cœur envoie environ cinq litres de sang par minute dans tout le corps.",
+  "Pendant un sprint, il peut monter à plus de vingt litres par minute chez une personne entraînée.",
+  "Pour y arriver, il bat plus vite et plus fort. Il passe d'environ soixante-dix battements par minute à parfois plus de cent quatre-vingts.",
+  "Tes poumons suivent : tu respires plus vite pour faire entrer plus d'oxygène dans le sang.",
+  "Quand tu t'arrêtes, tout redescend doucement. Plus tu t'entraînes, plus ton cœur revient vite au calme.",
+  "Et le bus ? Il est parti. Mais ton cœur a fait du très bon travail."
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "voice": "fr-FR-RemyMultilingualNeural",
+ "rate": "-2%",
+ "engine": "gemini",
+ "gvoice": "Puck",
+ "lines": [
+  "Pourquoi tes doigts craquent ?",
+  "Tu tires sur ton doigt, et crac. Tes potes grimacent, toi tu trouves ça plutôt satisfaisant.",
+  "Entre deux os de ton doigt, il y a une petite poche remplie d'un liquide épais qui sert d'huile.",
+  "Quand tu tires sur l'articulation, la poche s'agrandit d'un coup et la pression baisse à l'intérieur.",
+  "Le gaz qui était dissous dans le liquide forme alors une bulle en une fraction de seconde. C'est elle qui fait le bruit.",
+  "Des chercheurs l'ont filmé dans un scanner en 2015 : on voit la bulle apparaître au moment du crac.",
+  "Ensuite, il faut à peu près vingt minutes pour que le gaz se dissolve à nouveau. Avant ça, le même doigt ne craque plus.",
+  "Et l'arthrose ? Un médecin américain a fait craquer les doigts d'une seule main pendant soixante ans.",
+  "À la fin, ses deux mains étaient pareilles. Pas plus d'arthrose d'un côté que de l'autre.",
+  "Par contre, tes potes qui grimacent, eux, n'ont pas changé d'avis."
+ ]
+}

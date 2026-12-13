@@ -1,0 +1,30 @@
+{
+ "ids": [
+  "tcs32",
+  "tcs33",
+  "tcs34",
+  "tcs35",
+  "tcs36"
+ ],
+ "titres": [
+  "Pourquoi tes doigts craquent ?",
+  "Pourquoi tu baves devant un bon plat ?",
+  "Pourquoi tu as soif après des chips ?",
+  "Pourquoi tu ne sens plus ton parfum ?",
+  "Pourquoi ton cœur bat vite quand tu cours ?"
+ ],
+ "descriptions": [
+  "Ce petit crac vient d'une bulle de gaz qui se forme dans ton articulation. Et non, ça ne donne pas d'arthrose. #corpshumain #science #shorts #articulations",
+  "Ta bouche se remplit de salive avant même la première bouchée : ton cerveau prépare la digestion à l'avance. #corpshumain #science #shorts #nourriture",
+  "Après un paquet de chips, le sel passe dans ton sang et tire l'eau hors de tes cellules. Ton cerveau sonne l'alarme. #corpshumain #science #shorts #eau",
+  "Au bout de quelques minutes, ton nez arrête de signaler une odeur qui ne change pas. Le parfum est toujours là, tes capteurs se reposent. #corpshumain #science #shorts #odorat",
+  "Tes muscles réclament de l'oxygène, alors ton cœur passe d'environ 5 à plus de 20 litres de sang par minute. #corpshumain #science #shorts #sport"
+ ],
+ "sujets": [
+  "pourquoi les doigts craquent (bulle de gaz dans l'articulation)",
+  "saliver devant un bon plat (phase céphalique, glandes salivaires)",
+  "la soif après un repas salé (sel dans le sang, cellules, hypothalamus)",
+  "ne plus sentir son propre parfum (adaptation de l'odorat)",
+  "le cœur qui bat vite quand on court (oxygène, muscles)"
+ ]
+}

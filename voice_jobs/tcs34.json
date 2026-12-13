@@ -1,0 +1,18 @@
+{
+ "voice": "fr-FR-RemyMultilingualNeural",
+ "rate": "-2%",
+ "engine": "gemini",
+ "gvoice": "Puck",
+ "lines": [
+  "Pourquoi tu as soif après des chips ?",
+  "Tu finis un paquet de chips, et dix minutes plus tard tu cherches une bouteille d'eau partout.",
+  "Le sel des chips passe de ton intestin dans ton sang, et ton sang devient un peu plus salé.",
+  "Tes cellules baignent dans ce sang. Quand dehors c'est plus salé que dedans, l'eau sort des cellules pour équilibrer.",
+  "Les cellules perdent de l'eau et rétrécissent un peu, comme une éponge qu'on presse.",
+  "Au fond de ton cerveau, une petite zone surveille justement ça. Ses cellules à elle rétrécissent aussi, et elle le sent tout de suite.",
+  "Il suffit que ton sang soit environ deux pour cent plus concentré pour qu'elle déclenche la soif.",
+  "En même temps, elle demande à tes reins de garder l'eau au lieu de l'envoyer vers la vessie.",
+  "Tu bois, l'eau arrive dans le sang, les cellules se regonflent et l'alarme s'arrête.",
+  "C'est pour ça que les cacahuètes salées sont gratuites dans certains endroits. La boisson, elle, est payante."
+ ]
+}

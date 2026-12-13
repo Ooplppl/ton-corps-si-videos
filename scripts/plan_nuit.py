@@ -62,6 +62,8 @@ MOVE = (" Animate this exact image as a smooth flat 2D motion-design animation: 
 HMOVE = (" Animate this exact image as a lively opening shot. No person, no face and no character appears unless already in the image; objects never turn into people: LOTS of lively motion at once - the main action is big, fast and expressive, "
          "the hair bounces, the eyes and eyebrows move, the background shapes swirl and drift, the glowing dots and sparkle stars float and twinkle, a gentle push-in of the camera. "
          "Keep EXACTLY the flat vector art style, colours, face, skin colour and shapes of the input image in every frame; same number of arms and fingers, attached to the body. No new objects, no text, no letters, no words, no hands entering the frame, no morphing, no colour change. Nobody talks: every mouth stays closed or keeps the same expression, no lip movement, no speaking. The eyes keep exactly their original cartoon design, shape, size and position in every frame (simple round dots or plain ovals as drawn): never realistic eyes, no iris detail, no eyelashes, no white eyeballs added; both eyes look the same way, blinking at most once.")
+ISO = (" Only this one object, alone, centered, big, filling about 70 % of the frame, isolated on a plain flat solid medium grey background, no shadow on the ground, no other object, no text, "
+       "clean flat vector motion-design illustration with soft smooth gradients and a soft glow, bright luminous colours.")
 SAMEP = "Keep EXACTLY the same composition, camera framing, background, colours, character, pose and position as the FIRST reference image (the previous shot): it is the same scene a moment later, and ONLY this changes: "
 MOVEO = (" Animate this exact image as a smooth flat 2D motion-design animation: ONE simple motion as described, only the objects already drawn move. Camera still. "
          "This image has NO people: no person, no face, no body, no crowd and no character ever appears, nothing turns into a person, nothing new appears. "
@@ -119,7 +121,15 @@ if MODE == 'plan':
         for li, L in enumerate(d['L'], 1):
             row = []
             for si, (p, lab, act) in enumerate(L):
-                raw = p; p = sub(p); n = f'{v}_{li:02d}{"ab"[si]}'
+                n = f'{v}_{li:02d}{"ab"[si]}'
+                if isinstance(p, dict):   # 13/12 méthode « calques » (vidéo Nik Popov) : fond vide + objets dessinés à part, animés en code par gen7 (pas de Wan)
+                    im[n + '_bg'] = {"prompt": sub(p['bg']) + " Empty background plate only, no main subject, nothing in the middle." + S.replace('ONE big subject with lots of empty space around it', 'no subject at all'), "refs": []}
+                    its = []
+                    for k, it in enumerate(p['items']):
+                        im[f"{n}_i{k}"] = {"prompt": sub(it["d"]) + masc_take(sub(it["d"])) + ISO, "refs": masc_refs(sub(it['d']))}
+                        its.append({**{a: b for a, b in it.items() if a != 'd'}, 'img': f'tcsp/{n}_i{k}.jpg'})
+                    row.append([f'tcsp/{n}_bg.jpg', lab, {'items': its}]); prev_n = None; continue
+                raw = p; p = sub(p)
                 same = raw.upper().startswith('SAME'); p = re.sub(r'^SAME[:,]?\s*', '', p, flags=re.I) if same else p
                 refs = ([HK] if BOY in p else []) + (['FX'] if FOX in p else []) + masc_refs(p)
                 dk = None if 'plain ' in raw.lower() else dref(raw)   # lieu cherché dans le texte de la scène seulement (pas dans la fiche du personnage : « lab coat ») ; fond uni = pas de décor

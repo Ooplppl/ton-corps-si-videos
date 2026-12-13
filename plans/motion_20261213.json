@@ -1,0 +1,375 @@
+{
+ "tcs32_hA": {
+  "image": "images/hfk2/tcs32_hA.jpg",
+  "src": "ref_TCS32H",
+  "hook": true,
+  "perso": true,
+  "w": 704,
+  "h": 1280,
+  "steps": 20,
+  "cfg": 5.0,
+  "prompt": "The finger bends and the crack lines flash., big lively motion, quick lively motion at normal speed (not slow motion) with a little overshoot. Camera almost still, very slow push-in. Only objects, no characters: exactly the shapes already drawn, nothing turns into a person. Flat 2D motion-design animation, same colours and same background in every frame."
+ },
+ "tcs32_hB": {
+  "image": "images/hfk2/tcs32_hB.jpg",
+  "src": "tcs32_h2",
+  "hook": true,
+  "perso": true,
+  "w": 704,
+  "h": 1280,
+  "steps": 20,
+  "cfg": 5.0,
+  "prompt": "The bubble pops out of the knuckle., big lively motion, quick lively motion at normal speed (not slow motion) with a little overshoot. Camera almost still, very slow push-in. Only objects, no characters: exactly the shapes already drawn, nothing turns into a person. Flat 2D motion-design animation, same colours and same background in every frame."
+ },
+ "tcs32_01a": {
+  "image": "images/hfk2/tcs32_01a.jpg",
+  "prompt": "The boy pulls his finger and the crack lines flash, quick lively motion at normal speed (not slow motion) with a little overshoot. Static camera. Exactly 1 character, the same as in the image; nobody enters or leaves the frame. Mouths stay closed, eyes keep their simple cartoon shape. Flat 2D motion-design animation, same colours and same background in every frame.",
+  "perso": true,
+  "w": 704,
+  "h": 1280,
+  "steps": 20,
+  "cfg": 5.0
+ },
+ "tcs32_02a": {
+  "image": "images/hfk2/tcs32_02a.jpg",
+  "prompt": "The blue liquid between the bones shimmers, quick lively motion at normal speed (not slow motion) with a little overshoot. Camera almost still, very slow push-in. Only objects, no characters: exactly the shapes already drawn, nothing turns into a person. Flat 2D motion-design animation, same colours and same background in every frame.",
+  "perso": false
+ },
+ "tcs32_03a": {
+  "image": "images/hfk2/tcs32_03a.jpg",
+  "prompt": "The bones slide apart and the pouch stretches, quick lively motion at normal speed (not slow motion) with a little overshoot. Camera almost still, very slow push-in. Only objects, no characters: exactly the shapes already drawn, nothing turns into a person. Flat 2D motion-design animation, same colours and same background in every frame.",
+  "perso": false
+ },
+ "tcs32_04a": {
+  "image": "images/hfk2/tcs32_04a.jpg",
+  "prompt": "The bubble pops into existence and wobbles, quick lively motion at normal speed (not slow motion) with a little overshoot. Camera almost still, very slow push-in. Only objects, no characters: exactly the shapes already drawn, nothing turns into a person. Flat 2D motion-design animation, same colours and same background in every frame.",
+  "perso": false
+ },
+ "tcs32_05a": {
+  "image": "images/hfk2/tcs32_05a.jpg",
+  "prompt": "The scanner ring glows and the bubble flashes, quick lively motion at normal speed (not slow motion) with a little overshoot. Camera almost still, very slow push-in. Only objects, no characters: exactly the shapes already drawn, nothing turns into a person. Flat 2D motion-design animation, same colours and same background in every frame.",
+  "perso": false
+ },
+ "tcs32_06a": {
+  "image": "images/hfk2/tcs32_06a.jpg",
+  "prompt": "The clock hand turns quickly around once, quick lively motion at normal speed (not slow motion) with a little overshoot. Camera almost still, very slow push-in. Exactly 1 character, the same as in the image; nobody enters or leaves the frame. Mouths stay closed, eyes keep their simple cartoon shape. Flat 2D motion-design animation, same colours and same background in every frame.",
+  "perso": false
+ },
+ "tcs32_07a": {
+  "image": "images/hfk2/tcs32_07a.jpg",
+  "prompt": "The crack lines flash on one hand while the other stays still, quick lively motion at normal speed (not slow motion) with a little overshoot. Camera almost still, very slow push-in. Only objects, no characters: exactly the shapes already drawn, nothing turns into a person. Flat 2D motion-design animation, same colours and same background in every frame.",
+  "perso": false
+ },
+ "tcs32_07b": {
+  "image": "images/hfk2/tcs32_07b.jpg",
+  "prompt": "The green check mark pops above the hands, quick lively motion at normal speed (not slow motion) with a little overshoot. Camera almost still, very slow push-in. Only objects, no characters: exactly the shapes already drawn, nothing turns into a person. Flat 2D motion-design animation, same colours and same background in every frame.",
+  "perso": false
+ },
+ "tcs32_08a": {
+  "image": "images/hfk2/tcs32_08a.jpg",
+  "prompt": "The boy cracks his fingers and the fox winces, quick lively motion at normal speed (not slow motion) with a little overshoot. Static camera. Exactly 2 characters, the same as in the image; nobody enters or leaves the frame. Mouths stay closed, eyes keep their simple cartoon shape. Flat 2D motion-design animation, same colours and same background in every frame.",
+  "perso": true,
+  "w": 704,
+  "h": 1280,
+  "steps": 20,
+  "cfg": 5.0
+ },
+ "tcs33_hA": {
+  "image": "images/hfk2/tcs33_hA.jpg",
+  "src": "ref_TCS33H",
+  "hook": true,
+  "perso": true,
+  "w": 704,
+  "h": 1280,
+  "steps": 20,
+  "cfg": 5.0,
+  "prompt": "The steam curls rise above the pizza., big lively motion, quick lively motion at normal speed (not slow motion) with a little overshoot. Camera almost still, very slow push-in. Only objects, no characters: exactly the shapes already drawn, nothing turns into a person. Flat 2D motion-design animation, same colours and same background in every frame."
+ },
+ "tcs33_hB": {
+  "image": "images/hfk2/tcs33_hB.jpg",
+  "src": "tcs33_h2",
+  "hook": true,
+  "perso": true,
+  "w": 704,
+  "h": 1280,
+  "steps": 20,
+  "cfg": 5.0,
+  "prompt": "The blue drops fall around the pizza., big lively motion, quick lively motion at normal speed (not slow motion) with a little overshoot. Camera almost still, very slow push-in. Only objects, no characters: exactly the shapes already drawn, nothing turns into a person. Flat 2D motion-design animation, same colours and same background in every frame."
+ },
+ "tcs33_01a": {
+  "image": "images/hfk2/tcs33_01a.jpg",
+  "prompt": "The toddler leans toward the pizza and his eyes widen, quick lively motion at normal speed (not slow motion) with a little overshoot. Static camera. Exactly 1 character, the same as in the image; nobody enters or leaves the frame. Mouths stay closed, eyes keep their simple cartoon shape. Flat 2D motion-design animation, same colours and same background in every frame.",
+  "perso": true,
+  "w": 704,
+  "h": 1280,
+  "steps": 20,
+  "cfg": 5.0
+ },
+ "tcs33_02a": {
+  "image": "images/hfk2/tcs33_02a.jpg",
+  "prompt": "The brain mascot nods and the icons glow, quick lively motion at normal speed (not slow motion) with a little overshoot. Camera almost still, very slow push-in. Exactly 1 character, the same as in the image; nobody enters or leaves the frame. Mouths stay closed, eyes keep their simple cartoon shape. Flat 2D motion-design animation, same colours and same background in every frame.",
+  "perso": true
+ },
+ "tcs33_03a": {
+  "image": "images/hfk2/tcs33_03a.jpg",
+  "prompt": "The small blue glands glow one after another, quick lively motion at normal speed (not slow motion) with a little overshoot. Static camera. Exactly 1 character, the same as in the image; nobody enters or leaves the frame. Mouths stay closed, eyes keep their simple cartoon shape. Flat 2D motion-design animation, same colours and same background in every frame.",
+  "perso": true,
+  "w": 704,
+  "h": 1280,
+  "steps": 20,
+  "cfg": 5.0
+ },
+ "tcs33_04a": {
+  "image": "images/hfk2/tcs33_04a.jpg",
+  "prompt": "The blue liquid level rises in the bottle, quick lively motion at normal speed (not slow motion) with a little overshoot. Camera almost still, very slow push-in. Only objects, no characters: exactly the shapes already drawn, nothing turns into a person. Flat 2D motion-design animation, same colours and same background in every frame.",
+  "perso": false
+ },
+ "tcs33_05a": {
+  "image": "images/hfk2/tcs33_05a.jpg",
+  "prompt": "The tiny scissors snip and small dots fly off the bread, quick lively motion at normal speed (not slow motion) with a little overshoot. Camera almost still, very slow push-in. Only objects, no characters: exactly the shapes already drawn, nothing turns into a person. Flat 2D motion-design animation, same colours and same background in every frame.",
+  "perso": false
+ },
+ "tcs33_06a": {
+  "image": "images/hfk2/tcs33_06a.jpg",
+  "prompt": "The green bubbles rise inside the stomach mascot, quick lively motion at normal speed (not slow motion) with a little overshoot. Camera almost still, very slow push-in. Exactly 1 character, the same as in the image; nobody enters or leaves the frame. Mouths stay closed, eyes keep their simple cartoon shape. Flat 2D motion-design animation, same colours and same background in every frame.",
+  "perso": true
+ },
+ "tcs33_07a": {
+  "image": "images/hfk2/tcs33_07a.jpg",
+  "prompt": "The dog lifts its ears and the drop wobbles, quick lively motion at normal speed (not slow motion) with a little overshoot. Camera almost still, very slow push-in. Only objects, no characters: exactly the shapes already drawn, nothing turns into a person. Flat 2D motion-design animation, same colours and same background in every frame.",
+  "perso": false
+ },
+ "tcs33_08a": {
+  "image": "images/hfk2/tcs33_08a.jpg",
+  "prompt": "The bell icon shakes and the toddler leans forward, quick lively motion at normal speed (not slow motion) with a little overshoot. Static camera. Exactly 1 character, the same as in the image; nobody enters or leaves the frame. Mouths stay closed, eyes keep their simple cartoon shape. Flat 2D motion-design animation, same colours and same background in every frame.",
+  "perso": true,
+  "w": 704,
+  "h": 1280,
+  "steps": 20,
+  "cfg": 5.0
+ },
+ "tcs33_09a": {
+  "image": "images/hfk2/tcs33_09a.jpg",
+  "prompt": "The toddler giggles and the fox raises an eyebrow, quick lively motion at normal speed (not slow motion) with a little overshoot. Static camera. Exactly 2 characters, the same as in the image; nobody enters or leaves the frame. Mouths stay closed, eyes keep their simple cartoon shape. Flat 2D motion-design animation, same colours and same background in every frame.",
+  "perso": true,
+  "w": 704,
+  "h": 1280,
+  "steps": 20,
+  "cfg": 5.0
+ },
+ "tcs34_hA": {
+  "image": "images/hfk2/tcs34_hA.jpg",
+  "src": "ref_TCS34H",
+  "hook": true,
+  "perso": true,
+  "w": 704,
+  "h": 1280,
+  "steps": 20,
+  "cfg": 5.0,
+  "prompt": "The salt crystal spins and glows., big lively motion, quick lively motion at normal speed (not slow motion) with a little overshoot. Camera almost still, very slow push-in. Only objects, no characters: exactly the shapes already drawn, nothing turns into a person. Flat 2D motion-design animation, same colours and same background in every frame."
+ },
+ "tcs34_hB": {
+  "image": "images/hfk2/tcs34_hB.jpg",
+  "src": "tcs34_h2",
+  "hook": true,
+  "perso": true,
+  "w": 704,
+  "h": 1280,
+  "steps": 20,
+  "cfg": 5.0,
+  "prompt": "The water drop shrinks next to the crystal., big lively motion, quick lively motion at normal speed (not slow motion) with a little overshoot. Camera almost still, very slow push-in. Only objects, no characters: exactly the shapes already drawn, nothing turns into a person. Flat 2D motion-design animation, same colours and same background in every frame."
+ },
+ "tcs34_01a": {
+  "image": "images/hfk2/tcs34_01a.jpg",
+  "prompt": "The girl shakes the empty bag and looks around, quick lively motion at normal speed (not slow motion) with a little overshoot. Static camera. Exactly 1 character, the same as in the image; nobody enters or leaves the frame. Mouths stay closed, eyes keep their simple cartoon shape. Flat 2D motion-design animation, same colours and same background in every frame.",
+  "perso": true,
+  "w": 704,
+  "h": 1280,
+  "steps": 20,
+  "cfg": 5.0
+ },
+ "tcs34_09a": {
+  "image": "images/hfk2/tcs34_09a.jpg",
+  "prompt": "The girl drinks and the fox pushes the peanuts closer, quick lively motion at normal speed (not slow motion) with a little overshoot. Static camera. Exactly 2 characters, the same as in the image; nobody enters or leaves the frame. Mouths stay closed, eyes keep their simple cartoon shape. Flat 2D motion-design animation, same colours and same background in every frame.",
+  "perso": true,
+  "w": 704,
+  "h": 1280,
+  "steps": 20,
+  "cfg": 5.0
+ },
+ "tcs35_hA": {
+  "image": "images/hfk2/tcs35_hA.jpg",
+  "src": "ref_TCS35H",
+  "hook": true,
+  "perso": true,
+  "w": 704,
+  "h": 1280,
+  "steps": 20,
+  "cfg": 5.0,
+  "prompt": "The scent curls rise from the bottle., big lively motion, quick lively motion at normal speed (not slow motion) with a little overshoot. Camera almost still, very slow push-in. Only objects, no characters: exactly the shapes already drawn, nothing turns into a person. Flat 2D motion-design animation, same colours and same background in every frame."
+ },
+ "tcs35_hB": {
+  "image": "images/hfk2/tcs35_hB.jpg",
+  "src": "tcs35_h2",
+  "hook": true,
+  "perso": true,
+  "w": 704,
+  "h": 1280,
+  "steps": 20,
+  "cfg": 5.0,
+  "prompt": "The scent curls fade into small dots., big lively motion, quick lively motion at normal speed (not slow motion) with a little overshoot. Camera almost still, very slow push-in. Only objects, no characters: exactly the shapes already drawn, nothing turns into a person. Flat 2D motion-design animation, same colours and same background in every frame."
+ },
+ "tcs35_01a": {
+  "image": "images/hfk2/tcs35_01a.jpg",
+  "prompt": "She sprays the perfume and smiles, quick lively motion at normal speed (not slow motion) with a little overshoot. Static camera. Exactly 1 character, the same as in the image; nobody enters or leaves the frame. Mouths stay closed, eyes keep their simple cartoon shape. Flat 2D motion-design animation, same colours and same background in every frame.",
+  "perso": true,
+  "w": 704,
+  "h": 1280,
+  "steps": 20,
+  "cfg": 5.0
+ },
+ "tcs35_01b": {
+  "image": "images/hfk2/tcs35_01b.jpg",
+  "prompt": "She sniffs her wrist and frowns, quick lively motion at normal speed (not slow motion) with a little overshoot. Camera almost still, very slow push-in. Exactly 1 character, the same as in the image; nobody enters or leaves the frame. Mouths stay closed, eyes keep their simple cartoon shape. Flat 2D motion-design animation, same colours and same background in every frame.",
+  "perso": false
+ },
+ "tcs35_02a": {
+  "image": "images/hfk2/tcs35_02a.jpg",
+  "prompt": "The brain mascot yawns and the curl fades, quick lively motion at normal speed (not slow motion) with a little overshoot. Camera almost still, very slow push-in. Exactly 1 character, the same as in the image; nobody enters or leaves the frame. Mouths stay closed, eyes keep their simple cartoon shape. Flat 2D motion-design animation, same colours and same background in every frame.",
+  "perso": true
+ },
+ "tcs35_03a": {
+  "image": "images/hfk2/tcs35_03a.jpg",
+  "prompt": "The small dots at the top of the nose sparkle one after another, quick lively motion at normal speed (not slow motion) with a little overshoot. Static camera. Exactly 1 character, the same as in the image; nobody enters or leaves the frame. Mouths stay closed, eyes keep their simple cartoon shape. Flat 2D motion-design animation, same colours and same background in every frame.",
+  "perso": true,
+  "w": 704,
+  "h": 1280,
+  "steps": 20,
+  "cfg": 5.0
+ },
+ "tcs35_04a": {
+  "image": "images/hfk2/tcs35_04a.jpg",
+  "prompt": "The sensors light up one row after another, quick lively motion at normal speed (not slow motion) with a little overshoot. Camera almost still, very slow push-in. Only objects, no characters: exactly the shapes already drawn, nothing turns into a person. Flat 2D motion-design animation, same colours and same background in every frame.",
+  "perso": false
+ },
+ "tcs35_05a": {
+  "image": "images/hfk2/tcs35_05a.jpg",
+  "prompt": "The sensors dim one by one, quick lively motion at normal speed (not slow motion) with a little overshoot. Camera almost still, very slow push-in. Only objects, no characters: exactly the shapes already drawn, nothing turns into a person. Flat 2D motion-design animation, same colours and same background in every frame.",
+  "perso": false
+ },
+ "tcs35_06a": {
+  "image": "images/hfk2/tcs35_06a.jpg",
+  "prompt": "The clock hand ticks and the brain mascot stays relaxed, quick lively motion at normal speed (not slow motion) with a little overshoot. Camera almost still, very slow push-in. Exactly 1 character, the same as in the image; nobody enters or leaves the frame. Mouths stay closed, eyes keep their simple cartoon shape. Flat 2D motion-design animation, same colours and same background in every frame.",
+  "perso": true
+ },
+ "tcs35_07a": {
+  "image": "images/hfk2/tcs35_07a.jpg",
+  "prompt": "The red light flashes and the brain mascot jumps, quick lively motion at normal speed (not slow motion) with a little overshoot. Camera almost still, very slow push-in. Exactly 1 character, the same as in the image; nobody enters or leaves the frame. Mouths stay closed, eyes keep their simple cartoon shape. Flat 2D motion-design animation, same colours and same background in every frame.",
+  "perso": true
+ },
+ "tcs35_08a": {
+  "image": "images/hfk2/tcs35_08a.jpg",
+  "prompt": "She walks out through the doorway, quick lively motion at normal speed (not slow motion) with a little overshoot. Static camera. Exactly 1 character, the same as in the image; nobody enters or leaves the frame. Mouths stay closed, eyes keep their simple cartoon shape. Flat 2D motion-design animation, same colours and same background in every frame.",
+  "perso": true,
+  "w": 704,
+  "h": 1280,
+  "steps": 20,
+  "cfg": 5.0
+ },
+ "tcs35_09a": {
+  "image": "images/hfk2/tcs35_09a.jpg",
+  "prompt": "She sprays again and the fox pinches its nose, quick lively motion at normal speed (not slow motion) with a little overshoot. Static camera. Exactly 2 characters, the same as in the image; nobody enters or leaves the frame. Mouths stay closed, eyes keep their simple cartoon shape. Flat 2D motion-design animation, same colours and same background in every frame.",
+  "perso": true,
+  "w": 704,
+  "h": 1280,
+  "steps": 20,
+  "cfg": 5.0
+ },
+ "tcs36_hA": {
+  "image": "images/hfk2/tcs36_hA.jpg",
+  "src": "ref_TCS36H",
+  "hook": true,
+  "perso": true,
+  "w": 704,
+  "h": 1280,
+  "steps": 20,
+  "cfg": 5.0,
+  "prompt": "The heart beats with speed lines., big lively motion, quick lively motion at normal speed (not slow motion) with a little overshoot. Camera almost still, very slow push-in. Only objects, no characters: exactly the shapes already drawn, nothing turns into a person. Flat 2D motion-design animation, same colours and same background in every frame."
+ },
+ "tcs36_hB": {
+  "image": "images/hfk2/tcs36_hB.jpg",
+  "src": "tcs36_h2",
+  "hook": true,
+  "perso": true,
+  "w": 704,
+  "h": 1280,
+  "steps": 20,
+  "cfg": 5.0,
+  "prompt": "Light waves pulse out of the heart., big lively motion, quick lively motion at normal speed (not slow motion) with a little overshoot. Camera almost still, very slow push-in. Only objects, no characters: exactly the shapes already drawn, nothing turns into a person. Flat 2D motion-design animation, same colours and same background in every frame."
+ },
+ "tcs36_01a": {
+  "image": "images/hfk2/tcs36_01a.jpg",
+  "prompt": "The man runs fast with big strides, quick lively motion at normal speed (not slow motion) with a little overshoot. Static camera. Exactly 1 character, the same as in the image; nobody enters or leaves the frame. Mouths stay closed, eyes keep their simple cartoon shape. Flat 2D motion-design animation, same colours and same background in every frame.",
+  "perso": true,
+  "w": 704,
+  "h": 1280,
+  "steps": 20,
+  "cfg": 5.0
+ },
+ "tcs36_02a": {
+  "image": "images/hfk2/tcs36_02a.jpg",
+  "prompt": "The leg muscles glow brighter, quick lively motion at normal speed (not slow motion) with a little overshoot. Static camera. Exactly 1 character, the same as in the image; nobody enters or leaves the frame. Mouths stay closed, eyes keep their simple cartoon shape. Flat 2D motion-design animation, same colours and same background in every frame.",
+  "perso": true,
+  "w": 704,
+  "h": 1280,
+  "steps": 20,
+  "cfg": 5.0
+ },
+ "tcs36_03a": {
+  "image": "images/hfk2/tcs36_03a.jpg",
+  "prompt": "The red blood cell mascot carries the bubbles forward, quick lively motion at normal speed (not slow motion) with a little overshoot. Camera almost still, very slow push-in. Exactly 1 character, the same as in the image; nobody enters or leaves the frame. Mouths stay closed, eyes keep their simple cartoon shape. Flat 2D motion-design animation, same colours and same background in every frame.",
+  "perso": true
+ },
+ "tcs36_04a": {
+  "image": "images/hfk2/tcs36_04a.jpg",
+  "prompt": "The heart mascot beats slowly, quick lively motion at normal speed (not slow motion) with a little overshoot. Camera almost still, very slow push-in. Exactly 1 character, the same as in the image; nobody enters or leaves the frame. Mouths stay closed, eyes keep their simple cartoon shape. Flat 2D motion-design animation, same colours and same background in every frame.",
+  "perso": true
+ },
+ "tcs36_05a": {
+  "image": "images/hfk2/tcs36_05a.jpg",
+  "prompt": "The heart mascot beats hard and fast, quick lively motion at normal speed (not slow motion) with a little overshoot. Camera almost still, very slow push-in. Exactly 1 character, the same as in the image; nobody enters or leaves the frame. Mouths stay closed, eyes keep their simple cartoon shape. Flat 2D motion-design animation, same colours and same background in every frame.",
+  "perso": false
+ },
+ "tcs36_06a": {
+  "image": "images/hfk2/tcs36_06a.jpg",
+  "prompt": "The heartbeat line peaks faster and faster, quick lively motion at normal speed (not slow motion) with a little overshoot. Camera almost still, very slow push-in. Only objects, no characters: exactly the shapes already drawn, nothing turns into a person. Flat 2D motion-design animation, same colours and same background in every frame.",
+  "perso": false
+ },
+ "tcs36_07a": {
+  "image": "images/hfk2/tcs36_07a.jpg",
+  "prompt": "The lungs swell and shrink quickly, quick lively motion at normal speed (not slow motion) with a little overshoot. Static camera. Exactly 1 character, the same as in the image; nobody enters or leaves the frame. Mouths stay closed, eyes keep their simple cartoon shape. Flat 2D motion-design animation, same colours and same background in every frame.",
+  "perso": true,
+  "w": 704,
+  "h": 1280,
+  "steps": 20,
+  "cfg": 5.0
+ },
+ "tcs36_08a": {
+  "image": "images/hfk2/tcs36_08a.jpg",
+  "prompt": "He breathes slowly and straightens up, quick lively motion at normal speed (not slow motion) with a little overshoot. Static camera. Exactly 1 character, the same as in the image; nobody enters or leaves the frame. Mouths stay closed, eyes keep their simple cartoon shape. Flat 2D motion-design animation, same colours and same background in every frame.",
+  "perso": true,
+  "w": 704,
+  "h": 1280,
+  "steps": 20,
+  "cfg": 5.0
+ },
+ "tcs36_09a": {
+  "image": "images/hfk2/tcs36_09a.jpg",
+  "prompt": "The bus drives away and the fox pats his back, quick lively motion at normal speed (not slow motion) with a little overshoot. Static camera. Exactly 2 characters, the same as in the image; nobody enters or leaves the frame. Mouths stay closed, eyes keep their simple cartoon shape. Flat 2D motion-design animation, same colours and same background in every frame.",
+  "perso": true,
+  "w": 704,
+  "h": 1280,
+  "steps": 20,
+  "cfg": 5.0
+ }
+}

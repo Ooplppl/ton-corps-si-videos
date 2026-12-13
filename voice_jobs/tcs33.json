@@ -1,0 +1,18 @@
+{
+ "voice": "fr-FR-RemyMultilingualNeural",
+ "rate": "-2%",
+ "engine": "gemini",
+ "gvoice": "Puck",
+ "lines": [
+  "Pourquoi tu baves devant un bon plat ?",
+  "Une pizza sort du four, l'odeur arrive, et ta bouche se remplit de salive avant même que tu touches à quoi que ce soit.",
+  "C'est ton cerveau qui prend de l'avance. Il voit, il sent, et il lance la digestion tout de suite.",
+  "Il envoie un message à tes glandes à salive, trois paires cachées sous ta langue et près de tes oreilles.",
+  "En temps normal, elles fabriquent environ un litre de salive par jour, sans que tu y penses.",
+  "La salive mouille la nourriture pour qu'elle glisse, et elle contient déjà de quoi commencer à découper l'amidon du pain et des pâtes.",
+  "Ton estomac se prépare aussi : il commence à produire son acide avant que la première bouchée arrive.",
+  "Le cerveau apprend vite. Un savant russe avait remarqué que ses chiens bavaient dès qu'ils entendaient le pas de la personne qui les nourrissait.",
+  "Chez toi, ça peut être le bruit du micro-ondes ou juste le mot frites.",
+  "Voilà, tu viens de lire le mot frites. Vérifie ta bouche."
+ ]
+}

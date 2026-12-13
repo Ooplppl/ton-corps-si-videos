@@ -1,0 +1,18 @@
+{
+ "voice": "fr-FR-RemyMultilingualNeural",
+ "rate": "-2%",
+ "engine": "gemini",
+ "gvoice": "Puck",
+ "lines": [
+  "Pourquoi tu ne sens plus ton parfum ?",
+  "Le matin, tu mets du parfum, ça sent super bon. Une heure après, tu ne sens plus rien, alors que les autres le sentent très bien.",
+  "Ton parfum est toujours là. Ton nez a juste décidé qu'il ne valait plus la peine d'en parler.",
+  "Tout en haut de ton nez, des millions de petits capteurs attrapent les odeurs qui passent dans l'air.",
+  "Il en existe environ quatre cents sortes, chacune réglée pour reconnaître certaines formes d'odeurs.",
+  "Quand une odeur arrive et ne change plus, les capteurs envoient des messages de plus en plus faibles.",
+  "Ton cerveau fait le reste : il range cette odeur dans la case bruit de fond, comme le tic-tac d'une horloge que tu n'entends plus.",
+  "Ça laisse ton nez libre pour les odeurs nouvelles, comme de la fumée ou un plat qui brûle.",
+  "Pour sentir ton parfum à nouveau, sors de la pièce quelques minutes, puis reviens : tes capteurs auront repris des forces.",
+  "Et si tu en remets parce que tu ne le sens plus, tes collègues, eux, le sentent deux fois."
+ ]
+}

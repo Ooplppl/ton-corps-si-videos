@@ -29,3 +29,8 @@
 - 20261212 tcs29 : les mains moites quand on stresse (mode alerte, glandes à sueur)
 - 20261212 tcs30 : pourquoi les cheveux deviennent blancs (mélanine, cellules de la racine)
 - 20261212 tcs31 : les oreilles qui sifflent après un bruit fort (cellules ciliées de la cochlée)
+- 20261213 tcs32 : pourquoi les doigts craquent (bulle de gaz dans l'articulation)
+- 20261213 tcs33 : saliver devant un bon plat (phase céphalique, glandes salivaires)
+- 20261213 tcs34 : la soif après un repas salé (sel dans le sang, cellules, hypothalamus)
+- 20261213 tcs35 : ne plus sentir son propre parfum (adaptation de l'odorat)
+- 20261213 tcs36 : le cœur qui bat vite quand on court (oxygène, muscles)

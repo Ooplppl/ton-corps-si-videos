@@ -1,0 +1,581 @@
+[
+ {
+  "sujet": "pourquoi les doigts craquent (bulle de gaz dans l'articulation)",
+  "titre": "Pourquoi tes doigts craquent ?",
+  "hero": "C3",
+  "hook_style": "k",
+  "description": "Ce petit crac vient d'une bulle de gaz qui se forme dans ton articulation. Et non, ça ne donne pas d'arthrose. #corpshumain #science #shorts #articulations",
+  "voice": [
+   "Pourquoi tes doigts craquent ?",
+   "Tu tires sur ton doigt, et crac. Tes potes grimacent, toi tu trouves ça plutôt satisfaisant.",
+   "Entre deux os de ton doigt, il y a une petite poche remplie d'un liquide épais qui sert d'huile.",
+   "Quand tu tires sur l'articulation, la poche s'agrandit d'un coup et la pression baisse à l'intérieur.",
+   "Le gaz qui était dissous dans le liquide forme alors une bulle en une fraction de seconde. C'est elle qui fait le bruit.",
+   "Des chercheurs l'ont filmé dans un scanner en 2015 : on voit la bulle apparaître au moment du crac.",
+   "Ensuite, il faut à peu près vingt minutes pour que le gaz se dissolve à nouveau. Avant ça, le même doigt ne craque plus.",
+   "Et l'arthrose ? Un médecin américain a fait craquer les doigts d'une seule main pendant soixante ans.",
+   "À la fin, ses deux mains étaient pareilles. Pas plus d'arthrose d'un côté que de l'autre.",
+   "Par contre, tes potes qui grimacent, eux, n'ont pas changé d'avis."
+  ],
+  "hook": [
+   "A single big glowing cartoon hand with one finger bent, small yellow crack lines next to the knuckle. Centered on a near-black deep navy starry background with a soft round glow behind it, nothing else in the frame, the subject big and clear, empty space at the top third for a title.",
+   "The same near-black deep navy starry background as the first reference image: the same glowing cartoon hand with a big round glowing bubble popping out of the knuckle. Centered on a near-black deep navy starry background with a soft round glow behind it, nothing else in the frame, the subject big and clear, empty space at the top third for a title."
+  ],
+  "hook_motion": [
+   "The finger bends and the crack lines flash.",
+   "The bubble pops out of the knuckle."
+  ],
+  "L": [
+   [
+    [
+     "{BOY} pulling on one of his fingers with a small proud smile, small yellow crack lines next to his hand, deep navy background with a soft glow behind him.",
+     "Crac !",
+     "The boy pulls his finger and the crack lines flash."
+    ]
+   ],
+   [
+    [
+     "Cutaway of a finger joint: two rounded bones with a small pouch of glowing blue liquid between them, deep navy background with a soft glow.",
+     "Le liquide",
+     "The blue liquid between the bones shimmers."
+    ]
+   ],
+   [
+    [
+     "SAME: the two bones move apart a little and the pouch of blue liquid stretches bigger.",
+     "1 On tire",
+     "The bones slide apart and the pouch stretches."
+    ]
+   ],
+   [
+    [
+     "SAME: a big round white glowing bubble appears in the middle of the blue liquid.",
+     "2 La bulle",
+     "The bubble pops into existence and wobbles."
+    ]
+   ],
+   [
+    [
+     "A simple glowing scanner ring with a finger inside it and a small white bubble shining in the joint, deep navy background.",
+     "Filmé !",
+     "The scanner ring glows and the bubble flashes."
+    ]
+   ],
+   [
+    [
+     "A big simple glowing clock face with a small blue droplet next to it, deep navy background.",
+     null,
+     "The clock hand turns quickly around once."
+    ]
+   ],
+   [
+    [
+     "Two big glowing cartoon hands side by side, palms down, one with small crack lines on its knuckles, deep navy background.",
+     "60 ans plus tard",
+     "The crack lines flash on one hand while the other stays still."
+    ],
+    [
+     "SAME: a big green check mark appears above both hands.",
+     "Pareilles",
+     "The green check mark pops above the hands."
+    ]
+   ],
+   [
+    [
+     "{BOY} cracking his fingers with a satisfied face while {FOX} covers its ears and grimaces, soft lavender gradient background.",
+     null,
+     "The boy cracks his fingers and the fox winces."
+    ]
+   ]
+  ]
+ },
+ {
+  "sujet": "saliver devant un bon plat (phase céphalique, glandes salivaires)",
+  "titre": "Pourquoi tu baves devant un bon plat ?",
+  "hero": "C5",
+  "hook_style": "k",
+  "description": "Ta bouche se remplit de salive avant même la première bouchée : ton cerveau prépare la digestion à l'avance. #corpshumain #science #shorts #nourriture",
+  "voice": [
+   "Pourquoi tu baves devant un bon plat ?",
+   "Une pizza sort du four, l'odeur arrive, et ta bouche se remplit de salive avant même que tu touches à quoi que ce soit.",
+   "C'est ton cerveau qui prend de l'avance. Il voit, il sent, et il lance la digestion tout de suite.",
+   "Il envoie un message à tes glandes à salive, trois paires cachées sous ta langue et près de tes oreilles.",
+   "En temps normal, elles fabriquent environ un litre de salive par jour, sans que tu y penses.",
+   "La salive mouille la nourriture pour qu'elle glisse, et elle contient déjà de quoi commencer à découper l'amidon du pain et des pâtes.",
+   "Ton estomac se prépare aussi : il commence à produire son acide avant que la première bouchée arrive.",
+   "Le cerveau apprend vite. Un savant russe avait remarqué que ses chiens bavaient dès qu'ils entendaient le pas de la personne qui les nourrissait.",
+   "Chez toi, ça peut être le bruit du micro-ondes ou juste le mot frites.",
+   "Voilà, tu viens de lire le mot frites. Vérifie ta bouche."
+  ],
+  "hook": [
+   "A single big glowing slice of pizza with soft steam curls above it. Centered on a near-black deep navy starry background with a soft round glow behind it, nothing else in the frame, the subject big and clear, empty space at the top third for a title.",
+   "The same near-black deep navy starry background as the first reference image: the same glowing slice of pizza with a few big shiny blue drops falling around it. Centered on a near-black deep navy starry background with a soft round glow behind it, nothing else in the frame, the subject big and clear, empty space at the top third for a title."
+  ],
+  "hook_motion": [
+   "The steam curls rise above the pizza.",
+   "The blue drops fall around the pizza."
+  ],
+  "L": [
+   [
+    [
+     "{BOY} sitting at a small table looking at a pizza with big hungry eyes, soft steam above the pizza, deep navy background with a soft glow.",
+     "Miam",
+     "The toddler leans toward the pizza and his eyes widen."
+    ]
+   ],
+   [
+    [
+     "{BRAIN} looking at a small pizza icon and a nose icon, deep navy background with a soft glow.",
+     "Il prend de l'avance",
+     "The brain mascot nods and the icons glow."
+    ]
+   ],
+   [
+    [
+     "Side view of {BOY}'s head as a soft translucent silhouette, three pairs of small glowing blue glands visible under the tongue and near the ear, deep navy background.",
+     "Les glandes",
+     "The small blue glands glow one after another."
+    ]
+   ],
+   [
+    [
+     "A big glowing glass bottle filled with clear blue liquid, deep navy background with a soft glow.",
+     null,
+     "The blue liquid level rises in the bottle."
+    ]
+   ],
+   [
+    [
+     "A piece of bread with small blue drops on it, tiny scissors shapes cutting small dots off the bread, soft lavender gradient background.",
+     "1 Ça découpe",
+     "The tiny scissors snip and small dots fly off the bread."
+    ]
+   ],
+   [
+    [
+     "{STOMACH} with small green bubbles rising inside it, deep navy background with a soft glow.",
+     "2 L'estomac",
+     "The green bubbles rise inside the stomach mascot."
+    ]
+   ],
+   [
+    [
+     "A cute cartoon dog sitting with a small drop of drool, a simple door on the side, deep navy background with a soft glow.",
+     "Le pas",
+     "The dog lifts its ears and the drop wobbles."
+    ]
+   ],
+   [
+    [
+     "A simple glowing microwave with a small bell icon above it, and {BOY} looking at it with wide eyes, soft lavender gradient background.",
+     "Ding !",
+     "The bell icon shakes and the toddler leans forward."
+    ]
+   ],
+   [
+    [
+     "{BOY} smiling with puffed cheeks next to {FOX}, who looks at the viewer with a raised eyebrow, deep navy background with a soft glow.",
+     null,
+     "The toddler giggles and the fox raises an eyebrow."
+    ]
+   ]
+  ]
+ },
+ {
+  "sujet": "la soif après un repas salé (sel dans le sang, cellules, hypothalamus)",
+  "titre": "Pourquoi tu as soif après des chips ?",
+  "hero": "C2",
+  "hook_style": "k",
+  "description": "Après un paquet de chips, le sel passe dans ton sang et tire l'eau hors de tes cellules. Ton cerveau sonne l'alarme. #corpshumain #science #shorts #eau",
+  "voice": [
+   "Pourquoi tu as soif après des chips ?",
+   "Tu finis un paquet de chips, et dix minutes plus tard tu cherches une bouteille d'eau partout.",
+   "Le sel des chips passe de ton intestin dans ton sang, et ton sang devient un peu plus salé.",
+   "Tes cellules baignent dans ce sang. Quand dehors c'est plus salé que dedans, l'eau sort des cellules pour équilibrer.",
+   "Les cellules perdent de l'eau et rétrécissent un peu, comme une éponge qu'on presse.",
+   "Au fond de ton cerveau, une petite zone surveille justement ça. Ses cellules à elle rétrécissent aussi, et elle le sent tout de suite.",
+   "Il suffit que ton sang soit environ deux pour cent plus concentré pour qu'elle déclenche la soif.",
+   "En même temps, elle demande à tes reins de garder l'eau au lieu de l'envoyer vers la vessie.",
+   "Tu bois, l'eau arrive dans le sang, les cellules se regonflent et l'alarme s'arrête.",
+   "C'est pour ça que les cacahuètes salées sont gratuites dans certains endroits. La boisson, elle, est payante."
+  ],
+  "hook": [
+   "A single big glowing salt crystal shaped like a little cube. Centered on a near-black deep navy starry background with a soft round glow behind it, nothing else in the frame, the subject big and clear, empty space at the top third for a title.",
+   "The same near-black deep navy starry background as the first reference image: the same glowing salt crystal with a big blue water drop next to it, the drop shrinking. Centered on a near-black deep navy starry background with a soft round glow behind it, nothing else in the frame, the subject big and clear, empty space at the top third for a title."
+  ],
+  "hook_motion": [
+   "The salt crystal spins and glows.",
+   "The water drop shrinks next to the crystal."
+  ],
+  "L": [
+   [
+    [
+     "{BOY} holding an empty bag of chips and looking around for water, deep navy background with a soft glow behind her.",
+     "Soif !",
+     "The girl shakes the empty bag and looks around."
+    ]
+   ],
+   [
+    [
+     {
+      "bg": "A soft glowing horizontal blood vessel tube crossing the middle of the frame, deep navy background with a soft glow",
+      "items": [
+       {
+        "d": "a single small white salt crystal cube with a soft glow",
+        "a": "rain",
+        "x": 0.5,
+        "y": 0.5,
+        "s": 0.1,
+        "n": 9
+       },
+       {
+        "d": "a single round red blood cell with a soft glow",
+        "a": "drift",
+        "x": 0.3,
+        "y": 0.55,
+        "s": 0.22
+       }
+      ]
+     },
+     "Le sel",
+     ""
+    ]
+   ],
+   [
+    [
+     {
+      "bg": "Plain deep navy background with a soft round glow in the middle",
+      "items": [
+       {
+        "d": "a single big round soft pink cell with a darker pink nucleus, soft glow",
+        "a": "pulse",
+        "x": 0.5,
+        "y": 0.55,
+        "s": 0.55
+       },
+       {
+        "d": "a single small blue water drop with a soft glow",
+        "a": "out",
+        "x": 0.5,
+        "y": 0.55,
+        "s": 0.09,
+        "n": 6
+       }
+      ]
+     },
+     "L'eau sort",
+     ""
+    ]
+   ],
+   [
+    [
+     {
+      "bg": "Plain deep navy background with a soft round glow in the middle",
+      "items": [
+       {
+        "d": "a single big round soft pink cell with a darker pink nucleus, soft glow",
+        "a": "shrink",
+        "x": 0.5,
+        "y": 0.55,
+        "s": 0.55
+       }
+      ]
+     },
+     "Ça rétrécit",
+     ""
+    ]
+   ],
+   [
+    [
+     {
+      "bg": "A soft translucent glowing side view of a big head silhouette, deep navy background",
+      "items": [
+       {
+        "d": "a single small glowing orange round sensor shaped like a tiny bean",
+        "a": "pulse",
+        "x": 0.5,
+        "y": 0.5,
+        "s": 0.18
+       },
+       {
+        "d": "a single yellow alarm bell icon with a soft glow",
+        "a": "pop",
+        "x": 0.68,
+        "y": 0.36,
+        "s": 0.16
+       }
+      ]
+     },
+     "1 Le détecteur",
+     ""
+    ]
+   ],
+   [
+    [
+     {
+      "bg": "Plain deep navy background with a soft round glow in the middle",
+      "items": [
+       {
+        "d": "a single glowing vertical gauge with a blue scale and a red tip",
+        "a": "grow",
+        "x": 0.5,
+        "y": 0.58,
+        "s": 0.5
+       }
+      ]
+     },
+     null,
+     ""
+    ]
+   ],
+   [
+    [
+     {
+      "bg": "Plain soft lavender gradient background",
+      "items": [
+       {
+        "d": "a single pair of cute bean-shaped pink kidneys with a soft glow",
+        "a": "pulse",
+        "x": 0.5,
+        "y": 0.55,
+        "s": 0.45
+       },
+       {
+        "d": "a single small blue water drop with a soft glow",
+        "a": "in",
+        "x": 0.5,
+        "y": 0.55,
+        "s": 0.09,
+        "n": 6
+       }
+      ]
+     },
+     "2 Les reins",
+     ""
+    ]
+   ],
+   [
+    [
+     {
+      "bg": "Plain deep navy background with a soft round glow in the middle",
+      "items": [
+       {
+        "d": "a single big round soft pink cell with a darker pink nucleus, soft glow",
+        "a": "swell",
+        "x": 0.5,
+        "y": 0.55,
+        "s": 0.55
+       },
+       {
+        "d": "a single small blue water drop with a soft glow",
+        "a": "in",
+        "x": 0.5,
+        "y": 0.55,
+        "s": 0.09,
+        "n": 6
+       }
+      ]
+     },
+     "On boit",
+     ""
+    ]
+   ],
+   [
+    [
+     "{BOY} drinking from a big water bottle next to {FOX}, who holds a small bowl of salty peanuts with a sly smile, soft sky blue gradient background.",
+     null,
+     "The girl drinks and the fox pushes the peanuts closer."
+    ]
+   ]
+  ]
+ },
+ {
+  "sujet": "ne plus sentir son propre parfum (adaptation de l'odorat)",
+  "titre": "Pourquoi tu ne sens plus ton parfum ?",
+  "hero": "C1",
+  "hook_style": "k",
+  "description": "Au bout de quelques minutes, ton nez arrête de signaler une odeur qui ne change pas. Le parfum est toujours là, tes capteurs se reposent. #corpshumain #science #shorts #odorat",
+  "voice": [
+   "Pourquoi tu ne sens plus ton parfum ?",
+   "Le matin, tu mets du parfum, ça sent super bon. Une heure après, tu ne sens plus rien, alors que les autres le sentent très bien.",
+   "Ton parfum est toujours là. Ton nez a juste décidé qu'il ne valait plus la peine d'en parler.",
+   "Tout en haut de ton nez, des millions de petits capteurs attrapent les odeurs qui passent dans l'air.",
+   "Il en existe environ quatre cents sortes, chacune réglée pour reconnaître certaines formes d'odeurs.",
+   "Quand une odeur arrive et ne change plus, les capteurs envoient des messages de plus en plus faibles.",
+   "Ton cerveau fait le reste : il range cette odeur dans la case bruit de fond, comme le tic-tac d'une horloge que tu n'entends plus.",
+   "Ça laisse ton nez libre pour les odeurs nouvelles, comme de la fumée ou un plat qui brûle.",
+   "Pour sentir ton parfum à nouveau, sors de la pièce quelques minutes, puis reviens : tes capteurs auront repris des forces.",
+   "Et si tu en remets parce que tu ne le sens plus, tes collègues, eux, le sentent deux fois."
+  ],
+  "hook": [
+   "A single big glowing perfume bottle with soft pink scent curls rising from it. Centered on a near-black deep navy starry background with a soft round glow behind it, nothing else in the frame, the subject big and clear, empty space at the top third for a title.",
+   "The same near-black deep navy starry background as the first reference image: the same glowing perfume bottle, the scent curls fading away into small dots. Centered on a near-black deep navy starry background with a soft round glow behind it, nothing else in the frame, the subject big and clear, empty space at the top third for a title."
+  ],
+  "hook_motion": [
+   "The scent curls rise from the bottle.",
+   "The scent curls fade into small dots."
+  ],
+  "L": [
+   [
+    [
+     "{BOY} spraying perfume on her wrist with a happy face, soft pink scent curls around her, deep navy background with a soft glow behind her.",
+     "Le matin",
+     "She sprays the perfume and smiles."
+    ],
+    [
+     "SAME: the woman now sniffs her wrist with a puzzled face, the pink scent curls are still there around her.",
+     "Une heure après",
+     "She sniffs her wrist and frowns."
+    ]
+   ],
+   [
+    [
+     "{BRAIN} yawning, a small pink scent curl next to it fading, deep navy background with a soft glow.",
+     "Plus la peine",
+     "The brain mascot yawns and the curl fades."
+    ]
+   ],
+   [
+    [
+     "Side view of {BOY}'s head as a soft translucent silhouette, many small glowing dots at the top of the nose, deep navy background.",
+     "1 Les capteurs",
+     "The small dots at the top of the nose sparkle one after another."
+    ]
+   ],
+   [
+    [
+     "Many small glowing round sensors in different colours lined up in rows, each with a different small shape slot, deep navy background with a soft glow.",
+     null,
+     "The sensors light up one row after another."
+    ]
+   ],
+   [
+    [
+     "SAME: the glowing sensors become dim one by one.",
+     "2 Ça baisse",
+     "The sensors dim one by one."
+    ]
+   ],
+   [
+    [
+     "A simple glowing wall clock and {BRAIN} next to it with closed eyes, soft lavender gradient background.",
+     "Bruit de fond",
+     "The clock hand ticks and the brain mascot stays relaxed."
+    ]
+   ],
+   [
+    [
+     "{BRAIN} wide awake with a small grey smoke curl next to it and a red alert light on top, deep navy background with a soft glow.",
+     "Nouveau !",
+     "The red light flashes and the brain mascot jumps."
+    ]
+   ],
+   [
+    [
+     "{BOY} stepping out through a simple glowing doorway, soft sky blue gradient background.",
+     "Sors un peu",
+     "She walks out through the doorway."
+    ]
+   ],
+   [
+    [
+     "{BOY} at a desk with a perfume bottle, {FOX} next to her pinching its nose, soft lavender gradient background.",
+     null,
+     "She sprays again and the fox pinches its nose."
+    ]
+   ]
+  ]
+ },
+ {
+  "sujet": "le cœur qui bat vite quand on court (oxygène, muscles)",
+  "titre": "Pourquoi ton cœur bat vite quand tu cours ?",
+  "hero": "C4",
+  "hook_style": "k",
+  "description": "Tes muscles réclament de l'oxygène, alors ton cœur passe d'environ 5 à plus de 20 litres de sang par minute. #corpshumain #science #shorts #sport",
+  "voice": [
+   "Pourquoi ton cœur bat vite quand tu cours ?",
+   "Tu pars en courant pour attraper le bus, et au bout de quelques secondes ton cœur tape fort dans ta poitrine.",
+   "Tes muscles de jambes viennent de se mettre au travail, et pour bouger ils brûlent du sucre avec de l'oxygène.",
+   "Cet oxygène, c'est ton sang qui le transporte, accroché aux globules rouges.",
+   "Au repos, ton cœur envoie environ cinq litres de sang par minute dans tout le corps.",
+   "Pendant un sprint, il peut monter à plus de vingt litres par minute chez une personne entraînée.",
+   "Pour y arriver, il bat plus vite et plus fort. Il passe d'environ soixante-dix battements par minute à parfois plus de cent quatre-vingts.",
+   "Tes poumons suivent : tu respires plus vite pour faire entrer plus d'oxygène dans le sang.",
+   "Quand tu t'arrêtes, tout redescend doucement. Plus tu t'entraînes, plus ton cœur revient vite au calme.",
+   "Et le bus ? Il est parti. Mais ton cœur a fait du très bon travail."
+  ],
+  "hook": [
+   "A single big glowing red cartoon heart with small speed lines around it. Centered on a near-black deep navy starry background with a soft round glow behind it, nothing else in the frame, the subject big and clear, empty space at the top third for a title.",
+   "The same near-black deep navy starry background as the first reference image: the same glowing red heart beating with big round light waves around it. Centered on a near-black deep navy starry background with a soft round glow behind it, nothing else in the frame, the subject big and clear, empty space at the top third for a title."
+  ],
+  "hook_motion": [
+   "The heart beats with speed lines.",
+   "Light waves pulse out of the heart."
+  ],
+  "L": [
+   [
+    [
+     "{BOY} running fast toward a simple glowing bus shape, deep navy background with a soft glow.",
+     "Le bus !",
+     "The man runs fast with big strides."
+    ]
+   ],
+   [
+    [
+     "{BOY} seen as a soft translucent glowing silhouette in a running pose, his leg muscles glowing orange, deep navy background.",
+     "Les muscles",
+     "The leg muscles glow brighter."
+    ]
+   ],
+   [
+    [
+     "{RBC} carrying small blue oxygen bubbles, deep navy background with a soft glow.",
+     "L'oxygène",
+     "The red blood cell mascot carries the bubbles forward."
+    ]
+   ],
+   [
+    [
+     "{HEART} calm next to a big glowing bottle with a level mark, deep navy background with a soft glow.",
+     null,
+     "The heart mascot beats slowly."
+    ]
+   ],
+   [
+    [
+     "SAME: the heart mascot is now beating hard with motion lines and the bottle is much bigger and full.",
+     null,
+     "The heart mascot beats hard and fast."
+    ]
+   ],
+   [
+    [
+     "A big glowing heartbeat line going across the frame, deep navy background.",
+     null,
+     "The heartbeat line peaks faster and faster."
+    ]
+   ],
+   [
+    [
+     "{BOY} seen as a soft translucent glowing silhouette, two big pink lungs glowing in his chest, deep navy background.",
+     "Les poumons",
+     "The lungs swell and shrink quickly."
+    ]
+   ],
+   [
+    [
+     "{BOY} standing with his hands on his knees, catching his breath, soft lavender gradient background.",
+     "On redescend",
+     "He breathes slowly and straightens up."
+    ]
+   ],
+   [
+    [
+     "{BOY} standing at a bus stop as a simple bus drives away, {FOX} patting his back, deep navy background with a soft glow.",
+     null,
+     "The bus drives away and the fox pats his back."
+    ]
+   ]
+  ]
+ }
+]
