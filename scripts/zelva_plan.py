@@ -16,6 +16,7 @@ CHARS = {
  'WIFE': "A woman in her early thirties from 1984: curly brown shoulder-length hair, warm face, pink cardigan over a cream blouse, blue jeans.",
 }
 LAB = "A 1984 hospital research lab at night: wooden benches, a brass microscope, glass bottles and petri dishes, a green-shaded desk lamp, tall window with a navy night sky."
+# 13/12 : plus de clé de style en référence : Agnes recopiait sa composition (le médecin au labo) sur tous les plans
 # (n°, phrase(s) dite(s), image Agnes, références, action Wan avec la caméra)
 SHOTS = [
  ("Il avale un verre rempli de bactéries. Exprès.", "Extreme close-up of {BARRY} drinking a glass of cloudy green liquid in one go, tiny green spiral bacteria swimming in the glass, eyes squeezed shut, warm lamp light from the side, navy lab behind.", ['BARRY', '@loc_lab'],
@@ -72,7 +73,7 @@ if mode == 'plan':
     for i, (say, img, refs, act) in enumerate(SHOTS, 1):
         take = ' Keep the characters exactly as drawn in their character sheets (reference images); they are sheets, not frames: use only their look.' if any(not r.startswith('@') for r in refs) else ''
         im[f'zv_{i:02d}'] = {'prompt': sub(img) + take + ' ' + LOOK, 'refs': refs}
-    J = {"engine": "agnes", "size": [768, 1344], "style": "", "img_ver": "n1", "pause": 20, "style_key": KEY, "style_key_path": "images/tcszv/key.jpg",
+    J = {"engine": "agnes", "size": [768, 1344], "style": "", "img_ver": "n1", "pause": 20,
          "chars": {k: v + SHEET + ' ' + LOOK for k, v in CHARS.items()}, "images": im}
     json.dump(J, open('prompts/tcszv.json', 'w'), indent=1, ensure_ascii=False)
     json.dump([{'n': f'zv_{i:02d}', 'say': s} for i, (s, *_ ) in enumerate(SHOTS, 1)], open('plans/zelva_zv1.json', 'w'), indent=1, ensure_ascii=False)
