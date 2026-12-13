@@ -150,7 +150,7 @@
  },
  "tcs33_09a": {
   "image": "images/hfk2/tcs33_09a.jpg",
-  "prompt": "The toddler giggles and the fox raises an eyebrow, quick lively motion at normal speed (not slow motion) with a little overshoot. Static camera. Exactly 2 characters, the same as in the image; nobody enters or leaves the frame. Mouths stay closed, eyes keep their simple cartoon shape. Flat 2D motion-design animation, same colours and same background in every frame.",
+  "prompt": "The toddler giggles and his cheeks puff, quick lively motion at normal speed (not slow motion) with a little overshoot. Static camera. Exactly 1 character, the same as in the image; nobody enters or leaves the frame. Mouths stay closed, eyes keep their simple cartoon shape. Flat 2D motion-design animation, same colours and same background in every frame.",
   "perso": true,
   "w": 704,
   "h": 1280,
