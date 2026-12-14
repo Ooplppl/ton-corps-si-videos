@@ -1,0 +1,28 @@
+{
+ "engine": "agnes",
+ "try": 4,
+ "size": [
+  768,
+  1344
+ ],
+ "style": "low poly 3D character models, blurry low resolution textures, flat baked lighting, no reflections, slightly jagged edges, little anti-aliasing, 720p 2009 PlayStation 3 game cutscene, slightly stiff video game faces, chunky polygon hair clumps. No HUD, no health bar, no mini map, no interface, no text, no subtitles, no watermark. Vertical 9:16.",
+ "chars": {
+  "yanis": "full body of Yanis, a 20-year-old French-Maghrebi young man, short curly black hair with a skin fade, thin moustache, thick eyebrows, mustard yellow puffer jacket over a grey hoodie, dark jeans, white sneakers, standing, neutral pose, facing the camera, plain gray background so the character can be reused.",
+  "mama": "full body of Mama Nadia, a plump 55-year-old North African mother, soft lavender hijab, beige knitted cardigan over a long grey dress, round face, rosy cheeks, standing, neutral pose, facing the camera, plain gray background so the character can be reused."
+ },
+ "images": {
+  "s1_salon": {
+   "refs": [
+    "yanis",
+    "mama"
+   ],
+   "prompt": "A small North African family living room in a French apartment at night: red velvet sofa, lace doily on a round wooden table, brass teapot and tea glasses, patterned rug, warm wall lamps. The same young man from the reference (same face, same mustard puffer jacket) sits on the sofa looking at the camera with a skeptical raised eyebrow, while the same mother from the reference walks in from the kitchen holding a big steaming clay tajine."
+  },
+  "s2_cite": {
+   "refs": [
+    "yanis"
+   ],
+   "prompt": "A French housing estate courtyard at sunset: tall white apartment towers, a fitness bar, a small playground, orange clouds. The same young man from the reference (same face, same mustard puffer jacket) stands in the foreground, close-up, staring at the camera with wide shocked eyes."
+  }
+ }
+}
