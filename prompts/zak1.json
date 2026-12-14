@@ -1,16 +1,13 @@
 {
  "engine": "agnes",
  "try": 4,
- "size": [768, 1344],
+ "size": [
+  768,
+  1344
+ ],
  "style": "3D animated film still, stylized semi-realistic video game cinematic character render, Unreal Engine look, soft subsurface skin shading, detailed fabric and hair strands, slightly exaggerated expressive facial features, warm cozy evening lamp light with soft shadows, shallow depth of field, vertical 9:16 composition, no text, no subtitles, no watermark",
  "images": {
   "yanis_salon": "medium close-up of an original character: Yanis, a 20-year-old French-Maghrebi young man with short curly black hair and a skin fade, thin moustache, thick eyebrows, brown eyes, wearing a mustard yellow puffer jacket over a grey hoodie, sitting on a red velvet sofa in a North African family living room with a lace doily on a small round wooden table, a brass teapot and tea glasses, patterned rug and warm wall lamps, he looks straight at the camera with a skeptical raised eyebrow",
   "mama_cuisine": "medium shot of an original character: Mama Nadia, a plump cheerful 55-year-old North African mother wearing a soft lavender hijab and a beige cardigan, round face, rosy cheeks, strong determined eyes, holding a big steaming clay tajine with both hands in a small cozy family kitchen with tiled walls, fruit basket and window at night, she smiles proudly at the camera"
- },
- "videos": {
-  "yanis_01": {
-   "image": "images/zak1/yanis_salon.jpg",
-   "prompt": "The young man raises one eyebrow even higher, slowly tilts his head, blinks once and gives a small skeptical smirk, his chest moves with natural breathing, the lamp light flickers softly. Static camera with a very slight slow push-in. Exactly 1 character, the same as in the image; nobody enters or leaves the frame. Mouth stays closed. Keep exactly the same 3D render style, face, clothes, colours and background in every frame."
-  }
  }
 }

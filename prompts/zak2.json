@@ -1,0 +1,14 @@
+{
+ "engine": "agnes",
+ "try": 4,
+ "size": [
+  768,
+  1344
+ ],
+ "style": "screenshot of a PS3-era video game cutscene (around 2010), real-time 3D game graphics, low-poly character models with chunky angular polygon hair made of a few big clumps, hand-painted diffuse textures (painted freckles, painted wrinkles, painted fabric folds), matte flat-shaded skin with no subsurface scattering, simple baked lighting, slightly stiff game-character faces with big glassy eyes, painterly stylized environment like Life is Strange or Dishonored art direction, simplified textured buildings and props, warm golden hour light, slight soft blur, 720p game capture look, NOT Pixar, NOT a modern photoreal render, vertical 9:16 composition, no text, no subtitles, no watermark",
+ "images": {
+  "yanis_salon": "medium close-up of an original character: Yanis, a 20-year-old French-Maghrebi young man with short curly black hair and a skin fade, thin moustache, thick eyebrows, brown eyes, wearing a mustard yellow puffer jacket over a grey hoodie, sitting on a red velvet sofa in a North African family living room with a lace doily on a small round wooden table, a brass teapot and tea glasses, patterned rug and warm wall lamps, he looks straight at the camera with a skeptical raised eyebrow",
+  "mama_cuisine": "medium shot of an original character: Mama Nadia, a plump cheerful 55-year-old North African mother wearing a soft lavender hijab and a beige cardigan, round face, rosy cheeks, strong determined eyes, holding a big steaming clay tajine with both hands in a small cozy family kitchen with tiled walls, fruit basket and window at night, she smiles proudly at the camera",
+  "yanis_cite": "close-up of an original character: Yanis, a 20-year-old French-Maghrebi young man with short curly black hair and a skin fade, thin moustache, thick eyebrows, wearing a mustard yellow puffer jacket over a grey hoodie, standing in a French housing estate courtyard with tall white apartment towers, a fitness bar and a playground, sunset sky with orange clouds, he stares at the camera with wide shocked eyes"
+ }
+}
