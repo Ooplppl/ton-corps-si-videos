@@ -1,0 +1,36 @@
+{
+ "engine": "agnes",
+ "try": 4,
+ "size": [
+  768,
+  1344
+ ],
+ "style": "STYLE REFERENCE: the last reference image shows ONLY the rendering style to reproduce exactly - same 3D game cutscene look, same shading, same skin and hair rendering, same warm painted lighting and colours. Do NOT copy the people in that style image (no red hair, no denim jacket, not that old woman's face); draw only the characters described here and in the other reference images. Seventh-generation console in-engine cutscene, around 2009-2011, Unreal Engine 3 era: mid-poly character models, hair made of chunky solid polygon clumps (hair cards, not strands), hand-painted low-resolution skin textures with painted freckles and pores, simple baked lighting with soft vertex shading, no subsurface scattering, slightly stiff game faces with big expressive glassy eyes and strong exaggerated expressions, painterly simplified environments, warm golden-hour colours, slight soft blur, 720p. Not Pixar, not modern photoreal. No HUD, no health bar, no mini map, no interface, no text, no subtitles, no watermark. Vertical 9:16.",
+ "style_key": "unused",
+ "style_key_path": "images/_stylezak/key.jpg",
+ "chars": {
+  "yanis": "full body of Yanis, a 20-year-old French-Maghrebi young man, short curly black hair with a skin fade, thin moustache, thick eyebrows, mustard yellow puffer jacket over a grey hoodie, dark jeans, white sneakers, standing, relaxed pose, facing the camera, plain gray background.",
+  "mama": "full body of Mama Nadia, a plump 55-year-old North African mother, soft lavender hijab, beige knitted cardigan over a long grey dress, round face, rosy cheeks, standing, hands on her hips, facing the camera, plain gray background."
+ },
+ "images": {
+  "s1_salon": {
+   "refs": [
+    "yanis",
+    "mama"
+   ],
+   "prompt": "Small North African family living room in a French apartment at night: red velvet sofa, lace doily on a round wooden table, brass teapot and tea glasses, patterned rug, warm wall lamps. The young man from the reference sits on the sofa with a skeptical raised eyebrow; the mother from the reference walks in from the kitchen holding a big steaming clay tajine, proud smile."
+  },
+  "s2_cite": {
+   "refs": [
+    "yanis"
+   ],
+   "prompt": "French housing estate courtyard at sunset: tall white apartment towers, fitness bars, small playground, orange clouds. Close-up of the young man from the reference staring at the camera with wide shocked eyes, mouth half open."
+  },
+  "s3_mama": {
+   "refs": [
+    "mama"
+   ],
+   "prompt": "Close-up of the mother from the reference in her small tiled kitchen at night, pointing a finger at the camera with an angry determined face, a pot steaming behind her."
+  }
+ }
+}
