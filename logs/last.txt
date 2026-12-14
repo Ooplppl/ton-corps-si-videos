@@ -1,5 +1,0 @@
-ok agnes-ref images/zak4/ref_yanis.jpg 1 2460012
-ok agnes-ref images/zak4/ref_mama.jpg 1 2981552
-ok agnes-ref images/zak4/s1_salon.jpg 3 3411565
-ok agnes-ref images/zak4/s2_cite.jpg 2 2903918
-ok agnes-ref images/zak4/s3_mama.jpg 2 3400195
