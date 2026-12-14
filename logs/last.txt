@@ -1,3 +1,4 @@
-ok agnes images/zak2/yanis_salon.jpg 1323867
-ok agnes images/zak2/mama_cuisine.jpg 1368256
-ok agnes images/zak2/yanis_cite.jpg 1427547
+ok agnes-ref images/zak3/ref_yanis.jpg 0 1042268
+ok agnes-ref images/zak3/ref_mama.jpg 0 1010281
+ok agnes-ref images/zak3/s1_salon.jpg 2 3032066
+ok agnes-ref images/zak3/s2_cite.jpg 1 3012651
