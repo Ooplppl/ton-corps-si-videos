@@ -2,3 +2,26 @@ status raw: CANNOT ACCESS KERNEL 'TKTPAS4/TCS-ZAK1' (PERMISSION 'KERNELS.GET' WA
 pending 1
 push Kernel version 1 successfully pushed.  Please check progress at https://www.kaggle.com/code/tktpas4/tcs-zak1
  
+status TKTPAS4/TCS-ZAK1 HAS STATUS "KERNELWORKERSTATUS.COMPLETE"
+ok hfk3 zak4_s1
+kernel log tail: gpu True 2 Tesla T4
+base loaded 89 s
+prompts encoded 1
+experts loaded 246 s
+lightning lora ok (2 experts) 4
+2 GPU mode (clips un par un : la version 2 clips à la fois plantait, CUDA illegal memory access)
+steps 4
+ok hfk3__zak4_s1 485 s mean 0.219
+total clips 1 485 s soit 485 s par clip
+
+ok hfk3 zak4_s1
+kernel log tail: gpu True 2 Tesla T4
+base loaded 89 s
+prompts encoded 1
+experts loaded 246 s
+lightning lora ok (2 experts) 4
+2 GPU mode (clips un par un : la version 2 clips à la fois plantait, CUDA illegal memory access)
+steps 4
+ok hfk3__zak4_s1 485 s mean 0.219
+total clips 1 485 s soit 485 s par clip
+
