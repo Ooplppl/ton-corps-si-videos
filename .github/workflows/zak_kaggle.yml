@@ -1,0 +1,32 @@
+name: zak-kaggle
+on:
+  workflow_dispatch:
+    inputs:
+      slug: {default: 'zak-wan14'}
+      part: {default: ''}
+permissions:
+  contents: write
+concurrency: {group: 'zak_kaggle_${{ inputs.slug }}', cancel-in-progress: false}
+jobs:
+  k:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: |
+          pip install -q -U kaggle six
+          git config user.email "actions@github.com"; git config user.name "kaggle-bot"
+          mkdir -p logs; python3 scripts/kaggle_run.py
+        env:
+          KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+          KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+          KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+          KAGGLE_OWNER: tktpas4
+          KAGGLE_ONLY: zak1
+          KAGGLE_SLUG: ${{ inputs.slug || 'zak-wan14' }}
+          KAGGLE_PART: ${{ inputs.part }}
+          KAGGLE_KERNEL: scripts/kaggle_kernel_w14.py
+          SKIP_WAIT: '1'
+          KAGGLE_MAX: '30'
