@@ -2249,6 +2249,10 @@
   "zv_23": {
    "image": "images/tcszv/zv_23.jpg",
    "prompt": "He raises the empty glass with a proud smile. Slow push-in. Lively motion at normal speed, not slow motion; the camera never stops moving. Exactly 1 character, the same as in the image; nobody enters or leaves the frame. Mouths stay closed. Keep exactly the 2D hand-inked cartoon look of the image: black ink outlines, flat colours, painted background, same colours and lighting in every frame."
+  },
+  "zak4_s1": {
+   "image": "images/zak4/s1_salon.jpg",
+   "prompt": "The mother walks forward and puts the steaming tajine down on the table; the young man raises one eyebrow. Slow push-in. Exactly 2 characters, the same as in the image; nobody enters or leaves the frame. Mouths stay closed. Lively motion at normal speed, not slow motion; the camera never stops moving. Keep exactly the look of the image: same style, same colours and lighting in every frame."
   }
  }
 }
