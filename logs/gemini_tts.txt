@@ -1,22 +1,35 @@
 modèles TTS : ['models/gemini-2.5-flash-preview-tts', 'models/gemini-2.5-pro-preview-tts', 'models/gemini-3.1-flash-tts-preview', 'models/gemini-3.8-flash-tts', 'models/gemini-3.8-flash-lite-tts']
-ok voices/foot/ilyes.wav models/gemini-2.5-flash-preview-tts
-Traceback (most recent call last):
-  File "/home/runner/work/ton-corps-si-videos/ton-corps-si-videos/scripts/gemini_tts.py", line 97, in <module>
-    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', out, '-b:a', '128k', out.replace('.wav', '.mp3')]); os.remove(out)
-    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/usr/lib/python3.14/subprocess.py", line 555, in run
-    with Popen(*popenargs, **kwargs) as process:
-         ~~~~~^^^^^^^^^^^^^^^^^^^^^^
-  File "/usr/lib/python3.14/subprocess.py", line 1039, in __init__
-    self._execute_child(args, executable, preexec_fn, close_fds,
-    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-                        pass_fds, cwd, env,
-                        ^^^^^^^^^^^^^^^^^^^
-    ...<5 lines>...
-                        gid, gids, uid, umask,
-                        ^^^^^^^^^^^^^^^^^^^^^^
-                        start_new_session, process_group)
-                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/usr/lib/python3.14/subprocess.py", line 1990, in _execute_child
-    raise child_exception_type(errno_num, err_msg, err_filename)
-FileNotFoundError: [Errno 2] No such file or directory: 'ffmpeg'
+ok voices/foot/yemma_fatiha.wav models/gemini-2.5-flash-preview-tts
+error: cannot pull with rebase: You have unstaged changes.
+error: Please commit or stash them.
+ok voices/foot/tonton_said.wav models/gemini-2.5-flash-preview-tts
+error: cannot pull with rebase: You have unstaged changes.
+error: Please commit or stash them.
+err Alnilam models/gemini-2.5-flash-preview-tts 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do'
+ok voices/foot/ilyes_grave_alnilam.wav models/gemini-2.5-flash-preview-tts
+error: cannot pull with rebase: You have unstaged changes.
+error: Please commit or stash them.
+ok voices/foot/ilyes_grave_iapetus.wav models/gemini-2.5-flash-preview-tts
+error: cannot pull with rebase: You have unstaged changes.
+error: Please commit or stash them.
+err Charon models/gemini-2.5-flash-preview-tts 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do'
+ok voices/foot/coach_mourad.wav models/gemini-2.5-flash-preview-tts
+error: cannot pull with rebase: You have unstaged changes.
+error: Please commit or stash them.
+err Enceladus models/gemini-2.5-flash-preview-tts 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do'
+ok voices/foot/moussa.wav models/gemini-2.5-flash-preview-tts
+error: cannot pull with rebase: You have unstaged changes.
+error: Please commit or stash them.
+ok voices/foot/ibou.wav models/gemini-2.5-flash-preview-tts
+error: cannot pull with rebase: You have unstaged changes.
+error: Please commit or stash them.
+err Zubenelgenubi models/gemini-2.5-flash-preview-tts 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do'
+ok voices/foot/kylian.wav models/gemini-2.5-flash-preview-tts
+error: cannot pull with rebase: You have unstaged changes.
+error: Please commit or stash them.
+err Orus models/gemini-2.5-flash-preview-tts 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do'
+err Orus models/gemini-2.5-flash-preview-tts 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do'
+err Orus models/gemini-2.5-flash-preview-tts 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do'
+-> modèle models/gemini-2.5-pro-preview-tts
+err Orus models/gemini-2.5-pro-preview-tts 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do'
+-> modèle models/gemini-3.8-flash-tts
