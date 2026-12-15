@@ -1,2 +1,2 @@
-ok agnes-ref images/zak6/ilyes_portrait.jpg 2 2501159
-ok agnes-ref images/zak6/ilyes_terrain.jpg 2 3037152
+ok agnes images/zak7/ilyes_portrait.jpg 1533365
+ok agnes images/zak7/ilyes_terrain.jpg 1548562
