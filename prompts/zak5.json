@@ -1,0 +1,31 @@
+{
+ "engine": "agnes",
+ "try": 4,
+ "size": [
+  768,
+  1344
+ ],
+ "style": "STYLE REFERENCE: the last reference image shows ONLY the rendering style to reproduce exactly - same 3D game cutscene look, same shading, same skin and hair rendering, same warm painted lighting and colours. Do NOT copy the people in that style image (no red hair, no denim jacket, not that old woman's face); draw only the characters described here and in the other reference images. Seventh-generation console in-engine cutscene, around 2009-2011, Unreal Engine 3 era: mid-poly character models, hair made of chunky solid polygon clumps (hair cards, not strands), hand-painted low-resolution skin textures with painted freckles and pores, simple baked lighting with soft vertex shading, no subsurface scattering, slightly stiff game faces with big expressive glassy eyes and strong exaggerated expressions, painterly simplified environments, warm golden-hour colours, slight soft blur, 720p. Not Pixar, not modern photoreal. No HUD, no health bar, no mini map, no interface, no text, no subtitles, no watermark. Vertical 9:16.",
+ "style_key": "unused",
+ "style_key_path": "images/_stylezak/key.jpg",
+ "images": {
+  "ilyes_3d": {
+   "refs": [
+    "@gemini_ilyes"
+   ],
+   "prompt": "Full body front view of the character from the FIRST reference image (Gemini design sheet): tall spiky ice-blue hair swept up like flames with a short black undercut, golden amber eyes, white sports tape across the bridge of the nose, burgundy and gold football jersey number 10 with a yellow captain armband, black shorts, one white sock up and one rolled down, orange boots, orange wristband on the left wrist. Re-create him as a real-time 3D game character, NOT a 2D drawing, NOT concept art, NOT an illustration. Standing, cocky relaxed pose, plain gray background."
+  },
+  "ilyes_closeup": {
+   "refs": [
+    "@gemini_ilyes"
+   ],
+   "prompt": "Close-up portrait of the character from the FIRST reference image (Gemini design sheet): tall spiky ice-blue hair swept up like flames with a short black undercut, golden amber eyes, white sports tape across the bridge of the nose, burgundy and gold football jersey number 10 with a yellow captain armband, black shorts, one white sock up and one rolled down, orange boots, orange wristband on the left wrist. Re-create him as a real-time 3D game character, NOT a 2D drawing, NOT concept art, NOT an illustration. Cocky grin, looking at the camera, on a worn synthetic football pitch of a Paris suburb at sunset, housing towers and a rusty fence behind."
+  },
+  "ilyes_vestiaire": {
+   "refs": [
+    "@gemini_ilyes"
+   ],
+   "prompt": "Medium shot of the character from the FIRST reference image (Gemini design sheet): tall spiky ice-blue hair swept up like flames with a short black undercut, golden amber eyes, white sports tape across the bridge of the nose, burgundy and gold football jersey number 10 with a yellow captain armband, black shorts, one white sock up and one rolled down, orange boots, orange wristband on the left wrist. Re-create him as a real-time 3D game character, NOT a 2D drawing, NOT concept art, NOT an illustration. Sitting on a bench in a shabby amateur football locker room with peeling paint and broken lockers, shocked face, mouth open, looking at the camera."
+  }
+ }
+}
