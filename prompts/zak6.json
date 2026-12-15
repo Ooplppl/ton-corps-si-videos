@@ -1,0 +1,25 @@
+{
+ "engine": "agnes",
+ "try": 4,
+ "size": [
+  768,
+  1344
+ ],
+ "style": "STYLE REFERENCE: the LAST reference image shows ONLY the rendering style to reproduce exactly. Do NOT copy that person (no orange hair, no glasses). Square Enix PS2/PS3-era pre-rendered cutscene look, like Final Fantasy X / Final Fantasy XIII character CG: semi-realistic adult proportions, realistic handsome adult male face with natural-size narrow eyes, defined cheekbones and jaw, detailed realistic skin texture, while the hair is stylized anime hair made of sharp chunky polygon spikes. Soft cinematic lighting, slightly soft focus, warm colours. NOT cartoon, NOT Pixar, NOT big cute eyes, NOT a 2D drawing. No HUD, no interface, no text, no subtitles, no watermark. Vertical 9:16.",
+ "style_key": "unused",
+ "style_key_path": "images/_stylezak2/key.jpg",
+ "images": {
+  "ilyes_portrait": {
+   "refs": [
+    "@gemini_ilyes"
+   ],
+   "prompt": "Head and shoulders portrait of the character designed in the FIRST reference image (keep only his design, not the drawing style): tall spiky ice-blue hair swept up like flames with a short black undercut, golden amber eyes, white sports tape across the bridge of the nose, burgundy and gold football jersey number 10 with a yellow captain armband, orange wristband on the left wrist; a 22-year-old man. Serious cocky look straight at the camera, plain light gray background."
+  },
+  "ilyes_terrain": {
+   "refs": [
+    "@gemini_ilyes"
+   ],
+   "prompt": "Medium close-up of the character designed in the FIRST reference image (keep only his design, not the drawing style): tall spiky ice-blue hair swept up like flames with a short black undercut, golden amber eyes, white sports tape across the bridge of the nose, burgundy and gold football jersey number 10 with a yellow captain armband, orange wristband on the left wrist; a 22-year-old man. Smirking, on a worn synthetic football pitch of a Paris suburb at sunset, housing towers and a rusty fence behind."
+  }
+ }
+}
