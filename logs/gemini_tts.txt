@@ -1,13 +1,8 @@
 modèles TTS : ['models/gemini-2.5-flash-preview-tts', 'models/gemini-2.5-pro-preview-tts', 'models/gemini-3.1-flash-tts-preview', 'models/gemini-3.8-flash-tts', 'models/gemini-3.8-flash-lite-tts']
-ok voices/foot/coach_mourad_v2.wav models/gemini-3.1-flash-tts-preview
-error: cannot pull with rebase: You have unstaged changes.
-error: Please commit or stash them.
-ok voices/foot/moussa_v2.wav models/gemini-3.1-flash-tts-preview
-error: cannot pull with rebase: You have unstaged changes.
-error: Please commit or stash them.
-ok voices/foot/kylian_v2.wav models/gemini-3.1-flash-tts-preview
-error: cannot pull with rebase: You have unstaged changes.
-error: Please commit or stash them.
-ok voices/foot/nassim.wav models/gemini-3.1-flash-tts-preview
-error: cannot pull with rebase: You have unstaged changes.
-error: Please commit or stash them.
+modèles image : ['models/gemini-2.5-flash-image', 'models/gemini-3-pro-image-preview', 'models/gemini-3-pro-image', 'models/gemini-3.1-flash-image-preview', 'models/gemini-3.1-flash-image', 'models/gemini-3.1-flash-lite-image']
+refus models/gemini-2.5-flash-image 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* '
+refus models/gemini-3.1-flash-image 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* '
+refus models/gemini-3.1-flash-image-preview 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* '
+refus models/gemini-3.1-flash-lite-image 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* '
+refus models/gemini-3-pro-image 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* '
+refus models/gemini-3-pro-image-preview 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* '
