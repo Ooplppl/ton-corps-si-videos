@@ -85,3 +85,14 @@ if sys.argv[1] == 'test2':   # le modèle 3.8 lit la consigne à voix haute : on
 if sys.argv[1] == 'test':
     txt = ' '.join(json.load(open('voice_jobs/tcs17.json'))['lines'][:3])
     for v in (sys.argv[2].split(',') if len(sys.argv) > 2 else ('Charon', 'Puck', 'Orus')): tts(txt, v, f'voices/gem_{v}.wav')
+if sys.argv[1] == 'cast':   # FC Pas Encore : un échantillon par perso (voix + consigne de jeu), modèle qui suit les consignes de style
+    import time, subprocess
+    m25 = next((m for m in ms if '2.5-flash' in m and 'tts' in m), None)
+    os.makedirs('voices/foot', exist_ok=True)
+    for c in json.load(open('prompts/foot_voices.json'))['voices']:
+        out = f"voices/foot/{c['name']}.wav"
+        if os.path.exists(out.replace('.wav', '.mp3')): continue
+        tts(c['style'] + '\n' + c['text'], c['voice'], out, style=False, model=m25)
+        if os.path.exists(out):
+            subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', out, '-b:a', '128k', out.replace('.wav', '.mp3')]); os.remove(out)
+        time.sleep(22)   # limite gratuite : 3 requêtes/min
