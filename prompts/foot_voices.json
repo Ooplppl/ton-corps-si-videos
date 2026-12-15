@@ -22,24 +22,6 @@
    "valide": true
   },
   {
-   "name": "ilyes_grave_iapetus",
-   "voice": "Iapetus",
-   "style": "Say it in a DEEP, low and confident voice, like a cocky 20-year-old French football star from the Paris suburbs, relaxed and slightly mocking:",
-   "text": "Passez-moi la balle, c'est tout. Wesh, y a un recruteur dans les tribunes aujourd'hui. Vous défendez, moi je marque, et on rentre tranquille."
-  },
-  {
-   "name": "coach_mourad",
-   "voice": "Charon",
-   "style": "Say it slowly, in a deep, calm and completely flat voice, like a serious 55-year-old Algerian football coach with a North African Arabic accent:",
-   "text": "Écoutez-moi bien. Le système est simple : tout le monde défend, sauf Ilyes. Pire équipe du 93 ? Pas encore."
-  },
-  {
-   "name": "moussa",
-   "voice": "Enceladus",
-   "style": "Say it very slowly and softly, in a deep sleepy voice, totally calm:",
-   "text": "C'est pas grave, les gars. On en prend que neuf. La semaine dernière, c'était douze. On progresse."
-  },
-  {
    "name": "ibou",
    "voice": "Sadachbia",
    "style": "Say it loud, fast and full of energy, laughing a little, like an excited 22-year-old defender:",
@@ -47,8 +29,20 @@
    "valide": true
   },
   {
-   "name": "kylian",
-   "voice": "Zubenelgenubi",
+   "name": "coach_mourad_v2",
+   "voice": "Schedar",
+   "style": "Say it slowly, in a deep, calm and completely flat voice, like a serious 55-year-old Algerian football coach with a North African Arabic accent:",
+   "text": "Écoutez-moi bien. Le système est simple : tout le monde défend, sauf Ilyes. Pire équipe du 93 ? Pas encore."
+  },
+  {
+   "name": "moussa_v2",
+   "voice": "Umbriel",
+   "style": "Say it very slowly and softly, in a deep sleepy voice, totally calm:",
+   "text": "C'est pas grave, les gars. On en prend que neuf. La semaine dernière, c'était douze. On progresse."
+  },
+  {
+   "name": "kylian_v2",
+   "voice": "Achird",
    "style": "Say it in a cheerful, slightly hesitant and naive young voice:",
    "text": "Wesh khouya, hamdoulah… c'est bien comme ça qu'on dit ? J'ai appris trois nouveaux mots cette semaine !"
   },
