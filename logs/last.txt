@@ -1,3 +1,2 @@
-ok agnes-ref images/zak5/ilyes_3d.jpg 2 2549619
-ok agnes-ref images/zak5/ilyes_closeup.jpg 2 3191556
-ok agnes-ref images/zak5/ilyes_vestiaire.jpg 2 3056073
+ok agnes-ref images/zak6/ilyes_portrait.jpg 2 2501159
+ok agnes-ref images/zak6/ilyes_terrain.jpg 2 3037152
