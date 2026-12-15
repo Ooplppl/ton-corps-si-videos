@@ -96,3 +96,19 @@ if sys.argv[1] == 'cast':   # FC Pas Encore : un échantillon par perso (voix + 
         tts(c['style'] + '\n' + c['text'], c['voice'], out, style=False, model=m25)
         if os.path.exists(out): subprocess.run(f'git add {out} && git -c user.email=a@b -c user.name=voice-bot commit -qm voix && git pull -q --rebase && git push -q', shell=True)   # enregistré tout de suite
         time.sleep(22)   # limite gratuite : 3 requêtes/min
+if sys.argv[1] == 'fimg':   # FC Pas Encore : test d'image par l'API (gratuit ?) avec Ilyes en référence de style
+    im = [m['name'] for m in get(f'{B}/models?key={K}&pageSize=200').get('models', []) if 'image' in m['name']]
+    print('modèles image :', im, flush=True)
+    ref = base64.b64encode(open('foot/refs/ilyes_portrait.jpg', 'rb').read()).decode()
+    P = ("Image 1 is the STYLE reference: reproduce exactly its rendering style — old 2008-2010 PS3 / Xbox 360 game character render, smooth slightly plastic skin with almost no pores, soft slightly blurry image, muted colours, same soft gray studio background, same framing. Do NOT copy that person.\n\n"
+         "New original character, head and shoulders, facing the camera: 50-year-old Algerian mother, emerald green hijab with golden patterns, big golden glasses, round face, bossy but warm expression, beige cardigan.\n\nNo text, no watermark.")
+    os.makedirs('foot/test', exist_ok=True)
+    for m in sorted(im, key=lambda x: ('flash' not in x, x)):
+        body = {'contents': [{'parts': [{'inline_data': {'mime_type': 'image/jpeg', 'data': ref}}, {'text': P}]}], 'generationConfig': {'responseModalities': ['IMAGE', 'TEXT']}}
+        r = urllib.request.Request(f'{B}/{m}:generateContent?key={K}', data=json.dumps(body).encode(), headers={'Content-Type': 'application/json'})
+        try: d = json.load(urllib.request.urlopen(r, timeout=300))
+        except urllib.error.HTTPError as e: print('refus', m, e.code, e.read()[:300], flush=True); continue
+        for part in d['candidates'][0]['content']['parts']:
+            if 'inlineData' in part:
+                out = f"foot/test/yemma_{m.split('/')[-1]}.png"; open(out, 'wb').write(base64.b64decode(part['inlineData']['data'])); print('ok image', out, flush=True)
+                subprocess_ok = os.system(f'git add {out} && git -c user.email=a@b -c user.name=img-bot commit -qm img && git pull -q --rebase && git push -q')
