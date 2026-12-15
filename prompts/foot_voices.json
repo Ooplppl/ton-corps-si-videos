@@ -4,19 +4,22 @@
    "name": "yemma_fatiha",
    "voice": "Gacrux",
    "style": "Say it loud, fast and bossy but warm, like a 50-year-old Algerian mother with a strong North African Arabic accent:",
-   "text": "Ilyes ! T'as pas marqué ? Alors pourquoi t'as faim ? Je ramène le couscous pour toute l'équipe, et toi tu rates le penalty ! Mange, t'es tout maigre !"
+   "text": "Ilyes ! T'as pas marqué ? Alors pourquoi t'as faim ? Je ramène le couscous pour toute l'équipe, et toi tu rates le penalty ! Mange, t'es tout maigre !",
+   "valide": true
   },
   {
    "name": "tonton_said",
    "voice": "Algenib",
    "style": "Say it slowly in a raspy old voice with a sly little laugh, like a 65-year-old Algerian man with an Arabic accent:",
-   "text": "Les nouveaux maillots ? L'année prochaine, inchallah. Le dernier transfert, je l'ai payé avec deux cartons de makrout."
+   "text": "Les nouveaux maillots ? L'année prochaine, inchallah. Le dernier transfert, je l'ai payé avec deux cartons de makrout.",
+   "valide": true
   },
   {
    "name": "ilyes_grave_alnilam",
    "voice": "Alnilam",
    "style": "Say it in a DEEP, low and confident voice, like a cocky 20-year-old French football star from the Paris suburbs, relaxed and slightly mocking:",
-   "text": "Passez-moi la balle, c'est tout. Wesh, y a un recruteur dans les tribunes aujourd'hui. Vous défendez, moi je marque, et on rentre tranquille."
+   "text": "Passez-moi la balle, c'est tout. Wesh, y a un recruteur dans les tribunes aujourd'hui. Vous défendez, moi je marque, et on rentre tranquille.",
+   "valide": true
   },
   {
    "name": "ilyes_grave_iapetus",
@@ -40,7 +43,8 @@
    "name": "ibou",
    "voice": "Sadachbia",
    "style": "Say it loud, fast and full of energy, laughing a little, like an excited 22-year-old defender:",
-   "text": "J'ai pris le ballon ! Wallah, j'ai pris le ballon ! Bon, j'ai pris le joueur aussi, mais d'abord le ballon !"
+   "text": "J'ai pris le ballon ! J'ai pris le ballon ! Bon, j'ai pris le joueur aussi, mais d'abord le ballon !",
+   "valide": true
   },
   {
    "name": "kylian",
@@ -54,5 +58,6 @@
    "style": "Say it calmly and confidently, a little arrogant, with a strong Algerian Arabic accent:",
    "text": "Ana ? Fatigué ? Jamais. Au bled, on joue pieds nus sur les cailloux. Ici vous avez des chaussures, et vous pleurez."
   }
- ]
+ ],
+ "regle": "Pas de wallah ni de jurons à répétition dans les dialogues."
 }
