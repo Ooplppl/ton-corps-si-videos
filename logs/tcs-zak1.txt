@@ -41,3 +41,26 @@ status raw: TKTPAS4/TCS-ZAK1 HAS STATUS "KERNELWORKERSTATUS.COMPLETE"
 pending 1
 push Kernel version 2 successfully pushed.  Please check progress at https://www.kaggle.com/code/tktpas4/tcs-zak1
  
+status TKTPAS4/TCS-ZAK1 HAS STATUS "KERNELWORKERSTATUS.COMPLETE"
+ok hfk3 zak4_s2
+kernel log tail: gpu True 2 Tesla T4
+base loaded 78 s
+prompts encoded 1
+experts loaded 227 s
+lightning lora ok (2 experts) 4
+2 GPU mode (clips un par un : la version 2 clips à la fois plantait, CUDA illegal memory access)
+steps 4
+ok hfk3__zak4_s2 466 s mean 0.411
+total clips 1 466 s soit 466 s par clip
+
+ok hfk3 zak4_s2
+kernel log tail: gpu True 2 Tesla T4
+base loaded 78 s
+prompts encoded 1
+experts loaded 227 s
+lightning lora ok (2 experts) 4
+2 GPU mode (clips un par un : la version 2 clips à la fois plantait, CUDA illegal memory access)
+steps 4
+ok hfk3__zak4_s2 466 s mean 0.411
+total clips 1 466 s soit 466 s par clip
+
