@@ -91,8 +91,6 @@ if sys.argv[1] == 'cast':   # FC Pas Encore : un échantillon par perso (voix + 
     os.makedirs('voices/foot', exist_ok=True)
     for c in json.load(open('prompts/foot_voices.json'))['voices']:
         out = f"voices/foot/{c['name']}.wav"
-        if os.path.exists(out.replace('.wav', '.mp3')): continue
+        if os.path.exists(out): continue
         tts(c['style'] + '\n' + c['text'], c['voice'], out, style=False, model=m25)
-        if os.path.exists(out):
-            subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', out, '-b:a', '128k', out.replace('.wav', '.mp3')]); os.remove(out)
         time.sleep(22)   # limite gratuite : 3 requêtes/min
