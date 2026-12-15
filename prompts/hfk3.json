@@ -2253,6 +2253,10 @@
   "zak4_s1": {
    "image": "images/zak4/s1_salon.jpg",
    "prompt": "The mother walks forward and puts the steaming tajine down on the table; the young man raises one eyebrow. Slow push-in. Exactly 2 characters, the same as in the image; nobody enters or leaves the frame. Mouths stay closed. Lively motion at normal speed, not slow motion; the camera never stops moving. Keep exactly the look of the image: same style, same colours and lighting in every frame."
+  },
+  "zak4_s2": {
+   "image": "images/zak4/s2_cite.jpg",
+   "prompt": "Close-up. The young man slowly widens his eyes in surprise and blinks once naturally; his head stays still. His eyes keep exactly the same shape, size, colour and position in every frame. Slow push-in. Exactly 1 character, the same as in the image; nobody enters or leaves the frame. Mouth stays closed. Lively motion at normal speed, not slow motion; the camera never stops moving. Keep exactly the look of the image: same style, same colours and lighting in every frame."
   }
  }
 }
