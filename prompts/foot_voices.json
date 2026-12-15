@@ -1,10 +1,58 @@
-{"voices": [
- {"name": "ilyes", "voice": "Fenrir", "style": "Say it like a cocky 20-year-old French football star from the Paris suburbs, fast, confident and slightly mocking:", "text": "Passez-moi la balle, c'est tout. Wesh, y a un recruteur dans les tribunes aujourd'hui. Vous défendez, moi je marque, et on rentre tranquille."},
- {"name": "coach_mourad", "voice": "Charon", "style": "Say it slowly, in a deep, calm and completely flat voice, like a serious 55-year-old Algerian football coach with a North African Arabic accent:", "text": "Écoutez-moi bien. Le système est simple : tout le monde défend, sauf Ilyes. Pire équipe du 93 ? Pas encore."},
- {"name": "moussa", "voice": "Enceladus", "style": "Say it very slowly and softly, in a deep sleepy voice, totally calm:", "text": "C'est pas grave, les gars. On en prend que neuf. La semaine dernière, c'était douze. On progresse."},
- {"name": "ibou", "voice": "Sadachbia", "style": "Say it loud, fast and full of energy, laughing a little, like an excited 22-year-old defender:", "text": "J'ai pris le ballon ! Wallah, j'ai pris le ballon ! Bon, j'ai pris le joueur aussi, mais d'abord le ballon !"},
- {"name": "kylian", "voice": "Zubenelgenubi", "style": "Say it in a cheerful, slightly hesitant and naive young voice:", "text": "Wesh khouya, hamdoulah… c'est bien comme ça qu'on dit ? J'ai appris trois nouveaux mots cette semaine !"},
- {"name": "nassim", "voice": "Orus", "style": "Say it calmly and confidently, a little arrogant, with a strong Algerian Arabic accent:", "text": "Ana ? Fatigué ? Jamais. Au bled, on joue pieds nus sur les cailloux. Ici vous avez des chaussures, et vous pleurez."},
- {"name": "yemma_fatiha", "voice": "Gacrux", "style": "Say it loud, fast and bossy but warm, like a 50-year-old Algerian mother with a strong North African Arabic accent:", "text": "Ilyes ! T'as pas marqué ? Alors pourquoi t'as faim ? Je ramène le couscous pour toute l'équipe, et toi tu rates le penalty ! Mange, t'es tout maigre !"},
- {"name": "tonton_said", "voice": "Algenib", "style": "Say it slowly in a raspy old voice with a sly little laugh, like a 65-year-old Algerian man with an Arabic accent:", "text": "Les nouveaux maillots ? L'année prochaine, inchallah. Le dernier transfert, je l'ai payé avec deux cartons de makrout."}
-]}
+{
+ "voices": [
+  {
+   "name": "yemma_fatiha",
+   "voice": "Gacrux",
+   "style": "Say it loud, fast and bossy but warm, like a 50-year-old Algerian mother with a strong North African Arabic accent:",
+   "text": "Ilyes ! T'as pas marqué ? Alors pourquoi t'as faim ? Je ramène le couscous pour toute l'équipe, et toi tu rates le penalty ! Mange, t'es tout maigre !"
+  },
+  {
+   "name": "tonton_said",
+   "voice": "Algenib",
+   "style": "Say it slowly in a raspy old voice with a sly little laugh, like a 65-year-old Algerian man with an Arabic accent:",
+   "text": "Les nouveaux maillots ? L'année prochaine, inchallah. Le dernier transfert, je l'ai payé avec deux cartons de makrout."
+  },
+  {
+   "name": "ilyes_grave_alnilam",
+   "voice": "Alnilam",
+   "style": "Say it in a DEEP, low and confident voice, like a cocky 20-year-old French football star from the Paris suburbs, relaxed and slightly mocking:",
+   "text": "Passez-moi la balle, c'est tout. Wesh, y a un recruteur dans les tribunes aujourd'hui. Vous défendez, moi je marque, et on rentre tranquille."
+  },
+  {
+   "name": "ilyes_grave_iapetus",
+   "voice": "Iapetus",
+   "style": "Say it in a DEEP, low and confident voice, like a cocky 20-year-old French football star from the Paris suburbs, relaxed and slightly mocking:",
+   "text": "Passez-moi la balle, c'est tout. Wesh, y a un recruteur dans les tribunes aujourd'hui. Vous défendez, moi je marque, et on rentre tranquille."
+  },
+  {
+   "name": "coach_mourad",
+   "voice": "Charon",
+   "style": "Say it slowly, in a deep, calm and completely flat voice, like a serious 55-year-old Algerian football coach with a North African Arabic accent:",
+   "text": "Écoutez-moi bien. Le système est simple : tout le monde défend, sauf Ilyes. Pire équipe du 93 ? Pas encore."
+  },
+  {
+   "name": "moussa",
+   "voice": "Enceladus",
+   "style": "Say it very slowly and softly, in a deep sleepy voice, totally calm:",
+   "text": "C'est pas grave, les gars. On en prend que neuf. La semaine dernière, c'était douze. On progresse."
+  },
+  {
+   "name": "ibou",
+   "voice": "Sadachbia",
+   "style": "Say it loud, fast and full of energy, laughing a little, like an excited 22-year-old defender:",
+   "text": "J'ai pris le ballon ! Wallah, j'ai pris le ballon ! Bon, j'ai pris le joueur aussi, mais d'abord le ballon !"
+  },
+  {
+   "name": "kylian",
+   "voice": "Zubenelgenubi",
+   "style": "Say it in a cheerful, slightly hesitant and naive young voice:",
+   "text": "Wesh khouya, hamdoulah… c'est bien comme ça qu'on dit ? J'ai appris trois nouveaux mots cette semaine !"
+  },
+  {
+   "name": "nassim",
+   "voice": "Orus",
+   "style": "Say it calmly and confidently, a little arrogant, with a strong Algerian Arabic accent:",
+   "text": "Ana ? Fatigué ? Jamais. Au bled, on joue pieds nus sur les cailloux. Ici vous avez des chaussures, et vous pleurez."
+  }
+ ]
+}

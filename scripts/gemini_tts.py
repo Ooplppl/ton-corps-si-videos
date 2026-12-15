@@ -88,9 +88,11 @@ if sys.argv[1] == 'test':
 if sys.argv[1] == 'cast':   # FC Pas Encore : un échantillon par perso (voix + consigne de jeu), modèle qui suit les consignes de style
     import time, subprocess
     m25 = next((m for m in ms if '2.5-flash' in m and 'tts' in m), None)
+    FALLBACK.insert(0, 'models/gemini-2.5-pro-preview-tts')   # les modèles 3.x lisent la consigne à voix haute
     os.makedirs('voices/foot', exist_ok=True)
     for c in json.load(open('prompts/foot_voices.json'))['voices']:
         out = f"voices/foot/{c['name']}.wav"
         if os.path.exists(out): continue
         tts(c['style'] + '\n' + c['text'], c['voice'], out, style=False, model=m25)
+        if os.path.exists(out): subprocess.run(f'git add {out} && git -c user.email=a@b -c user.name=voice-bot commit -qm voix && git pull -q --rebase && git push -q', shell=True)   # enregistré tout de suite
         time.sleep(22)   # limite gratuite : 3 requêtes/min
