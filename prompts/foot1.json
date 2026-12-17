@@ -63,10 +63,11 @@
   },
   "s09_sandwich": {
    "refs": [
+    "@s03_yemma_but",
     "@fiche_yemma_fatiha",
     "@decor_terrain"
    ],
-   "prompt": "MEDIUM-WIDE SHOT, camera at eye level: a skinny YOUNG MAN with short black hair and no headscarf (the opposing striker, blue and white soccer kit) sits on the turf inside the rusty football goal, happily eating a big sandwich. Next to him stands Yemma Fatiha (green hijab, golden glasses, beige cardigan), proud. Only Yemma wears a hijab. Exactly 2 different people. The goal is 2.44 m high: the crossbar is clearly above Yemma's head."
+   "prompt": "Same goal, same size and same camera distance as in the FIRST reference image (the big rusty goal with Yemma small inside it). A skinny YOUNG MAN with short black hair and no headscarf (opposing striker, blue and white soccer kit) sits on the turf inside the goal, happily eating a big sandwich; Yemma Fatiha stands next to him, proud. The goal must look as big as in the first reference: the crossbar far above Yemma's head, her head at about two thirds of the goal height. Only Yemma wears a hijab, exactly 2 people."
   },
   "s10_arbitre": {
    "refs": [
