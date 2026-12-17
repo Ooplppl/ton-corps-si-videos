@@ -1,10 +1,4 @@
 modèles TTS : ['models/gemini-2.5-flash-preview-tts', 'models/gemini-2.5-pro-preview-tts', 'models/gemini-3.1-flash-tts-preview', 'models/gemini-3.8-flash-tts', 'models/gemini-3.8-flash-lite-tts']
-ok voices/foot/coach_mourad_v5.wav models/gemini-2.5-flash-preview-tts
-error: cannot pull with rebase: You have unstaged changes.
-error: Please commit or stash them.
-ok voices/foot/moussa_v5.wav models/gemini-2.5-flash-preview-tts
-error: cannot pull with rebase: You have unstaged changes.
-error: Please commit or stash them.
-ok voices/foot/kylian_v5.wav models/gemini-2.5-flash-preview-tts
+ok voices/foot/kylian_v6.wav models/gemini-2.5-flash-preview-tts
 error: cannot pull with rebase: You have unstaged changes.
 error: Please commit or stash them.
