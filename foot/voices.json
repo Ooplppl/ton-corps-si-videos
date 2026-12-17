@@ -29,34 +29,36 @@
    "valide": true
   },
   {
-   "name": "coach_mourad_v3",
-   "voice": "Rasalgethi",
-   "style": "Say it slowly, in a deep, calm and completely flat voice, like a serious 55-year-old Algerian football coach with a clear North African Arabic accent:",
-   "text": "Écoutez-moi bien. Le système est simple : tout le monde défend, sauf Ilyes. Pire équipe du 93 ? Pas encore."
-  },
-  {
-   "name": "moussa_v3",
-   "voice": "Iapetus",
-   "style": "Say it very slowly and softly, in a deep sleepy voice, totally calm, like a giant goalkeeper who never panics:",
-   "text": "C'est pas grave, les gars. On en prend que neuf. La semaine dernière, c'était douze. On progresse."
-  },
-  {
-   "name": "kylian_v3",
-   "voice": "Sadaltager",
-   "style": "Say it in a cheerful, slightly hesitant and naive young French voice, a bit higher pitched, no accent:",
-   "text": "Wesh khouya, hamdoulah… c'est bien comme ça qu'on dit ? J'ai appris trois nouveaux mots cette semaine !"
-  },
-  {
    "name": "nassim_v3",
    "voice": "Algieba",
    "style": "Say it calmly and confidently, a little arrogant, with a light Algerian Arabic accent, clear and easy to understand:",
-   "text": "Moi ? Fatigué ? Jamais. Au bled, on joue pieds nus sur les cailloux. Ici vous avez des chaussures, et vous pleurez."
+   "text": "Moi ? Fatigué ? Jamais. Au bled, on joue pieds nus sur les cailloux. Ici vous avez des chaussures, et vous pleurez.",
+   "valide": true
   },
   {
    "name": "toni",
    "voice": "Umbriel",
    "style": "Say it in a warm, jolly and slightly breathless voice, like a big cheerful football player who loves food, with a light Portuguese accent:",
-   "text": "Les gars, j'ai ramené des pastéis pour tout le monde ! Quoi, le match ? Il commence quand ? Attendez, je finis ça d'abord."
+   "text": "Les gars, j'ai ramené des pastéis pour tout le monde ! Quoi, le match ? Il commence quand ? Attendez, je finis ça d'abord.",
+   "valide": true
+  },
+  {
+   "name": "coach_mourad_v4",
+   "voice": "Orus",
+   "style": "Say it slowly in a deep, firm, completely deadpan voice, like a serious 55-year-old Algerian football coach with a North African Arabic accent, never raising his voice:",
+   "text": "Écoutez-moi bien. Le système est simple : tout le monde défend, sauf Ilyes. Pire équipe du 93 ? Pas encore."
+  },
+  {
+   "name": "moussa_v4",
+   "voice": "Schedar",
+   "style": "Say it very slowly, in a deep, soft and sleepy voice, like a calm giant goalkeeper who is half asleep:",
+   "text": "C'est pas grave, les gars. On en prend que neuf. La semaine dernière, c'était douze. On progresse."
+  },
+  {
+   "name": "kylian_v4",
+   "voice": "Puck",
+   "style": "Say it in a cheerful, enthusiastic and slightly naive young French voice, a bit unsure of the Arabic words:",
+   "text": "Wesh khouya, hamdoulah… c'est bien comme ça qu'on dit ? J'ai appris trois nouveaux mots cette semaine !"
   }
  ],
  "regle": "Pas de wallah ni de jurons à répétition dans les dialogues."
