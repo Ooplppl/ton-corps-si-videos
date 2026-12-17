@@ -1,5 +1,1 @@
-ok agnes-ref images/foot1/s03_yemma_but.jpg 2 4469296
-ok agnes-ref images/foot1/s06_arret.jpg 2 4285302
-ok agnes-ref images/foot1/s09_sandwich.jpg 2 4611219
-ok agnes-ref images/foot1/s13_celebration.jpg 3 3896267
-ok agnes-ref images/foot1/s14_vestiaire.jpg 1 3698019
+ok agnes-ref images/foot1/s09_sandwich.jpg 2 4865032
