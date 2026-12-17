@@ -43,10 +43,11 @@
   },
   "s06_arret": {
    "refs": [
+    "@s03_yemma_but",
     "@fiche_yemma_fatiha",
     "@decor_terrain"
    ],
-   "prompt": "MEDIUM-WIDE SHOT, camera at eye level, from the penalty spot: Yemma Fatiha stands ON the goal line INSIDE the rusty football goal (2.44 m high, 7.32 m wide), the crossbar clearly far above her head, only ONE goal visible. She has just stopped the ball with her shopping bag held in both hands; the football bounces on the turf in front of her, a few vegetables fall out; her face is calm."
+   "prompt": "Same goal, same size and same camera distance as in the FIRST reference image, but the camera is a bit closer. Yemma Fatiha wears EXACTLY her usual clothes from the reference: green hijab with golden patterns, big golden glasses, beige knitted cardigan over a long grey dress, flat shoes (NOT a football kit, no jersey, no shorts). She stands on the goal line inside the goal and has just stopped the ball with her shopping bag held in both hands; the football bounces on the turf in front of her, a few vegetables fall out; calm face. The crossbar is far above her head."
   },
   "s07_yemma_ballon": {
    "refs": [
