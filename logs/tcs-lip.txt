@@ -80,3 +80,56 @@ status raw: TKTPAS4/TCS-LIP HAS STATUS "KERNELWORKERSTATUS.COMPLETE"
 pending 1
 push Kernel version 2 successfully pushed.  Please check progress at https://www.kaggle.com/code/tktpas4/tcs-lip
  
+status TKTPAS4/TCS-LIP HAS STATUS "KERNELWORKERSTATUS.COMPLETE"
+kernel log tail: tError: huggingface-hub>=0.24.0,<1.0 is required for a normal functioning of this module, but found huggingface-hub==2.8.0.
+Try: `pip install transformers -U` or `pip install -e '.[dev]'` if you're working with git main
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/kaggle/tmp/LatentSync/scripts/inference.py", line 19, in <module>
+    from diffusers import AutoencoderKL, DDIMScheduler
+  File "<frozen importlib._bootstrap>", line 1429, in _handle_fromlist
+  File "/usr/local/lib/python3.13/dist-packages/diffusers/utils/import_utils.py", line 911, in __getattr__
+    value = getattr(module, name)
+  File "/usr/local/lib/python3.13/dist-packages/diffusers/utils/import_utils.py", line 910, in __getattr__
+    module = self._get_module(self._class_to_module[name])
+  File "/usr/local/lib/python3.13/dist-packages/diffusers/utils/import_utils.py", line 922, in _get_module
+    raise RuntimeError(
+    ...<2 lines>...
+    ) from e
+RuntimeError: Failed to import diffusers.models.autoencoders.autoencoder_kl because of the following error (look up to see its traceback):
+huggingface-hub>=0.24.0,<1.0 is required for a normal functioning of this module, but found huggingface-hub==2.8.0.
+Try: `pip install transformers -U` or `pip install -e '.[dev]'` if you're working with git main
+
+echec lip1__foot1_s01_kylian 38 s
+fini 461 s
+
+kernel log tail: tError: huggingface-hub>=0.24.0,<1.0 is required for a normal functioning of this module, but found huggingface-hub==2.8.0.
+Try: `pip install transformers -U` or `pip install -e '.[dev]'` if you're working with git main
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/kaggle/tmp/LatentSync/scripts/inference.py", line 19, in <module>
+    from diffusers import AutoencoderKL, DDIMScheduler
+  File "<frozen importlib._bootstrap>", line 1429, in _handle_fromlist
+  File "/usr/local/lib/python3.13/dist-packages/diffusers/utils/import_utils.py", line 911, in __getattr__
+    value = getattr(module, name)
+  File "/usr/local/lib/python3.13/dist-packages/diffusers/utils/import_utils.py", line 910, in __getattr__
+    module = self._get_module(self._class_to_module[name])
+  File "/usr/local/lib/python3.13/dist-packages/diffusers/utils/import_utils.py", line 922, in _get_module
+    raise RuntimeError(
+    ...<2 lines>...
+    ) from e
+RuntimeError: Failed to import diffusers.models.autoencoders.autoencoder_kl because of the following error (look up to see its traceback):
+huggingface-hub>=0.24.0,<1.0 is required for a normal functioning of this module, but found huggingface-hub==2.8.0.
+Try: `pip install transformers -U` or `pip install -e '.[dev]'` if you're working with git main
+
+echec lip1__foot1_s01_kylian 38 s
+fini 461 s
+
