@@ -51,3 +51,32 @@ ModuleNotFoundError: No module named 'decord'
 echec lip1__foot1_s01_kylian 60 s
 fini 121 s
 
+previous run TKTPAS4/TCS-LIP HAS STATUS "KERNELWORKERSTATUS.COMPLETE"
+kernel log tail: ould not find a version that satisfies the requirement mediapipe==0.10.11 (from versions: 0.10.30, 0.10.31, 0.10.32, 0.10.33, 0.10.35, 1.0.0, 1.0.1, 1.1.0, 1.1.1, 1.2.0, 1.2.2, 1.2.3, 1.3.0, 1.4.0)
+ERROR: No matching distribution found for mediapipe==0.10.11
+
+$ /usr/bin/python3 -m pip install -q -U huggingface_hub
+$ apt-get -qq install -y ffmpeg libgl1 >/dev/null 2>&1 || true
+$ /usr/bin/python3 -c "from huggingface_hub import snapshot_download; snapshot_download('ByteDance/LatentSync-1.5', local_dir='checkpoints')"
+install ok 53 s
+$ ls -R checkpoints | head -30
+$ ffmpeg -y -loglevel error -i /tmp/in_raw.mp4 -r 25 -an -c:v libx264 -crf 16 -pix_fmt yuv420p /tmp/in.mp4
+$ /usr/bin/python3 -m scripts.inference --unet_config_path configs/unet/stage2.yaml --inference_ckpt_path checkpoints/latentsync_unet.pt --inference_steps 20 --guidance_scale 1.5 --video_path /tmp/in.mp
+ERR  Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/kaggle/tmp/LatentSync/scripts/inference.py", line 20, in <module>
+    from latentsync.models.unet import UNet3DConditionModel
+  File "/kaggle/tmp/LatentSync/latentsync/models/unet.py", line 27, in <module>
+    from ..utils.util import zero_rank_log
+  File "/kaggle/tmp/LatentSync/latentsync/utils/util.py", line 31, in <module>
+    from decord import AudioReader, VideoReader
+ModuleNotFoundError: No module named 'decord'
+
+echec lip1__foot1_s01_kylian 60 s
+fini 121 s
+
+status raw: TKTPAS4/TCS-LIP HAS STATUS "KERNELWORKERSTATUS.COMPLETE"
+pending 1
+push Kernel version 2 successfully pushed.  Please check progress at https://www.kaggle.com/code/tktpas4/tcs-lip
+ 
