@@ -164,3 +164,88 @@ status raw: TKTPAS4/TCS-LIP HAS STATUS "KERNELWORKERSTATUS.COMPLETE"
 pending 1
 push Kernel version 3 successfully pushed.  Please check progress at https://www.kaggle.com/code/tktpas4/tcs-lip
  
+status TKTPAS4/TCS-LIP HAS STATUS "KERNELWORKERSTATUS.COMPLETE"
+kernel log tail: ne 1, in <module>
+ModuleNotFoundError: No module named 'torch'
+
+$ apt-get -qq install -y ffmpeg libgl1 >/dev/null 2>&1 || true
+$ /kaggle/tmp/py310/bin/python -c "from huggingface_hub import snapshot_download; snapshot_download('ByteDance/LatentSync-1.5', local_dir='checkpoints')"
+install ok 54 s
+$ ls -R checkpoints | head -30
+ts:
+auxiliary
+config.json
+latentsync_unet.pt
+README.md
+stable_syncnet.pt
+whisper
+
+checkpoints/auxiliary:
+2DFAN4-cd938726ad.zip
+i3d_torchscript.pt
+koniq_pretrained.pkl
+s3fd-619a316812.pth
+sfd_face.pth
+syncnet_v2.model
+vgg16-397923af.pth
+vit_g_hybrid_pt_1200e_ssv2_ft.pth
+
+checkpoints/whisper:
+tiny.pt
+
+$ ffmpeg -y -loglevel error -i /tmp/in_raw.mp4 -r 25 -an -c:v libx264 -crf 16 -pix_fmt yuv420p /tmp/in.mp4
+$ /kaggle/tmp/py310/bin/python -m scripts.inference --unet_config_path configs/unet/stage2.yaml --inference_ckpt_path checkpoints/latentsync_unet.pt --inference_steps 20 --guidance_scale 1.5 --video_pat
+ERR  Traceback (most recent call last):
+  File "/root/.local/share/uv/python/cpython-3.10-linux-x86_64-gnu/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/root/.local/share/uv/python/cpython-3.10-linux-x86_64-gnu/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/kaggle/tmp/LatentSync/scripts/inference.py", line 17, in <module>
+    from omegaconf import OmegaConf
+ModuleNotFoundError: No module named 'omegaconf'
+
+echec lip1__foot1_s01_kylian 11 s
+fini 75 s
+
+kernel log tail: ne 1, in <module>
+ModuleNotFoundError: No module named 'torch'
+
+$ apt-get -qq install -y ffmpeg libgl1 >/dev/null 2>&1 || true
+$ /kaggle/tmp/py310/bin/python -c "from huggingface_hub import snapshot_download; snapshot_download('ByteDance/LatentSync-1.5', local_dir='checkpoints')"
+install ok 54 s
+$ ls -R checkpoints | head -30
+ts:
+auxiliary
+config.json
+latentsync_unet.pt
+README.md
+stable_syncnet.pt
+whisper
+
+checkpoints/auxiliary:
+2DFAN4-cd938726ad.zip
+i3d_torchscript.pt
+koniq_pretrained.pkl
+s3fd-619a316812.pth
+sfd_face.pth
+syncnet_v2.model
+vgg16-397923af.pth
+vit_g_hybrid_pt_1200e_ssv2_ft.pth
+
+checkpoints/whisper:
+tiny.pt
+
+$ ffmpeg -y -loglevel error -i /tmp/in_raw.mp4 -r 25 -an -c:v libx264 -crf 16 -pix_fmt yuv420p /tmp/in.mp4
+$ /kaggle/tmp/py310/bin/python -m scripts.inference --unet_config_path configs/unet/stage2.yaml --inference_ckpt_path checkpoints/latentsync_unet.pt --inference_steps 20 --guidance_scale 1.5 --video_pat
+ERR  Traceback (most recent call last):
+  File "/root/.local/share/uv/python/cpython-3.10-linux-x86_64-gnu/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/root/.local/share/uv/python/cpython-3.10-linux-x86_64-gnu/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/kaggle/tmp/LatentSync/scripts/inference.py", line 17, in <module>
+    from omegaconf import OmegaConf
+ModuleNotFoundError: No module named 'omegaconf'
+
+echec lip1__foot1_s01_kylian 11 s
+fini 75 s
+
