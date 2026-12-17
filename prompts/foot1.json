@@ -5,7 +5,7 @@
   768,
   1344
  ],
- "style": "Single cinematic in-game cutscene shot from a 2009 PS3 football comedy video game, vertical 9:16 frame. Characters must look EXACTLY like the referenced character sheets (same face, hair, clothes, body shape) but shown ONCE each as real characters in the scene: never reproduce the sheet layout, panels, labels or multiple views. Places must match the referenced environment sheet. Render style: classic PS3 graphics, visible polygons, low-resolution textures, smooth simplified skin, soft warm late-afternoon light, slightly soft image. Club colours burgundy and gold. Not a photo, not a cartoon, not modern ultra-realistic 3D. No text, no subtitles, no labels, no watermark, no HUD.",
+ "style": "Single cinematic in-game cutscene shot from a 2009 PS3 football comedy video game, vertical 9:16 frame. Characters must look EXACTLY like the referenced character sheets (same face, hair, clothes, body shape) but shown ONCE each as real characters in the scene: never reproduce the sheet layout, panels, labels or multiple views. Places must match the referenced environment sheet. Render style: classic PS3 graphics, visible polygons, low-resolution textures, smooth simplified skin, soft warm late-afternoon light, slightly soft image. Club colours burgundy and gold. Not a photo, not a cartoon, not modern ultra-realistic 3D. No text, no subtitles, no labels, no watermark, no HUD. FRAMING RULES: camera at eye level, natural human proportions, every character standing with feet firmly on the ground and a shadow directly under the feet, nobody floating. Use only 3 framings: CLOSE-UP (face and shoulders fill the frame), MEDIUM SHOT (head to knees), or WIDE SHOT (whole body visible and the character at least one third of the image height).",
  "images": {
   "s01_kylian": {
    "refs": [
@@ -46,7 +46,7 @@
     "@fiche_yemma_fatiha",
     "@decor_terrain"
    ],
-   "prompt": "Action shot in front of the goal: Yemma Fatiha blocks a powerful shot with her shopping bag, the football bouncing away, vegetables flying out of the bag, she looks completely calm."
+   "prompt": "MEDIUM SHOT in front of the rusty goal: Yemma Fatiha blocks a football with her shopping bag held in both hands, the ball bouncing off the bag, a few vegetables flying out, her face completely calm. She fills most of the frame."
   },
   "s07_yemma_ballon": {
    "refs": [
