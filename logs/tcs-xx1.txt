@@ -2,3 +2,33 @@ status raw: CANNOT ACCESS KERNEL 'TKTPAS4/TCS-XX1' (PERMISSION 'KERNELS.GET' WAS
 pending 8
 push Kernel version 1 successfully pushed.  Please check progress at https://www.kaggle.com/code/tktpas4/tcs-xx1
  
+previous run TKTPAS4/TCS-XX1 HAS STATUS "KERNELWORKERSTATUS.COMPLETE"
+skip old output foot1_s08_attaquant_maigre
+skip old output foot1_s02_coach
+skip old output foot1_s16_coach_vestiaire
+skip old output foot1_s12_toni
+skip old output foot1_s06_arret
+skip old output foot1_s14_vestiaire
+skip old output foot1_s04_moussa
+skip old output foot1_s10_arbitre
+kernel log tail: gpu True 2 Tesla T4
+base loaded 81 s
+prompts encoded 8
+experts loaded 242 s
+lightning lora ok (2 experts) 4
+2 GPU mode (clips un par un : la version 2 clips à la fois plantait, CUDA illegal memory access)
+steps 4
+ok hfk3__foot1_s02_coach 485 s mean 0.398
+ok hfk3__foot1_s04_moussa 505 s mean 0.218
+ok hfk3__foot1_s06_arret 504 s mean 0.481
+ok hfk3__foot1_s08_attaquant_maigre 517 s mean 0.35
+ok hfk3__foot1_s10_arbitre 499 s mean 0.352
+ok hfk3__foot1_s12_toni 517 s mean 0.394
+ok hfk3__foot1_s14_vestiaire 479 s mean 0.298
+ok hfk3__foot1_s16_coach_vestiaire 459 s mean 0.246
+total clips 8 3970 s soit 496 s par clip
+
+status raw: TKTPAS4/TCS-XX1 HAS STATUS "KERNELWORKERSTATUS.COMPLETE"
+pending 8
+push Kernel version 2 successfully pushed.  Please check progress at https://www.kaggle.com/code/tktpas4/tcs-xx1
+ 
