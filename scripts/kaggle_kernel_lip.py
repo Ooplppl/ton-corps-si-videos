@@ -17,8 +17,11 @@ sh('git clone -q --depth 1 https://github.com/bytedance/LatentSync.git')
 os.chdir('LatentSync')
 # dépendances : on garde le torch de Kaggle, on installe le reste sans toucher à torch
 req = [l.strip() for l in open('requirements.txt') if l.strip() and not l.startswith('#') and not l.lower().startswith(('torch', 'torchvision', 'torchaudio', 'xformers', 'triton'))]
-open('/tmp/req.txt', 'w').write('\n'.join(req))
-sh(f'{sys.executable} -m pip install -q -r /tmp/req.txt')
+import re
+for r_ in req:   # versions figées introuvables sur Kaggle (ex. mediapipe==0.10.11) : on installe chaque paquet seul, sans version si besoin
+    n_ = re.split(r'[=<>~! \[]', r_)[0]
+    if sh(f'{sys.executable} -m pip install -q "{r_}"'): sh(f'{sys.executable} -m pip install -q "{n_}"')
+if sh(f'{sys.executable} -c "import decord"'): sh(f'{sys.executable} -m pip install -q eva-decord')
 sh(f'{sys.executable} -m pip install -q -U huggingface_hub')
 sh('apt-get -qq install -y ffmpeg libgl1 >/dev/null 2>&1 || true')
 sh(f'{sys.executable} -c "from huggingface_hub import snapshot_download; snapshot_download(\'ByteDance/LatentSync-1.5\', local_dir=\'checkpoints\')"')
