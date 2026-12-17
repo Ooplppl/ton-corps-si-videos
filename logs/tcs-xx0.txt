@@ -2,3 +2,19 @@ status raw: CANNOT ACCESS KERNEL 'TKTPAS4/TCS-XX0' (PERMISSION 'KERNELS.GET' WAS
 pending 1
 push Kernel version 1 successfully pushed.  Please check progress at https://www.kaggle.com/code/tktpas4/tcs-xx0
  
+previous run TKTPAS4/TCS-XX0 HAS STATUS "KERNELWORKERSTATUS.COMPLETE"
+ok hfk3 zak4_s1
+kernel log tail: gpu True 2 Tesla T4
+base loaded 81 s
+prompts encoded 1
+experts loaded 250 s
+lightning lora ok (2 experts) 4
+2 GPU mode (clips un par un : la version 2 clips à la fois plantait, CUDA illegal memory access)
+steps 4
+ok hfk3__zak4_s1 426 s mean 0.219
+total clips 1 427 s soit 427 s par clip
+
+status raw: TKTPAS4/TCS-XX0 HAS STATUS "KERNELWORKERSTATUS.COMPLETE"
+pending 8
+push Kernel version 2 successfully pushed.  Please check progress at https://www.kaggle.com/code/tktpas4/tcs-xx0
+ 
