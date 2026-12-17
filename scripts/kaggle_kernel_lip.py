@@ -8,6 +8,7 @@ log = open(f'{W}/log.txt', 'a')
 def L(*a): print(*a, flush=True); print(*a, file=log, flush=True)
 def sh(c, **k):
     L('$', c[:200]); r = subprocess.run(c, shell=True, capture_output=True, text=True, **k)
+    if r.stdout.strip(): L(r.stdout[-300:])
     if r.returncode: L('ERR', r.stdout[-1500:], r.stderr[-2500:])
     return r.returncode
 RAW = 'https://raw.githubusercontent.com/Ooplppl/ton-corps-si-videos/main/'
@@ -15,16 +16,16 @@ t0 = time.time()
 os.makedirs('/kaggle/tmp', exist_ok=True); os.chdir('/kaggle/tmp')
 sh('git clone -q --depth 1 https://github.com/bytedance/LatentSync.git')
 os.chdir('LatentSync')
-# dépendances : on garde le torch de Kaggle, on installe le reste sans toucher à torch
-req = [l.strip() for l in open('requirements.txt') if l.strip() and not l.startswith('#') and not l.lower().startswith(('torch', 'torchvision', 'torchaudio', 'xformers', 'triton'))]
-import re
-for r_ in req:   # versions figées introuvables sur Kaggle (ex. mediapipe==0.10.11) : on installe chaque paquet seul, sans version si besoin
-    n_ = re.split(r'[=<>~! \[]', r_)[0]
-    if sh(f'{sys.executable} -m pip install -q "{r_}"'): sh(f'{sys.executable} -m pip install -q "{n_}"')
-if sh(f'{sys.executable} -c "import decord"'): sh(f'{sys.executable} -m pip install -q eva-decord')
-sh(f'{sys.executable} -m pip install -q -U huggingface_hub')
+# dépendances : Kaggle est en Python 3.13, trop récent pour les versions figées de LatentSync.
+# On crée un Python 3.10 à part (uv) et on installe exactement requirements.txt, comme prévu par le dépôt.
+sh(f'{sys.executable} -m pip install -q uv')
+sh(f'{sys.executable} -m uv venv -q --python 3.10 /kaggle/tmp/py310')
+PY = '/kaggle/tmp/py310/bin/python'
+sh(f'{sys.executable} -m uv pip install -q --python {PY} -r requirements.txt --index-strategy unsafe-best-match --extra-index-url https://download.pytorch.org/whl/cu121')
+sh(f'{sys.executable} -m uv pip install -q --python {PY} "huggingface_hub<1.0"')
+sh(f'{PY} -c "import torch,decord,mediapipe,diffusers;print(torch.__version__,torch.cuda.is_available())"')
 sh('apt-get -qq install -y ffmpeg libgl1 >/dev/null 2>&1 || true')
-sh(f'{sys.executable} -c "from huggingface_hub import snapshot_download; snapshot_download(\'ByteDance/LatentSync-1.5\', local_dir=\'checkpoints\')"')
+sh(f'{PY} -c "from huggingface_hub import snapshot_download; snapshot_download(\'ByteDance/LatentSync-1.5\', local_dir=\'checkpoints\')"')
 L('install ok', int(time.time() - t0), 's'); sh('ls -R checkpoints | head -30')
 cfg = 'configs/unet/stage2.yaml' if os.path.exists('configs/unet/stage2.yaml') else sorted(__import__('glob').glob('configs/unet/stage2*.yaml'))[0]
 for j in JOBS:
@@ -34,7 +35,7 @@ for j in JOBS:
         urllib.request.urlretrieve(RAW + j['prompt'], '/tmp/a.wav')
         sh('ffmpeg -y -loglevel error -i /tmp/in_raw.mp4 -r 25 -an -c:v libx264 -crf 16 -pix_fmt yuv420p /tmp/in.mp4')
         out = f"{W}/{j['out']}.mp4"
-        rc = sh(f'{sys.executable} -m scripts.inference --unet_config_path {cfg} --inference_ckpt_path checkpoints/latentsync_unet.pt '
+        rc = sh(f'{PY} -m scripts.inference --unet_config_path {cfg} --inference_ckpt_path checkpoints/latentsync_unet.pt '
                 f'--inference_steps 20 --guidance_scale 1.5 --video_path /tmp/in.mp4 --audio_path /tmp/a.wav --video_out_path {out}')
         L('ok' if rc == 0 and os.path.exists(out) else 'echec', j['out'], int(time.time() - t), 's')
     except Exception:
