@@ -5,7 +5,7 @@
   768,
   1344
  ],
- "style": "Single cinematic in-game cutscene shot from a 2009 PS3 football comedy video game, vertical 9:16 frame. Characters must look EXACTLY like the referenced character sheets (same face, hair, clothes, body shape) but shown ONCE each as real characters in the scene: never reproduce the sheet layout, panels, labels or multiple views. Places must match the referenced environment sheet. Render style: classic PS3 graphics, visible polygons, low-resolution textures, smooth simplified skin, soft warm late-afternoon light, slightly soft image. Club colours burgundy and gold. Not a photo, not a cartoon, not modern ultra-realistic 3D. No text, no subtitles, no labels, no watermark, no HUD. FRAMING RULES: camera at eye level, natural human proportions, every character standing with feet firmly on the ground and a shadow directly under the feet, nobody floating. Use only 3 framings: CLOSE-UP (face and shoulders fill the frame), MEDIUM SHOT (head to knees), or WIDE SHOT (whole body visible and the character at least one third of the image height).",
+ "style": "Single cinematic in-game cutscene shot from a 2009 PS3 football comedy video game, vertical 9:16 frame. Characters must look EXACTLY like the referenced character sheets (same face, hair, clothes, body shape) but shown ONCE each as real characters in the scene: never reproduce the sheet layout, panels, labels or multiple views. Places must match the referenced environment sheet. Render style: classic PS3 graphics, visible polygons, low-resolution textures, smooth simplified skin, soft warm late-afternoon light, slightly soft image. Club colours burgundy and gold. Not a photo, not a cartoon, not modern ultra-realistic 3D. No text, no subtitles, no labels, no watermark, no HUD. FRAMING RULES: camera at eye level, natural human proportions, every character standing with feet firmly on the ground and a shadow directly under the feet, nobody floating. Use only 3 framings: CLOSE-UP (face and shoulders fill the frame), MEDIUM SHOT (head to knees), or WIDE SHOT (whole body visible and the character at least one third of the image height). REAL-WORLD SCALE: the sport is association football (soccer): short-sleeve jerseys, shorts, long socks, football boots; never American football (no shoulder pads, no helmets). A standard football goal is 7.32 m wide and 2.44 m high; an adult is 1.60 to 1.85 m tall, so the crossbar is always clearly above every person's head and an adult's head reaches about two thirds of the goal height.",
  "images": {
   "s01_kylian": {
    "refs": [
@@ -26,7 +26,7 @@
     "@fiche_yemma_fatiha",
     "@decor_terrain"
    ],
-   "prompt": "Wide shot from behind the penalty area: Yemma Fatiha standing in the rusty goal with the torn net, wearing her green hijab, golden glasses and beige cardigan, her shopping bag full of food at her feet, ready like a goalkeeper, hands on her hips."
+   "prompt": "WIDE SHOT from the penalty spot, camera at eye level: Yemma Fatiha (1.60 m tall) stands in the middle of the rusty football goal (7.32 m wide, 2.44 m high), hands on her hips, her shopping bag at her feet. The whole goal is visible and its crossbar is far above her head; she looks small inside the big goal, which is funny."
   },
   "s04_moussa": {
    "refs": [
@@ -66,7 +66,7 @@
     "@fiche_yemma_fatiha",
     "@decor_terrain"
    ],
-   "prompt": "Medium shot: the skinny opposing striker in a blue and white kit sits on the ground inside the goal, happily eating a big sandwich, while Yemma Fatiha stands next to him, proud and satisfied."
+   "prompt": "MEDIUM-WIDE SHOT, camera at eye level: the skinny opposing striker (blue and white soccer kit) sits on the turf inside the rusty football goal, happily eating a big sandwich; Yemma Fatiha (1.60 m) stands next to him, proud. The goal is 2.44 m high: the crossbar is clearly above Yemma's head, her head reaches about two thirds of the goal height."
   },
   "s10_arbitre": {
    "refs": [
@@ -101,7 +101,7 @@
    "refs": [
     "@decor_vestiaire"
    ],
-   "prompt": "Wide shot of the locker room full of opposing players in blue and white kits sitting on the benches, all happily eating plates of couscous."
+   "prompt": "WIDE SHOT of the locker room, camera at eye level: about eight opposing SOCCER players wearing blue and white short-sleeve football jerseys, shorts and long socks (association football kit, no pads, no helmets) sit on the wooden benches, all happily eating plates of couscous."
   },
   "s15_kylian_vestiaire": {
    "refs": [
