@@ -1,16 +1,1 @@
-ok agnes-ref images/foot1/s01_kylian.jpg 2 4847560
-ok agnes-ref images/foot1/s02_coach.jpg 2 3599512
-ok agnes-ref images/foot1/s03_yemma_but.jpg 2 3990379
-ok agnes-ref images/foot1/s04_moussa.jpg 2 3093285
-ok agnes-ref images/foot1/s05_attaquant.jpg 1 4474047
-ok agnes-ref images/foot1/s06_arret.jpg 2 4374953
-ok agnes-ref images/foot1/s07_yemma_ballon.jpg 2 3673482
-ok agnes-ref images/foot1/s08_attaquant_maigre.jpg 1 4535710
-ok agnes-ref images/foot1/s09_sandwich.jpg 2 4758103
-ok agnes-ref images/foot1/s10_arbitre.jpg 1 2701754
-ok agnes-ref images/foot1/s11_arbitre_main.jpg 2 4050354
-ok agnes-ref images/foot1/s12_toni.jpg 2 4128015
-ok agnes-ref images/foot1/s13_celebration.jpg 3 4126547
-ok agnes-ref images/foot1/s14_vestiaire.jpg 1 3514758
-ok agnes-ref images/foot1/s15_kylian_vestiaire.jpg 2 3074283
-ok agnes-ref images/foot1/s16_coach_vestiaire.jpg 2 3281635
+ok agnes-ref images/foot1/s13_celebration.jpg 3 3780963
