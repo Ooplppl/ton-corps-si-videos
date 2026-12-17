@@ -1,2 +1,1 @@
-ok agnes-ref images/foot1/s06_arret.jpg 2 5177431
-ok agnes-ref images/foot1/s10_arbitre.jpg 3 3579322
+ok agnes-ref images/foot1/s09_sandwich.jpg 3 3930782
