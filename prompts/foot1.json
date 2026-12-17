@@ -1,0 +1,120 @@
+{
+ "engine": "agnes",
+ "try": 4,
+ "size": [
+  768,
+  1344
+ ],
+ "style": "Single cinematic in-game cutscene shot from a 2009 PS3 football comedy video game, vertical 9:16 frame. Characters must look EXACTLY like the referenced character sheets (same face, hair, clothes, body shape) but shown ONCE each as real characters in the scene: never reproduce the sheet layout, panels, labels or multiple views. Places must match the referenced environment sheet. Render style: classic PS3 graphics, visible polygons, low-resolution textures, smooth simplified skin, soft warm late-afternoon light, slightly soft image. Club colours burgundy and gold. Not a photo, not a cartoon, not modern ultra-realistic 3D. No text, no subtitles, no labels, no watermark, no HUD.",
+ "images": {
+  "s01_kylian": {
+   "refs": [
+    "@fiche_kylian",
+    "@decor_terrain"
+   ],
+   "prompt": "Close-up of Kylian standing on the sideline of the club pitch, puzzled, pointing off-screen towards the goal, asking a question."
+  },
+  "s02_coach": {
+   "refs": [
+    "@fiche_coach_mourad",
+    "@decor_terrain"
+   ],
+   "prompt": "Close-up of Coach Mourad on the sideline of the club pitch, arms crossed, completely deadpan face, answering calmly."
+  },
+  "s03_yemma_but": {
+   "refs": [
+    "@fiche_yemma_fatiha",
+    "@decor_terrain"
+   ],
+   "prompt": "Wide shot from behind the penalty area: Yemma Fatiha standing in the rusty goal with the torn net, wearing her green hijab, golden glasses and beige cardigan, her shopping bag full of food at her feet, ready like a goalkeeper, hands on her hips."
+  },
+  "s04_moussa": {
+   "refs": [
+    "@fiche_moussa",
+    "@decor_vestiaire"
+   ],
+   "prompt": "Medium close-up of Moussa sitting on a bench in the locker room, his hand in a big white cast, looking sadly at an open jar of harissa on the bench next to him."
+  },
+  "s05_attaquant": {
+   "refs": [
+    "@decor_terrain"
+   ],
+   "prompt": "Medium shot of a skinny opposing striker in a blue and white football kit running fast with the ball towards the camera on the club pitch, determined face."
+  },
+  "s06_arret": {
+   "refs": [
+    "@fiche_yemma_fatiha",
+    "@decor_terrain"
+   ],
+   "prompt": "Action shot in front of the goal: Yemma Fatiha blocks a powerful shot with her shopping bag, the football bouncing away, vegetables flying out of the bag, she looks completely calm."
+  },
+  "s07_yemma_ballon": {
+   "refs": [
+    "@fiche_yemma_fatiha",
+    "@decor_terrain"
+   ],
+   "prompt": "Close-up of Yemma Fatiha in the goal holding the football under her arm, looking at someone off-screen with a worried motherly face, eyebrows raised."
+  },
+  "s08_attaquant_maigre": {
+   "refs": [
+    "@decor_terrain"
+   ],
+   "prompt": "Close-up of the skinny opposing striker in a blue and white kit, confused, scratching his head, standing on the club pitch."
+  },
+  "s09_sandwich": {
+   "refs": [
+    "@fiche_yemma_fatiha",
+    "@decor_terrain"
+   ],
+   "prompt": "Medium shot: the skinny opposing striker in a blue and white kit sits on the ground inside the goal, happily eating a big sandwich, while Yemma Fatiha stands next to him, proud and satisfied."
+  },
+  "s10_arbitre": {
+   "refs": [
+    "@decor_terrain"
+   ],
+   "prompt": "Close-up of a referee in an all-black kit blowing his whistle angrily on the club pitch."
+  },
+  "s11_arbitre_main": {
+   "refs": [
+    "@fiche_yemma_fatiha",
+    "@decor_terrain"
+   ],
+   "prompt": "Medium shot: the referee in an all-black kit shyly holds out his hand towards Yemma Fatiha, who hands him a sandwich from her shopping bag."
+  },
+  "s12_toni": {
+   "refs": [
+    "@fiche_toni",
+    "@decor_terrain"
+   ],
+   "prompt": "Toni running heavily towards the camera across the club pitch, huge belly bouncing, hungry excited face, mouth open, arms out."
+  },
+  "s13_celebration": {
+   "refs": [
+    "@fiche_kylian",
+    "@fiche_ibou",
+    "@decor_terrain"
+   ],
+   "prompt": "Kylian and Ibou celebrating together on the club pitch, jumping with their arms up, shocked happy faces, as if they just won for the first time ever."
+  },
+  "s14_vestiaire": {
+   "refs": [
+    "@decor_vestiaire"
+   ],
+   "prompt": "Wide shot of the locker room full of opposing players in blue and white kits sitting on the benches, all happily eating plates of couscous."
+  },
+  "s15_kylian_vestiaire": {
+   "refs": [
+    "@fiche_kylian",
+    "@decor_vestiaire"
+   ],
+   "prompt": "Close-up of Kylian standing at the locker room door, stunned, looking at the room."
+  },
+  "s16_coach_vestiaire": {
+   "refs": [
+    "@fiche_coach_mourad",
+    "@decor_vestiaire"
+   ],
+   "prompt": "Close-up of Coach Mourad in the locker room, arms crossed, completely deadpan, answering calmly."
+  }
+ }
+}
