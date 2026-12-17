@@ -43,21 +43,21 @@
    "valide": true
   },
   {
-   "name": "coach_mourad_v4",
+   "name": "coach_mourad_v5",
    "voice": "Orus",
-   "style": "Say it slowly in a deep, firm, completely deadpan voice, like a serious 55-year-old Algerian football coach with a North African Arabic accent, never raising his voice:",
+   "style": "Say it at a natural conversational pace, lively and human, in a deep and firm voice, deadpan and dry like a serious Algerian football coach with a North African Arabic accent. Not slow, not robotic:",
    "text": "Écoutez-moi bien. Le système est simple : tout le monde défend, sauf Ilyes. Pire équipe du 93 ? Pas encore."
   },
   {
-   "name": "moussa_v4",
+   "name": "moussa_v5",
    "voice": "Schedar",
-   "style": "Say it very slowly, in a deep, soft and sleepy voice, like a calm giant goalkeeper who is half asleep:",
+   "style": "Say it at a natural pace, relaxed and warm, in a deep soft voice, like a calm laid-back goalkeeper who never stresses. Not slow, not robotic:",
    "text": "C'est pas grave, les gars. On en prend que neuf. La semaine dernière, c'était douze. On progresse."
   },
   {
-   "name": "kylian_v4",
-   "voice": "Puck",
-   "style": "Say it in a cheerful, enthusiastic and slightly naive young French voice, a bit unsure of the Arabic words:",
+   "name": "kylian_v5",
+   "voice": "Fenrir",
+   "style": "Say it in a natural, cheerful and slightly naive voice of a 19-year-old French guy, medium-low pitch, masculine, enthusiastic but a bit unsure of the Arabic words:",
    "text": "Wesh khouya, hamdoulah… c'est bien comme ça qu'on dit ? J'ai appris trois nouveaux mots cette semaine !"
   }
  ],

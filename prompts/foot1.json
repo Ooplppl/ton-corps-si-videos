@@ -70,9 +70,10 @@
   },
   "s10_arbitre": {
    "refs": [
+    "@fiche_coach_mourad",
     "@decor_terrain"
    ],
-   "prompt": "Close-up of a referee in an all-black kit blowing his whistle angrily on the club pitch."
+   "prompt": "Close-up of a referee blowing his whistle angrily on the club pitch. He is a NEW character (not the coach): a 35-year-old man with short brown hair and a thin beard, all-black referee kit. Render him exactly like the stylized PS3 game characters of the reference sheet: smooth simplified skin, no pores, no wrinkles, slightly soft image, game-character face. Not a photo, not realistic."
   },
   "s11_arbitre_main": {
    "refs": [
