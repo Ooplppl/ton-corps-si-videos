@@ -62,6 +62,12 @@
    "style": "Say it in a lighter, younger and slightly higher voice than usual, like a cheerful 19-year-old French guy, still clearly masculine (medium pitch), naive and a bit unsure of the Arabic words:",
    "text": "Wesh khouya, hamdoulah… c'est bien comme ça qu'on dit ? J'ai appris trois nouveaux mots cette semaine !",
    "valide": true
+  },
+  {
+   "name": "ligne_foot1_s01",
+   "voice": "Charon",
+   "style": "Say it in a lighter, younger and slightly higher voice than usual, like a cheerful 19-year-old French guy, still clearly masculine (medium pitch), naive and a bit unsure of the Arabic words:",
+   "text": "Coach, en vrai de vrai… pourquoi Yemma Fatiha est dans les buts ?"
   }
  ],
  "regle": "Pas de wallah ni de jurons à répétition dans les dialogues."
