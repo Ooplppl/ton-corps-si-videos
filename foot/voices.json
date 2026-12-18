@@ -250,6 +250,17 @@
     "Madame ! C'est un match officiel !",
     "…Non."
    ]
+  },
+  {
+   "name": "s2b_yemma",
+   "voice": "Gacrux",
+   "style": "Say it loud, fast and bossy but warm, like a 50-year-old Algerian mother with a strong North African Arabic accent. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Il est tout maigre, celui-là !\nEt toi, t'as mangé ?\nToi, tu marques pas, tu manges pas.",
+   "lignes": [
+    "Il est tout maigre, celui-là !",
+    "Et toi, t'as mangé ?",
+    "Toi, tu marques pas, tu manges pas."
+   ]
   }
  ],
  "regle": "Pas de wallah ni de jurons à répétition dans les dialogues."
