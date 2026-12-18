@@ -1,4 +1,0 @@
-ok agnes-ref images/foot1v2/s01_kylian.jpg 2 3691354
-ok agnes-ref images/foot1v2/s06_arret.jpg 2 4647137
-ok agnes-ref images/foot1v2/s08_attaquant.jpg 1 4077524
-ok agnes-ref images/foot1v2/s12_toni.jpg 2 3942950
