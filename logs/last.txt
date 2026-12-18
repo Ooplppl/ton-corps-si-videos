@@ -1,3 +1,7 @@
-ok agnes-ref images/persov2/kylian_v2.jpg 3 2350155
-ok agnes-ref images/persov2/yemma_v2.jpg 3 2987881
-ok agnes-ref images/persov2/coach_v2.jpg 3 2254799
+ok agnes-ref images/persov2/coach_v2.jpg 3 2540442
+ok agnes-ref images/persov2/ilyes_v2.jpg 3 2502469
+ok agnes-ref images/persov2/moussa_v2.jpg 3 2542093
+ok agnes-ref images/persov2/ibou_v2.jpg 3 2498804
+ok agnes-ref images/persov2/nassim_v2.jpg 3 2318663
+ok agnes-ref images/persov2/toni_v2.jpg 3 2452929
+ok agnes-ref images/persov2/said_v2.jpg 3 2390115
