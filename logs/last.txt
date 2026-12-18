@@ -1,16 +1,10 @@
-ok agnes-ref images/foot1v2/s01_kylian.jpg 5 1251693
-ok agnes-ref images/foot1v2/s02_coach.jpg 5 2617725
-ok agnes-ref images/foot1v2/s03_moussa.jpg 5 2597587
-ok agnes-ref images/foot1v2/s04_yemma_cages.jpg 5 5058833
-ok agnes-ref images/foot1v2/s05_attaquant.jpg 4 4574594
-ok agnes-ref images/foot1v2/s06_arret.jpg 5 5705080
-ok agnes-ref images/foot1v2/s07_yemma.jpg 5 4920283
-ok agnes-ref images/foot1v2/s08_attaquant.jpg 4 1883619
-ok agnes-ref images/foot1v2/s09_sandwich.jpg 5 4813542
-ok agnes-ref images/foot1v2/s10_arbitre.jpg 4 2252273
-ok agnes-ref images/foot1v2/s11_arbitre_sandwich.jpg 4 5003169
-ok agnes-ref images/foot1v2/s12_toni.jpg 5 2610136
-ok agnes-ref images/foot1v2/s13_ibou.jpg 5 1364553
-err agnes-ref images/foot1v2/s14_vestiaire.jpg <HTTPError 400: 'Bad Request'> {"error":{"message":"too many input images: 7 provided, at most 6 allowed (request id: 202612181728308711845428W6d51yg)","type":"AgnesAI_error","param":"","code":"invalid_request"}}
-ok agnes-ref images/foot1v2/s15_kylian_porte.jpg 5 3079034
-ok agnes-ref images/foot1v2/s16_coach_vestiaire.jpg 5 2278361
+ok agnes-ref images/foot1v2/s01_kylian.jpg 2 3564446
+ok agnes-ref images/foot1v2/s02_coach.jpg 2 2569094
+ok agnes-ref images/foot1v2/s03_moussa.jpg 2 2939169
+ok agnes-ref images/foot1v2/s09_sandwich.jpg 2 4067061
+ok agnes-ref images/foot1v2/s11_arbitre_sandwich.jpg 1 4115828
+ok agnes-ref images/foot1v2/s12_toni.jpg 2 2431323
+ok agnes-ref images/foot1v2/s13_ibou.jpg 2 2479473
+ok agnes-ref images/foot1v2/s14_vestiaire.jpg 4 3681257
+ok agnes-ref images/foot1v2/s15_kylian_porte.jpg 2 3298256
+ok agnes-ref images/foot1v2/s16_coach_vestiaire.jpg 2 2561141
