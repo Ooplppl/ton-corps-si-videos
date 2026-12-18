@@ -1,0 +1,24 @@
+{
+ "engine": "agnes",
+ "try": 4,
+ "size": [
+  768,
+  1344
+ ],
+ "style": "Single in-game cutscene shot from a mid-2000s PS2/early-PS3 Japanese action-adventure video game, vertical 9:16 frame, same 3D style as the referenced character images: low-poly models with visible polygon edges, hair in sharp angular polygon chunks, low-resolution textures, slightly glossy skin, realistic adult proportions, angular faces, soft game lighting with warm late-afternoon sun. Characters must look exactly like their referenced character images (same face, hair, skin, clothes) but appear once each inside the scene. Places match the referenced environment image. Feet on the ground, natural real-world scale: a football goal is 7.32 m wide and 2.44 m high, taller than every adult. Association football (soccer) only. No text, no subtitles, no logos, no watermark, no HUD. Full-frame vertical image with no black bars. Only the characters named in the shot appear, nobody else. The background is always the real location (outdoor pitch or changing room), never a plain grey studio background.",
+ "images": {
+  "a2_pied": {
+   "refs": [
+    "@decor_terrain"
+   ],
+   "prompt": "OUTDOOR SCENE on the football pitch at sunset (green synthetic grass, goal, fence and tower blocks behind), absolutely no grey studio backdrop. EXTREME LOW-ANGLE CLOSE-UP INSERT at grass level: the black boot of a very skinny 20-year-old opponent striker, sky-blue football kit, white socks, black boots about to strike a white football, the ball sitting on the grass in the foreground, the goal far away in the background, dramatic angle."
+  },
+  "a3_ballon": {
+   "refs": [
+    "@decor_terrain",
+    "@yemma_v2"
+   ],
+   "prompt": "OUTDOOR SCENE on the football pitch at sunset (green synthetic grass, goal, fence and tower blocks behind), absolutely no grey studio backdrop. WIDE SHOT from the side of the pitch: a white football flying fast through the air towards the goal, Yemma Fatiha (green headscarf, beige djellaba) standing in the goal holding her big woven shopping bag up in front of her, bracing herself. The ball is small, in mid-air between the penalty spot and the goal."
+  }
+ }
+}

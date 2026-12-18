@@ -39,7 +39,7 @@ for pf in [f'prompts/{b}.json' for b in os.environ.get('KAGGLE_ONLY', '').split(
         claimed = os.path.exists(c) and time.time() - float(open(c).read().strip() or 0) < 7 * 3600
         if os.path.exists(f'videos/{b}/{name}.mp4') or not os.path.exists(v['image']) or claimed:
             continue
-        jobs.append({'url': f'https://raw.githubusercontent.com/{repo}/main/' + v['image'], 'prompt': v['prompt'], 'out': f'{b}__{name}', **{k: v[k] for k in ('w', 'h', 'steps', 'cfg', 'frames', 'desc', 'swap') if k in v}})
+        jobs.append({'url': f'https://raw.githubusercontent.com/{repo}/main/' + v['image'], 'prompt': v['prompt'], 'out': f'{b}__{name}', **{k: v[k] for k in ('w', 'h', 'steps', 'cfg', 'frames', 'desc', 'swap', 'last', 'frames14', 'steps14') if k in v}})
 P = os.environ.get('KAGGLE_PART', '')   # « 0/2 », « 1/2 » : 2 sessions Kaggle en parallèle se partagent la file
 if P: i, n = map(int, P.split('/')); jobs = jobs[i::n]
 jobs = jobs[:int(os.environ.get('KAGGLE_MAX', '40'))]
