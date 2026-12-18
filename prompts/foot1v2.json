@@ -1,0 +1,169 @@
+{
+ "engine": "agnes",
+ "try": 4,
+ "size": [
+  768,
+  1344
+ ],
+ "style": "Single in-game cutscene shot from a mid-2000s PS2/early-PS3 Japanese action-adventure video game, vertical 9:16 frame, exactly the 3D style of @style_c @style_d @style_e: low-poly models with visible polygon edges, hair in sharp angular polygon chunks, low-resolution textures, slightly glossy skin, realistic adult proportions, angular faces, soft game lighting with warm late-afternoon sun. Characters must look exactly like their referenced character images (same face, hair, skin, clothes) but appear once each inside the scene. Copy only the style of the style references, never their people. Places match the referenced environment image. Feet on the ground, natural real-world scale: a football goal is 7.32 m wide and 2.44 m high, taller than every adult. Association football (soccer) only. No text, no subtitles, no logos, no watermark, no HUD.",
+ "images": {
+  "s01_kylian": {
+   "refs": [
+    "@style_c",
+    "@style_d",
+    "@style_e",
+    "@kylian_v2",
+    "@decor_terrain"
+   ],
+   "prompt": "MEDIUM CLOSE-UP from the chest up, Kylian alone on the sideline, facing the camera three-quarters, eyebrows raised, confused, thumb pointing over his shoulder towards the goal far behind him. His face is large in the frame."
+  },
+  "s02_coach": {
+   "refs": [
+    "@style_c",
+    "@style_d",
+    "@style_e",
+    "@coach_v2",
+    "@decor_terrain"
+   ],
+   "prompt": "CLOSE-UP from the chest up, Coach Mourad alone on the sideline, arms crossed, stone-faced, looking at the camera. His face is large in the frame."
+  },
+  "s03_moussa": {
+   "refs": [
+    "@style_c",
+    "@style_d",
+    "@style_e",
+    "@moussa_v2",
+    "@decor_terrain"
+   ],
+   "prompt": "MEDIUM CLOSE-UP from the chest up, Moussa alone sitting on the substitutes' bench, his plastered right hand resting on his knee, holding a plastic food box on his lap with the other hand, calm sleepy face. His face is large in the frame."
+  },
+  "s04_yemma_cages": {
+   "refs": [
+    "@style_c",
+    "@style_d",
+    "@style_e",
+    "@yemma_v2",
+    "@decor_terrain"
+   ],
+   "prompt": "MEDIUM SHOT from the knees up, Yemma Fatiha alone standing in front of the goal line, goalkeeper gloves on her hands over her djellaba, arms open, waving people to come, determined. The goal frame is behind her and clearly taller than her."
+  },
+  "s05_attaquant": {
+   "refs": [
+    "@style_c",
+    "@style_d",
+    "@style_e",
+    "@decor_terrain"
+   ],
+   "prompt": "WIDE SHOT, a very skinny 20-year-old opponent striker with a thin face and short black hair, sky-blue football kit alone running fast with the ball at his feet towards the goal, low angle, motion in his pose."
+  },
+  "s06_arret": {
+   "refs": [
+    "@style_c",
+    "@style_d",
+    "@style_e",
+    "@yemma_v2",
+    "@decor_terrain"
+   ],
+   "prompt": "MEDIUM WIDE SHOT, Yemma Fatiha alone in front of the goal blocking the football with her big woven shopping bag full of bread, the ball bouncing off the bag, bread flying a little."
+  },
+  "s07_yemma": {
+   "refs": [
+    "@style_c",
+    "@style_d",
+    "@style_e",
+    "@yemma_v2",
+    "@decor_terrain"
+   ],
+   "prompt": "MEDIUM CLOSE-UP from the chest up, Yemma Fatiha alone near the goal, the football tucked under her arm, wagging a finger, scolding but caring face, looking slightly off-camera. Her face is large in the frame."
+  },
+  "s08_attaquant": {
+   "refs": [
+    "@style_c",
+    "@style_d",
+    "@style_e",
+    "@decor_terrain"
+   ],
+   "prompt": "MEDIUM CLOSE-UP from the chest up, a very skinny 20-year-old opponent striker with a thin face and short black hair, sky-blue football kit, alone, embarrassed, scratching the back of his head, looking down. His face is large in the frame."
+  },
+  "s09_sandwich": {
+   "refs": [
+    "@style_c",
+    "@style_d",
+    "@style_e",
+    "@yemma_v2",
+    "@decor_terrain"
+   ],
+   "prompt": "MEDIUM SHOT, Yemma Fatiha handing a long baguette sandwich to a very skinny 20-year-old opponent striker with a thin face and short black hair, sky-blue football kit, who takes it with both hands, near the goal."
+  },
+  "s10_arbitre": {
+   "refs": [
+    "@style_c",
+    "@style_d",
+    "@style_e",
+    "@decor_terrain"
+   ],
+   "prompt": "MEDIUM CLOSE-UP from the chest up, the referee, a 40-year-old French man with short brown hair and a strict face, all-black referee kit, whistle on a cord, alone, holding up a hand in protest, outraged. His face is large in the frame."
+  },
+  "s11_arbitre_sandwich": {
+   "refs": [
+    "@style_c",
+    "@style_d",
+    "@style_e",
+    "@decor_terrain"
+   ],
+   "prompt": "MEDIUM SHOT, the referee, a 40-year-old French man with short brown hair and a strict face, all-black referee kit, whistle on a cord, alone, holding a baguette sandwich in one hand and his whistle in the other, looking away, a little ashamed."
+  },
+  "s12_toni": {
+   "refs": [
+    "@style_c",
+    "@style_d",
+    "@style_e",
+    "@toni_v2",
+    "@decor_terrain"
+   ],
+   "prompt": "MEDIUM CLOSE-UP from the chest up, Toni alone, out of breath after running, hands on his big belly, hopeful hungry face. His face is large in the frame."
+  },
+  "s13_ibou": {
+   "refs": [
+    "@style_c",
+    "@style_d",
+    "@style_e",
+    "@ibou_v2",
+    "@decor_terrain"
+   ],
+   "prompt": "MEDIUM CLOSE-UP from the chest up, Ibou alone, both fists raised, celebrating with a huge open smile. His face is large in the frame."
+  },
+  "s14_vestiaire": {
+   "refs": [
+    "@style_c",
+    "@style_d",
+    "@style_e",
+    "@kylian_v2",
+    "@toni_v2",
+    "@ibou_v2",
+    "@decor_vestiaire"
+   ],
+   "prompt": "WIDE SHOT of the changing room, Toni, Ibou and two players in sky-blue kits sitting on the benches eating sandwiches and couscous from plastic boxes, cheerful."
+  },
+  "s15_kylian_porte": {
+   "refs": [
+    "@style_c",
+    "@style_d",
+    "@style_e",
+    "@kylian_v2",
+    "@decor_vestiaire"
+   ],
+   "prompt": "MEDIUM CLOSE-UP from the chest up, Kylian alone standing in the changing room doorway, puzzled, eyes wide, looking at the room. His face is large in the frame."
+  },
+  "s16_coach_vestiaire": {
+   "refs": [
+    "@style_c",
+    "@style_d",
+    "@style_e",
+    "@coach_v2",
+    "@decor_vestiaire"
+   ],
+   "prompt": "CLOSE-UP from the chest up, Coach Mourad alone in the changing room, arms crossed, stone-faced, looking at the camera. His face is large in the frame."
+  }
+ }
+}
