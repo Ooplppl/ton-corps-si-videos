@@ -68,6 +68,88 @@
    "voice": "Charon",
    "style": "Say it in a lighter, younger and slightly higher voice than usual, like a cheerful 19-year-old French guy, still clearly masculine (medium pitch), naive and a bit unsure of the Arabic words:",
    "text": "Coach, en vrai de vrai… pourquoi Yemma Fatiha est dans les buts ?"
+  },
+  {
+   "name": "s1_kylian",
+   "voice": "Charon",
+   "style": "Say it in a lighter, younger and slightly higher voice than usual, like a cheerful 19-year-old French guy, still clearly masculine (medium pitch), naive and a bit unsure of the Arabic words. Leave a clear two-second silence between each line. Do not read the line numbers.:",
+   "text": "Coach, en vrai de vrai… pourquoi Yemma Fatiha est dans les buts ?\nEt moi ?\nCoach… pourquoi l'équipe adverse mange chez nous ?\nCoach, on est la pire équipe du 93 ?",
+   "lignes": [
+    "Coach, en vrai de vrai… pourquoi Yemma Fatiha est dans les buts ?",
+    "Et moi ?",
+    "Coach… pourquoi l'équipe adverse mange chez nous ?",
+    "Coach, on est la pire équipe du 93 ?"
+   ]
+  },
+  {
+   "name": "s1_coach",
+   "voice": "Orus",
+   "style": "Say it at a natural conversational pace, lively and human, in a deep and firm voice, deadpan and dry like a serious Algerian football coach with a North African Arabic accent. Not slow, not robotic. Leave a clear two-second silence between each line. Do not read the line numbers.:",
+   "text": "Moussa. Deux doigts.\nIls ont faim.\nPas encore.",
+   "lignes": [
+    "Moussa. Deux doigts.",
+    "Ils ont faim.",
+    "Pas encore."
+   ]
+  },
+  {
+   "name": "s1_moussa",
+   "voice": "Schedar",
+   "style": "Say it at a natural pace, relaxed and warm, in a deep soft voice, like a calm laid-back goalkeeper who never stresses. Not slow, not robotic. Leave a clear two-second silence between each line. Do not read the line numbers.:",
+   "text": "C'est pas grave. Elle a ramené à manger.",
+   "lignes": [
+    "C'est pas grave. Elle a ramené à manger."
+   ]
+  },
+  {
+   "name": "s1_yemma",
+   "voice": "Gacrux",
+   "style": "Say it loud, fast and bossy but warm, like a 50-year-old Algerian mother with a strong North African Arabic accent. Leave a clear two-second silence between each line. Do not read the line numbers.:",
+   "text": "Venez, venez, mes fils !\nHchouma ! Le ventre vide, tu tires ?\nIl est tout maigre, celui-là !\nEt toi, t'as mangé ?\nToi ? T'as mangé hier.",
+   "lignes": [
+    "Venez, venez, mes fils !",
+    "Hchouma ! Le ventre vide, tu tires ?",
+    "Il est tout maigre, celui-là !",
+    "Et toi, t'as mangé ?",
+    "Toi ? T'as mangé hier."
+   ]
+  },
+  {
+   "name": "s1_toni",
+   "voice": "Umbriel",
+   "style": "Say it in a warm, jolly and slightly breathless voice, like a big cheerful football player who loves food, with a light Portuguese accent. Leave a clear two-second silence between each line. Do not read the line numbers.:",
+   "text": "Il en reste pour la défense ?!",
+   "lignes": [
+    "Il en reste pour la défense ?!"
+   ]
+  },
+  {
+   "name": "s1_ibou",
+   "voice": "Sadachbia",
+   "style": "Say it loud, fast and full of energy, laughing a little, like an excited 22-year-old defender. Leave a clear two-second silence between each line. Do not read the line numbers.:",
+   "text": "Zéro but encaissé ! Zéro !",
+   "lignes": [
+    "Zéro but encaissé ! Zéro !"
+   ]
+  },
+  {
+   "name": "s1_attaquant",
+   "voice": "Fenrir",
+   "style": "Say it hesitantly and a bit embarrassed, like a skinny 20-year-old French footballer. Leave a clear two-second silence between each line. Do not read the line numbers.:",
+   "text": "Euh… j'ai mangé ce matin.",
+   "lignes": [
+    "Euh… j'ai mangé ce matin."
+   ]
+  },
+  {
+   "name": "s1_arbitre",
+   "voice": "Rasalgethi",
+   "style": "Say it like a strict 40-year-old French football referee, then quietly and embarrassed for the second line. Leave a clear two-second silence between each line. Do not read the line numbers.:",
+   "text": "Madame ! C'est un match officiel !\n…Non.",
+   "lignes": [
+    "Madame ! C'est un match officiel !",
+    "…Non."
+   ]
   }
  ],
  "regle": "Pas de wallah ni de jurons à répétition dans les dialogues."
