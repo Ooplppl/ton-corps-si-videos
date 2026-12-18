@@ -431,3 +431,43 @@ status raw: TKTPAS4/TCS-LIP HAS STATUS "KERNELWORKERSTATUS.COMPLETE"
 pending 7
 push Kernel version 5 successfully pushed.  Please check progress at https://www.kaggle.com/code/tktpas4/tcs-lip
  
+previous run TKTPAS4/TCS-LIP HAS STATUS "KERNELWORKERSTATUS.COMPLETE"
+ok lip1 L07_attaquant
+ok lip1 L10_arbitre
+ok lip1 L14_toni
+ok lip1 L12_arbitre
+ok lip1 L15_ibou
+ok lip1 L16_kylian
+kernel log tail:  ignore: checkpoints/auxiliary/models/buffalo_l/w600k_r50.onnx recognition
+set det-size: (512, 512)
+video in 25 FPS, audio idx in 50FPS
+Affine transforming 23 faces...
+Restoring 23 faces...
+
+ok lip1__L12_arbitre 124 s
+$ ffmpeg -y -loglevel error -i /tmp/in_raw.mp4 -r 25 -an -c:v libx264 -crf 16 -pix_fmt yuv420p /tmp/in.mp4
+$ /kaggle/tmp/py310/bin/python -m scripts.inference --unet_config_path configs/unet/stage2.yaml --inference_ckpt_path checkpoints/latentsync_unet.pt --inference_steps 20 --guidance_scale 1.5 --video_pat
+xternal_free': '0', 'use_tf32': '1', 'cudnn_conv1d_pad_to_nc1d': '0', 'do_copy_in_default_stream': '1'}}
+model ignore: checkpoints/auxiliary/models/buffalo_l/w600k_r50.onnx recognition
+set det-size: (512, 512)
+video in 25 FPS, audio idx in 50FPS
+Affine transforming 52 faces...
+Restoring 52 faces...
+
+ok lip1__L14_toni 229 s
+$ ffmpeg -y -loglevel error -i /tmp/in_raw.mp4 -r 25 -an -c:v libx264 -crf 16 -pix_fmt yuv420p /tmp/in.mp4
+$ /kaggle/tmp/py310/bin/python -m scripts.inference --unet_config_path configs/unet/stage2.yaml --inference_ckpt_path checkpoints/latentsync_unet.pt --inference_steps 20 --guidance_scale 1.5 --video_pat
+xternal_free': '0', 'use_tf32': '1', 'cudnn_conv1d_pad_to_nc1d': '0', 'do_copy_in_default_stream': '1'}}
+model ignore: checkpoints/auxiliary/models/buffalo_l/w600k_r50.onnx recognition
+set det-size: (512, 512)
+video in 25 FPS, audio idx in 50FPS
+Affine transforming 79 faces...
+Restoring 79 faces...
+
+ok lip1__L15_ibou 315 s
+fini 1582 s
+
+status raw: TKTPAS4/TCS-LIP HAS STATUS "KERNELWORKERSTATUS.COMPLETE"
+pending 12
+push Kernel version 6 successfully pushed.  Please check progress at https://www.kaggle.com/code/tktpas4/tcs-lip
+ 
