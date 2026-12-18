@@ -57,3 +57,61 @@ status raw: TKTPAS4/TCS-TALK HAS STATUS "KERNELWORKERSTATUS.COMPLETE"
 pending 1
 push Kernel version 2 successfully pushed.  Please check progress at https://www.kaggle.com/code/tktpas4/tcs-talk
  
+previous run still going TKTPAS4/TCS-TALK HAS STATUS "KERNELWORKERSTATUS.RUNNING"
+previous run TKTPAS4/TCS-TALK HAS STATUS "KERNELWORKERSTATUS.COMPLETE"
+kernel log tail: _mm_nvfp4', 'scaled_mm_svdquant_w4a4', 'sol_attn', 'stochastic_rounding_fp8', 'vsa2_attn', 'w4a8_int8_linear', 'w4a8_packed_linear', 'weight_decompose', 'weight_decompose_backward', 'window_attention']}
+[32m[INFO][0m Found comfy_kitchen backend ascend: {'available': False, 'disabled': False, 'unavailable_reason': "torch-npu is not installed: No module named 'torch_npu'", 'capabilities': []}
+[32m[INFO][0m Checkpoint files will always be loaded safely.
+[32m[INFO][0m Total VRAM 14912 MB, total RAM 30720 MB
+[32m[INFO][0m RAM limited by cgroup to 30720 MB (host has 32099 MB)
+[32m[INFO][0m pytorch version: 2.11.0+cu130
+[32m[INFO][0m Set vram state to: NORMAL_VRAM
+[32m[INFO][0m Device: cuda:0 Tesla T4 : cudaMallocAsync
+[32m[INFO][0m Device: cuda:1 Tesla T4 : cudaMallocAsync
+[32m[INFO][0m Using async weight offloading with 2 streams
+[32m[INFO][0m Enabled pinned memory 14336
+[32m[INFO][0m Using pytorch attention
+Traceback (most recent call last):
+  File "/kaggle/tmp/ComfyUI/main.py", line 271, in <module>
+    import execution
+  File "/kaggle/tmp/ComfyUI/execution.py", line 26, in <module>
+    import nodes
+  File "/kaggle/tmp/ComfyUI/nodes.py", line 24, in <module>
+    import comfy.samplers
+  File "/kaggle/tmp/ComfyUI/comfy/samplers.py", line 4, in <module>
+    from .k_diffusion import sampling as k_diffusion_sampling
+  File "/kaggle/tmp/ComfyUI/comfy/k_diffusion/sampling.py", line 7, in <module>
+    import torchsde
+ModuleNotFoundError: No module named 'torchsde'
+
+kernel log tail: 'scaled_mm_svdquant_w4a4', 'sol_attn', 'stochastic_rounding_fp8', 'vsa2_attn', 'w4a8_int8_linear', 'w4a8_packed_linear', 'weight_decompose', 'weight_decompose_backward', 'window_attention']}
+[32m[INFO][0m Found comfy_kitchen backend ascend: {'available': False, 'disabled': False, 'unavailable_reason': "torch-npu is not installed: No module named 'torch_npu'", 'capabilities': []}
+[32m[INFO][0m Checkpoint files will always be loaded safely.
+[32m[INFO][0m Total VRAM 14912 MB, total RAM 30720 MB
+[32m[INFO][0m RAM limited by cgroup to 30720 MB (host has 32099 MB)
+[32m[INFO][0m pytorch version: 2.11.0+cu130
+[32m[INFO][0m Set vram state to: NORMAL_VRAM
+[32m[INFO][0m Device: cuda:0 Tesla T4 : cudaMallocAsync
+[32m[INFO][0m Device: cuda:1 Tesla T4 : cudaMallocAsync
+[32m[INFO][0m Using async weight offloading with 2 streams
+[32m[INFO][0m Enabled pinned memory 14336
+[32m[INFO][0m Using pytorch attention
+Traceback (most recent call last):
+  File "/kaggle/tmp/ComfyUI/main.py", line 271, in <module>
+    import execution
+  File "/kaggle/tmp/ComfyUI/execution.py", line 26, in <module>
+    import nodes
+  File "/kaggle/tmp/ComfyUI/nodes.py", line 24, in <module>
+    import comfy.samplers
+  File "/kaggle/tmp/ComfyUI/comfy/samplers.py", line 4, in <module>
+    from .k_diffusion import sampling as k_diffusion_sampling
+  File "/kaggle/tmp/ComfyUI/comfy/k_diffusion/sampling.py", line 7, in <module>
+    import torchsde
+ModuleNotFoundError: No module named 'torchsde'
+
+fini 770 s
+
+status raw: TKTPAS4/TCS-TALK HAS STATUS "KERNELWORKERSTATUS.COMPLETE"
+pending 1
+push Kernel version 3 successfully pushed.  Please check progress at https://www.kaggle.com/code/tktpas4/tcs-talk
+ 
