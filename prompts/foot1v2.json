@@ -9,10 +9,10 @@
  "images": {
   "s01_kylian": {
    "refs": [
-    "@kylian_v2",
-    "@decor_terrain"
+    "@decor_terrain",
+    "@kylian_v2"
    ],
-   "prompt": "MEDIUM CLOSE-UP from the chest up (head and shoulders fill the upper half of the frame), Kylian alone on the sideline, facing the camera three-quarters, eyebrows raised, confused, thumb pointing over his shoulder towards the goal far behind him. Background: the outdoor synthetic football pitch with a goal, a fence and city tower blocks behind, warm sunset light."
+   "prompt": "OUTDOOR SCENE on the football pitch at sunset (grass, goal, fence and tower blocks clearly visible behind), absolutely no grey studio backdrop. MEDIUM CLOSE-UP from the chest up (head and shoulders fill the upper half of the frame), Kylian alone on the sideline, facing the camera three-quarters, eyebrows raised, confused, thumb pointing over his shoulder towards the goal far behind him. Background: the outdoor synthetic football pitch with a goal, a fence and city tower blocks behind, warm sunset light."
   },
   "s02_coach": {
    "refs": [
@@ -43,10 +43,10 @@
   },
   "s06_arret": {
    "refs": [
-    "@yemma_v2",
-    "@decor_terrain"
+    "@decor_terrain",
+    "@yemma_v2"
    ],
-   "prompt": "MEDIUM WIDE SHOT, Yemma Fatiha (EMERALD GREEN headscarf, gold-rimmed glasses, beige djellaba) alone in front of the goal blocking the football with her big woven shopping bag full of bread, the ball bouncing off the bag, bread flying a little."
+   "prompt": "OUTDOOR SCENE on the football pitch at sunset (grass, goal, fence and tower blocks clearly visible behind), absolutely no grey studio backdrop. MEDIUM WIDE SHOT, Yemma Fatiha (EMERALD GREEN headscarf, gold-rimmed glasses, beige djellaba) alone in front of the goal blocking the football with her big woven shopping bag full of bread, the ball bouncing off the bag, bread flying a little."
   },
   "s07_yemma": {
    "refs": [
@@ -59,7 +59,7 @@
    "refs": [
     "@decor_terrain"
    ],
-   "prompt": "MEDIUM CLOSE-UP from the chest up, a very skinny 20-year-old opponent striker with a thin face and short black hair, sky-blue football kit, alone, embarrassed, scratching the back of his head, looking down. His face is large in the frame."
+   "prompt": "OUTDOOR SCENE on the football pitch at sunset (grass, goal, fence and tower blocks clearly visible behind), absolutely no grey studio backdrop. MEDIUM CLOSE-UP from the chest up, head and shoulders filling the upper half of the frame, a very skinny 20-year-old opponent striker with a thin face and short black hair, sky-blue football kit, alone, embarrassed, scratching the back of his head, looking down. His face is large in the frame."
   },
   "s09_sandwich": {
    "refs": [
@@ -82,10 +82,10 @@
   },
   "s12_toni": {
    "refs": [
-    "@toni_v2",
-    "@decor_terrain"
+    "@decor_terrain",
+    "@toni_v2"
    ],
-   "prompt": "MEDIUM CLOSE-UP from the chest up, Toni alone, out of breath after running, hands on his big belly, hopeful hungry face. His face is large in the frame. Background: the outdoor synthetic football pitch with a goal, a fence and city tower blocks behind, warm sunset light."
+   "prompt": "OUTDOOR SCENE on the football pitch at sunset (grass, goal, fence and tower blocks clearly visible behind), absolutely no grey studio backdrop. MEDIUM CLOSE-UP from the chest up, Toni alone, out of breath after running, hands on his big belly, hopeful hungry face. His face is large in the frame. Background: the outdoor synthetic football pitch with a goal, a fence and city tower blocks behind, warm sunset light."
   },
   "s13_ibou": {
    "refs": [
