@@ -1,0 +1,20 @@
+{
+ "engine": "agnes",
+ "try": 4,
+ "size": [
+  768,
+  1344
+ ],
+ "style": "Single in-game cutscene shot from a stylised PS3-era comedy video game, vertical 9:16 frame. RENDER STYLE: copy exactly the rendering style of the two style reference images (@style_a, @style_b) — caricatured, exaggerated facial features, very expressive cartoony-game faces (big eyes, strong eyebrows, exaggerated grimaces), slightly large heads, smooth plastic skin, chunky stylised hair, saturated warm colour grading with strong golden-orange sunset light and coloured rim light, soft shadows, rich detailed background with props. Copy ONLY the rendering style of the style references, never their characters, clothes, places or subtitles. The character must look like the referenced character sheet (same hair colour, glasses, freckles, burgundy number 8 jersey) but rendered in that caricatured game style, shown once, never as a sheet. Not photorealistic, not a real person. No text, no subtitles, no labels, no watermark, no HUD. Association football (soccer) only. Feet on the ground, natural scale.",
+ "images": {
+  "s01_kylian": {
+   "refs": [
+    "@style_a",
+    "@style_b",
+    "@fiche_kylian",
+    "@decor_terrain"
+   ],
+   "prompt": "MEDIUM SHOT from the waist up, camera slightly low, Kylian alone on the sideline of the club pitch at golden sunset, facing the camera three-quarters, one eyebrow raised very high and eyes wide with exaggerated confusion, mouth closed, thumb pointing back over his shoulder towards the goal far behind him. His face fills about a quarter of the frame height."
+  }
+ }
+}

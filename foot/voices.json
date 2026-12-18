@@ -150,6 +150,12 @@
     "Madame ! C'est un match officiel !",
     "…Non."
    ]
+  },
+  {
+   "name": "s1b_kylian_L01",
+   "voice": "Charon",
+   "style": "Say it in a lighter, younger and slightly higher voice than usual, like a cheerful 19-year-old French guy, still clearly masculine (medium pitch), naive and a bit unsure of the Arabic words:",
+   "text": "Coach, en vrai de vrai… pourquoi Yemma Fatiha est dans les cages ?"
   }
  ],
  "regle": "Pas de wallah ni de jurons à répétition dans les dialogues."
