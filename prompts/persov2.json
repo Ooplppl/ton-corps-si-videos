@@ -29,7 +29,55 @@
     "@style_d",
     "@style_e"
    ],
-   "prompt": "Coach Mourad, 55-year-old Algerian football coach, thick grey moustache, balding top with black hair on the sides, tight burgundy 1990s tracksuit, gold whistle on a cord around his neck, sunglasses pushed up on his forehead, stone-faced serious look."
+   "prompt": "Coach Mourad, 55-year-old Algerian football coach with an older weathered face: deep wrinkles on the forehead and around the eyes, thick grey moustache, balding top with grey and black hair on the sides, slightly heavy build, tight burgundy 1990s tracksuit, gold whistle on a cord around his neck, sunglasses pushed up on his forehead, stone-faced serious look."
+  },
+  "ilyes_v2": {
+   "refs": [
+    "@style_c",
+    "@style_d",
+    "@style_e"
+   ],
+   "prompt": "Ilyes, 20-year-old star striker, ice-blue spiky hair in sharp polygon chunks with a black fade on the sides, golden eyes, a white strip plaster across the nose, burgundy football jersey with gold trim and number 10, yellow captain armband, orange sweatband on the left wrist, cocky confident smirk."
+  },
+  "moussa_v2": {
+   "refs": [
+    "@style_c",
+    "@style_d",
+    "@style_e"
+   ],
+   "prompt": "Moussa, 24-year-old Malian goalkeeper, very tall giant with dark skin, long dreadlocks tied up in a bun, calm sleepy half-closed eyes, grey goalkeeper jersey, mismatched goalkeeper gloves (one orange, one black), two fingers of his right hand in a white plaster cast."
+  },
+  "ibou_v2": {
+   "refs": [
+    "@style_c",
+    "@style_d",
+    "@style_e"
+   ],
+   "prompt": "Ibou, 22-year-old Senegalese defender, dark skin, bleached yellow short mohawk, black headband on the forehead, muscular build, burgundy football jersey with gold trim and number 4, big energetic grin."
+  },
+  "nassim_v2": {
+   "refs": [
+    "@style_c",
+    "@style_d",
+    "@style_e"
+   ],
+   "prompt": "Nassim, 23-year-old Algerian winger, thin moustache, black hair slicked to the side with gel, slim build, a green and red Algiers club jersey visible under an open burgundy football jersey, calm proud look."
+  },
+  "toni_v2": {
+   "refs": [
+    "@style_c",
+    "@style_d",
+    "@style_e"
+   ],
+   "prompt": "Toni, 25-year-old Portuguese midfielder, chubby with a big round belly, short curly dark hair, short black beard, burgundy football jersey with gold trim that is too tight on his belly, holding a half-eaten sandwich, happy greedy look."
+  },
+  "said_v2": {
+   "refs": [
+    "@style_c",
+    "@style_d",
+    "@style_e"
+   ],
+   "prompt": "Tonton Said, 65-year-old Algerian club president, short white beard, white knitted chechia cap, sleeveless beige vest with many pockets over a shirt, a small account notebook under his arm, sly little smile."
   }
  }
 }
