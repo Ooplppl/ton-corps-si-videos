@@ -1,9 +1,4 @@
-ok agnes-ref images/foot1v2/s01_kylian.jpg 2 2401180
-ok agnes-ref images/foot1v2/s02_coach.jpg 2 3617596
-ok agnes-ref images/foot1v2/s06_arret.jpg 2 2371730
-ok agnes-ref images/foot1v2/s07_yemma.jpg 2 4289265
-ok agnes-ref images/foot1v2/s08_attaquant.jpg 1 4424852
-ok agnes-ref images/foot1v2/s12_toni.jpg 2 2558498
-ok agnes-ref images/foot1v2/s13_ibou.jpg 2 3906609
-ok agnes-ref images/foot1v2/s14_vestiaire.jpg 3 3921209
-ok agnes-ref images/foot1v2/s16_coach_vestiaire.jpg 2 3256309
+ok agnes-ref images/foot1v2/s01_kylian.jpg 2 3691354
+ok agnes-ref images/foot1v2/s06_arret.jpg 2 4647137
+ok agnes-ref images/foot1v2/s08_attaquant.jpg 1 4077524
+ok agnes-ref images/foot1v2/s12_toni.jpg 2 3942950
