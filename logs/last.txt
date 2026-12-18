@@ -1,7 +1,10 @@
-ok agnes-ref images/persov2/coach_v2.jpg 3 2540442
-ok agnes-ref images/persov2/ilyes_v2.jpg 3 2502469
-ok agnes-ref images/persov2/moussa_v2.jpg 3 2542093
-ok agnes-ref images/persov2/ibou_v2.jpg 3 2498804
-ok agnes-ref images/persov2/nassim_v2.jpg 3 2318663
-ok agnes-ref images/persov2/toni_v2.jpg 3 2452929
-ok agnes-ref images/persov2/said_v2.jpg 3 2390115
+ok agnes-ref images/persov2/ilyes_v2.jpg 3 2452640
+ok agnes-ref images/persov2/nassim_v2.jpg 3 2472387
+ok agnes-ref images/persov2/said_v2.jpg 3 2482559
+ok agnes-ref images/persov2/kylian_rue.jpg 4 2110468
+ok agnes-ref images/persov2/ilyes_rue.jpg 3 2447729
+ok agnes-ref images/persov2/moussa_rue.jpg 4 1868602
+ok agnes-ref images/persov2/ibou_rue.jpg 4 2541822
+ok agnes-ref images/persov2/nassim_rue.jpg 3 2529487
+ok agnes-ref images/persov2/toni_rue.jpg 4 1931619
+ok agnes-ref images/persov2/coach_rue.jpg 4 2595742
