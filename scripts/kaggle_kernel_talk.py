@@ -24,7 +24,7 @@ for f in reqs:
 open('/tmp/req.txt', 'w').write('\n'.join(sorted(lines)))
 if sh(f'{PY} -m pip install -q -r /tmp/req.txt'):
     for l in sorted(lines): sh(f'{PY} -m pip install -q "{l}"')
-sh(f'{PY} -m pip install -q torchsde')
+sh(f'{PY} -m pip install -q torchsde "transformers>=4.49,<5"')
 L('deps ok', int(time.time() - t0))
 from huggingface_hub import hf_hub_download
 M = f'{C}/models'
