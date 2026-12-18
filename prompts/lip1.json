@@ -1,1 +1,32 @@
-{"videos": {"foot1_s01_kylian": {"image": "videos/hfk3/foot1_s01_kylian.mp4", "prompt": "voices/foot/ligne_foot1_s01.wav"}}}
+{
+ "videos": {
+  "L01_kylian": {
+   "image": "videos/hfk3/foot1_s01_kylian.mp4",
+   "prompt": "foot/lignes/L01_kylian.wav"
+  },
+  "L16_kylian": {
+   "image": "videos/hfk3/foot1_s01_kylian.mp4",
+   "prompt": "foot/lignes/L16_kylian.wav"
+  },
+  "L07_attaquant": {
+   "image": "videos/hfk3/foot1_s08_attaquant_maigre.mp4",
+   "prompt": "foot/lignes/L07_attaquant.wav"
+  },
+  "L10_arbitre": {
+   "image": "videos/hfk3/foot1_s10_arbitre.mp4",
+   "prompt": "foot/lignes/L10_arbitre.wav"
+  },
+  "L12_arbitre": {
+   "image": "videos/hfk3/foot1_s10_arbitre.mp4",
+   "prompt": "foot/lignes/L12_arbitre.wav"
+  },
+  "L14_toni": {
+   "image": "videos/hfk3/foot1_s12_toni.mp4",
+   "prompt": "foot/lignes/L14_toni.wav"
+  },
+  "L15_ibou": {
+   "image": "videos/hfk3/foot1_s13_celebration.mp4",
+   "prompt": "foot/lignes/L15_ibou.wav"
+  }
+ }
+}
