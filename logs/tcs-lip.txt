@@ -471,3 +471,4 @@ status raw: TKTPAS4/TCS-LIP HAS STATUS "KERNELWORKERSTATUS.COMPLETE"
 pending 12
 push Kernel version 6 successfully pushed.  Please check progress at https://www.kaggle.com/code/tktpas4/tcs-lip
  
+status TKTPAS4/TCS-LIP HAS STATUS "KERNELWORKERSTATUS.RUNNING"
