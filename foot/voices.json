@@ -85,9 +85,9 @@
    "name": "s1_coach",
    "voice": "Orus",
    "style": "Say it at a natural conversational pace, lively and human, in a deep and firm voice, deadpan and dry like a serious Algerian football coach with a North African Arabic accent. Not slow, not robotic. Leave a clear two-second silence between each line. Do not read the line numbers.:",
-   "text": "Moussa. Deux doigts.\nIls ont faim.\nPas encore.",
+   "text": "Moussa s'est cassé la main.\nIls ont faim.\nPas encore.",
    "lignes": [
-    "Moussa. Deux doigts.",
+    "Moussa s'est cassé la main.",
     "Ils ont faim.",
     "Pas encore."
    ]
