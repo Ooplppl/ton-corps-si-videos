@@ -1,0 +1,90 @@
+{
+ "engine": "agnes",
+ "try": 4,
+ "size": [
+  768,
+  1344
+ ],
+ "style": "Single in-game cutscene shot from a mid-2000s PS2/early-PS3 Japanese action-adventure video game, vertical 9:16 frame, same 3D style as the referenced character images: low-poly models with visible polygon edges, hair in sharp angular polygon chunks, low-resolution textures, slightly glossy skin, realistic adult proportions, angular faces, soft game lighting with warm late-afternoon sun. Characters must look exactly like their referenced character images (same face, hair, skin, clothes) but appear once each inside the scene. Places match the referenced environment image. Feet on the ground, natural real-world scale: a football goal is 7.32 m wide and 2.44 m high, taller than every adult. Association football (soccer) only. No text, no subtitles, no logos, no watermark, no HUD. Full-frame vertical image with no black bars. Only the characters named in the shot appear, nobody else. The background is always the real location (outdoor pitch or changing room), never a plain grey studio background.",
+ "images": {
+  "n01_groupe": {
+   "refs": [
+    "@decor_terrain",
+    "@coach_v2",
+    "@ilyes_v2",
+    "@kylian_v2"
+   ],
+   "prompt": "OUTDOOR SCENE on the football pitch at sunset (green synthetic grass under everyone's feet, goal, fence and tower blocks clearly visible behind), absolutely no grey studio backdrop, no black background. MEDIUM WIDE SHOT on the sideline: Coach Mourad standing arms crossed in the middle, Ilyes (ice-blue spiky hair) on his left looking embarrassed, Kylian (ginger hair, glasses) on his right pointing towards the goal behind them. All three standing on the grass, full bodies visible from the knees up."
+  },
+  "n02_ilyes": {
+   "refs": [
+    "@decor_terrain",
+    "@ilyes_v2"
+   ],
+   "prompt": "OUTDOOR SCENE on the football pitch at sunset (green synthetic grass under everyone's feet, goal, fence and tower blocks clearly visible behind), absolutely no grey studio backdrop, no black background. MEDIUM CLOSE-UP from the chest up, Ilyes alone on the sideline, very embarrassed, wincing, one hand rubbing the back of his neck. His face is large in the frame."
+  },
+  "n03_ilyes_facepalm": {
+   "refs": [
+    "@decor_terrain",
+    "@ilyes_v2"
+   ],
+   "prompt": "OUTDOOR SCENE on the football pitch at sunset (green synthetic grass under everyone's feet, goal, fence and tower blocks clearly visible behind), absolutely no grey studio backdrop, no black background. MEDIUM CLOSE-UP from the chest up, Ilyes alone on the pitch, one hand covering his face in shame, peeking through his fingers. His face is large in the frame."
+  },
+  "n04_arbitre": {
+   "refs": [
+    "@decor_terrain"
+   ],
+   "prompt": "OUTDOOR SCENE on the football pitch at sunset (green synthetic grass under everyone's feet, goal, fence and tower blocks clearly visible behind), absolutely no grey studio backdrop, no black background. MEDIUM CLOSE-UP from the chest up, the referee, a 40-year-old French man with short brown hair and a strict face, all-black referee kit, whistle on a cord, alone standing on the pitch, one hand raised in protest, outraged. His face is large in the frame."
+  },
+  "n05_yemma_cages": {
+   "refs": [
+    "@decor_terrain",
+    "@yemma_v2"
+   ],
+   "prompt": "OUTDOOR SCENE on the football pitch at sunset (green synthetic grass under everyone's feet, goal, fence and tower blocks clearly visible behind), absolutely no grey studio backdrop, no black background. MEDIUM SHOT from the knees up, Yemma Fatiha (emerald green headscarf, gold glasses, beige djellaba, goalkeeper gloves) standing on the grass just in front of the goal line, arms open calling people. The goal posts and net are right behind her and clearly taller than her."
+  },
+  "n06_tir": {
+   "refs": [
+    "@decor_terrain",
+    "@yemma_v2"
+   ],
+   "prompt": "OUTDOOR SCENE on the football pitch at sunset (green synthetic grass under everyone's feet, goal, fence and tower blocks clearly visible behind), absolutely no grey studio backdrop, no black background. WIDE SHOT from behind the shooter: a very skinny 20-year-old opponent striker with short black hair, sky-blue football kit in the foreground kicking the ball hard towards the goal, Yemma Fatiha (green headscarf, beige djellaba) standing in the goal in the background holding her big woven shopping bag. Both standing on the grass."
+  },
+  "n07_arret": {
+   "refs": [
+    "@decor_terrain",
+    "@yemma_v2"
+   ],
+   "prompt": "OUTDOOR SCENE on the football pitch at sunset (green synthetic grass under everyone's feet, goal, fence and tower blocks clearly visible behind), absolutely no grey studio backdrop, no black background. MEDIUM SHOT, Yemma Fatiha (green headscarf, beige djellaba) inside the goal blocking the flying football with her big woven shopping bag full of bread, bread loaves flying out, determined face. Her feet on the grass."
+  },
+  "n08_yemma_ilyes": {
+   "refs": [
+    "@decor_terrain",
+    "@yemma_v2",
+    "@ilyes_v2"
+   ],
+   "prompt": "OUTDOOR SCENE on the football pitch at sunset (green synthetic grass under everyone's feet, goal, fence and tower blocks clearly visible behind), absolutely no grey studio backdrop, no black background. OVER-THE-SHOULDER SHOT: Ilyes seen from behind in the blurry foreground (ice-blue spiky hair, back of his burgundy number 10 jersey), Yemma Fatiha facing the camera in front of him, wagging her finger at him, strict. Her face is large and sharp."
+  },
+  "n09_yemma_sandwich": {
+   "refs": [
+    "@decor_terrain",
+    "@yemma_v2"
+   ],
+   "prompt": "OUTDOOR SCENE on the football pitch at sunset (green synthetic grass under everyone's feet, goal, fence and tower blocks clearly visible behind), absolutely no grey studio backdrop, no black background. MEDIUM SHOT, Yemma Fatiha handing a long baguette sandwich to a very skinny 20-year-old opponent striker with short black hair, sky-blue football kit, who takes it with both hands, both standing on the grass near the goal."
+  },
+  "n10_arbitre_mange": {
+   "refs": [
+    "@decor_terrain"
+   ],
+   "prompt": "OUTDOOR SCENE on the football pitch at sunset (green synthetic grass under everyone's feet, goal, fence and tower blocks clearly visible behind), absolutely no grey studio backdrop, no black background. MEDIUM SHOT, the referee, a 40-year-old French man with short brown hair and a strict face, all-black referee kit, whistle on a cord, alone standing on the grass, holding a baguette sandwich and taking a bite, looking around guiltily."
+  },
+  "n11_kylian_yemma": {
+   "refs": [
+    "@decor_terrain",
+    "@yemma_v2",
+    "@kylian_v2"
+   ],
+   "prompt": "OUTDOOR SCENE on the football pitch at sunset (green synthetic grass under everyone's feet, goal, fence and tower blocks clearly visible behind), absolutely no grey studio backdrop, no black background. TWO-SHOT: Kylian (ginger hair, glasses, burgundy jersey without number) standing next to Yemma Fatiha (green headscarf), pointing at himself hopefully, Yemma looking at him unimpressed. Both on the grass, from the waist up."
+  }
+ }
+}
