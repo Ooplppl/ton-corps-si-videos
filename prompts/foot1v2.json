@@ -5,13 +5,10 @@
   768,
   1344
  ],
- "style": "Single in-game cutscene shot from a mid-2000s PS2/early-PS3 Japanese action-adventure video game, vertical 9:16 frame, exactly the 3D style of @style_c @style_d @style_e: low-poly models with visible polygon edges, hair in sharp angular polygon chunks, low-resolution textures, slightly glossy skin, realistic adult proportions, angular faces, soft game lighting with warm late-afternoon sun. Characters must look exactly like their referenced character images (same face, hair, skin, clothes) but appear once each inside the scene. Copy only the style of the style references, never their people. Places match the referenced environment image. Feet on the ground, natural real-world scale: a football goal is 7.32 m wide and 2.44 m high, taller than every adult. Association football (soccer) only. No text, no subtitles, no logos, no watermark, no HUD.",
+ "style": "Single in-game cutscene shot from a mid-2000s PS2/early-PS3 Japanese action-adventure video game, vertical 9:16 frame, same 3D style as the referenced character images: low-poly models with visible polygon edges, hair in sharp angular polygon chunks, low-resolution textures, slightly glossy skin, realistic adult proportions, angular faces, soft game lighting with warm late-afternoon sun. Characters must look exactly like their referenced character images (same face, hair, skin, clothes) but appear once each inside the scene. Places match the referenced environment image. Feet on the ground, natural real-world scale: a football goal is 7.32 m wide and 2.44 m high, taller than every adult. Association football (soccer) only. No text, no subtitles, no logos, no watermark, no HUD. Full-frame vertical image with no black bars. Only the characters named in the shot appear, nobody else.",
  "images": {
   "s01_kylian": {
    "refs": [
-    "@style_c",
-    "@style_d",
-    "@style_e",
     "@kylian_v2",
     "@decor_terrain"
    ],
@@ -19,9 +16,6 @@
   },
   "s02_coach": {
    "refs": [
-    "@style_c",
-    "@style_d",
-    "@style_e",
     "@coach_v2",
     "@decor_terrain"
    ],
@@ -29,9 +23,6 @@
   },
   "s03_moussa": {
    "refs": [
-    "@style_c",
-    "@style_d",
-    "@style_e",
     "@moussa_v2",
     "@decor_terrain"
    ],
@@ -39,9 +30,6 @@
   },
   "s04_yemma_cages": {
    "refs": [
-    "@style_c",
-    "@style_d",
-    "@style_e",
     "@yemma_v2",
     "@decor_terrain"
    ],
@@ -49,18 +37,12 @@
   },
   "s05_attaquant": {
    "refs": [
-    "@style_c",
-    "@style_d",
-    "@style_e",
     "@decor_terrain"
    ],
    "prompt": "WIDE SHOT, a very skinny 20-year-old opponent striker with a thin face and short black hair, sky-blue football kit alone running fast with the ball at his feet towards the goal, low angle, motion in his pose."
   },
   "s06_arret": {
    "refs": [
-    "@style_c",
-    "@style_d",
-    "@style_e",
     "@yemma_v2",
     "@decor_terrain"
    ],
@@ -68,9 +50,6 @@
   },
   "s07_yemma": {
    "refs": [
-    "@style_c",
-    "@style_d",
-    "@style_e",
     "@yemma_v2",
     "@decor_terrain"
    ],
@@ -78,46 +57,31 @@
   },
   "s08_attaquant": {
    "refs": [
-    "@style_c",
-    "@style_d",
-    "@style_e",
     "@decor_terrain"
    ],
    "prompt": "MEDIUM CLOSE-UP from the chest up, a very skinny 20-year-old opponent striker with a thin face and short black hair, sky-blue football kit, alone, embarrassed, scratching the back of his head, looking down. His face is large in the frame."
   },
   "s09_sandwich": {
    "refs": [
-    "@style_c",
-    "@style_d",
-    "@style_e",
     "@yemma_v2",
     "@decor_terrain"
    ],
-   "prompt": "MEDIUM SHOT, Yemma Fatiha handing a long baguette sandwich to a very skinny 20-year-old opponent striker with a thin face and short black hair, sky-blue football kit, who takes it with both hands, near the goal."
+   "prompt": "MEDIUM SHOT, Yemma Fatiha (the 50-year-old woman in the green headscarf and beige djellaba from her reference image) handing a long baguette sandwich to a very skinny 20-year-old opponent striker in a sky-blue football kit, who takes it with both hands, near the goal."
   },
   "s10_arbitre": {
    "refs": [
-    "@style_c",
-    "@style_d",
-    "@style_e",
     "@decor_terrain"
    ],
    "prompt": "MEDIUM CLOSE-UP from the chest up, the referee, a 40-year-old French man with short brown hair and a strict face, all-black referee kit, whistle on a cord, alone, holding up a hand in protest, outraged. His face is large in the frame."
   },
   "s11_arbitre_sandwich": {
    "refs": [
-    "@style_c",
-    "@style_d",
-    "@style_e",
     "@decor_terrain"
    ],
-   "prompt": "MEDIUM SHOT, the referee, a 40-year-old French man with short brown hair and a strict face, all-black referee kit, whistle on a cord, alone, holding a baguette sandwich in one hand and his whistle in the other, looking away, a little ashamed."
+   "prompt": "MEDIUM SHOT, the referee (NOT Kylian, no glasses, no red hair), a 40-year-old French man with short brown hair and a strict face, all-black referee kit, whistle on a cord, alone, holding a baguette sandwich in one hand and his whistle in the other, looking away, a little ashamed."
   },
   "s12_toni": {
    "refs": [
-    "@style_c",
-    "@style_d",
-    "@style_e",
     "@toni_v2",
     "@decor_terrain"
    ],
@@ -125,9 +89,6 @@
   },
   "s13_ibou": {
    "refs": [
-    "@style_c",
-    "@style_d",
-    "@style_e",
     "@ibou_v2",
     "@decor_terrain"
    ],
@@ -135,9 +96,6 @@
   },
   "s14_vestiaire": {
    "refs": [
-    "@style_c",
-    "@style_d",
-    "@style_e",
     "@kylian_v2",
     "@toni_v2",
     "@ibou_v2",
@@ -147,9 +105,6 @@
   },
   "s15_kylian_porte": {
    "refs": [
-    "@style_c",
-    "@style_d",
-    "@style_e",
     "@kylian_v2",
     "@decor_vestiaire"
    ],
@@ -157,9 +112,6 @@
   },
   "s16_coach_vestiaire": {
    "refs": [
-    "@style_c",
-    "@style_d",
-    "@style_e",
     "@coach_v2",
     "@decor_vestiaire"
    ],
