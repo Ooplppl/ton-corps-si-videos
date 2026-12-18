@@ -115,3 +115,72 @@ status raw: TKTPAS4/TCS-TALK HAS STATUS "KERNELWORKERSTATUS.COMPLETE"
 pending 1
 push Kernel version 3 successfully pushed.  Please check progress at https://www.kaggle.com/code/tktpas4/tcs-talk
  
+status TKTPAS4/TCS-TALK HAS STATUS "KERNELWORKERSTATUS.COMPLETE"
+kernel log tail:   output_data, output_ui, has_subgraph, has_pending_tasks = await get_output_data(prompt_id, unique_id, obj, input_data_all, execution_block_cb=execution_block_cb, pre_execute_cb=pre_execute_cb, v3_data=v3_data)
+                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/kaggle/tmp/ComfyUI/execution.py", line 354, in get_output_data
+    return_values = await _async_map_node_over_list(prompt_id, unique_id, obj, input_data_all, obj.FUNCTION, allow_interrupt=True, execution_block_cb=execution_block_cb, pre_execute_cb=pre_execute_cb, v3_data=v3_data)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/kaggle/tmp/ComfyUI/execution.py", line 328, in _async_map_node_over_list
+    await process_inputs(input_dict, i)
+  File "/kaggle/tmp/ComfyUI/execution.py", line 316, in process_inputs
+    result = f(**inputs)
+  File "/kaggle/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper/multitalk/nodes.py", line 248, in process
+    audio_emb = torch.stack(embeddings.hidden_states[1:], dim=1).squeeze(0)
+                            ~~~~~~~~~~~~~~~~~~~~~~~~^^^^
+TypeError: 'NoneType' object is not subscriptable
+
+[32m[INFO][0m [32mPrompt executed in 8.19 seconds[0m
+
+kernel log tail: a, output_ui, has_subgraph, has_pending_tasks = await get_output_data(prompt_id, unique_id, obj, input_data_all, execution_block_cb=execution_block_cb, pre_execute_cb=pre_execute_cb, v3_data=v3_data)
+                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/kaggle/tmp/ComfyUI/execution.py", line 354, in get_output_data
+    return_values = await _async_map_node_over_list(prompt_id, unique_id, obj, input_data_all, obj.FUNCTION, allow_interrupt=True, execution_block_cb=execution_block_cb, pre_execute_cb=pre_execute_cb, v3_data=v3_data)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/kaggle/tmp/ComfyUI/execution.py", line 328, in _async_map_node_over_list
+    await process_inputs(input_dict, i)
+  File "/kaggle/tmp/ComfyUI/execution.py", line 316, in process_inputs
+    result = f(**inputs)
+  File "/kaggle/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper/multitalk/nodes.py", line 248, in process
+    audio_emb = torch.stack(embeddings.hidden_states[1:], dim=1).squeeze(0)
+                            ~~~~~~~~~~~~~~~~~~~~~~~~^^^^
+TypeError: 'NoneType' object is not subscriptable
+
+[32m[INFO][0m [32mPrompt executed in 8.19 seconds[0m
+
+fini 253 s
+
+kernel log tail:   output_data, output_ui, has_subgraph, has_pending_tasks = await get_output_data(prompt_id, unique_id, obj, input_data_all, execution_block_cb=execution_block_cb, pre_execute_cb=pre_execute_cb, v3_data=v3_data)
+                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/kaggle/tmp/ComfyUI/execution.py", line 354, in get_output_data
+    return_values = await _async_map_node_over_list(prompt_id, unique_id, obj, input_data_all, obj.FUNCTION, allow_interrupt=True, execution_block_cb=execution_block_cb, pre_execute_cb=pre_execute_cb, v3_data=v3_data)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/kaggle/tmp/ComfyUI/execution.py", line 328, in _async_map_node_over_list
+    await process_inputs(input_dict, i)
+  File "/kaggle/tmp/ComfyUI/execution.py", line 316, in process_inputs
+    result = f(**inputs)
+  File "/kaggle/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper/multitalk/nodes.py", line 248, in process
+    audio_emb = torch.stack(embeddings.hidden_states[1:], dim=1).squeeze(0)
+                            ~~~~~~~~~~~~~~~~~~~~~~~~^^^^
+TypeError: 'NoneType' object is not subscriptable
+
+[32m[INFO][0m [32mPrompt executed in 8.19 seconds[0m
+
+kernel log tail: a, output_ui, has_subgraph, has_pending_tasks = await get_output_data(prompt_id, unique_id, obj, input_data_all, execution_block_cb=execution_block_cb, pre_execute_cb=pre_execute_cb, v3_data=v3_data)
+                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/kaggle/tmp/ComfyUI/execution.py", line 354, in get_output_data
+    return_values = await _async_map_node_over_list(prompt_id, unique_id, obj, input_data_all, obj.FUNCTION, allow_interrupt=True, execution_block_cb=execution_block_cb, pre_execute_cb=pre_execute_cb, v3_data=v3_data)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/kaggle/tmp/ComfyUI/execution.py", line 328, in _async_map_node_over_list
+    await process_inputs(input_dict, i)
+  File "/kaggle/tmp/ComfyUI/execution.py", line 316, in process_inputs
+    result = f(**inputs)
+  File "/kaggle/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper/multitalk/nodes.py", line 248, in process
+    audio_emb = torch.stack(embeddings.hidden_states[1:], dim=1).squeeze(0)
+                            ~~~~~~~~~~~~~~~~~~~~~~~~^^^^
+TypeError: 'NoneType' object is not subscriptable
+
+[32m[INFO][0m [32mPrompt executed in 8.19 seconds[0m
+
+fini 253 s
+
