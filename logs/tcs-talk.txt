@@ -312,3 +312,52 @@ Import times for custom nodes:
 [32m[INFO][0m got prompt
 [1m[33m[WARNING][0m invalid prompt: {'type': 'missing_node_type', 'message': "Node 'WanVideoVAELoader' not found. The custom node may not be installed.", 'details': "Node ID '#4'", 'extra_info': {'node_id': '4', 'class_type': 'WanVideoVAELoader', 'node_title': 'WanVideoVAELoader'}}
 
+previous run TKTPAS4/TCS-TALK HAS STATUS "KERNELWORKERSTATUS.COMPLETE"
+kernel log tail: iffusers/utils/hub_utils.py", line 26, in <module>
+    from huggingface_hub import (
+    ...<8 lines>...
+    )
+ImportError: cannot import name 'resolve_revision' from 'huggingface_hub' (/usr/local/lib/python3.13/dist-packages/huggingface_hub/__init__.py)
+
+[1m[33m[WARNING][0m Cannot import /kaggle/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper module for custom nodes: cannot import name 'resolve_revision' from 'huggingface_hub' (/usr/local/lib/python3.13/dist-packages/huggingface_hub/__init__.py)
+[32m[INFO][0m 
+Import times for custom nodes:
+[32m[INFO][0m    0.0 seconds: /kaggle/tmp/ComfyUI/custom_nodes/websocket_image_save.py
+[32m[INFO][0m    0.6 seconds: /kaggle/tmp/ComfyUI/custom_nodes/ComfyUI-VideoHelperSuite
+[32m[INFO][0m   11.0 seconds (IMPORT FAILED): /kaggle/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper
+[32m[INFO][0m 
+[32m[INFO][0m Using RAM pressure cache.
+[32m[INFO][0m ComfyUI is developed by Comfy Org. We also offer commercial products to deploy ComfyUI as scalable cloud endpoints. Visit platform.comfy.org/ascii for more information.
+[32m[INFO][0m Starting server
+
+[32m[INFO][0m To see the GUI go to: http://127.0.0.1:8188
+[32m[INFO][0m got prompt
+[1m[33m[WARNING][0m invalid prompt: {'type': 'missing_node_type', 'message': "Node 'WanVideoVAELoader' not found. The custom node may not be installed.", 'details': "Node ID '#4'", 'extra_info': {'node_id': '4', 'class_type': 'WanVideoVAELoader', 'node_title': 'WanVideoVAELoader'}}
+
+fini 217 s
+
+kernel log tail: t-packages/diffusers/utils/hub_utils.py", line 26, in <module>
+    from huggingface_hub import (
+    ...<8 lines>...
+    )
+ImportError: cannot import name 'resolve_revision' from 'huggingface_hub' (/usr/local/lib/python3.13/dist-packages/huggingface_hub/__init__.py)
+
+[1m[33m[WARNING][0m Cannot import /kaggle/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper module for custom nodes: cannot import name 'resolve_revision' from 'huggingface_hub' (/usr/local/lib/python3.13/dist-packages/huggingface_hub/__init__.py)
+[32m[INFO][0m 
+Import times for custom nodes:
+[32m[INFO][0m    0.0 seconds: /kaggle/tmp/ComfyUI/custom_nodes/websocket_image_save.py
+[32m[INFO][0m    0.6 seconds: /kaggle/tmp/ComfyUI/custom_nodes/ComfyUI-VideoHelperSuite
+[32m[INFO][0m   11.0 seconds (IMPORT FAILED): /kaggle/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper
+[32m[INFO][0m 
+[32m[INFO][0m Using RAM pressure cache.
+[32m[INFO][0m ComfyUI is developed by Comfy Org. We also offer commercial products to deploy ComfyUI as scalable cloud endpoints. Visit platform.comfy.org/ascii for more information.
+[32m[INFO][0m Starting server
+
+[32m[INFO][0m To see the GUI go to: http://127.0.0.1:8188
+[32m[INFO][0m got prompt
+[1m[33m[WARNING][0m invalid prompt: {'type': 'missing_node_type', 'message': "Node 'WanVideoVAELoader' not found. The custom node may not be installed.", 'details': "Node ID '#4'", 'extra_info': {'node_id': '4', 'class_type': 'WanVideoVAELoader', 'node_title': 'WanVideoVAELoader'}}
+
+status raw: TKTPAS4/TCS-TALK HAS STATUS "KERNELWORKERSTATUS.COMPLETE"
+pending 1
+push Kernel version 5 successfully pushed.  Please check progress at https://www.kaggle.com/code/tktpas4/tcs-talk
+ 
