@@ -1,0 +1,35 @@
+{
+ "engine": "agnes",
+ "try": 4,
+ "size": [
+  768,
+  1344
+ ],
+ "style": "Character render from a mid-2000s PS2/early-PS3 Japanese action-adventure video game cutscene, exactly the same 3D style as the reference images @style_c @style_d @style_e: low-poly models with visible polygon edges, hair made of sharp angular polygon chunks, low-resolution textures, slightly glossy smooth skin, realistic adult body proportions with a normal-sized head, handsome angular faces with a sharp jawline, narrow almond-shaped eyes, small realistic mouth, subtle expressions, cool slightly desaturated colours with soft game lighting. NOT Pixar, NOT Disney, NOT a cartoon, NOT big eyes, NOT round chubby faces, NOT photorealistic. Copy only the style, never the people of the references. Vertical 9:16, plain dark grey studio background, character shown once, from the waist up, facing the camera three-quarters. No text, no watermark.",
+ "images": {
+  "kylian_v2": {
+   "refs": [
+    "@style_c",
+    "@style_d",
+    "@style_e"
+   ],
+   "prompt": "Kylian, 19-year-old French guy, messy ginger hair in sharp polygon spikes, light freckles, thin black sports glasses held by an elastic strap, lean build, burgundy football jersey with gold trim and number 8, naive slightly lost look."
+  },
+  "yemma_v2": {
+   "refs": [
+    "@style_c",
+    "@style_d",
+    "@style_e"
+   ],
+   "prompt": "Yemma Fatiha, 50-year-old Algerian mother, emerald green headscarf with small gold patterns wrapped around her face, large gold-rimmed glasses, round warm face, long dark beige djellaba, holding a big woven shopping bag full of bread, strict but loving look."
+  },
+  "coach_v2": {
+   "refs": [
+    "@style_c",
+    "@style_d",
+    "@style_e"
+   ],
+   "prompt": "Coach Mourad, 55-year-old Algerian football coach, thick grey moustache, balding top with black hair on the sides, tight burgundy 1990s tracksuit, gold whistle on a cord around his neck, sunglasses pushed up on his forehead, stone-faced serious look."
+  }
+ }
+}
