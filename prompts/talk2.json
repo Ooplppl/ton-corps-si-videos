@@ -1,0 +1,158 @@
+{
+ "videos": {
+  "L01_kylian": {
+   "image": "images/foot1v2/s01_kylian.jpg",
+   "prompt": "foot/lignes/L01b_kylian.wav",
+   "desc": "A red-haired video game football player with glasses talks with lively exaggerated facial expressions and natural head movements, confused, pointing back over his shoulder; the camera stays still, fixed framing.",
+   "swap": 10,
+   "steps": 4
+  },
+  "L02_coach": {
+   "image": "images/foot1v2/s02_coach.jpg",
+   "prompt": "foot/lignes/L02_coach.wav",
+   "desc": "A stone-faced old football coach with a grey moustache talks with lively exaggerated facial expressions and natural head movements, arms crossed, deadpan, almost no movement; the camera stays still, fixed framing.",
+   "swap": 10,
+   "steps": 4
+  },
+  "L03_moussa": {
+   "image": "images/foot1v2/s03_moussa.jpg",
+   "prompt": "foot/lignes/L03_moussa.wav",
+   "desc": "A tall calm goalkeeper with dreadlocks sitting on a bench talks with lively exaggerated facial expressions and natural head movements, sleepy and relaxed, glancing at his food box; the camera stays still, fixed framing.",
+   "swap": 10,
+   "steps": 4
+  },
+  "L04_yemma": {
+   "image": "images/foot1v2/s04_yemma_cages.jpg",
+   "prompt": "foot/lignes/L04_yemma.wav",
+   "desc": "An Algerian mother in a green headscarf standing in a football goal talks with lively exaggerated facial expressions and natural head movements, waving her arms to call people; the camera stays still, fixed framing.",
+   "swap": 10,
+   "steps": 4
+  },
+  "L06_yemma": {
+   "image": "images/foot1v2/s07_yemma.jpg",
+   "prompt": "foot/lignes/L06_yemma.wav",
+   "desc": "An Algerian mother in a green headscarf holding a football talks with lively exaggerated facial expressions and natural head movements, scolding, wagging her finger; the camera stays still, fixed framing.",
+   "swap": 10,
+   "steps": 4
+  },
+  "L08_yemma": {
+   "image": "images/foot1v2/s07_yemma.jpg",
+   "prompt": "foot/lignes/L08_yemma.wav",
+   "desc": "An Algerian mother in a green headscarf holding a football talks with lively exaggerated facial expressions and natural head movements, shocked and worried, shaking her head; the camera stays still, fixed framing.",
+   "swap": 10,
+   "steps": 4
+  },
+  "L11_yemma": {
+   "image": "images/foot1v2/s07_yemma.jpg",
+   "prompt": "foot/lignes/L11_yemma.wav",
+   "desc": "An Algerian mother in a green headscarf holding a football talks with lively exaggerated facial expressions and natural head movements, asking kindly, pointing; the camera stays still, fixed framing.",
+   "swap": 10,
+   "steps": 4
+  },
+  "L17_yemma": {
+   "image": "images/foot1v2/s07_yemma.jpg",
+   "prompt": "foot/lignes/L17_yemma.wav",
+   "desc": "An Algerian mother in a green headscarf holding a football talks with lively exaggerated facial expressions and natural head movements, dismissive, waving her hand; the camera stays still, fixed framing.",
+   "swap": 10,
+   "steps": 4
+  },
+  "L07_attaquant": {
+   "image": "images/foot1v2/s08_attaquant.jpg",
+   "prompt": "foot/lignes/L07_attaquant.wav",
+   "desc": "A skinny football player in a blue kit talks with lively exaggerated facial expressions and natural head movements, embarrassed, scratching his head, looking down; the camera stays still, fixed framing.",
+   "swap": 10,
+   "steps": 4
+  },
+  "L12_arbitre": {
+   "image": "images/foot1v2/s10_arbitre.jpg",
+   "prompt": "foot/lignes/L12_arbitre.wav",
+   "desc": "A football referee in a black kit talks with lively exaggerated facial expressions and natural head movements, sheepish, lowering his hand, looking away; the camera stays still, fixed framing.",
+   "swap": 10,
+   "steps": 4
+  },
+  "L14_toni": {
+   "image": "images/foot1v2/s12_toni.jpg",
+   "prompt": "foot/lignes/L14_toni.wav",
+   "desc": "A chubby football player with a beard talks with lively exaggerated facial expressions and natural head movements, out of breath, hopeful and hungry, rubbing his belly; the camera stays still, fixed framing.",
+   "swap": 10,
+   "steps": 4
+  },
+  "L15_ibou": {
+   "image": "images/foot1v2/s13_ibou.jpg",
+   "prompt": "foot/lignes/L15_ibou.wav",
+   "desc": "A football player with a yellow mohawk and black headband talks with lively exaggerated facial expressions and natural head movements, shouting with joy, fists up; the camera stays still, fixed framing.",
+   "swap": 10,
+   "steps": 4
+  },
+  "L16_kylian": {
+   "image": "images/foot1v2/s01_kylian.jpg",
+   "prompt": "foot/lignes/L16_kylian.wav",
+   "desc": "A red-haired video game football player with glasses talks with lively exaggerated facial expressions and natural head movements, hurt and surprised, pointing at himself; the camera stays still, fixed framing.",
+   "swap": 10,
+   "steps": 4
+  },
+  "L18_kylian": {
+   "image": "images/foot1v2/s15_kylian_porte.jpg",
+   "prompt": "foot/lignes/L18_kylian.wav",
+   "desc": "A red-haired football player with glasses standing in a doorway talks with lively exaggerated facial expressions and natural head movements, puzzled, looking around the room; the camera stays still, fixed framing.",
+   "swap": 10,
+   "steps": 4
+  },
+  "L20_kylian": {
+   "image": "images/foot1v2/s15_kylian_porte.jpg",
+   "prompt": "foot/lignes/L20_kylian.wav",
+   "desc": "A red-haired football player with glasses standing in a doorway talks with lively exaggerated facial expressions and natural head movements, worried, asking seriously; the camera stays still, fixed framing.",
+   "swap": 10,
+   "steps": 4
+  },
+  "L19_coach": {
+   "image": "images/foot1v2/s16_coach_vestiaire.jpg",
+   "prompt": "foot/lignes/L19_coach.wav",
+   "desc": "A stone-faced old football coach with a grey moustache talks with lively exaggerated facial expressions and natural head movements, deadpan, arms crossed; the camera stays still, fixed framing.",
+   "swap": 10,
+   "steps": 4
+  },
+  "L21_coach": {
+   "image": "images/foot1v2/s16_coach_vestiaire.jpg",
+   "prompt": "foot/lignes/L21_coach.wav",
+   "desc": "A stone-faced old football coach with a grey moustache talks with lively exaggerated facial expressions and natural head movements, deadpan, tiny shrug; the camera stays still, fixed framing.",
+   "swap": 10,
+   "steps": 4
+  },
+  "M05_attaquant": {
+   "image": "images/foot1v2/s05_attaquant.jpg",
+   "prompt": "foot/lignes/silence.wav",
+   "desc": "A skinny football player in a blue kit runs fast towards the goal dribbling the ball, mouth closed; the camera stays still, fixed framing.",
+   "swap": 10,
+   "steps": 4
+  },
+  "M06_arret": {
+   "image": "images/foot1v2/s06_arret.jpg",
+   "prompt": "foot/lignes/silence.wav",
+   "desc": "An Algerian mother in a green headscarf blocks the football with her shopping bag, bread bouncing, mouth closed; the camera stays still, fixed framing.",
+   "swap": 10,
+   "steps": 4
+  },
+  "M09_sandwich": {
+   "image": "images/foot1v2/s09_sandwich.jpg",
+   "prompt": "foot/lignes/silence.wav",
+   "desc": "The mother hands a baguette sandwich to the skinny player, who takes it and starts eating, mouths closed; the camera stays still, fixed framing.",
+   "swap": 10,
+   "steps": 4
+  },
+  "M11_arbitre": {
+   "image": "images/foot1v2/s11_arbitre_sandwich.jpg",
+   "prompt": "foot/lignes/silence.wav",
+   "desc": "The referee holds a sandwich, looks around guiltily and takes a bite, mouth closed while chewing; the camera stays still, fixed framing.",
+   "swap": 10,
+   "steps": 4
+  },
+  "M14_vestiaire": {
+   "image": "images/foot1v2/s14_vestiaire.jpg",
+   "prompt": "foot/lignes/silence.wav",
+   "desc": "Players in the changing room eat sandwiches and laugh silently, small natural movements, mouths closed; the camera stays still, fixed framing.",
+   "swap": 10,
+   "steps": 4
+  }
+ }
+}
