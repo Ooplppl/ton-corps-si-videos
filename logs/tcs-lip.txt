@@ -475,3 +475,80 @@ status TKTPAS4/TCS-LIP HAS STATUS "KERNELWORKERSTATUS.RUNNING"
 running TKTPAS4/TCS-LIP HAS STATUS "KERNELWORKERSTATUS.RUNNING"
 status TKTPAS4/TCS-LIP HAS STATUS "KERNELWORKERSTATUS.RUNNING"
 running TKTPAS4/TCS-LIP HAS STATUS "KERNELWORKERSTATUS.RUNNING"
+status TKTPAS4/TCS-LIP HAS STATUS "KERNELWORKERSTATUS.COMPLETE"
+ok lip1 L02_coach
+ok lip1 L18_kylian
+ok lip1 L03_moussa
+ok lip1 L21_coach
+ok lip1 L06_yemma
+ok lip1 L20_kylian
+ok lip1 L11_yemma
+ok lip1 L19_coach
+ok lip1 L08_yemma
+kernel log tail: ignore: checkpoints/auxiliary/models/buffalo_l/w600k_r50.onnx recognition
+set det-size: (512, 512)
+video in 25 FPS, audio idx in 50FPS
+Affine transforming 76 faces...
+Restoring 76 faces...
+
+ok lip1__L20_kylian 296 s
+$ ffmpeg -y -loglevel error -i /tmp/in_raw.mp4 -r 25 -an -c:v libx264 -crf 16 -pix_fmt yuv420p /tmp/in.mp4
+$ /kaggle/tmp/py310/bin/python -m scripts.inference --unet_config_path configs/unet/stage2.yaml --inference_ckpt_path checkpoints/latentsync_unet.pt --inference_steps 20 --guidance_scale 1.5 --video_pat
+xternal_free': '0', 'use_tf32': '1', 'cudnn_conv1d_pad_to_nc1d': '0', 'do_copy_in_default_stream': '1'}}
+model ignore: checkpoints/auxiliary/models/buffalo_l/w600k_r50.onnx recognition
+set det-size: (512, 512)
+video in 25 FPS, audio idx in 50FPS
+Affine transforming 62 faces...
+Restoring 62 faces...
+
+ok lip1__L19_coach 252 s
+$ ffmpeg -y -loglevel error -i /tmp/in_raw.mp4 -r 25 -an -c:v libx264 -crf 16 -pix_fmt yuv420p /tmp/in.mp4
+$ /kaggle/tmp/py310/bin/python -m scripts.inference --unet_config_path configs/unet/stage2.yaml --inference_ckpt_path checkpoints/latentsync_unet.pt --inference_steps 20 --guidance_scale 1.5 --video_pat
+xternal_free': '0', 'use_tf32': '1', 'cudnn_conv1d_pad_to_nc1d': '0', 'do_copy_in_default_stream': '1'}}
+model ignore: checkpoints/auxiliary/models/buffalo_l/w600k_r50.onnx recognition
+set det-size: (512, 512)
+video in 25 FPS, audio idx in 50FPS
+Affine transforming 35 faces...
+Restoring 35 faces...
+
+ok lip1__L21_coach 162 s
+fini 2626 s
+
+ok lip1 L02_coach
+ok lip1 L18_kylian
+ok lip1 L03_moussa
+ok lip1 L21_coach
+ok lip1 L06_yemma
+ok lip1 L20_kylian
+ok lip1 L11_yemma
+ok lip1 L19_coach
+ok lip1 L08_yemma
+kernel log tail: ignore: checkpoints/auxiliary/models/buffalo_l/w600k_r50.onnx recognition
+set det-size: (512, 512)
+video in 25 FPS, audio idx in 50FPS
+Affine transforming 76 faces...
+Restoring 76 faces...
+
+ok lip1__L20_kylian 296 s
+$ ffmpeg -y -loglevel error -i /tmp/in_raw.mp4 -r 25 -an -c:v libx264 -crf 16 -pix_fmt yuv420p /tmp/in.mp4
+$ /kaggle/tmp/py310/bin/python -m scripts.inference --unet_config_path configs/unet/stage2.yaml --inference_ckpt_path checkpoints/latentsync_unet.pt --inference_steps 20 --guidance_scale 1.5 --video_pat
+xternal_free': '0', 'use_tf32': '1', 'cudnn_conv1d_pad_to_nc1d': '0', 'do_copy_in_default_stream': '1'}}
+model ignore: checkpoints/auxiliary/models/buffalo_l/w600k_r50.onnx recognition
+set det-size: (512, 512)
+video in 25 FPS, audio idx in 50FPS
+Affine transforming 62 faces...
+Restoring 62 faces...
+
+ok lip1__L19_coach 252 s
+$ ffmpeg -y -loglevel error -i /tmp/in_raw.mp4 -r 25 -an -c:v libx264 -crf 16 -pix_fmt yuv420p /tmp/in.mp4
+$ /kaggle/tmp/py310/bin/python -m scripts.inference --unet_config_path configs/unet/stage2.yaml --inference_ckpt_path checkpoints/latentsync_unet.pt --inference_steps 20 --guidance_scale 1.5 --video_pat
+xternal_free': '0', 'use_tf32': '1', 'cudnn_conv1d_pad_to_nc1d': '0', 'do_copy_in_default_stream': '1'}}
+model ignore: checkpoints/auxiliary/models/buffalo_l/w600k_r50.onnx recognition
+set det-size: (512, 512)
+video in 25 FPS, audio idx in 50FPS
+Affine transforming 35 faces...
+Restoring 35 faces...
+
+ok lip1__L21_coach 162 s
+fini 2626 s
+
