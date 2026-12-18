@@ -1,10 +1,1 @@
-ok agnes-ref images/persov2/ilyes_v2.jpg 3 2452640
-ok agnes-ref images/persov2/nassim_v2.jpg 3 2472387
-ok agnes-ref images/persov2/said_v2.jpg 3 2482559
-ok agnes-ref images/persov2/kylian_rue.jpg 4 2110468
-ok agnes-ref images/persov2/ilyes_rue.jpg 3 2447729
-ok agnes-ref images/persov2/moussa_rue.jpg 4 1868602
-ok agnes-ref images/persov2/ibou_rue.jpg 4 2541822
-ok agnes-ref images/persov2/nassim_rue.jpg 3 2529487
-ok agnes-ref images/persov2/toni_rue.jpg 4 1931619
-ok agnes-ref images/persov2/coach_rue.jpg 4 2595742
+ok agnes-ref images/persov2/ilyes_v2.jpg 3 2434550
