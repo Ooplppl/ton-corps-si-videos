@@ -19,10 +19,12 @@ lines = set()
 for f in reqs:
     for l in open(f):
         l = l.strip()
-        if l and not l.startswith('#') and not l.lower().startswith(('torch', 'torchvision', 'torchaudio')): lines.add(l)
+        import re as _re
+        if l and not l.startswith('#') and _re.split(r'[=<>~! \[;]', l)[0].lower() not in ('torch', 'torchvision', 'torchaudio'): lines.add(l)
 open('/tmp/req.txt', 'w').write('\n'.join(sorted(lines)))
 if sh(f'{PY} -m pip install -q -r /tmp/req.txt'):
     for l in sorted(lines): sh(f'{PY} -m pip install -q "{l}"')
+sh(f'{PY} -m pip install -q torchsde')
 L('deps ok', int(time.time() - t0))
 from huggingface_hub import hf_hub_download
 M = f'{C}/models'
