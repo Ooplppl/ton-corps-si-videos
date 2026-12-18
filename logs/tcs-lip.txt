@@ -383,3 +383,51 @@ Restoring 133 faces...
 ok lip1__foot1_s01_kylian 551 s
 fini 682 s
 
+previous run TKTPAS4/TCS-LIP HAS STATUS "KERNELWORKERSTATUS.COMPLETE"
+ok lip1 foot1_s01_kylian
+kernel log tail: y310/bin/python -r /tmp/req310.txt
+$ /usr/bin/python3 -m uv pip install -q --python /kaggle/tmp/py310/bin/python "huggingface_hub<1.0"
+$ /kaggle/tmp/py310/bin/python -c "import torch,decord,mediapipe,diffusers;print(torch.__version__,torch.cuda.is_available())"
+2.5.1+cu124 True
+
+$ apt-get -qq install -y ffmpeg libgl1 >/dev/null 2>&1 || true
+$ /kaggle/tmp/py310/bin/python -c "from huggingface_hub import snapshot_download; snapshot_download('ByteDance/LatentSync-1.5', local_dir='checkpoints')"
+install ok 130 s
+$ ls -R checkpoints | head -30
+ts:
+auxiliary
+config.json
+latentsync_unet.pt
+README.md
+stable_syncnet.pt
+whisper
+
+checkpoints/auxiliary:
+2DFAN4-cd938726ad.zip
+i3d_torchscript.pt
+koniq_pretrained.pkl
+s3fd-619a316812.pth
+sfd_face.pth
+syncnet_v2.model
+vgg16-397923af.pth
+vit_g_hybrid_pt_1200e_ssv2_ft.pth
+
+checkpoints/whisper:
+tiny.pt
+
+$ ffmpeg -y -loglevel error -i /tmp/in_raw.mp4 -r 25 -an -c:v libx264 -crf 16 -pix_fmt yuv420p /tmp/in.mp4
+$ /kaggle/tmp/py310/bin/python -m scripts.inference --unet_config_path configs/unet/stage2.yaml --inference_ckpt_path checkpoints/latentsync_unet.pt --inference_steps 20 --guidance_scale 1.5 --video_pat
+ernal_free': '0', 'use_tf32': '1', 'cudnn_conv1d_pad_to_nc1d': '0', 'do_copy_in_default_stream': '1'}}
+model ignore: checkpoints/auxiliary/models/buffalo_l/w600k_r50.onnx recognition
+set det-size: (512, 512)
+video in 25 FPS, audio idx in 50FPS
+Affine transforming 102 faces...
+Restoring 133 faces...
+
+ok lip1__foot1_s01_kylian 551 s
+fini 682 s
+
+status raw: TKTPAS4/TCS-LIP HAS STATUS "KERNELWORKERSTATUS.COMPLETE"
+pending 7
+push Kernel version 5 successfully pushed.  Please check progress at https://www.kaggle.com/code/tktpas4/tcs-lip
+ 
