@@ -371,3 +371,182 @@ status TKTPAS4/TCS-TALK HAS STATUS "KERNELWORKERSTATUS.RUNNING"
 running TKTPAS4/TCS-TALK HAS STATUS "KERNELWORKERSTATUS.RUNNING"
 status TKTPAS4/TCS-TALK HAS STATUS "KERNELWORKERSTATUS.RUNNING"
 running TKTPAS4/TCS-TALK HAS STATUS "KERNELWORKERSTATUS.RUNNING"
+status TKTPAS4/TCS-TALK HAS STATUS "KERNELWORKERSTATUS.COMPLETE"
+ok talk1 T01_kylian
+kernel log tail: 8<00:09,  1.00it/s][A[A
+
+
+WanVAE decoding frames:  57%|█████▋    | 12/21 [00:09<00:09,  1.02s/it][A[A
+
+
+WanVAE decoding frames:  62%|██████▏   | 13/21 [00:10<00:08,  1.04s/it][A[A
+
+
+WanVAE decoding frames:  67%|██████▋   | 14/21 [00:12<00:07,  1.05s/it][A[A
+
+
+WanVAE decoding frames:  71%|███████▏  | 15/21 [00:13<00:06,  1.05s/it][A[A
+
+
+WanVAE decoding frames:  76%|███████▌  | 16/21 [00:14<00:05,  1.06s/it][A[A
+
+
+WanVAE decoding frames:  81%|████████  | 17/21 [00:15<00:04,  1.06s/it][A[A
+
+
+WanVAE decoding frames:  86%|████████▌ | 18/21 [00:16<00:03,  1.06s/it][A[A
+
+
+WanVAE decoding frames:  90%|█████████ | 19/21 [00:17<00:02,  1.07s/it][A[A
+
+
+WanVAE decoding frames:  95%|█████████▌| 20/21 [00:18<00:01,  1.07s/it][A[A
+
+
+WanVAE decoding frames: 100%|██████████| 21/21 [00:19<00:00,  1.07s/it][A[A
+WanVAE decoding frames: 100%|██████████| 21/21 [00:19<00:00,  1.08it/s]
+
+
+VAE decoding: 100%|██████████| 15/15 [06:32<00:00, 24.78s/it][A
+VAE decoding: 100%|██████████| 15/15 [06:32<00:00, 26.16s/it]
+
+Sampling audio indices 72-153: 100%|██████████| 6/6 [33:24<00:00, 334.14s/it]
+[32m[INFO][0m [Sampling] Max allocated memory: max_memory=7.536 GB
+[32m[INFO][0m [Sampling] Max reserved memory: max_reserved=9.531 GB
+[32m[INFO][0m [32mPrompt executed in 01:16:15[0m
+[32m[INFO][0m ComfyUI is developed by Comfy Org. We also offer commercial products to deploy ComfyUI as scalable cloud endpoints. Visit platform.comfy.org/ascii-job for more information.
+
+fini 4863 s
+
+kernel log tail: | 11/21 [00:08<00:09,  1.00it/s][A[A
+
+
+WanVAE decoding frames:  57%|█████▋    | 12/21 [00:09<00:09,  1.02s/it][A[A
+
+
+WanVAE decoding frames:  62%|██████▏   | 13/21 [00:10<00:08,  1.04s/it][A[A
+
+
+WanVAE decoding frames:  67%|██████▋   | 14/21 [00:12<00:07,  1.05s/it][A[A
+
+
+WanVAE decoding frames:  71%|███████▏  | 15/21 [00:13<00:06,  1.05s/it][A[A
+
+
+WanVAE decoding frames:  76%|███████▌  | 16/21 [00:14<00:05,  1.06s/it][A[A
+
+
+WanVAE decoding frames:  81%|████████  | 17/21 [00:15<00:04,  1.06s/it][A[A
+
+
+WanVAE decoding frames:  86%|████████▌ | 18/21 [00:16<00:03,  1.06s/it][A[A
+
+
+WanVAE decoding frames:  90%|█████████ | 19/21 [00:17<00:02,  1.07s/it][A[A
+
+
+WanVAE decoding frames:  95%|█████████▌| 20/21 [00:18<00:01,  1.07s/it][A[A
+
+
+WanVAE decoding frames: 100%|██████████| 21/21 [00:19<00:00,  1.07s/it][A[A
+WanVAE decoding frames: 100%|██████████| 21/21 [00:19<00:00,  1.08it/s]
+
+
+VAE decoding: 100%|██████████| 15/15 [06:32<00:00, 24.78s/it][A
+VAE decoding: 100%|██████████| 15/15 [06:32<00:00, 26.16s/it]
+
+Sampling audio indices 72-153: 100%|██████████| 6/6 [33:24<00:00, 334.14s/it]
+[32m[INFO][0m [Sampling] Max allocated memory: max_memory=7.536 GB
+[32m[INFO][0m [Sampling] Max reserved memory: max_reserved=9.531 GB
+[32m[INFO][0m [32mPrompt executed in 01:16:15[0m
+[32m[INFO][0m ComfyUI is developed by Comfy Org. We also offer commercial products to deploy ComfyUI as scalable cloud endpoints. Visit platform.comfy.org/ascii-job for more information.
+
+ok talk1 T01_kylian
+kernel log tail: 8<00:09,  1.00it/s][A[A
+
+
+WanVAE decoding frames:  57%|█████▋    | 12/21 [00:09<00:09,  1.02s/it][A[A
+
+
+WanVAE decoding frames:  62%|██████▏   | 13/21 [00:10<00:08,  1.04s/it][A[A
+
+
+WanVAE decoding frames:  67%|██████▋   | 14/21 [00:12<00:07,  1.05s/it][A[A
+
+
+WanVAE decoding frames:  71%|███████▏  | 15/21 [00:13<00:06,  1.05s/it][A[A
+
+
+WanVAE decoding frames:  76%|███████▌  | 16/21 [00:14<00:05,  1.06s/it][A[A
+
+
+WanVAE decoding frames:  81%|████████  | 17/21 [00:15<00:04,  1.06s/it][A[A
+
+
+WanVAE decoding frames:  86%|████████▌ | 18/21 [00:16<00:03,  1.06s/it][A[A
+
+
+WanVAE decoding frames:  90%|█████████ | 19/21 [00:17<00:02,  1.07s/it][A[A
+
+
+WanVAE decoding frames:  95%|█████████▌| 20/21 [00:18<00:01,  1.07s/it][A[A
+
+
+WanVAE decoding frames: 100%|██████████| 21/21 [00:19<00:00,  1.07s/it][A[A
+WanVAE decoding frames: 100%|██████████| 21/21 [00:19<00:00,  1.08it/s]
+
+
+VAE decoding: 100%|██████████| 15/15 [06:32<00:00, 24.78s/it][A
+VAE decoding: 100%|██████████| 15/15 [06:32<00:00, 26.16s/it]
+
+Sampling audio indices 72-153: 100%|██████████| 6/6 [33:24<00:00, 334.14s/it]
+[32m[INFO][0m [Sampling] Max allocated memory: max_memory=7.536 GB
+[32m[INFO][0m [Sampling] Max reserved memory: max_reserved=9.531 GB
+[32m[INFO][0m [32mPrompt executed in 01:16:15[0m
+[32m[INFO][0m ComfyUI is developed by Comfy Org. We also offer commercial products to deploy ComfyUI as scalable cloud endpoints. Visit platform.comfy.org/ascii-job for more information.
+
+fini 4863 s
+
+kernel log tail: | 11/21 [00:08<00:09,  1.00it/s][A[A
+
+
+WanVAE decoding frames:  57%|█████▋    | 12/21 [00:09<00:09,  1.02s/it][A[A
+
+
+WanVAE decoding frames:  62%|██████▏   | 13/21 [00:10<00:08,  1.04s/it][A[A
+
+
+WanVAE decoding frames:  67%|██████▋   | 14/21 [00:12<00:07,  1.05s/it][A[A
+
+
+WanVAE decoding frames:  71%|███████▏  | 15/21 [00:13<00:06,  1.05s/it][A[A
+
+
+WanVAE decoding frames:  76%|███████▌  | 16/21 [00:14<00:05,  1.06s/it][A[A
+
+
+WanVAE decoding frames:  81%|████████  | 17/21 [00:15<00:04,  1.06s/it][A[A
+
+
+WanVAE decoding frames:  86%|████████▌ | 18/21 [00:16<00:03,  1.06s/it][A[A
+
+
+WanVAE decoding frames:  90%|█████████ | 19/21 [00:17<00:02,  1.07s/it][A[A
+
+
+WanVAE decoding frames:  95%|█████████▌| 20/21 [00:18<00:01,  1.07s/it][A[A
+
+
+WanVAE decoding frames: 100%|██████████| 21/21 [00:19<00:00,  1.07s/it][A[A
+WanVAE decoding frames: 100%|██████████| 21/21 [00:19<00:00,  1.08it/s]
+
+
+VAE decoding: 100%|██████████| 15/15 [06:32<00:00, 24.78s/it][A
+VAE decoding: 100%|██████████| 15/15 [06:32<00:00, 26.16s/it]
+
+Sampling audio indices 72-153: 100%|██████████| 6/6 [33:24<00:00, 334.14s/it]
+[32m[INFO][0m [Sampling] Max allocated memory: max_memory=7.536 GB
+[32m[INFO][0m [Sampling] Max reserved memory: max_reserved=9.531 GB
+[32m[INFO][0m [32mPrompt executed in 01:16:15[0m
+[32m[INFO][0m ComfyUI is developed by Comfy Org. We also offer commercial products to deploy ComfyUI as scalable cloud endpoints. Visit platform.comfy.org/ascii-job for more information.
+
