@@ -2,7 +2,9 @@
 # Chaque job : une image (url) + une réplique (prompt = chemin du .wav dans le dépôt). La bouche est générée dans le style de l'image.
 import subprocess, sys, os, json, time, urllib.request, traceback, glob, shutil
 JOBS = __JOBS__
-W = '/kaggle/working'; T = '/kaggle/tmp'; os.makedirs(T, exist_ok=True)
+W = os.environ.get('KW', '/kaggle/working'); T = os.environ.get('KT', '/kaggle/tmp'); os.makedirs(W, exist_ok=True); os.makedirs(T, exist_ok=True)
+COLAB = os.environ.get('COLAB') == '1'   # Colab : 1 seul T4 et 12 Go de RAM → encodeur fp8 encodé d'abord, modèle chargé direct sur la carte
+TE = 'umt5-xxl-enc-fp8_e4m3fn.safetensors' if COLAB else 'umt5-xxl-enc-bf16.safetensors'
 log = open(f'{W}/log.txt', 'a')
 def L(*a): print(*a, flush=True); print(*a, file=log, flush=True)
 def sh(c, cwd=None):
@@ -35,7 +37,7 @@ def get(repo, f, sub):
     if not os.path.exists(dst): os.symlink(p, dst)
 get('city96/Wan2.1-I2V-14B-480P-gguf', 'wan2.1-i2v-14b-480p-Q4_K_M.gguf', 'diffusion_models')
 get('Kijai/WanVideo_comfy_GGUF', 'InfiniteTalk/Wan2_1-InfiniteTalk_Single_Q8.gguf', 'diffusion_models')
-get('Kijai/WanVideo_comfy', 'umt5-xxl-enc-bf16.safetensors', 'text_encoders')
+get('Kijai/WanVideo_comfy', TE, 'text_encoders')
 get('Kijai/WanVideo_comfy', 'Wan2_1_VAE_bf16.safetensors', 'vae')
 get('Kijai/WanVideo_comfy', 'Lightx2v/lightx2v_I2V_14B_480p_cfg_step_distill_rank64_bf16.safetensors', 'loras')
 get('Comfy-Org/Wan_2.1_ComfyUI_repackaged', 'split_files/clip_vision/clip_vision_h.safetensors', 'clip_vision')
@@ -52,6 +54,20 @@ def api(path, data=None):
     except urllib.error.HTTPError as e: L('HTTP', e.code, e.read()[:3000]); raise
 NEG = 'bright tones, overexposed, static, blurred details, subtitles, worst quality, low quality, JPEG artifacts, ugly, deformed face, extra fingers, photorealistic'
 from PIL import Image
+DEF = 'A stylised video game character talks to the camera with lively exaggerated facial expressions and small head and hand gestures; the camera stays still.'
+def wait(pid):
+    while True:
+        time.sleep(5); h = api(f'/history/{pid}')
+        if pid in h:
+            st = h[pid].get('status', {})
+            if st.get('status_str') == 'error': L('ERREUR', json.dumps(st.get('messages', []))[-3000:])
+            return
+if COLAB:
+    for d in sorted({j.get('desc', DEF) for j in JOBS}):
+        P0 = {'9': {'class_type': 'WanVideoTextEncodeCached', 'inputs': {'model_name': TE, 'precision': 'bf16', 'positive_prompt': d, 'negative_prompt': NEG,
+               'quantization': 'fp8_e4m3fn', 'use_disk_cache': True, 'device': 'gpu'}}, 'p': {'class_type': 'PreviewAny', 'inputs': {'source': ['9', 2]}}}
+        wait(api('/prompt', {'prompt': P0})['prompt_id'])
+    api('/free', {'unload_models': True, 'free_memory': True}); L('textes encodés', int(time.time() - t0))
 for j in JOBS:
     t = time.time()
     try:
@@ -64,13 +80,13 @@ for j in JOBS:
          '3': {'class_type': 'CLIPVisionLoader', 'inputs': {'clip_name': 'clip_vision_h.safetensors'}},
          '4': {'class_type': 'WanVideoVAELoader', 'inputs': {'model_name': 'Wan2_1_VAE_bf16.safetensors', 'precision': 'fp16'}},
          '5': {'class_type': 'WanVideoLoraSelect', 'inputs': {'lora': 'lightx2v_I2V_14B_480p_cfg_step_distill_rank64_bf16.safetensors', 'strength': 1.0, 'low_mem_load': False, 'merge_loras': False}},
-         '6': {'class_type': 'WanVideoBlockSwap', 'inputs': {'blocks_to_swap': int(j.get('swap', 10)), 'offload_img_emb': False, 'offload_txt_emb': False}},
+         '6': {'class_type': 'WanVideoBlockSwap', 'inputs': {'blocks_to_swap': int(j.get('swap', 15 if COLAB else 10)), 'offload_img_emb': False, 'offload_txt_emb': False}},
          '7': {'class_type': 'MultiTalkModelLoader', 'inputs': {'model': 'Wan2_1-InfiniteTalk_Single_Q8.gguf'}},
          '8': {'class_type': 'WanVideoModelLoader', 'inputs': {'model': 'wan2.1-i2v-14b-480p-Q4_K_M.gguf', 'base_precision': 'fp16', 'quantization': 'disabled',
-               'load_device': 'offload_device', 'attention_mode': 'sdpa', 'block_swap_args': ['6', 0], 'lora': ['5', 0], 'multitalk_model': ['7', 0]}},
-         '9': {'class_type': 'WanVideoTextEncodeCached', 'inputs': {'model_name': 'umt5-xxl-enc-bf16.safetensors', 'precision': 'bf16',
-               'positive_prompt': j.get('desc', 'A stylised video game character talks to the camera with lively exaggerated facial expressions and small head and hand gestures; the camera stays still.'),
-               'negative_prompt': NEG, 'quantization': 'disabled', 'use_disk_cache': False, 'device': 'gpu'}},
+               'load_device': 'main_device' if COLAB else 'offload_device', 'attention_mode': 'sdpa', 'block_swap_args': ['6', 0], 'lora': ['5', 0], 'multitalk_model': ['7', 0]}},
+         '9': {'class_type': 'WanVideoTextEncodeCached', 'inputs': {'model_name': TE, 'precision': 'bf16',
+               'positive_prompt': j.get('desc', DEF),
+               'negative_prompt': NEG, 'quantization': 'fp8_e4m3fn' if COLAB else 'disabled', 'use_disk_cache': True, 'device': 'gpu'}},
          '10': {'class_type': 'DownloadAndLoadWav2VecModel', 'inputs': {'model': 'TencentGameMate/chinese-wav2vec2-base', 'base_precision': 'fp16', 'load_device': 'main_device'}},
          '11': {'class_type': 'WanVideoClipVisionEncode', 'inputs': {'clip_vision': ['3', 0], 'image_1': ['1', 0], 'strength_1': 1.0, 'strength_2': 1.0, 'crop': 'center', 'combine_embeds': 'average', 'force_offload': True}},
          '12': {'class_type': 'MultiTalkWav2VecEmbeds', 'inputs': {'wav2vec_model': ['10', 0], 'audio_1': ['2', 0], 'normalize_loudness': True, 'num_frames': 400, 'fps': 25.0,
