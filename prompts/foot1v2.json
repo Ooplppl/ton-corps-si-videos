@@ -5,21 +5,21 @@
   768,
   1344
  ],
- "style": "Single in-game cutscene shot from a mid-2000s PS2/early-PS3 Japanese action-adventure video game, vertical 9:16 frame, same 3D style as the referenced character images: low-poly models with visible polygon edges, hair in sharp angular polygon chunks, low-resolution textures, slightly glossy skin, realistic adult proportions, angular faces, soft game lighting with warm late-afternoon sun. Characters must look exactly like their referenced character images (same face, hair, skin, clothes) but appear once each inside the scene. Places match the referenced environment image. Feet on the ground, natural real-world scale: a football goal is 7.32 m wide and 2.44 m high, taller than every adult. Association football (soccer) only. No text, no subtitles, no logos, no watermark, no HUD. Full-frame vertical image with no black bars. Only the characters named in the shot appear, nobody else.",
+ "style": "Single in-game cutscene shot from a mid-2000s PS2/early-PS3 Japanese action-adventure video game, vertical 9:16 frame, same 3D style as the referenced character images: low-poly models with visible polygon edges, hair in sharp angular polygon chunks, low-resolution textures, slightly glossy skin, realistic adult proportions, angular faces, soft game lighting with warm late-afternoon sun. Characters must look exactly like their referenced character images (same face, hair, skin, clothes) but appear once each inside the scene. Places match the referenced environment image. Feet on the ground, natural real-world scale: a football goal is 7.32 m wide and 2.44 m high, taller than every adult. Association football (soccer) only. No text, no subtitles, no logos, no watermark, no HUD. Full-frame vertical image with no black bars. Only the characters named in the shot appear, nobody else. The background is always the real location (outdoor pitch or changing room), never a plain grey studio background.",
  "images": {
   "s01_kylian": {
    "refs": [
     "@kylian_v2",
     "@decor_terrain"
    ],
-   "prompt": "MEDIUM CLOSE-UP from the chest up, Kylian alone on the sideline, facing the camera three-quarters, eyebrows raised, confused, thumb pointing over his shoulder towards the goal far behind him. His face is large in the frame."
+   "prompt": "MEDIUM CLOSE-UP from the chest up (head and shoulders fill the upper half of the frame), Kylian alone on the sideline, facing the camera three-quarters, eyebrows raised, confused, thumb pointing over his shoulder towards the goal far behind him. Background: the outdoor synthetic football pitch with a goal, a fence and city tower blocks behind, warm sunset light."
   },
   "s02_coach": {
    "refs": [
     "@coach_v2",
     "@decor_terrain"
    ],
-   "prompt": "CLOSE-UP from the chest up, Coach Mourad alone on the sideline, arms crossed, stone-faced, looking at the camera. His face is large in the frame."
+   "prompt": "CLOSE-UP from the chest up, Coach Mourad alone on the sideline, arms crossed, stone-faced, looking at the camera. His face is large in the frame. Background: the outdoor synthetic football pitch with a goal, a fence and city tower blocks behind, warm sunset light."
   },
   "s03_moussa": {
    "refs": [
@@ -46,14 +46,14 @@
     "@yemma_v2",
     "@decor_terrain"
    ],
-   "prompt": "MEDIUM WIDE SHOT, Yemma Fatiha alone in front of the goal blocking the football with her big woven shopping bag full of bread, the ball bouncing off the bag, bread flying a little."
+   "prompt": "MEDIUM WIDE SHOT, Yemma Fatiha (EMERALD GREEN headscarf, gold-rimmed glasses, beige djellaba) alone in front of the goal blocking the football with her big woven shopping bag full of bread, the ball bouncing off the bag, bread flying a little."
   },
   "s07_yemma": {
    "refs": [
     "@yemma_v2",
     "@decor_terrain"
    ],
-   "prompt": "MEDIUM CLOSE-UP from the chest up, Yemma Fatiha alone near the goal, the football tucked under her arm, wagging a finger, scolding but caring face, looking slightly off-camera. Her face is large in the frame."
+   "prompt": "MEDIUM CLOSE-UP from the chest up, Yemma Fatiha (EMERALD GREEN headscarf with gold patterns, gold-rimmed glasses, beige djellaba) alone near the goal, the football tucked under her arm, wagging a finger, scolding but caring face, looking slightly off-camera. Her face is large in the frame."
   },
   "s08_attaquant": {
    "refs": [
@@ -85,23 +85,22 @@
     "@toni_v2",
     "@decor_terrain"
    ],
-   "prompt": "MEDIUM CLOSE-UP from the chest up, Toni alone, out of breath after running, hands on his big belly, hopeful hungry face. His face is large in the frame."
+   "prompt": "MEDIUM CLOSE-UP from the chest up, Toni alone, out of breath after running, hands on his big belly, hopeful hungry face. His face is large in the frame. Background: the outdoor synthetic football pitch with a goal, a fence and city tower blocks behind, warm sunset light."
   },
   "s13_ibou": {
    "refs": [
     "@ibou_v2",
     "@decor_terrain"
    ],
-   "prompt": "MEDIUM CLOSE-UP from the chest up, Ibou alone, both fists raised, celebrating with a huge open smile. His face is large in the frame."
+   "prompt": "MEDIUM CLOSE-UP from the chest up, Ibou alone, both fists raised, celebrating with a huge open smile. His face is large in the frame. Background: the outdoor synthetic football pitch with a goal, a fence and city tower blocks behind, warm sunset light."
   },
   "s14_vestiaire": {
    "refs": [
-    "@kylian_v2",
     "@toni_v2",
     "@ibou_v2",
     "@decor_vestiaire"
    ],
-   "prompt": "WIDE SHOT of the changing room, Toni, Ibou and two players in sky-blue kits sitting on the benches eating sandwiches and couscous from plastic boxes, cheerful."
+   "prompt": "WIDE SHOT of the changing room, Toni (chubby, curly hair, beard) and Ibou (yellow mohawk, black headband) in burgundy jerseys and three opponents in sky-blue kits sitting together on the benches eating sandwiches and couscous from plastic boxes, cheerful. No red-haired person."
   },
   "s15_kylian_porte": {
    "refs": [
@@ -115,7 +114,7 @@
     "@coach_v2",
     "@decor_vestiaire"
    ],
-   "prompt": "CLOSE-UP from the chest up, Coach Mourad alone in the changing room, arms crossed, stone-faced, looking at the camera. His face is large in the frame."
+   "prompt": "CLOSE-UP from the chest up, Coach Mourad alone in the changing room, arms crossed, stone-faced, looking at the camera. His face is large in the frame. Background: the shabby changing room with lockers and benches behind him."
   }
  }
 }
