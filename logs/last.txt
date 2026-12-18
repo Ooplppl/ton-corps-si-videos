@@ -1,11 +1,2 @@
-ok agnes-ref images/foot1v3/n01_groupe.jpg 4 4579533
-ok agnes-ref images/foot1v3/n02_ilyes.jpg 2 3652174
-ok agnes-ref images/foot1v3/n03_ilyes_facepalm.jpg 2 3517584
-ok agnes-ref images/foot1v3/n04_arbitre.jpg 1 3913645
-ok agnes-ref images/foot1v3/n05_yemma_cages.jpg 2 4679941
-ok agnes-ref images/foot1v3/n06_tir.jpg 2 4478134
-ok agnes-ref images/foot1v3/n07_arret.jpg 2 5052335
-ok agnes-ref images/foot1v3/n08_yemma_ilyes.jpg 3 4025361
-ok agnes-ref images/foot1v3/n09_yemma_sandwich.jpg 2 4401649
-ok agnes-ref images/foot1v3/n10_arbitre_mange.jpg 1 4169885
-ok agnes-ref images/foot1v3/n11_kylian_yemma.jpg 3 3935638
+ok agnes-ref images/foot1v3b/a2_pied.jpg 0 1525416
+ok agnes-ref images/foot1v3b/a3_ballon.jpg 0 1520754
