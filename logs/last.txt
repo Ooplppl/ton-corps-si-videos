@@ -1,0 +1,3 @@
+ok agnes-ref images/persov2/kylian_v2.jpg 3 2350155
+ok agnes-ref images/persov2/yemma_v2.jpg 3 2987881
+ok agnes-ref images/persov2/coach_v2.jpg 3 2254799
