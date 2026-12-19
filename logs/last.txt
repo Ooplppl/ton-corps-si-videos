@@ -1,2 +1,0 @@
-ok agnes-ref images/foot1v3b/a2_pied.jpg 0 1525416
-ok agnes-ref images/foot1v3b/a3_ballon.jpg 0 1520754
