@@ -13,9 +13,7 @@ textes encodés 440
 server up 475
 ok A1_tir 411 s
 ===== comfy.txt
-|██████████| 13/13 [00:02<00:00,  6.07it/s]
-
-VAE encoding:  44%|████▍     | 4/9 [00:10<00:12,  2.56s/it]
+AE encoding:  44%|████▍     | 4/9 [00:10<00:12,  2.56s/it]
 
 WanVAE encoding frames:   0%|          | 0/13 [00:00<?, ?it/s][A
 
@@ -159,3 +157,4 @@ Loading transformer parameters to cuda:0: 100%|██████████| 1
 
   0%|          | 0/4 [00:00<?, ?it/s]
  25%|██▌       | 1/4 [01:11<03:33, 71.06s/it]
+ 50%|█████     | 2/4 [02:20<02:20, 70.24s/it]
