@@ -1,22 +1,14 @@
-== version CLI
-Kaggle CLI 2.2.5
-== mes notebooks
-ref               title               author    lastRunTime                 totalVotes  
-----------------  ------------------  --------  --------------------------  ----------  
-tktpas4/tcs-lip   tcs-lip             Tktpasab  2026-12-18 02:24:47.803000           0  
-tktpas4/tcs-zak1  tcs-zak1            Tktpasab  2026-12-15 11:27:14.720000           0  
-tktpas4/tcs-zv1   tcs-zv1             Tktpasab  2026-12-13 21:52:08.263000           0  
-tktpas4/tcs-zv0   tcs-zv0             Tktpasab  2026-12-13 21:52:05.817000           0  
-                  [Private Notebook]            2010-04-01 00:00:00                  0  
-== statut tcs-talk
-Cannot access kernel 'tktpas4/tcs-talk' (Permission 'kernels.get' was denied). The most likely cause is a wrong kernel slug. The benchmark_task_slug returned by get_benchmark_leaderboard differs from the actual kernel slug — use the slug from the notebook URL (kaggle.com/code/owner/KERNEL-SLUG), not from the leaderboard. It can also occur if the notebook is private.
-== statut tcs-talk2
-Cannot access kernel 'tktpas4/tcs-talk2' (Permission 'kernels.get' was denied). The most likely cause is a wrong kernel slug. The benchmark_task_slug returned by get_benchmark_leaderboard differs from the actual kernel slug — use the slug from the notebook URL (kaggle.com/code/owner/KERNEL-SLUG), not from the leaderboard. It can also occur if the notebook is private.
-== statut tcs-xx0
-Cannot access kernel 'tktpas4/tcs-xx0' (Permission 'kernels.get' was denied). The most likely cause is a wrong kernel slug. The benchmark_task_slug returned by get_benchmark_leaderboard differs from the actual kernel slug — use the slug from the notebook URL (kaggle.com/code/owner/KERNEL-SLUG), not from the leaderboard. It can also occur if the notebook is private.
-== statut tcs-xx1
-Cannot access kernel 'tktpas4/tcs-xx1' (Permission 'kernels.get' was denied). The most likely cause is a wrong kernel slug. The benchmark_task_slug returned by get_benchmark_leaderboard differs from the actual kernel slug — use the slug from the notebook URL (kaggle.com/code/owner/KERNEL-SLUG), not from the leaderboard. It can also occur if the notebook is private.
-== statut tcs-foot1
-Cannot access kernel 'tktpas4/tcs-foot1' (Permission 'kernels.get' was denied). The most likely cause is a wrong kernel slug. The benchmark_task_slug returned by get_benchmark_leaderboard differs from the actual kernel slug — use the slug from the notebook URL (kaggle.com/code/owner/KERNEL-SLUG), not from the leaderboard. It can also occur if the notebook is private.
-== statut tcs-zak1
-tktpas4/tcs-zak1 has status "KernelWorkerStatus.COMPLETE"
+== push tcs-test-nvidiateslap100 (NvidiaTeslaP100)
+⚠ Warning: 'NvidiaTeslaP100' is retired.
+  Sessions run on the default GPU (NvidiaTeslaT4) instead.
+Kernel version 1 successfully pushed.  Please check progress at https://www.kaggle.com/code/tktpas4/tcs-test-nvidiateslap100
+== push tcs-test-nvidiateslat4 (NvidiaTeslaT4)
+Kernel version 1 successfully pushed.  Please check progress at https://www.kaggle.com/code/tktpas4/tcs-test-nvidiateslat4
+== push tcs-test-defaut ()
+Kernel push error: Maximum batch GPU session count of 2 reached.
+== tcs-test-nvidiateslap100 : tktpas4/tcs-test-nvidiateslap100 has status "KernelWorkerStatus.QUEUED"
+== tcs-test-nvidiateslat4 : tktpas4/tcs-test-nvidiateslat4 has status "KernelWorkerStatus.QUEUED"
+== tcs-test-defaut : To search for one, try 'kaggle search <query>'.
+== tcs-talk : Cannot access kernel 'tktpas4/tcs-talk' (Permission 'kernels.get' was denied). The most likely cause is a wrong kernel s
+== tcs-talk2 : Cannot access kernel 'tktpas4/tcs-talk2' (Permission 'kernels.get' was denied). The most likely cause is a wrong kernel 
+== tcs-foot1 : Cannot access kernel 'tktpas4/tcs-foot1' (Permission 'kernels.get' was denied). The most likely cause is a wrong kernel 
