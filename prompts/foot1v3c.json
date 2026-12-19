@@ -1,0 +1,19 @@
+{
+ "engine": "agnes",
+ "try": 4,
+ "size": [
+  768,
+  1344
+ ],
+ "style": "Single in-game cutscene shot from a mid-2000s PS2/early-PS3 Japanese action-adventure video game, vertical 9:16 frame, same 3D style as the referenced character images: low-poly models with visible polygon edges, hair in sharp angular polygon chunks, low-resolution textures, slightly glossy skin, realistic adult proportions, angular faces, soft game lighting with warm late-afternoon sun. Characters must look exactly like their referenced character images (same face, hair, skin, clothes) but appear once each inside the scene. Places match the referenced environment image. Feet on the ground, natural real-world scale: a football goal is 7.32 m wide and 2.44 m high, taller than every adult. Association football (soccer) only. No text, no subtitles, no logos, no watermark, no HUD. Full-frame vertical image with no black bars. Only the characters named in the shot appear, nobody else. The background is always the real location (outdoor pitch or changing room), never a plain grey studio background.",
+ "images": {
+  "n06b_tir_fin": {
+   "refs": [
+    "@n06_tir",
+    "@yemma_v2",
+    "@decor_terrain"
+   ],
+   "prompt": "EXACTLY THE SAME SHOT as the reference image @n06_tir (same camera position from behind the striker, same framing, same pitch, same goal, same woman in the goal, same light), one second later: the skinny striker in the sky-blue kit has just kicked, his right leg follow-through high in the air, and the white football is now in mid-air, small, flying straight towards the centre of the goal, about halfway between him and the goal. Yemma Fatiha in the goal raises her big woven shopping bag in front of her."
+  }
+ }
+}

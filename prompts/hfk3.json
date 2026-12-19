@@ -2352,6 +2352,18 @@
    "image": "images/foot1v3/s14_vestiaire.jpg",
    "prompt": "Everyone eats cheerfully, laughing and passing food boxes to each other. Exactly 5 characters, the same as in the image; nobody enters or leaves the frame. Mouths stay closed except when chewing. Static shot, the framing stays exactly the same. Lively motion at normal speed, not slow motion. Keep exactly the look of the image: same style, same colours and lighting in every frame.",
    "frames14": 49
+  },
+  "f4_tir": {
+   "image": "images/foot1v3/n06_tir.jpg",
+   "last": "images/foot1v3c/n06b_tir_fin.jpg",
+   "frames14": 33,
+   "prompt": "The striker runs two steps and kicks; the ball flies in a straight line towards the centre of the goal. Exactly 2 characters, the same as in the image; nobody enters or leaves the frame. Mouths stay closed. Static shot, the framing stays exactly the same. Lively motion at normal speed, not slow motion. Keep exactly the look of the image."
+  },
+  "f4_ballon": {
+   "image": "images/foot1v3b/a3_ballon.jpg",
+   "last": "images/foot1v3/n07_arret.jpg",
+   "frames14": 33,
+   "prompt": "The ball flies in a straight line into the woman's shopping bag; she blocks it with a jolt and bread loaves burst out. Exactly 1 character, the same as in the image; nobody enters or leaves the frame. Mouth stays closed. Static shot, the framing stays exactly the same. Lively motion at normal speed, not slow motion. Keep exactly the look of the image."
   }
  }
 }
