@@ -78,3 +78,29 @@ status raw: TKTPAS4/TCS-XX0 HAS STATUS "KERNELWORKERSTATUS.COMPLETE"
 pending 6
 push Kernel version 4 successfully pushed.  Please check progress at https://www.kaggle.com/code/tktpas4/tcs-xx0
  
+previous run TKTPAS4/TCS-XX0 HAS STATUS "KERNELWORKERSTATUS.COMPLETE"
+ok hfk3 foot1_s15_kylian_vestiaire
+ok hfk3 foot1_s16_coach_vestiaire
+ok hfk3 foot1_s02_coach
+ok hfk3 foot1_s03_yemma_but
+ok hfk3 foot1_s07_yemma_ballon
+ok hfk3 foot1_s09_sandwich
+kernel log tail: gpu True 2 Tesla T4
+base loaded 82 s
+prompts encoded 6
+experts loaded 234 s
+lightning lora ok (2 experts) 4
+2 GPU mode (clips un par un : la version 2 clips à la fois plantait, CUDA illegal memory access)
+steps 4
+ok hfk3__foot1_s02_coach 478 s mean 0.401
+ok hfk3__foot1_s03_yemma_but 502 s mean 0.495
+ok hfk3__foot1_s07_yemma_ballon 504 s mean 0.388
+ok hfk3__foot1_s09_sandwich 493 s mean 0.481
+ok hfk3__foot1_s15_kylian_vestiaire 500 s mean 0.25
+ok hfk3__foot1_s16_coach_vestiaire 501 s mean 0.245
+total clips 6 2981 s soit 497 s par clip
+
+status raw: TKTPAS4/TCS-XX0 HAS STATUS "KERNELWORKERSTATUS.COMPLETE"
+pending 6
+push Kernel version 5 successfully pushed.  Please check progress at https://www.kaggle.com/code/tktpas4/tcs-xx0
+ 
