@@ -261,6 +261,18 @@
     "Et toi, t'as mangé ?",
     "Toi, tu marques pas, tu manges pas."
    ]
+  },
+  {
+   "name": "mus_hum",
+   "voice": "Sulafat",
+   "style": "Hum very softly and steadily with your mouth closed, one long calm note at a time, like a gentle lullaby, warm and relaxed, no words:",
+   "text": "Mmmmmmmmmmmm…\nMmmmmmmmmmmm…\nMmmmmmmmmmmm…\nOoooooooooooh…"
+  },
+  {
+   "name": "mus_beat",
+   "voice": "Fenrir",
+   "style": "Do a slow relaxed mouth beatbox at about 90 beats per minute: a deep 'boum', a crisp 'tss' and a sharp 'ka', exactly in this order, no words:",
+   "text": "Boum. Tss. Ka. Tss.\nBoum. Boum. Ka. Tss.\nBoum. Tss. Ka. Tss."
   }
  ],
  "regle": "Pas de wallah ni de jurons à répétition dans les dialogues."
