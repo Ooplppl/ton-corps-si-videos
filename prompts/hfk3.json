@@ -2322,37 +2322,6 @@
    "image": "images/foot1/s16_coach_vestiaire.jpg",
    "prompt": "He keeps his arms crossed and blinks once, completely deadpan. Fixed shot: the framing and zoom stay exactly the same from the first to the last frame; no new object appears. Exactly 1 character, the same as in the image; nobody enters or leaves the frame. Mouth stays closed. Lively motion at normal speed, not slow motion; the characters keep moving and gesturing; the camera stays still. Keep exactly the look of the image: same style, same colours and lighting in every frame."
   },
-  "f3_n06_tir": {
-   "image": "images/foot1v3/n06_tir.jpg",
-   "prompt": "The skinny striker bursts forward and snaps a powerful kick; the ball rushes off towards the goal. Exactly 2 characters, the same as in the image; nobody enters or leaves the frame. Mouths stay closed. Static shot, the framing stays exactly the same. Lively motion at normal speed, not slow motion. Keep exactly the look of the image: same style, same colours and lighting in every frame.",
-   "frames14": 49
-  },
-  "f3_a2_pied": {
-   "image": "images/foot1v3b/a2_pied.jpg",
-   "prompt": "The boot snaps forward and strikes the ball, which bursts away out of the frame. Only what is already drawn moves; nothing turns into a person. Static shot, the framing stays exactly the same. Lively motion at normal speed, not slow motion. Keep exactly the look of the image: same style, same colours and lighting in every frame.",
-   "frames14": 49
-  },
-  "f3_a3_ballon": {
-   "image": "images/foot1v3b/a3_ballon.jpg",
-   "prompt": "The ball rushes through the air straight into Yemma's shopping bag; she blocks it with a jolt and bread loaves burst out of the bag. Exactly 1 character, the same as in the image; nobody enters or leaves the frame. Mouth stays closed. Static shot, the framing stays exactly the same. Lively motion at normal speed, not slow motion. Keep exactly the look of the image: same style, same colours and lighting in every frame.",
-   "frames14": 49,
-   "last": "images/foot1v3/n07_arret.jpg"
-  },
-  "f3_n09_sandwich": {
-   "image": "images/foot1v3/n09_yemma_sandwich.jpg",
-   "prompt": "The mother pushes the baguette sandwich into the skinny player's hands; he takes it and immediately takes a big bite. Exactly 2 characters, the same as in the image; nobody enters or leaves the frame. Static shot, the framing stays exactly the same. Lively motion at normal speed, not slow motion. Keep exactly the look of the image: same style, same colours and lighting in every frame.",
-   "frames14": 49
-  },
-  "f3_n10_arbitre": {
-   "image": "images/foot1v3/n10_arbitre_mange.jpg",
-   "prompt": "The referee glances left and right guiltily and takes a quick big bite of the sandwich, chewing. Exactly 1 character, the same as in the image; nobody enters or leaves the frame. Static shot, the framing stays exactly the same. Lively motion at normal speed, not slow motion. Keep exactly the look of the image: same style, same colours and lighting in every frame.",
-   "frames14": 49
-  },
-  "f3_s14_vestiaire": {
-   "image": "images/foot1v3/s14_vestiaire.jpg",
-   "prompt": "Everyone eats cheerfully, laughing and passing food boxes to each other. Exactly 5 characters, the same as in the image; nobody enters or leaves the frame. Mouths stay closed except when chewing. Static shot, the framing stays exactly the same. Lively motion at normal speed, not slow motion. Keep exactly the look of the image: same style, same colours and lighting in every frame.",
-   "frames14": 49
-  },
   "f4_tir": {
    "image": "images/foot1v3/n06_tir.jpg",
    "last": "images/foot1v3c/n06b_tir_fin.jpg",
