@@ -14,7 +14,7 @@ server up 475
 ok A1_tir 411 s
 ok A2_pied 410 s
 ===== comfy.txt
- decoding frames:   0%|          | 0/13 [00:00<?, ?it/s][A
+<?, ?it/s][A
 
 WanVAE decoding frames:  31%|███       | 4/13 [00:00<00:00, 12.22it/s][A
 
@@ -134,3 +134,4 @@ Loading transformer parameters to cuda:0: 100%|██████████| 1
   0%|          | 0/4 [00:00<?, ?it/s]
  25%|██▌       | 1/4 [01:18<03:56, 78.81s/it]
  50%|█████     | 2/4 [02:36<02:36, 78.10s/it]
+ 75%|███████▌  | 3/4 [03:53<01:17, 77.78s/it]
