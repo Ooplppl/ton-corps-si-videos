@@ -105,3 +105,4 @@ pending 6
 push Kernel version 5 successfully pushed.  Please check progress at https://www.kaggle.com/code/tktpas4/tcs-xx0
  
 status TKTPAS4/TCS-XX0 HAS STATUS "KERNELWORKERSTATUS.QUEUED"
+running TKTPAS4/TCS-XX0 HAS STATUS "KERNELWORKERSTATUS.QUEUED"
