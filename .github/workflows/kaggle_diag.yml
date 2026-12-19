@@ -1,0 +1,25 @@
+name: kaggle-diag
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  d:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: logs}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: |
+          pip install -q -U kaggle six
+          { echo "== version CLI"; kaggle --version
+            echo "== mes notebooks"; kaggle kernels list --mine --page-size 50 --sort-by dateRun 2>&1 | head -40
+            for s in tcs-talk tcs-talk2 tcs-xx0 tcs-xx1 tcs-foot1 tcs-zak1; do echo "== statut $s"; kaggle kernels status tktpas4/$s 2>&1 | tail -3; done
+          } > logs/kaggle_diag.txt 2>&1
+          cat logs/kaggle_diag.txt
+          git config user.email "actions@github.com"; git config user.name "kaggle-bot"
+          git add logs/kaggle_diag.txt; git commit -qm "diag kaggle"; git pull -q --rebase; git push -q
+        env:
+          KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+          KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+          KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
