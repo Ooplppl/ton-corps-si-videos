@@ -853,3 +853,118 @@ status raw: TKTPAS4/TCS-TALK HAS STATUS "KERNELWORKERSTATUS.COMPLETE"
 pending 12
 push Kernel version 8 successfully pushed.  Please check progress at https://www.kaggle.com/code/tktpas4/tcs-talk
  
+previous run TKTPAS4/TCS-TALK HAS STATUS "KERNELWORKERSTATUS.COMPLETE"
+ok talk3 V19_kylian
+ok talk3 V03_moussa
+ok talk3 V05_coach
+ok talk3 V21_kylian
+ok talk3 V17_toni
+ok talk3 R00_groupe
+ok talk3 V01_kylian
+ok talk3 V15_ilyes
+ok talk3 V10_yemma
+ok talk3 V23_kylian
+ok talk3 V13_yemma
+ok talk3 V08_yemma
+kernel log tail:   43%|████▎     | 9/21 [00:01<00:02,  5.96it/s][A[A
+
+
+WanVAE decoding frames:  48%|████▊     | 10/21 [00:01<00:01,  5.67it/s][A[A
+
+
+WanVAE decoding frames:  52%|█████▏    | 11/21 [00:01<00:01,  5.45it/s][A[A
+
+
+WanVAE decoding frames:  57%|█████▋    | 12/21 [00:01<00:01,  5.30it/s][A[A
+
+
+WanVAE decoding frames:  62%|██████▏   | 13/21 [00:02<00:01,  5.19it/s][A[A
+
+
+WanVAE decoding frames:  67%|██████▋   | 14/21 [00:02<00:01,  5.12it/s][A[A
+
+
+WanVAE decoding frames:  71%|███████▏  | 15/21 [00:02<00:01,  5.06it/s][A[A
+
+
+WanVAE decoding frames:  76%|███████▌  | 16/21 [00:02<00:00,  5.03it/s][A[A
+
+
+WanVAE decoding frames:  81%|████████  | 17/21 [00:02<00:00,  5.01it/s][A[A
+
+
+WanVAE decoding frames:  86%|████████▌ | 18/21 [00:03<00:00,  5.00it/s][A[A
+
+
+WanVAE decoding frames:  90%|█████████ | 19/21 [00:03<00:00,  4.98it/s][A[A
+
+
+WanVAE decoding frames:  95%|█████████▌| 20/21 [00:03<00:00,  4.96it/s][A[A
+
+
+WanVAE decoding frames: 100%|██████████| 21/21 [00:03<00:00,  4.95it/s][A[A
+WanVAE decoding frames: 100%|██████████| 21/21 [00:03<00:00,  5.68it/s]
+
+
+VAE decoding: 100%|██████████| 15/15 [01:14<00:00,  4.69s/it][A
+VAE decoding: 100%|██████████| 15/15 [01:14<00:00,  4.99s/it]
+
+Sampling audio indices 0-81: 100%|██████████| 4/4 [18:15<00:00, 273.90s/it]
+[32m[INFO][0m [Sampling] Max allocated memory: max_memory=11.282 GB
+[32m[INFO][0m [Sampling] Max reserved memory: max_reserved=13.781 GB
+[32m[INFO][0m [32mPrompt executed in 00:20:52[0m
+
+fini 16793 s
+
+kernel log tail: coding frames:  43%|████▎     | 9/21 [00:01<00:02,  5.96it/s][A[A
+
+
+WanVAE decoding frames:  48%|████▊     | 10/21 [00:01<00:01,  5.67it/s][A[A
+
+
+WanVAE decoding frames:  52%|█████▏    | 11/21 [00:01<00:01,  5.45it/s][A[A
+
+
+WanVAE decoding frames:  57%|█████▋    | 12/21 [00:01<00:01,  5.30it/s][A[A
+
+
+WanVAE decoding frames:  62%|██████▏   | 13/21 [00:02<00:01,  5.19it/s][A[A
+
+
+WanVAE decoding frames:  67%|██████▋   | 14/21 [00:02<00:01,  5.12it/s][A[A
+
+
+WanVAE decoding frames:  71%|███████▏  | 15/21 [00:02<00:01,  5.06it/s][A[A
+
+
+WanVAE decoding frames:  76%|███████▌  | 16/21 [00:02<00:00,  5.03it/s][A[A
+
+
+WanVAE decoding frames:  81%|████████  | 17/21 [00:02<00:00,  5.01it/s][A[A
+
+
+WanVAE decoding frames:  86%|████████▌ | 18/21 [00:03<00:00,  5.00it/s][A[A
+
+
+WanVAE decoding frames:  90%|█████████ | 19/21 [00:03<00:00,  4.98it/s][A[A
+
+
+WanVAE decoding frames:  95%|█████████▌| 20/21 [00:03<00:00,  4.96it/s][A[A
+
+
+WanVAE decoding frames: 100%|██████████| 21/21 [00:03<00:00,  4.95it/s][A[A
+WanVAE decoding frames: 100%|██████████| 21/21 [00:03<00:00,  5.68it/s]
+
+
+VAE decoding: 100%|██████████| 15/15 [01:14<00:00,  4.69s/it][A
+VAE decoding: 100%|██████████| 15/15 [01:14<00:00,  4.99s/it]
+
+Sampling audio indices 0-81: 100%|██████████| 4/4 [18:15<00:00, 273.90s/it]
+[32m[INFO][0m [Sampling] Max allocated memory: max_memory=11.282 GB
+[32m[INFO][0m [Sampling] Max reserved memory: max_reserved=13.781 GB
+[32m[INFO][0m [32mPrompt executed in 00:20:52[0m
+
+status raw: TKTPAS4/TCS-TALK HAS STATUS "KERNELWORKERSTATUS.COMPLETE"
+pending 5
+push Kernel version 9 successfully pushed.  Please check progress at https://www.kaggle.com/code/tktpas4/tcs-talk
+ 
