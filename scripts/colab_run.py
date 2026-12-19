@@ -9,8 +9,8 @@ V = json.load(open(f'prompts/{Q}.json'))['videos']; os.makedirs(f'videos/{Q}', e
 jobs = []
 for n, v in V.items():
     if os.path.exists(v['image']) and not os.path.exists(f'videos/{Q}/{n}.mp4'):
-        jobs.append({'url': 'https://raw.githubusercontent.com/Ooplppl/ton-corps-si-videos/main/' + v['image'], 'prompt': v['prompt'], 'out': n,
-                     **{k: v[k] for k in ('desc', 'swap', 'steps') if k in v}})
+        jobs.append({'url': 'https://raw.githubusercontent.com/Ooplppl/ton-corps-si-videos/main/' + v['image'], 'prompt': v.get('prompt', ''), 'out': n,
+                     **{k: v[k] for k in ('desc', 'swap', 'steps', 'mode', 'last', 'frames') if k in v}})
 print(len(jobs), 'clips à faire :', ', '.join(j['out'] for j in jobs), flush=True)
 if not jobs: sys.exit()
 src = open('scripts/kaggle_kernel_talk.py').read().replace('__JOBS__', json.dumps(jobs))

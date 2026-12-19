@@ -73,7 +73,7 @@ for j in JOBS:
     try:
         urllib.request.urlretrieve(j['url'], '/tmp/in.jpg')
         Image.open('/tmp/in.jpg').convert('RGB').resize((480, 832), Image.LANCZOS).save(f'{C}/input/in.png')
-        urllib.request.urlretrieve(RAW + j['prompt'], f'{C}/input/in.wav')
+        if j.get('mode') != 'i2v': urllib.request.urlretrieve(RAW + j['prompt'], f'{C}/input/in.wav')
         P = {
          '1': {'class_type': 'LoadImage', 'inputs': {'image': 'in.png'}},
          '2': {'class_type': 'LoadAudio', 'inputs': {'audio': 'in.wav'}},
@@ -99,6 +99,20 @@ for j in JOBS:
          '16': {'class_type': 'VHS_VideoCombine', 'inputs': {'images': ['15', 0], 'audio': ['2', 0], 'frame_rate': 25, 'loop_count': 0, 'filename_prefix': j['out'],
                'format': 'video/h264-mp4', 'pix_fmt': 'yuv420p', 'crf': 17, 'save_metadata': False, 'trim_to_audio': True, 'pingpong': False, 'save_output': True}},
         }
+        if j.get('mode') == 'i2v':   # plan d'action sans voix : Wan 2.1 I2V classique (vitesse normale), image de fin facultative
+            for k in ('2', '7', '10', '12', '13', '15', '16'): P.pop(k)
+            P['8']['inputs'].pop('multitalk_model')
+            P['13'] = {'class_type': 'WanVideoImageToVideoEncode', 'inputs': {'width': 480, 'height': 832, 'num_frames': int(j.get('frames', 49)), 'noise_aug_strength': 0.0,
+                       'start_latent_strength': 1.0, 'end_latent_strength': 1.0, 'force_offload': True, 'vae': ['4', 0], 'clip_embeds': ['11', 0], 'start_image': ['1', 0],
+                       'fun_or_fl2v_model': False, 'tiled_vae': True}}
+            if j.get('last'):
+                urllib.request.urlretrieve(RAW + j['last'], '/tmp/end.jpg')
+                Image.open('/tmp/end.jpg').convert('RGB').resize((480, 832), Image.LANCZOS).save(f'{C}/input/end.png')
+                P['17'] = {'class_type': 'LoadImage', 'inputs': {'image': 'end.png'}}; P['13']['inputs']['end_image'] = ['17', 0]
+            P['14']['inputs'].pop('multitalk_embeds'); P['14']['inputs']['shift'] = 5.0
+            P['15'] = {'class_type': 'WanVideoDecode', 'inputs': {'vae': ['4', 0], 'samples': ['14', 0], 'enable_vae_tiling': True, 'tile_x': 272, 'tile_y': 272, 'tile_stride_x': 144, 'tile_stride_y': 128}}
+            P['16'] = {'class_type': 'VHS_VideoCombine', 'inputs': {'images': ['15', 0], 'frame_rate': 16, 'loop_count': 0, 'filename_prefix': j['out'],
+                       'format': 'video/h264-mp4', 'pix_fmt': 'yuv420p', 'crf': 17, 'save_metadata': False, 'pingpong': False, 'save_output': True}}
         pid = api('/prompt', {'prompt': P})['prompt_id']
         while True:
             time.sleep(10); h = api(f'/history/{pid}')
