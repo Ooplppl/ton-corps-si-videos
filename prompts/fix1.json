@@ -1,13 +1,76 @@
 {
- "upscale": "lanczos",
  "videos": {
-  "s17": {
-   "image": "images/eureka2/s17.jpg",
-   "prompt": "The old scholar slowly lifts his arms a little higher and his mouth opens wider in a joyful shout, beard moving slightly. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture on skin and clothes, salmon-pink skin, rosy red cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. Subtle, small, slow movements only; the character's face, proportions and colors never change; static or very slow camera."
+  "V01_kylian": {
+   "image": "images/foot1v3/s01_kylian.jpg",
+   "prompt": "foot/lignes/V01_kylian.wav",
+   "desc": "A red-haired video game football player with glasses talks with lively exaggerated facial expressions and natural head movements, confused, pointing back over his shoulder; the camera stays still, fixed framing.",
+   "steps": 4
   },
-  "s04": {
-   "image": "images/eureka2/s04.jpg",
-   "prompt": "The goldsmith slowly turns the golden laurel crown in his hands and smiles proudly, sparks drifting in the air, furnace glow flickering. Keep EXACTLY the art style of the input image for every frame: flat 2D European graphic novel illustration, thin fine black ink lines, stippled dot texture on skin and clothes, salmon-pink skin, rosy red cheeks and red nose, pastel periwinkle-blue shadows, coral sunlight shafts. Subtle, small, slow movements only; the character's face, proportions and colors never change; static or very slow camera."
+  "V08_yemma": {
+   "image": "images/foot1v3/s07_yemma.jpg",
+   "prompt": "foot/lignes/V08_yemma.wav",
+   "desc": "An Algerian mother in a green headscarf holding a football talks with lively exaggerated facial expressions and natural head movements, scolding, wagging her finger; the camera stays still, fixed framing.",
+   "steps": 4
+  },
+  "V09_attaquant": {
+   "image": "images/foot1v3/s08_attaquant.jpg",
+   "prompt": "foot/lignes/V09_attaquant.wav",
+   "desc": "A skinny football player in a blue kit talks with lively exaggerated facial expressions and natural head movements, embarrassed, scratching his head, looking down; the camera stays still, fixed framing.",
+   "steps": 4
+  },
+  "V16_yemma": {
+   "image": "images/foot1v3/n08_yemma_ilyes.jpg",
+   "prompt": "foot/lignes/V16_yemma.wav",
+   "desc": "An Algerian mother in a green headscarf talks with lively exaggerated facial expressions and natural head movements, strict, wagging her finger at her son; the camera stays still, fixed framing.",
+   "steps": 4
+  },
+  "V19_kylian": {
+   "image": "images/foot1v3/s01_kylian.jpg",
+   "prompt": "foot/lignes/V19_kylian.wav",
+   "desc": "A red-haired video game football player with glasses talks with lively exaggerated facial expressions and natural head movements, hurt and surprised, pointing at himself; the camera stays still, fixed framing.",
+   "steps": 4
+  },
+  "V20_yemma": {
+   "image": "images/foot1v3/n11_kylian_yemma.jpg",
+   "prompt": "foot/lignes/V20_yemma.wav",
+   "desc": "An Algerian mother in a green headscarf next to a red-haired player talks with lively exaggerated facial expressions and natural head movements, dismissive, waving her hand; the camera stays still, fixed framing.",
+   "steps": 4
+  },
+  "V21_kylian": {
+   "image": "images/foot1v3/s15_kylian_porte.jpg",
+   "prompt": "foot/lignes/V21_kylian.wav",
+   "desc": "A red-haired video game football player with glasses in a doorway talks with lively exaggerated facial expressions and natural head movements, puzzled, looking around the room; the camera stays still, fixed framing.",
+   "steps": 4
+  },
+  "V22_coach": {
+   "image": "images/foot1v3/s16_coach_vestiaire.jpg",
+   "prompt": "foot/lignes/V22_coach.wav",
+   "desc": "A stone-faced old football coach with a grey moustache talks with lively exaggerated facial expressions and natural head movements, deadpan, arms crossed; the camera stays still, fixed framing.",
+   "steps": 4
+  },
+  "V23_kylian": {
+   "image": "images/foot1v3/s15_kylian_porte.jpg",
+   "prompt": "foot/lignes/V23_kylian.wav",
+   "desc": "A red-haired video game football player with glasses in a doorway talks with lively exaggerated facial expressions and natural head movements, worried, asking seriously; the camera stays still, fixed framing.",
+   "steps": 4
+  },
+  "B1_tir": {
+   "image": "images/foot1v3/n06_tir.jpg",
+   "last": "images/foot1v3c/n06b_tir_fin.jpg",
+   "mode": "i2v",
+   "frames": 33,
+   "steps": 4,
+   "prompt": "",
+   "desc": "The striker runs two steps and kicks; the ball flies in a straight line towards the centre of the goal. Nobody enters or leaves the frame. Static shot, the framing stays exactly the same. Lively motion at normal speed, not slow motion. Keep exactly the look of the image."
+  },
+  "B2_ballon": {
+   "image": "images/foot1v3b/a3_ballon.jpg",
+   "last": "images/foot1v3/n07_arret.jpg",
+   "mode": "i2v",
+   "frames": 33,
+   "steps": 4,
+   "prompt": "",
+   "desc": "The ball flies in a straight line into the woman's shopping bag; she blocks it with a jolt and bread loaves burst out. Nobody enters or leaves the frame. Static shot, the framing stays exactly the same. Lively motion at normal speed, not slow motion. Keep exactly the look of the image."
   }
  }
 }
