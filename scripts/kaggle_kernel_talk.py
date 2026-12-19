@@ -35,19 +35,23 @@ def get(repo, f, sub):
     os.makedirs(f'{M}/{sub}', exist_ok=True)
     p = hf_hub_download(repo, f, local_dir=f'{T}/hf'); dst = f'{M}/{sub}/{os.path.basename(f)}'
     if not os.path.exists(dst): os.symlink(p, dst)
-get('city96/Wan2.1-I2V-14B-480P-gguf', 'wan2.1-i2v-14b-480p-Q4_K_M.gguf', 'diffusion_models')
+WM = 'wan2.1-i2v-14b-480p-Q3_K_S.gguf' if COLAB else 'wan2.1-i2v-14b-480p-Q4_K_M.gguf'   # Colab : 12 Go de RAM, le Q4 (11,3 Go) ne tient pas
+get('city96/Wan2.1-I2V-14B-480P-gguf', WM, 'diffusion_models')
 get('Kijai/WanVideo_comfy_GGUF', 'InfiniteTalk/Wan2_1-InfiniteTalk_Single_Q8.gguf', 'diffusion_models')
 get('Kijai/WanVideo_comfy', TE, 'text_encoders')
 get('Kijai/WanVideo_comfy', 'Wan2_1_VAE_bf16.safetensors', 'vae')
 get('Kijai/WanVideo_comfy', 'Lightx2v/lightx2v_I2V_14B_480p_cfg_step_distill_rank64_bf16.safetensors', 'loras')
 get('Comfy-Org/Wan_2.1_ComfyUI_repackaged', 'split_files/clip_vision/clip_vision_h.safetensors', 'clip_vision')
 L('models ok', int(time.time() - t0)); sh(f'df -h {T} | tail -1')
-srv = subprocess.Popen(f'{PY} main.py --listen 127.0.0.1 --port 8188 --disable-auto-launch', shell=True, cwd=C,
-                       stdout=open(f'{W}/comfy.txt', 'w'), stderr=subprocess.STDOUT)
-for _ in range(300):
-    try: urllib.request.urlopen('http://127.0.0.1:8188/system_stats', timeout=2); break
-    except Exception: time.sleep(2)
-L('server up', int(time.time() - t0))
+def start():
+    extra = ' --disable-smart-memory --cache-none' if COLAB else ''
+    p = subprocess.Popen(f'{PY} main.py --listen 127.0.0.1 --port 8188 --disable-auto-launch' + extra, shell=True, cwd=C,
+                         stdout=open(f'{W}/comfy.txt', 'a'), stderr=subprocess.STDOUT)
+    for _ in range(300):
+        try: urllib.request.urlopen('http://127.0.0.1:8188/system_stats', timeout=2); break
+        except Exception: time.sleep(2)
+    L('server up', int(time.time() - t0)); return p
+srv = start()
 def api(path, data=None):
     req = urllib.request.Request('http://127.0.0.1:8188' + path, data=json.dumps(data).encode() if data else None, headers={'Content-Type': 'application/json'})
     try: return json.loads(urllib.request.urlopen(req, timeout=60).read())
@@ -67,7 +71,8 @@ if COLAB:
         P0 = {'9': {'class_type': 'WanVideoTextEncodeCached', 'inputs': {'model_name': TE, 'precision': 'bf16', 'positive_prompt': d, 'negative_prompt': NEG,
                'quantization': 'fp8_e4m3fn', 'use_disk_cache': True, 'device': 'gpu'}}, 'p': {'class_type': 'PreviewAny', 'inputs': {'source': ['9', 2]}}}
         wait(api('/prompt', {'prompt': P0})['prompt_id'])
-    api('/free', {'unload_models': True, 'free_memory': True}); L('textes encodés', int(time.time() - t0))
+    L('textes encodés', int(time.time() - t0))
+    srv.kill(); subprocess.run('pkill -f "main.py --listen"', shell=True); time.sleep(5); srv = start()   # repart à vide : toute la RAM pour le gros modèle
 for j in JOBS:
     t = time.time()
     try:
@@ -82,7 +87,7 @@ for j in JOBS:
          '5': {'class_type': 'WanVideoLoraSelect', 'inputs': {'lora': 'lightx2v_I2V_14B_480p_cfg_step_distill_rank64_bf16.safetensors', 'strength': 1.0, 'low_mem_load': False, 'merge_loras': False}},
          '6': {'class_type': 'WanVideoBlockSwap', 'inputs': {'blocks_to_swap': int(j.get('swap', 15 if COLAB else 10)), 'offload_img_emb': False, 'offload_txt_emb': False}},
          '7': {'class_type': 'MultiTalkModelLoader', 'inputs': {'model': 'Wan2_1-InfiniteTalk_Single_Q8.gguf'}},
-         '8': {'class_type': 'WanVideoModelLoader', 'inputs': {'model': 'wan2.1-i2v-14b-480p-Q4_K_M.gguf', 'base_precision': 'fp16', 'quantization': 'disabled',
+         '8': {'class_type': 'WanVideoModelLoader', 'inputs': {'model': WM, 'base_precision': 'fp16', 'quantization': 'disabled',
                'load_device': 'main_device' if COLAB else 'offload_device', 'attention_mode': 'sdpa', 'block_swap_args': ['6', 0], 'lora': ['5', 0], 'multitalk_model': ['7', 0]}},
          '9': {'class_type': 'WanVideoTextEncodeCached', 'inputs': {'model_name': TE, 'precision': 'bf16',
                'positive_prompt': j.get('desc', DEF),
