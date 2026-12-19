@@ -1,0 +1,58 @@
+{
+ "videos": {
+  "V01_kylian": {
+   "image": "images/foot1v3/s01_kylian.jpg",
+   "prompt": "foot/lignes/V01_kylian.wav",
+   "desc": "A red-haired video game football player with glasses talks with lively exaggerated facial expressions and natural head movements, confused, pointing back over his shoulder; the camera stays still, fixed framing.",
+   "steps": 4
+  },
+  "V08_yemma": {
+   "image": "images/foot1v3/s07_yemma.jpg",
+   "prompt": "foot/lignes/V08_yemma.wav",
+   "desc": "An Algerian mother in a green headscarf holding a football talks with lively exaggerated facial expressions and natural head movements, scolding, wagging her finger; the camera stays still, fixed framing.",
+   "steps": 4
+  },
+  "V09_attaquant": {
+   "image": "images/foot1v3/s08_attaquant.jpg",
+   "prompt": "foot/lignes/V09_attaquant.wav",
+   "desc": "A skinny football player in a blue kit talks with lively exaggerated facial expressions and natural head movements, embarrassed, scratching his head, looking down; the camera stays still, fixed framing.",
+   "steps": 4
+  },
+  "V16_yemma": {
+   "image": "images/foot1v3/n08_yemma_ilyes.jpg",
+   "prompt": "foot/lignes/V16_yemma.wav",
+   "desc": "An Algerian mother in a green headscarf talks with lively exaggerated facial expressions and natural head movements, strict, wagging her finger at her son; the camera stays still, fixed framing.",
+   "steps": 4
+  },
+  "V19_kylian": {
+   "image": "images/foot1v3/s01_kylian.jpg",
+   "prompt": "foot/lignes/V19_kylian.wav",
+   "desc": "A red-haired video game football player with glasses talks with lively exaggerated facial expressions and natural head movements, hurt and surprised, pointing at himself; the camera stays still, fixed framing.",
+   "steps": 4
+  },
+  "V20_yemma": {
+   "image": "images/foot1v3/n11_kylian_yemma.jpg",
+   "prompt": "foot/lignes/V20_yemma.wav",
+   "desc": "An Algerian mother in a green headscarf next to a red-haired player talks with lively exaggerated facial expressions and natural head movements, dismissive, waving her hand; the camera stays still, fixed framing.",
+   "steps": 4
+  },
+  "V21_kylian": {
+   "image": "images/foot1v3/s15_kylian_porte.jpg",
+   "prompt": "foot/lignes/V21_kylian.wav",
+   "desc": "A red-haired video game football player with glasses in a doorway talks with lively exaggerated facial expressions and natural head movements, puzzled, looking around the room; the camera stays still, fixed framing.",
+   "steps": 4
+  },
+  "V22_coach": {
+   "image": "images/foot1v3/s16_coach_vestiaire.jpg",
+   "prompt": "foot/lignes/V22_coach.wav",
+   "desc": "A stone-faced old football coach with a grey moustache talks with lively exaggerated facial expressions and natural head movements, deadpan, arms crossed; the camera stays still, fixed framing.",
+   "steps": 4
+  },
+  "V23_kylian": {
+   "image": "images/foot1v3/s15_kylian_porte.jpg",
+   "prompt": "foot/lignes/V23_kylian.wav",
+   "desc": "A red-haired video game football player with glasses in a doorway talks with lively exaggerated facial expressions and natural head movements, worried, asking seriously; the camera stays still, fixed framing.",
+   "steps": 4
+  }
+ }
+}

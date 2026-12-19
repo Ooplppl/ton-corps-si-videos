@@ -24,7 +24,7 @@ jobs:
           KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
           KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
           KAGGLE_OWNER: tktpas4
-          KAGGLE_ONLY: talk3
+          KAGGLE_ONLY: talk4
           KAGGLE_SLUG: ${{ inputs.slug || 'tcs-talk' }}
           KAGGLE_PART: ${{ inputs.part }}
           KAGGLE_KERNEL: scripts/kaggle_kernel_talk.py
