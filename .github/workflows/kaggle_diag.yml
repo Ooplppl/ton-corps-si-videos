@@ -12,14 +12,18 @@ jobs:
         with: {python-version: '3.11'}
       - run: |
           pip install -q -U kaggle six
-          { echo "== version CLI"; kaggle --version
-            echo "== mes notebooks"; kaggle kernels list --mine --page-size 50 --sort-by dateRun 2>&1 | head -40
-            for s in tcs-talk tcs-talk2 tcs-xx0 tcs-xx1 tcs-foot1 tcs-zak1; do echo "== statut $s"; kaggle kernels status tktpas4/$s 2>&1 | tail -3; done
-          } > logs/kaggle_diag.txt 2>&1
-          cat logs/kaggle_diag.txt
+          O=logs/kaggle_diag.txt; : > $O
+          for shape in NvidiaTeslaP100 NvidiaTeslaT4 ""; do
+            n=tcs-test-$(echo ${shape:-defaut} | tr 'A-Z' 'a-z'); mkdir -p k/$n
+            echo 'import subprocess;print(subprocess.run("nvidia-smi -L",shell=True,capture_output=True,text=True).stdout)' > k/$n/run.py
+            python3 -c "import json,sys;n,s=sys.argv[1],sys.argv[2];m={'id':'tktpas4/'+n,'title':n,'code_file':'run.py','language':'python','kernel_type':'script','is_private':True,'enable_gpu':True,'enable_internet':True};m.update({'machine_shape':s} if s else {});json.dump(m,open(f'k/{n}/kernel-metadata.json','w'))" $n "$shape"
+            echo "== push $n ($shape)" >> $O; kaggle kernels push -p k/$n >> $O 2>&1
+          done
+          sleep 240
+          for n in tcs-test-nvidiateslap100 tcs-test-nvidiateslat4 tcs-test-defaut tcs-talk tcs-talk2 tcs-foot1; do echo "== $n : $(kaggle kernels status tktpas4/$n 2>&1 | tail -1 | cut -c1-120)" >> $O; done
+          cat $O
           git config user.email "actions@github.com"; git config user.name "kaggle-bot"
-          git add logs/kaggle_diag.txt; git commit -qm "diag kaggle"; git pull -q --rebase; git push -q
+          git add $O; git commit -qm "diag kaggle"; git pull -q --rebase; git push -q
         env:
           KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
           KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
-          KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
