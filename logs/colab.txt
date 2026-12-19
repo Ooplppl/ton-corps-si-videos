@@ -17,8 +17,7 @@ ok A3_ballon 441 s
 ok A4_sandwich 411 s
 ok A5_arbitre 411 s
 ===== comfy.txt
-00,  5.04it/s][A
-WanVAE encoding frames: 100%|██████████| 13/13 [00:02<00:00,  6.08it/s]
+|██████████| 13/13 [00:02<00:00,  6.08it/s]
 
 VAE encoding:  44%|████▍     | 4/9 [00:10<00:12,  2.56s/it]
 
@@ -163,3 +162,4 @@ Loading transformer parameters to cuda:0: 100%|██████████| 1
                                      
 
   0%|          | 0/4 [00:00<?, ?it/s]
+ 25%|██▌       | 1/4 [01:11<03:34, 71.40s/it]
