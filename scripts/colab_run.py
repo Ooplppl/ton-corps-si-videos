@@ -18,7 +18,13 @@ open('/content/kernel.py', 'w').write(src)
 done = set()
 def push():
     new = [f for f in os.listdir(KW) if f.endswith('.mp4') and f not in done]
-    if not new: return
+    os.makedirs('logs', exist_ok=True); txt = ''
+    for lf in ('log.txt', 'comfy.txt'):
+        if os.path.exists(f'{KW}/{lf}'): txt += f'===== {lf}\n' + open(f'{KW}/{lf}', errors='ignore').read()[-6000:]
+    open('logs/colab.txt', 'w').write(txt); git('add', 'logs/colab.txt')
+    if not new:
+        if git('commit', '-qm', 'colab : journal').returncode == 0: git('pull', '-q', '--rebase', '-X', 'theirs'); git('push', '-q')
+        return
     for f in new: shutil.copy(f'{KW}/{f}', f'videos/{Q}/{f}'); done.add(f)
     git('add', f'videos/{Q}'); git('commit', '-qm', f'colab {Q} : ' + ', '.join(new))
     for _ in range(3):
@@ -29,4 +35,5 @@ def push():
 p = subprocess.Popen([sys.executable, '/content/kernel.py'], env={**os.environ, 'KW': KW, 'KT': KT, 'COLAB': '1'})
 while p.poll() is None:
     time.sleep(60); push()
+    os.system(f'free -g | head -2; nvidia-smi --query-gpu=memory.used --format=csv,noheader; tail -2 {KW}/log.txt 2>/dev/null')
 push(); print('terminé, code', p.returncode, flush=True)
