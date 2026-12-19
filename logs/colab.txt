@@ -15,8 +15,7 @@ ok A1_tir 411 s
 ok A2_pied 410 s
 ok A3_ballon 441 s
 ===== comfy.txt
-00,  5.05it/s][A
-WanVAE encoding frames: 100%|██████████| 13/13 [00:02<00:00,  6.10it/s]
+|██████████| 13/13 [00:02<00:00,  6.10it/s]
 
 VAE encoding:  44%|████▍     | 4/9 [00:10<00:12,  2.55s/it]
 
@@ -161,3 +160,4 @@ Loading transformer parameters to cuda:0: 100%|██████████| 1
                                      
 
   0%|          | 0/4 [00:00<?, ?it/s]
+ 25%|██▌       | 1/4 [01:11<03:33, 71.01s/it]
