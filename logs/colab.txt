@@ -197,9 +197,7 @@ textes encodés 122
 server up 147
 ok V01_kylian 1731 s
 ===== comfy.txt
-frames:  38%|███▊      | 8/21 [00:01<00:02,  6.07it/s][A
-
-WanVAE encoding frames:  43%|████▎     | 9/21 [00:01<00:02,  5.62it/s][A
+rames:  43%|████▎     | 9/21 [00:01<00:02,  5.62it/s][A
 
 WanVAE encoding frames:  48%|████▊     | 10/21 [00:01<00:02,  5.34it/s][A
 
@@ -354,3 +352,4 @@ Sampling audio indices 0-81:   0%|          | 0/4 [00:00<?, ?it/s]
                                                                   
 
 Sampling audio indices 0-81:   0%|          | 0/4 [00:00<?, ?it/s]
+Sampling audio indices 0-81:  25%|██▌       | 1/4 [03:10<09:31, 190.62s/it]
