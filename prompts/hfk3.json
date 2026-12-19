@@ -2328,12 +2328,12 @@
    "frames14": 49
   },
   "f3_a2_pied": {
-   "image": "images/foot1v3/a2_pied.jpg",
+   "image": "images/foot1v3b/a2_pied.jpg",
    "prompt": "The boot snaps forward and strikes the ball, which bursts away out of the frame. Only what is already drawn moves; nothing turns into a person. Static shot, the framing stays exactly the same. Lively motion at normal speed, not slow motion. Keep exactly the look of the image: same style, same colours and lighting in every frame.",
    "frames14": 49
   },
   "f3_a3_ballon": {
-   "image": "images/foot1v3/a3_ballon.jpg",
+   "image": "images/foot1v3b/a3_ballon.jpg",
    "prompt": "The ball rushes through the air straight into Yemma's shopping bag; she blocks it with a jolt and bread loaves burst out of the bag. Exactly 1 character, the same as in the image; nobody enters or leaves the frame. Mouth stays closed. Static shot, the framing stays exactly the same. Lively motion at normal speed, not slow motion. Keep exactly the look of the image: same style, same colours and lighting in every frame.",
    "frames14": 49,
    "last": "images/foot1v3/n07_arret.jpg"
