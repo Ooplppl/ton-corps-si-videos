@@ -43,8 +43,8 @@ get('Kijai/WanVideo_comfy', 'Wan2_1_VAE_bf16.safetensors', 'vae')
 get('Kijai/WanVideo_comfy', 'Lightx2v/lightx2v_I2V_14B_480p_cfg_step_distill_rank64_bf16.safetensors', 'loras')
 get('Comfy-Org/Wan_2.1_ComfyUI_repackaged', 'split_files/clip_vision/clip_vision_h.safetensors', 'clip_vision')
 L('models ok', int(time.time() - t0)); sh(f'df -h {T} | tail -1')
-def start():
-    extra = ' --disable-smart-memory --cache-none' if COLAB else ''
+def start(cache_none=True):
+    extra = (' --disable-smart-memory' + (' --cache-none' if cache_none else '')) if COLAB else ''
     p = subprocess.Popen(f'{PY} main.py --listen 127.0.0.1 --port 8188 --disable-auto-launch' + extra, shell=True, cwd=C,
                          stdout=open(f'{W}/comfy.txt', 'a'), stderr=subprocess.STDOUT)
     for _ in range(300):
@@ -72,13 +72,20 @@ if COLAB:
                'quantization': 'fp8_e4m3fn', 'use_disk_cache': True, 'device': 'gpu'}}, 'p': {'class_type': 'PreviewAny', 'inputs': {'source': ['9', 2]}}}
         wait(api('/prompt', {'prompt': P0})['prompt_id'])
     L('textes encodés', int(time.time() - t0))
-    srv.kill(); subprocess.run('pkill -f "main.py --listen"', shell=True); time.sleep(5); srv = start()   # repart à vide : toute la RAM pour le gros modèle
+    srv.kill(); subprocess.run('pkill -f "main.py --listen"', shell=True); time.sleep(5); srv = start(False)   # sans --cache-none : les modèles restent chargés d'un clip à l'autre ; repart à vide : toute la RAM pour le gros modèle
 for j in JOBS:
     t = time.time()
+    VW, VH = int(j.get('w', 448)), int(j.get('h', 784))   # 21/12 : 448x784 (~20 % plus rapide, comme Ton Corps Si)
     try:
         urllib.request.urlretrieve(j['url'], '/tmp/in.jpg')
-        Image.open('/tmp/in.jpg').convert('RGB').resize((480, 832), Image.LANCZOS).save(f'{C}/input/in.png')
-        if j.get('mode') != 'i2v': urllib.request.urlretrieve(RAW + j['prompt'], f'{C}/input/in.wav')
+        Image.open('/tmp/in.jpg').convert('RGB').resize((VW, VH), Image.LANCZOS).save(f'{C}/input/in.png')
+        FW = 81
+        if j.get('mode') != 'i2v':
+            urllib.request.urlretrieve(RAW + j['prompt'], f'{C}/input/in.wav')
+            import wave, math
+            with wave.open(f'{C}/input/in.wav') as wf: dur = wf.getnframes() / wf.getframerate()
+            FW = min(81, 4 * math.ceil(dur * 25 / 4) + 1)   # fenêtre à la taille de la voix (une réplique courte ne calcule plus 81 images)
+            L(j['out'], 'voix', round(dur, 2), 's -> fenêtre', FW)
         P = {
          '1': {'class_type': 'LoadImage', 'inputs': {'image': 'in.png'}},
          '2': {'class_type': 'LoadAudio', 'inputs': {'audio': 'in.wav'}},
@@ -96,10 +103,10 @@ for j in JOBS:
          '11': {'class_type': 'WanVideoClipVisionEncode', 'inputs': {'clip_vision': ['3', 0], 'image_1': ['1', 0], 'strength_1': 1.0, 'strength_2': 1.0, 'crop': 'center', 'combine_embeds': 'average', 'force_offload': True}},
          '12': {'class_type': 'MultiTalkWav2VecEmbeds', 'inputs': {'wav2vec_model': ['10', 0], 'audio_1': ['2', 0], 'normalize_loudness': True, 'num_frames': 400, 'fps': 25.0,
                'audio_scale': 1.0, 'audio_cfg_scale': 1.0, 'multi_audio_type': 'para'}},
-         '13': {'class_type': 'WanVideoImageToVideoMultiTalk', 'inputs': {'vae': ['4', 0], 'width': 480, 'height': 832, 'frame_window_size': 81, 'motion_frame': 9,
+         '13': {'class_type': 'WanVideoImageToVideoMultiTalk', 'inputs': {'vae': ['4', 0], 'width': VW, 'height': VH, 'frame_window_size': FW, 'motion_frame': 9,
                'force_offload': False, 'colormatch': 'disabled', 'start_image': ['1', 0], 'clip_embeds': ['11', 0], 'mode': 'infinitetalk', 'tiled_vae': True}},
          '14': {'class_type': 'WanVideoSampler', 'inputs': {'model': ['8', 0], 'image_embeds': ['13', 0], 'steps': int(j.get('steps', 4)), 'cfg': 1.0, 'shift': 11.0, 'seed': 2, 'force_offload': not COLAB,
-               'scheduler': 'dpm++_sde', 'riflex_freq_index': 0, 'text_embeds': ['9', 0], 'multitalk_embeds': ['12', 0], 'rope_function': 'comfy'}},
+               'scheduler': j.get('sched', 'lcm'), 'riflex_freq_index': 0, 'text_embeds': ['9', 0], 'multitalk_embeds': ['12', 0], 'rope_function': 'comfy'}},
          '15': {'class_type': 'WanVideoPassImagesFromSamples', 'inputs': {'samples': ['14', 0]}},
          '16': {'class_type': 'VHS_VideoCombine', 'inputs': {'images': ['15', 0], 'audio': ['2', 0], 'frame_rate': 25, 'loop_count': 0, 'filename_prefix': j['out'],
                'format': 'video/h264-mp4', 'pix_fmt': 'yuv420p', 'crf': 17, 'save_metadata': False, 'trim_to_audio': True, 'pingpong': False, 'save_output': True}},
@@ -107,12 +114,12 @@ for j in JOBS:
         if j.get('mode') == 'i2v':   # plan d'action sans voix : Wan 2.1 I2V classique (vitesse normale), image de fin facultative
             for k in ('2', '7', '10', '12', '13', '15', '16'): P.pop(k)
             P['8']['inputs'].pop('multitalk_model')
-            P['13'] = {'class_type': 'WanVideoImageToVideoEncode', 'inputs': {'width': 480, 'height': 832, 'num_frames': int(j.get('frames', 49)), 'noise_aug_strength': 0.0,
+            P['13'] = {'class_type': 'WanVideoImageToVideoEncode', 'inputs': {'width': VW, 'height': VH, 'num_frames': int(j.get('frames', 49)), 'noise_aug_strength': 0.0,
                        'start_latent_strength': 1.0, 'end_latent_strength': 1.0, 'force_offload': True, 'vae': ['4', 0], 'clip_embeds': ['11', 0], 'start_image': ['1', 0],
                        'fun_or_fl2v_model': False, 'tiled_vae': True}}
             if j.get('last'):
                 urllib.request.urlretrieve(RAW + j['last'], '/tmp/end.jpg')
-                Image.open('/tmp/end.jpg').convert('RGB').resize((480, 832), Image.LANCZOS).save(f'{C}/input/end.png')
+                Image.open('/tmp/end.jpg').convert('RGB').resize((VW, VH), Image.LANCZOS).save(f'{C}/input/end.png')
                 P['17'] = {'class_type': 'LoadImage', 'inputs': {'image': 'end.png'}}; P['13']['inputs']['end_image'] = ['17', 0]
             P['14']['inputs'].pop('multitalk_embeds'); P['14']['inputs']['shift'] = 5.0
             P['15'] = {'class_type': 'WanVideoDecode', 'inputs': {'vae': ['4', 0], 'samples': ['14', 0], 'enable_vae_tiling': True, 'tile_x': 272, 'tile_y': 272, 'tile_stride_x': 144, 'tile_stride_y': 128}}
