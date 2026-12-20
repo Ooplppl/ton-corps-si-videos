@@ -34,9 +34,7 @@ ok E5_toni 1061 s
 ok E5_ibou 1061 s
 ok E5_said2 1071 s
 ===== comfy.txt
-ames:  48%|████▊     | 10/21 [00:01<00:02,  5.03it/s][A
-
-WanVAE encoding frames:  52%|█████▏    | 11/21 [00:01<00:02,  4.81it/s][A
+ames:  52%|█████▏    | 11/21 [00:01<00:02,  4.81it/s][A
 
 WanVAE encoding frames:  57%|█████▋    | 12/21 [00:02<00:01,  4.68it/s][A
 
@@ -189,3 +187,4 @@ Sampling audio indices 0-81:   0%|          | 0/4 [00:00<?, ?it/s]
 Sampling audio indices 0-81:   0%|          | 0/4 [00:00<?, ?it/s]
 Sampling audio indices 0-81:  25%|██▌       | 1/4 [03:40<11:02, 220.71s/it]
 Sampling audio indices 0-81:  50%|█████     | 2/4 [07:18<07:17, 218.79s/it]
+Sampling audio indices 0-81:  75%|███████▌  | 3/4 [10:53<03:37, 217.26s/it]
