@@ -13,9 +13,7 @@ textes encodés 491
 server up 538
 ok V09_attaquant 881 s
 ===== comfy.txt
-frames:  38%|███▊      | 8/21 [00:01<00:02,  5.83it/s][A
-
-WanVAE encoding frames:  43%|████▎     | 9/21 [00:01<00:02,  5.41it/s][A
+rames:  43%|████▎     | 9/21 [00:01<00:02,  5.41it/s][A
 
 WanVAE encoding frames:  48%|████▊     | 10/21 [00:01<00:02,  5.12it/s][A
 
@@ -170,3 +168,4 @@ Sampling audio indices 0-81:   0%|          | 0/4 [00:00<?, ?it/s]
                                                                   
 
 Sampling audio indices 0-81:   0%|          | 0/4 [00:00<?, ?it/s]
+Sampling audio indices 0-81:  25%|██▌       | 1/4 [02:46<08:18, 166.33s/it]
