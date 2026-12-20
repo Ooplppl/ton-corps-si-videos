@@ -17,7 +17,7 @@ ok V22_coach 1031 s
 ok V23_kylian 1992 s
 ok B1_tir 321 s
 ===== comfy.txt
-g LoRA: lightx2v_I2V_14B_480p_cfg_step_distill_rank64_bf16 with strength: 1.0
+_rank64_bf16 with strength: 1.0
 [32m[INFO][0m Using GGUF to load and assign model weights to device...
 
 Loading transformer parameters to cuda:0:   0%|          | 0/1303 [00:00<?, ?it/s]
@@ -117,3 +117,4 @@ Loading transformer parameters to cuda:0: 100%|██████████| 1
 
   0%|          | 0/4 [00:00<?, ?it/s]
  25%|██▌       | 1/4 [00:56<02:50, 56.78s/it]
+ 50%|█████     | 2/4 [01:49<01:49, 54.64s/it]
