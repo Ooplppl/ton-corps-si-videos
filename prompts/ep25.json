@@ -64,7 +64,7 @@
     "@decor_vestiaire",
     "@moussa_v2"
    ],
-   "prompt": "INSIDE the shabby changing room from the referenced environment image (lockers, benches, peeling paint), freezing cold: frost on the walls, breath vapour in the air, cold blue light, absolutely no grey studio backdrop. MEDIUM CLOSE-UP from the chest up, head and shoulders filling the upper half of the frame, Moussa (very tall, dark skin, dreadlocks in a bun, two fingers in a white cast) alone, sitting completely still, calm half-closed eyes, frost and tiny icicles on his eyebrows and dreadlocks. "
+   "prompt": "INSIDE the shabby changing room from the referenced environment image (lockers, benches, peeling paint), freezing cold: frost on the walls, breath vapour in the air, cold blue light, absolutely no grey studio backdrop. MEDIUM CLOSE-UP from the chest up, head and shoulders filling the upper half of the frame, Moussa (very tall, dark skin, dreadlocks in a bun, two fingers in a white cast) alone, SITTING on the bench (not standing), wrapped in a thin blanket, completely frozen still like a statue, calm half-closed eyes, frost and tiny icicles on his eyebrows and dreadlocks.  White frost clearly visible on his face, dreadlocks and blanket."
   },
   "e2_yemma": {
    "refs": [
@@ -121,7 +121,7 @@
    "refs": [
     "@ibou_v2"
    ],
-   "prompt": "OUTDOOR SCENE at dawn on a steep suburban street behind the white minibus, blue morning light, absolutely no grey studio backdrop. MEDIUM CLOSE-UP from the chest up, head and shoulders filling the upper half of the frame, Ibou (dark skin, bleached yellow mohawk, black headband, hoodie) alone, pushing with all his strength, straining, shouting. "
+   "prompt": "OUTDOOR SCENE at dawn on a steep suburban street behind the white minibus, blue morning light, absolutely no grey studio backdrop. MEDIUM CLOSE-UP from the chest up, head and shoulders filling the upper half of the frame, Ibou (dark skin, bleached yellow mohawk, black headband, hoodie) alone, leaning forward with both hands pressed flat on the back door of the white minibus, pushing it with all his strength, face straining, shouting. "
   },
   "e4_duo": {
    "refs": [
