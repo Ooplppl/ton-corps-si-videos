@@ -37,9 +37,7 @@ ok E5_said1 1071 s
 ok E5_ilyes 1061 s
 ok E5_coach2 1062 s
 ===== comfy.txt
-frames:  38%|███▊      | 8/21 [00:01<00:02,  5.70it/s][A
-
-WanVAE encoding frames:  43%|████▎     | 9/21 [00:01<00:02,  5.31it/s][A
+rames:  43%|████▎     | 9/21 [00:01<00:02,  5.31it/s][A
 
 WanVAE encoding frames:  48%|████▊     | 10/21 [00:01<00:02,  5.05it/s][A
 
@@ -194,3 +192,4 @@ Sampling audio indices 0-81:   0%|          | 0/4 [00:00<?, ?it/s]
                                                                   
 
 Sampling audio indices 0-81:   0%|          | 0/4 [00:00<?, ?it/s]
+Sampling audio indices 0-81:  25%|██▌       | 1/4 [03:28<10:24, 208.27s/it]
