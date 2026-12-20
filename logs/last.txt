@@ -1,2 +1,1 @@
-ok agnes-ref images/ep25/e2_moussa.jpg 2 3635272
-ok agnes-ref images/ep25/e3_ibou.jpg 1 3339619
+ok agnes-ref images/ep25/e2_moussa.jpg 2 3667835
