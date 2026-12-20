@@ -17,8 +17,7 @@ ok V22_coach 1031 s
 ok V23_kylian 1992 s
 ok B1_tir 321 s
 ===== comfy.txt
-_rank64_bf16 with strength: 1.0
-[32m[INFO][0m Using GGUF to load and assign model weights to device...
+m Using GGUF to load and assign model weights to device...
 
 Loading transformer parameters to cuda:0:   0%|          | 0/1303 [00:00<?, ?it/s]
 Loading transformer parameters to cuda:0:  93%|█████████▎| 1215/1303 [00:00<00:00, 12143.29it/s]
@@ -118,3 +117,4 @@ Loading transformer parameters to cuda:0: 100%|██████████| 1
   0%|          | 0/4 [00:00<?, ?it/s]
  25%|██▌       | 1/4 [00:56<02:50, 56.78s/it]
  50%|█████     | 2/4 [01:49<01:49, 54.64s/it]
+ 75%|███████▌  | 3/4 [02:42<00:53, 53.73s/it]
