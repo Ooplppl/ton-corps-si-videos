@@ -14,9 +14,7 @@ server up 479
 ok V20_yemma 1041 s
 ok V21_kylian 2001 s
 ===== comfy.txt
-ames:  48%|████▊     | 10/21 [00:01<00:02,  5.01it/s][A
-
-WanVAE encoding frames:  52%|█████▏    | 11/21 [00:01<00:02,  4.83it/s][A
+ames:  52%|█████▏    | 11/21 [00:01<00:02,  4.83it/s][A
 
 WanVAE encoding frames:  57%|█████▋    | 12/21 [00:02<00:01,  4.68it/s][A
 
@@ -169,3 +167,4 @@ Sampling audio indices 0-81:   0%|          | 0/4 [00:00<?, ?it/s]
 Sampling audio indices 0-81:   0%|          | 0/4 [00:00<?, ?it/s]
 Sampling audio indices 0-81:  25%|██▌       | 1/4 [03:30<10:32, 210.85s/it]
 Sampling audio indices 0-81:  50%|█████     | 2/4 [07:01<07:02, 211.01s/it]
+Sampling audio indices 0-81:  75%|███████▌  | 3/4 [10:29<03:29, 209.27s/it]
