@@ -13,9 +13,7 @@ textes encodés 638
 server up 680
 ok R4_duo 1191 s
 ===== comfy.txt
-frames:  38%|███▊      | 8/21 [00:01<00:02,  5.44it/s][A
-
-WanVAE encoding frames:  43%|████▎     | 9/21 [00:01<00:02,  5.04it/s][A
+rames:  43%|████▎     | 9/21 [00:01<00:02,  5.04it/s][A
 
 WanVAE encoding frames:  48%|████▊     | 10/21 [00:01<00:02,  4.79it/s][A
 
@@ -170,3 +168,4 @@ Sampling audio indices 0-81:   0%|          | 0/4 [00:00<?, ?it/s]
                                                                   
 
 Sampling audio indices 0-81:   0%|          | 0/4 [00:00<?, ?it/s]
+Sampling audio indices 0-81:  25%|██▌       | 1/4 [04:02<12:08, 242.88s/it]
