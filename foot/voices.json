@@ -427,6 +427,25 @@
     "Au bled, on part la veille.",
     "Ana ? Fatigué ? Jamais."
    ]
+  },
+  {
+   "name": "s3b_kylian",
+   "voice": "Charon",
+   "style": "Say it in a lighter, younger and slightly higher voice than usual, like a cheerful 19-year-old French guy, still clearly masculine (medium pitch), naive and a bit unsure of the Arabic words. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Et là, il est quelle heure ?",
+   "lignes": [
+    "Et là, il est quelle heure ?"
+   ]
+  },
+  {
+   "name": "s3b_yemma",
+   "voice": "Gacrux",
+   "style": "Say it loud, fast and bossy but warm, like a 50-year-old Algerian mother with a strong North African Arabic accent. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Il m'a gagnée, moi.\nTiens. Et tu ramènes le pain.",
+   "lignes": [
+    "Il m'a gagnée, moi.",
+    "Tiens. Et tu ramènes le pain."
+   ]
   }
  ],
  "regle": "Pas de wallah ni de jurons à répétition dans les dialogues."
