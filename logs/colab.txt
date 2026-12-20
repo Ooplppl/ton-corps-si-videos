@@ -17,23 +17,7 @@ ok V22_coach 1031 s
 ok V23_kylian 1992 s
 ok B1_tir 321 s
 ===== comfy.txt
-m Using GGUF to load and assign model weights to device...
 
-Loading transformer parameters to cuda:0:   0%|          | 0/1303 [00:00<?, ?it/s]
-Loading transformer parameters to cuda:0:  93%|█████████▎| 1215/1303 [00:00<00:00, 12143.29it/s]
-Loading transformer parameters to cuda:0: 100%|██████████| 1303/1303 [00:00<00:00, 11758.36it/s]
-[32m[INFO][0m -------------------------
-[32m[INFO][0m Transformer weights loaded:
-[32m[INFO][0m Device: cuda:0   | Memory: 3,811,602.67 MB
-[32m[INFO][0m Device: cpu      | Memory: 1,063,362.89 MB
-[32m[INFO][0m ------- Scheduler info -------
-[32m[INFO][0m Total timesteps: tensor([999, 937, 833, 624], device='cuda:0')
-[32m[INFO][0m Using timesteps: tensor([999, 937, 833, 624], device='cuda:0')
-[32m[INFO][0m Using sigmas: tensor([1.0000, 0.9375, 0.8333, 0.6249, 0.0000])
-[32m[INFO][0m ------------------------------
-[32m[INFO][0m Rope function: comfy
-[32m[INFO][0m ---------- Sampling start ----------
-[32m[INFO][0m 37 frames at 480x832 (Input sequence length: 15600) with 4 steps
 
   0%|          | 0/4 [00:00<?, ?it/s]
                                      
@@ -118,3 +102,22 @@ Loading transformer parameters to cuda:0: 100%|██████████| 1
  25%|██▌       | 1/4 [00:56<02:50, 56.78s/it]
  50%|█████     | 2/4 [01:49<01:49, 54.64s/it]
  75%|███████▌  | 3/4 [02:42<00:53, 53.73s/it]
+100%|██████████| 4/4 [03:35<00:00, 53.38s/it]
+100%|██████████| 4/4 [03:35<00:00, 53.85s/it]
+[32m[INFO][0m ---------- Sampling end ------------
+[32m[INFO][0m [Sampling] Max allocated memory: max_memory=8.177 GB
+[32m[INFO][0m [Sampling] Max reserved memory: max_reserved=8.812 GB
+Generated new RoPE frequencies
+
+VAE decoding:   0%|          | 0/15 [00:00<?, ?it/s]
+VAE decoding:   7%|▋         | 1/15 [00:02<00:35,  2.51s/it]
+VAE decoding:  13%|█▎        | 2/15 [00:04<00:32,  2.48s/it]
+VAE decoding:  20%|██        | 3/15 [00:07<00:27,  2.27s/it]
+VAE decoding:  27%|██▋       | 4/15 [00:09<00:25,  2.35s/it]
+VAE decoding:  33%|███▎      | 5/15 [00:11<00:23,  2.39s/it]
+VAE decoding:  40%|████      | 6/15 [00:13<00:20,  2.27s/it]
+VAE decoding:  47%|████▋     | 7/15 [00:16<00:18,  2.33s/it]
+VAE decoding:  53%|█████▎    | 8/15 [00:18<00:16,  2.38s/it]
+VAE decoding:  60%|██████    | 9/15 [00:20<00:13,  2.27s/it]
+VAE decoding:  67%|██████▋   | 10/15 [00:23<00:11,  2.33s/it]
+VAE decoding:  73%|███████▎  | 11/15 [00:25<00:09,  2.37s/it]
