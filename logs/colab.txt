@@ -14,9 +14,7 @@ server up 625
 ok E2_kylian 1632 s
 ok E2_coach 821 s
 ===== comfy.txt
-ames:  48%|████▊     | 10/21 [00:01<00:02,  5.26it/s][A
-
-WanVAE encoding frames:  52%|█████▏    | 11/21 [00:01<00:01,  5.08it/s][A
+ames:  52%|█████▏    | 11/21 [00:01<00:01,  5.08it/s][A
 
 WanVAE encoding frames:  57%|█████▋    | 12/21 [00:02<00:01,  4.94it/s][A
 
@@ -169,3 +167,4 @@ Sampling audio indices 0-81:   0%|          | 0/4 [00:00<?, ?it/s]
 Sampling audio indices 0-81:   0%|          | 0/4 [00:00<?, ?it/s]
 Sampling audio indices 0-81:  25%|██▌       | 1/4 [02:39<07:59, 159.70s/it]
 Sampling audio indices 0-81:  50%|█████     | 2/4 [05:20<05:20, 160.35s/it]
+Sampling audio indices 0-81:  75%|███████▌  | 3/4 [08:00<02:40, 160.29s/it]
