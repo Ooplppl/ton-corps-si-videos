@@ -12,17 +12,7 @@ server up 302
 textes encodés 772
 server up 807
 ===== comfy.txt
-s:  19%|█▉        | 4/21 [00:00<00:01, 14.48it/s][A
-
-WanVAE encoding frames:  29%|██▊       | 6/21 [00:00<00:01,  7.56it/s][A
-
-WanVAE encoding frames:  33%|███▎      | 7/21 [00:00<00:02,  6.57it/s][A
-
-WanVAE encoding frames:  38%|███▊      | 8/21 [00:01<00:02,  5.94it/s][A
-
-WanVAE encoding frames:  43%|████▎     | 9/21 [00:01<00:02,  5.53it/s][A
-
-WanVAE encoding frames:  48%|████▊     | 10/21 [00:01<00:02,  5.24it/s][A
+▊     | 10/21 [00:01<00:02,  5.24it/s][A
 
 WanVAE encoding frames:  52%|█████▏    | 11/21 [00:01<00:01,  5.03it/s][A
 
@@ -167,3 +157,13 @@ VAE encoding:  78%|███████▊  | 7/9 [00:03<00:01,  1.91it/s]
 
 WanVAE encoding frames:   0%|          | 0/3 [00:00<?, ?it/s][A
 WanVAE encoding frames: 100%|██████████| 3/3 [00:00<00:00, 45.61it/s]
+
+VAE encoding:  89%|████████▉ | 8/9 [00:04<00:00,  1.92it/s]
+
+WanVAE encoding frames:   0%|          | 0/3 [00:00<?, ?it/s][A
+WanVAE encoding frames: 100%|██████████| 3/3 [00:00<00:00, 36.84it/s]
+
+VAE encoding: 100%|██████████| 9/9 [00:04<00:00,  1.92it/s]
+VAE encoding: 100%|██████████| 9/9 [00:04<00:00,  1.92it/s]
+
+Sampling audio indices 72-153:   0%|          | 0/4 [00:00<?, ?it/s]
