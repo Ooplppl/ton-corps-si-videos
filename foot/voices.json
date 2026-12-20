@@ -273,6 +273,160 @@
    "voice": "Fenrir",
    "style": "Do a slow relaxed mouth beatbox at about 90 beats per minute: a deep 'boum', a crisp 'tss' and a sharp 'ka', exactly in this order, no words:",
    "text": "Boum. Tss. Ka. Tss.\nBoum. Boum. Ka. Tss.\nBoum. Tss. Ka. Tss."
+  },
+  {
+   "name": "s3_kylian_1",
+   "voice": "Charon",
+   "style": "Say it in a lighter, younger and slightly higher voice than usual, like a cheerful 19-year-old French guy, still clearly masculine (medium pitch), naive and a bit unsure of the Arabic words. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Coach, en vrai de vrai… pourquoi il fait plus froid dedans que dehors ?\nCoach, en vrai de vrai… le match il est à quelle heure ?\nEt là, il est quelle heure ?",
+   "lignes": [
+    "Coach, en vrai de vrai… pourquoi il fait plus froid dedans que dehors ?",
+    "Coach, en vrai de vrai… le match il est à quelle heure ?",
+    "Et là, il est quelle heure ?"
+   ]
+  },
+  {
+   "name": "s3_kylian_2",
+   "voice": "Charon",
+   "style": "Say it in a lighter, younger and slightly higher voice than usual, like a cheerful 19-year-old French guy, still clearly masculine (medium pitch), naive and a bit unsure of the Arabic words. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Coach, en vrai de vrai… il est où Nassim ?\nCoach, il joue contre nous maintenant ?",
+   "lignes": [
+    "Coach, en vrai de vrai… il est où Nassim ?",
+    "Coach, il joue contre nous maintenant ?"
+   ]
+  },
+  {
+   "name": "s3_coach_1",
+   "voice": "Orus",
+   "style": "Say it at a natural conversational pace, lively and human, in a deep and firm voice, deadpan and dry like a serious Algerian football coach with a North African Arabic accent. Not slow, not robotic. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Tonton Saïd.\nDix heures.\nQuatre heures.\nAvec les bouchons.",
+   "lignes": [
+    "Tonton Saïd.",
+    "Dix heures.",
+    "Quatre heures.",
+    "Avec les bouchons."
+   ]
+  },
+  {
+   "name": "s3_coach_2",
+   "voice": "Orus",
+   "style": "Say it at a natural conversational pace, lively and human, in a deep and firm voice, deadpan and dry like a serious Algerian football coach with a North African Arabic accent. Not slow, not robotic. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Tout le monde pousse.\nTransféré.\nIl joue mieux.",
+   "lignes": [
+    "Tout le monde pousse.",
+    "Transféré.",
+    "Il joue mieux."
+   ]
+  },
+  {
+   "name": "s3_tonton_1",
+   "voice": "Algenib",
+   "style": "Say it slowly in a raspy old voice with a sly little laugh, like a 65-year-old Algerian man with an Arabic accent. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Le chauffage ? En janvier, inchallah.\nL'année prochaine, alors.\nÇa fait combien la chorba ?",
+   "lignes": [
+    "Le chauffage ? En janvier, inchallah.",
+    "L'année prochaine, alors.",
+    "Ça fait combien la chorba ?"
+   ]
+  },
+  {
+   "name": "s3_tonton_2",
+   "voice": "Algenib",
+   "style": "Say it slowly in a raspy old voice with a sly little laugh, like a 65-year-old Algerian man with an Arabic accent. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Trois boîtes de makrout.\nAvec du miel.",
+   "lignes": [
+    "Trois boîtes de makrout.",
+    "Avec du miel."
+   ]
+  },
+  {
+   "name": "s3_ilyes_1",
+   "voice": "Alnilam",
+   "style": "Say it in a DEEP, low and confident voice, like a cocky 20-year-old French football star from the Paris suburbs, relaxed and slightly mocking. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "On est en janvier, Tonton.\nLe terrain, il est à vingt minutes…\nYemma, j'ai besoin de dix euros.\nDes crampons.",
+   "lignes": [
+    "On est en janvier, Tonton.",
+    "Le terrain, il est à vingt minutes…",
+    "Yemma, j'ai besoin de dix euros.",
+    "Des crampons."
+   ]
+  },
+  {
+   "name": "s3_ilyes_2",
+   "voice": "Alnilam",
+   "style": "Say it in a DEEP, low and confident voice, like a cocky 20-year-old French football star from the Paris suburbs, relaxed and slightly mocking. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Yemma, les miens sont troués.\nEt il a gagné quoi ?\nLe pain, c'est un euro…\nTransféré ? Pour combien ?",
+   "lignes": [
+    "Yemma, les miens sont troués.",
+    "Et il a gagné quoi ?",
+    "Le pain, c'est un euro…",
+    "Transféré ? Pour combien ?"
+   ]
+  },
+  {
+   "name": "s3_toni_1",
+   "voice": "Umbriel",
+   "style": "Say it in a warm, jolly and slightly breathless voice, like a big cheerful football player who loves food, with a light Portuguese accent. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Moi j'ai pas froid, j'ai mangé.\nJ'ai pris le petit-déj… et le déjeuner.\nFranchement… ça vaut le coup.",
+   "lignes": [
+    "Moi j'ai pas froid, j'ai mangé.",
+    "J'ai pris le petit-déj… et le déjeuner.",
+    "Franchement… ça vaut le coup."
+   ]
+  },
+  {
+   "name": "s3_ibou_1",
+   "voice": "Sadachbia",
+   "style": "Say it loud, fast and full of energy, laughing a little, like an excited 22-year-old defender. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Coach, Moussa il bouge plus !\nCoach, c'est une montée !\nC'est tout ?",
+   "lignes": [
+    "Coach, Moussa il bouge plus !",
+    "Coach, c'est une montée !",
+    "C'est tout ?"
+   ]
+  },
+  {
+   "name": "s3_moussa_1",
+   "voice": "Schedar",
+   "style": "Say it at a natural pace, relaxed and warm, in a deep soft voice, like a calm laid-back goalkeeper who never stresses. Not slow, not robotic. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Je fais des économies d'énergie.",
+   "lignes": [
+    "Je fais des économies d'énergie."
+   ]
+  },
+  {
+   "name": "s3_yemma_1",
+   "voice": "Gacrux",
+   "style": "Say it loud, fast and bossy but warm, like a 50-year-old Algerian mother with a strong North African Arabic accent. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Une chorba pour réchauffer mes fils !\nPour toi ? Le prix du chauffage.\nPour quoi faire ?\nT'as déjà des pieds.",
+   "lignes": [
+    "Une chorba pour réchauffer mes fils !",
+    "Pour toi ? Le prix du chauffage.",
+    "Pour quoi faire ?",
+    "T'as déjà des pieds."
+   ]
+  },
+  {
+   "name": "s3_yemma_2",
+   "voice": "Gacrux",
+   "style": "Say it loud, fast and bossy but warm, like a 50-year-old Algerian mother with a strong North African Arabic accent. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Ton père, il jouait pieds nus au bled.\n…Il m'a gagnée, moi.\nTiens. Et tu ramènes le pain.\nEt la monnaie.",
+   "lignes": [
+    "Ton père, il jouait pieds nus au bled.",
+    "…Il m'a gagnée, moi.",
+    "Tiens. Et tu ramènes le pain.",
+    "Et la monnaie."
+   ]
+  },
+  {
+   "name": "s3_nassim_1",
+   "voice": "Algieba",
+   "style": "Say it calmly and confidently, a little arrogant, with a light Algerian Arabic accent, clear and easy to understand. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Au bled, on part la veille.\nAna ? Fatigué ? Jamais.",
+   "lignes": [
+    "Au bled, on part la veille.",
+    "Ana ? Fatigué ? Jamais."
+   ]
   }
  ],
  "regle": "Pas de wallah ni de jurons à répétition dans les dialogues."
