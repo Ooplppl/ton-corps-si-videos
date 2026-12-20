@@ -446,6 +446,15 @@
     "Il m'a gagnée, moi.",
     "Tiens. Et tu ramènes le pain."
    ]
+  },
+  {
+   "name": "s3c_kylian",
+   "voice": "Charon",
+   "style": "Say it in a lighter, younger and slightly higher voice than usual, like a cheerful 19-year-old French guy, still clearly masculine (medium pitch), naive and a bit unsure of the Arabic words. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Coach, en vrai de vrai… le match il est à quelle heure ?",
+   "lignes": [
+    "Coach, en vrai de vrai… le match il est à quelle heure ?"
+   ]
   }
  ],
  "regle": "Pas de wallah ni de jurons à répétition dans les dialogues."
