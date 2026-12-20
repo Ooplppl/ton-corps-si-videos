@@ -2,3 +2,4 @@ status raw: CANNOT ACCESS KERNEL 'TKTPAS4/TCS-EP-B' (PERMISSION 'KERNELS.GET' WA
 pending 20
 push Kernel version 1 successfully pushed.  Please check progress at https://www.kaggle.com/code/tktpas4/tcs-ep-b
  
+status TKTPAS4/TCS-EP-B HAS STATUS "KERNELWORKERSTATUS.QUEUED"
