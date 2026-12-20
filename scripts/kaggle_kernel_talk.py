@@ -75,7 +75,7 @@ if COLAB:
     srv.kill(); subprocess.run('pkill -f "main.py --listen"', shell=True); time.sleep(5); srv = start(False)   # sans --cache-none : les modèles restent chargés d'un clip à l'autre ; repart à vide : toute la RAM pour le gros modèle
 for j in JOBS:
     t = time.time()
-    VW, VH = int(j.get('w', 448)), int(j.get('h', 784))   # 21/12 : 448x784 (~20 % plus rapide, comme Ton Corps Si)
+    VW, VH = int(j.get('w', 384 if COLAB else 448)), int(j.get('h', 672 if COLAB else 784))   # Colab : 384x672 (~40 % plus rapide), agrandi au montage   # 21/12 : 448x784 (~20 % plus rapide, comme Ton Corps Si)
     try:
         urllib.request.urlretrieve(j['url'], '/tmp/in.jpg')
         Image.open('/tmp/in.jpg').convert('RGB').resize((VW, VH), Image.LANCZOS).save(f'{C}/input/in.png')
