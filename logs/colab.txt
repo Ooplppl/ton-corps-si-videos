@@ -14,9 +14,7 @@ server up 538
 ok V09_attaquant 881 s
 ok V16_yemma 861 s
 ===== comfy.txt
-frames:  38%|███▊      | 8/21 [00:01<00:02,  5.79it/s][A
-
-WanVAE encoding frames:  43%|████▎     | 9/21 [00:01<00:02,  5.37it/s][A
+rames:  43%|████▎     | 9/21 [00:01<00:02,  5.37it/s][A
 
 WanVAE encoding frames:  48%|████▊     | 10/21 [00:01<00:02,  5.09it/s][A
 
@@ -171,3 +169,4 @@ Sampling audio indices 0-81:   0%|          | 0/4 [00:00<?, ?it/s]
                                                                   
 
 Sampling audio indices 0-81:   0%|          | 0/4 [00:00<?, ?it/s]
+Sampling audio indices 0-81:  25%|██▌       | 1/4 [02:48<08:26, 168.82s/it]
