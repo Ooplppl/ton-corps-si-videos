@@ -1,0 +1,184 @@
+{
+ "engine": "agnes",
+ "try": 4,
+ "size": [
+  768,
+  1344
+ ],
+ "style": "Single in-game cutscene shot from a mid-2000s PS2/early-PS3 Japanese action-adventure video game, vertical 9:16 frame, same 3D style as the referenced character images: low-poly models with visible polygon edges, hair in sharp angular polygon chunks, low-resolution textures, slightly glossy skin, realistic adult proportions, angular faces, soft game lighting with warm late-afternoon sun. Characters must look exactly like their referenced character images (same face, hair, skin, clothes) but appear once each inside the scene. Places match the referenced environment image. Feet on the ground, natural real-world scale: a football goal is 7.32 m wide and 2.44 m high, taller than every adult. Association football (soccer) only. No text, no subtitles, no logos, no watermark, no HUD. Full-frame vertical image with no black bars. Only the characters named in the shot appear, nobody else. The background is always the real location (outdoor pitch or changing room), never a plain grey studio background.",
+ "images": {
+  "e2_groupe": {
+   "refs": [
+    "@decor_vestiaire",
+    "@kylian_v2",
+    "@toni_v2",
+    "@ibou_v2",
+    "@moussa_v2"
+   ],
+   "prompt": "INSIDE the shabby changing room from the referenced environment image (lockers, benches, peeling paint), freezing cold: frost on the walls, breath vapour in the air, cold blue light, absolutely no grey studio backdrop. WIDE SHOT: Kylian, Toni, Ibou and Moussa in burgundy jerseys sitting on the benches, shivering, wrapped in scarves and beanies, Moussa completely frozen still with frost on his dreadlocks."
+  },
+  "e2_kylian": {
+   "refs": [
+    "@decor_vestiaire",
+    "@kylian_v2"
+   ],
+   "prompt": "INSIDE the shabby changing room from the referenced environment image (lockers, benches, peeling paint), freezing cold: frost on the walls, breath vapour in the air, cold blue light, absolutely no grey studio backdrop. MEDIUM CLOSE-UP from the chest up, head and shoulders filling the upper half of the frame, Kylian (ginger spiky hair, freckles, black sports glasses, burgundy jersey without number, a scarf) alone, shivering, teeth chattering, arms wrapped around himself. "
+  },
+  "e2_coach": {
+   "refs": [
+    "@decor_vestiaire",
+    "@coach_v2"
+   ],
+   "prompt": "INSIDE the shabby changing room from the referenced environment image (lockers, benches, peeling paint), freezing cold: frost on the walls, breath vapour in the air, cold blue light, absolutely no grey studio backdrop. MEDIUM CLOSE-UP from the chest up, head and shoulders filling the upper half of the frame, Coach Mourad (grey moustache, burgundy tracksuit, gold whistle) alone, arms crossed, stone-faced, a little frost on his moustache. "
+  },
+  "e2_said": {
+   "refs": [
+    "@decor_vestiaire",
+    "@said_v2"
+   ],
+   "prompt": "INSIDE the shabby changing room from the referenced environment image (lockers, benches, peeling paint), freezing cold: frost on the walls, breath vapour in the air, cold blue light, absolutely no grey studio backdrop. MEDIUM CLOSE-UP from the chest up, head and shoulders filling the upper half of the frame, Tonton Said (old, white beard, white chechia, beige vest, notebook under his arm) alone, standing in the doorway with a sly smile, warm in a thick coat. "
+  },
+  "e2_ilyes": {
+   "refs": [
+    "@decor_vestiaire",
+    "@ilyes_v2"
+   ],
+   "prompt": "INSIDE the shabby changing room from the referenced environment image (lockers, benches, peeling paint), freezing cold: frost on the walls, breath vapour in the air, cold blue light, absolutely no grey studio backdrop. MEDIUM CLOSE-UP from the chest up, head and shoulders filling the upper half of the frame, Ilyes (ice-blue spiky hair, white plaster on the nose, burgundy number 10 jersey, yellow captain armband) alone, shivering with crossed arms, annoyed frown. "
+  },
+  "e2_toni": {
+   "refs": [
+    "@decor_vestiaire",
+    "@toni_v2"
+   ],
+   "prompt": "INSIDE the shabby changing room from the referenced environment image (lockers, benches, peeling paint), freezing cold: frost on the walls, breath vapour in the air, cold blue light, absolutely no grey studio backdrop. MEDIUM CLOSE-UP from the chest up, head and shoulders filling the upper half of the frame, Toni (chubby, curly dark hair, short beard, tight burgundy jersey) alone, happily eating a sandwich in short sleeves, not cold at all. "
+  },
+  "e2_ibou": {
+   "refs": [
+    "@decor_vestiaire",
+    "@ibou_v2"
+   ],
+   "prompt": "INSIDE the shabby changing room from the referenced environment image (lockers, benches, peeling paint), freezing cold: frost on the walls, breath vapour in the air, cold blue light, absolutely no grey studio backdrop. MEDIUM CLOSE-UP from the chest up, head and shoulders filling the upper half of the frame, Ibou (dark skin, bleached yellow mohawk, black headband) alone, alarmed, pointing to the side, eyes wide, scarf on. "
+  },
+  "e2_moussa": {
+   "refs": [
+    "@decor_vestiaire",
+    "@moussa_v2"
+   ],
+   "prompt": "INSIDE the shabby changing room from the referenced environment image (lockers, benches, peeling paint), freezing cold: frost on the walls, breath vapour in the air, cold blue light, absolutely no grey studio backdrop. MEDIUM CLOSE-UP from the chest up, head and shoulders filling the upper half of the frame, Moussa (very tall, dark skin, dreadlocks in a bun, two fingers in a white cast) alone, sitting completely still, calm half-closed eyes, frost and tiny icicles on his eyebrows and dreadlocks. "
+  },
+  "e2_yemma": {
+   "refs": [
+    "@decor_vestiaire",
+    "@yemma_v2"
+   ],
+   "prompt": "INSIDE the shabby changing room from the referenced environment image (lockers, benches, peeling paint), freezing cold: frost on the walls, breath vapour in the air, cold blue light, absolutely no grey studio backdrop. MEDIUM CLOSE-UP from the chest up, head and shoulders filling the upper half of the frame, Yemma Fatiha (emerald green headscarf, gold-rimmed glasses, beige djellaba) alone, holding a big steaming pot of chorba, proud warm smile. "
+  },
+  "e3_kylian": {
+   "refs": [
+    "@decor_minibus",
+    "@kylian_v2"
+   ],
+   "prompt": "INSIDE the old white minibus from the referenced environment image, at 4 am, dark night outside the windows, dim yellow interior light, absolutely no grey studio backdrop. MEDIUM CLOSE-UP from the chest up, head and shoulders filling the upper half of the frame, Kylian (ginger spiky hair, black sports glasses, grey hoodie over his burgundy jersey) alone, sitting in a seat, sleepy eyes, confused. "
+  },
+  "e3_coach": {
+   "refs": [
+    "@decor_minibus",
+    "@coach_rue"
+   ],
+   "prompt": "INSIDE the old white minibus from the referenced environment image, at 4 am, dark night outside the windows, dim yellow interior light, absolutely no grey studio backdrop. MEDIUM CLOSE-UP from the chest up, head and shoulders filling the upper half of the frame, Coach Mourad (grey moustache, grey flat cap, beige jacket) alone, in the driver's seat, both hands on the steering wheel, wide awake and serious. "
+  },
+  "e3_ilyes": {
+   "refs": [
+    "@decor_minibus",
+    "@ilyes_v2"
+   ],
+   "prompt": "INSIDE the old white minibus from the referenced environment image, at 4 am, dark night outside the windows, dim yellow interior light, absolutely no grey studio backdrop. MEDIUM CLOSE-UP from the chest up, head and shoulders filling the upper half of the frame, Ilyes (ice-blue spiky hair, white plaster on the nose, hoodie) alone, slumped against the window, half asleep, grumpy. "
+  },
+  "e3_nassim": {
+   "refs": [
+    "@decor_minibus",
+    "@nassim_v2"
+   ],
+   "prompt": "INSIDE the old white minibus from the referenced environment image, at 4 am, dark night outside the windows, dim yellow interior light, absolutely no grey studio backdrop. MEDIUM CLOSE-UP from the chest up, head and shoulders filling the upper half of the frame, Nassim (thin moustache, slicked black hair, leather jacket) alone, sitting upright, calm and proud, explaining with one raised finger. "
+  },
+  "e3_toni": {
+   "refs": [
+    "@decor_minibus",
+    "@toni_v2"
+   ],
+   "prompt": "INSIDE the old white minibus from the referenced environment image, at 4 am, dark night outside the windows, dim yellow interior light, absolutely no grey studio backdrop. MEDIUM CLOSE-UP from the chest up, head and shoulders filling the upper half of the frame, Toni (chubby, curly dark hair, short beard) alone, sitting with a big bag of food on his lap, holding a croissant and a sandwich. "
+  },
+  "e3_pousse": {
+   "refs": [
+    "@decor_minibus",
+    "@ibou_v2",
+    "@toni_v2",
+    "@kylian_v2"
+   ],
+   "prompt": "OUTDOOR SCENE at dawn on a steep suburban street, blue morning light, absolutely no grey studio backdrop. WIDE SHOT from the side: the old white minibus stalled on an uphill street, Ibou, Toni and Kylian in hoodies pushing it from behind, straining, feet on the road."
+  },
+  "e3_ibou": {
+   "refs": [
+    "@ibou_v2"
+   ],
+   "prompt": "OUTDOOR SCENE at dawn on a steep suburban street behind the white minibus, blue morning light, absolutely no grey studio backdrop. MEDIUM CLOSE-UP from the chest up, head and shoulders filling the upper half of the frame, Ibou (dark skin, bleached yellow mohawk, black headband, hoodie) alone, pushing with all his strength, straining, shouting. "
+  },
+  "e4_duo": {
+   "refs": [
+    "@decor_salon_yemma",
+    "@yemma_v2",
+    "@ilyes_rue"
+   ],
+   "prompt": "INSIDE the Algerian family living room from the referenced environment image (sofa, rug, cushions, tea glasses), warm afternoon light, absolutely no grey studio backdrop. MEDIUM WIDE SHOT: Yemma Fatiha (green headscarf, gold glasses, beige djellaba) sitting on the sofa with a glass of tea, Ilyes (ice-blue spiky hair, black puffer jacket) standing in front of her with his hands together, pleading."
+  },
+  "e4_ilyes": {
+   "refs": [
+    "@decor_salon_yemma",
+    "@ilyes_rue"
+   ],
+   "prompt": "INSIDE the Algerian family living room from the referenced environment image (sofa, rug, cushions, tea glasses), warm afternoon light, absolutely no grey studio backdrop. MEDIUM CLOSE-UP from the chest up, head and shoulders filling the upper half of the frame, Ilyes (ice-blue spiky hair, golden eyes, white plaster on the nose, black puffer jacket) alone, pleading with puppy eyes, hands together. "
+  },
+  "e4_yemma": {
+   "refs": [
+    "@decor_salon_yemma",
+    "@yemma_v2"
+   ],
+   "prompt": "INSIDE the Algerian family living room from the referenced environment image (sofa, rug, cushions, tea glasses), warm afternoon light, absolutely no grey studio backdrop. MEDIUM CLOSE-UP from the chest up, head and shoulders filling the upper half of the frame, Yemma Fatiha (emerald green headscarf, gold-rimmed glasses, beige djellaba) alone, sitting on the sofa, unimpressed, one eyebrow raised, holding a glass of tea. "
+  },
+  "e5_said": {
+   "refs": [
+    "@decor_terrain",
+    "@said_v2"
+   ],
+   "prompt": "OUTDOOR SCENE on the football pitch at sunset (grass, goal, fence and tower blocks behind), absolutely no grey studio backdrop. MEDIUM CLOSE-UP from the chest up, head and shoulders filling the upper half of the frame, Tonton Said (old, white beard, white chechia, beige vest) alone, very proud, holding a stack of three boxes of makrout pastries. "
+  },
+  "e5_ilyes": {
+   "refs": [
+    "@decor_terrain",
+    "@ilyes_v2"
+   ],
+   "prompt": "OUTDOOR SCENE on the football pitch at sunset (grass, goal, fence and tower blocks behind), absolutely no grey studio backdrop. MEDIUM CLOSE-UP from the chest up, head and shoulders filling the upper half of the frame, Ilyes (ice-blue spiky hair, white plaster on the nose, burgundy number 10 jersey, yellow captain armband) alone, shocked, mouth open, hands on his head. "
+  },
+  "e5_ibou": {
+   "refs": [
+    "@decor_terrain",
+    "@ibou_v2"
+   ],
+   "prompt": "OUTDOOR SCENE on the football pitch at sunset (grass, goal, fence and tower blocks behind), absolutely no grey studio backdrop. MEDIUM CLOSE-UP from the chest up, head and shoulders filling the upper half of the frame, Ibou (dark skin, bleached yellow mohawk, black headband, burgundy jersey) alone, disappointed, arms open, frowning. "
+  },
+  "e5_toni": {
+   "refs": [
+    "@decor_terrain",
+    "@toni_v2"
+   ],
+   "prompt": "OUTDOOR SCENE on the football pitch at sunset (grass, goal, fence and tower blocks behind), absolutely no grey studio backdrop. MEDIUM CLOSE-UP from the chest up, head and shoulders filling the upper half of the frame, Toni (chubby, curly dark hair, short beard, tight burgundy jersey) alone, eating a makrout pastry with delight, eyes closed. "
+  },
+  "e5_nassim": {
+   "refs": [
+    "@decor_terrain",
+    "@nassim_v2"
+   ],
+   "prompt": "OUTDOOR SCENE on the football pitch at sunset (grass, goal, fence and tower blocks behind), absolutely no grey studio backdrop. MEDIUM CLOSE-UP from the chest up, head and shoulders filling the upper half of the frame, Nassim (thin moustache, slicked black hair) now wearing the opponents sky-blue football kit alone, proud, chin up, arms crossed, confident smile. "
+  }
+ }
+}
