@@ -5,16 +5,16 @@ $ git clone -q --depth 1 https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite
 $ /usr/bin/python3 -m pip install -q -r /tmp/req.txt
 $ /usr/bin/python3 -m pip install -q torchsde "transformers>=4.49,<5" "diffusers>=0.33,<0.36" "huggingface_hub>=0.34,<1"
 $ /usr/bin/python3 -c "import transformers,diffusers,huggingface_hub as h;print(transformers.__version__,diffusers.__version__,h.__version__);from diffusers import AutoencoderKL"
-deps ok 94
-models ok 230
+deps ok 107
+models ok 307
 $ df -h /content/tmp | tail -1
-server up 268
-textes encodés 638
-server up 680
-ok R4_duo 1191 s
-ok E4_yemma6 1162 s
-ok E4_yemma5 1141 s
-ok E4_yemma4 1191 s
+server up 353
+textes encodés 574
+server up 625
+ok E2_kylian 1632 s
+ok E2_coach 821 s
+ok E2_said1 1582 s
+ok E2_said2 821 s
 ===== comfy.txt
 frames:  38%|███▊      | 8/21 [00:01<00:02,  6.01it/s][A
 
@@ -131,8 +131,6 @@ VAE encoding:   0%|          | 0/9 [00:00<?, ?it/s]
 WanVAE encoding frames:   0%|          | 0/1 [00:00<?, ?it/s][A
 WanVAE encoding frames: 100%|██████████| 1/1 [00:00<00:00, 84.51it/s]
 
-WanVAE encoding frames:   0%|          | 0/1 [00:00<?, ?it/s][A
-WanVAE encoding frames: 100%|██████████| 1/1 [00:00<00:00, 88.80it/s]
 
 WanVAE encoding frames:   0%|          | 0/1 [00:00<?, ?it/s][A
 WanVAE encoding frames: 100%|██████████| 1/1 [00:00<00:00, 86.17it/s]
@@ -142,8 +140,6 @@ VAE encoding:  22%|██▏       | 2/9 [00:00<00:00, 15.56it/s]
 WanVAE encoding frames:   0%|          | 0/1 [00:00<?, ?it/s][A
 WanVAE encoding frames: 100%|██████████| 1/1 [00:00<00:00, 78.70it/s]
 
-WanVAE encoding frames:   0%|          | 0/1 [00:00<?, ?it/s][A
-WanVAE encoding frames: 100%|██████████| 1/1 [00:00<00:00, 90.83it/s]
 
 WanVAE encoding frames:   0%|          | 0/1 [00:00<?, ?it/s][A
 WanVAE encoding frames: 100%|██████████| 1/1 [00:00<00:00, 85.63it/s]
@@ -153,8 +149,6 @@ VAE encoding:  44%|████▍     | 4/9 [00:00<00:00, 15.34it/s]
 WanVAE encoding frames:   0%|          | 0/1 [00:00<?, ?it/s][A
 WanVAE encoding frames: 100%|██████████| 1/1 [00:00<00:00, 75.13it/s]
 
-WanVAE encoding frames:   0%|          | 0/1 [00:00<?, ?it/s][A
-WanVAE encoding frames: 100%|██████████| 1/1 [00:00<00:00, 70.84it/s]
 
 WanVAE encoding frames:   0%|          | 0/1 [00:00<?, ?it/s][A
 WanVAE encoding frames: 100%|██████████| 1/1 [00:00<00:00, 80.79it/s]
@@ -164,8 +158,6 @@ VAE encoding:  67%|██████▋   | 6/9 [00:00<00:00, 15.22it/s]
 WanVAE encoding frames:   0%|          | 0/1 [00:00<?, ?it/s][A
 WanVAE encoding frames: 100%|██████████| 1/1 [00:00<00:00, 70.83it/s]
 
-WanVAE encoding frames:   0%|          | 0/1 [00:00<?, ?it/s][A
-WanVAE encoding frames: 100%|██████████| 1/1 [00:00<00:00, 90.33it/s]
 
 WanVAE encoding frames:   0%|          | 0/1 [00:00<?, ?it/s][A
 WanVAE encoding frames: 100%|██████████| 1/1 [00:00<00:00, 81.20it/s]
