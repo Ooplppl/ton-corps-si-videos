@@ -33,9 +33,7 @@ server up 271
 ok E5_toni 1061 s
 ok E5_ibou 1061 s
 ===== comfy.txt
-ames:  48%|████▊     | 10/21 [00:01<00:02,  5.05it/s][A
-
-WanVAE encoding frames:  52%|█████▏    | 11/21 [00:01<00:02,  4.87it/s][A
+ames:  52%|█████▏    | 11/21 [00:01<00:02,  4.87it/s][A
 
 WanVAE encoding frames:  57%|█████▋    | 12/21 [00:02<00:01,  4.74it/s][A
 
@@ -188,3 +186,4 @@ Sampling audio indices 0-81:   0%|          | 0/4 [00:00<?, ?it/s]
 Sampling audio indices 0-81:   0%|          | 0/4 [00:00<?, ?it/s]
 Sampling audio indices 0-81:  25%|██▌       | 1/4 [03:40<11:01, 220.62s/it]
 Sampling audio indices 0-81:  50%|█████     | 2/4 [07:18<07:17, 218.95s/it]
+Sampling audio indices 0-81:  75%|███████▌  | 3/4 [10:58<03:39, 219.26s/it]
