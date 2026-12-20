@@ -40,9 +40,7 @@ ok E5_coach1 1081 s
 ok E5_kylian2 1061 s
 ok E5_kylian1 1081 s
 ===== comfy.txt
-frames:  38%|███▊      | 8/21 [00:01<00:02,  5.73it/s][A
-
-WanVAE encoding frames:  43%|████▎     | 9/21 [00:01<00:02,  5.32it/s][A
+rames:  43%|████▎     | 9/21 [00:01<00:02,  5.32it/s][A
 
 WanVAE encoding frames:  48%|████▊     | 10/21 [00:01<00:02,  5.01it/s][A
 
@@ -197,3 +195,4 @@ Sampling audio indices 0-81:   0%|          | 0/4 [00:00<?, ?it/s]
                                                                   
 
 Sampling audio indices 0-81:   0%|          | 0/4 [00:00<?, ?it/s]
+Sampling audio indices 0-81:  25%|██▌       | 1/4 [03:44<11:12, 224.31s/it]
