@@ -29,56 +29,54 @@ models ok 29
 $ df -h /content/tmp | tail -1
 server up 51
 ===== comfy.txt
-inear', 'window_attention']}
-[32m[INFO][0m Found comfy_kitchen backend eager: {'available': True, 'disabled': False, 'unavailable_reason': None, 'capabilities': ['adaln', 'apply_rope', 'apply_rope1', 'apply_rope1_', 'apply_rope_', 'apply_rope_split_half', 'apply_rope_split_half1', 'apply_rope_split_half1_', 'apply_rope_split_half_', 'channel_scale', 'channel_scale_backward', 'convrot_w4a4_linear', 'dequantize_convrot_w4a4_weight', 'dequantize_int8_convrot_weight', 'dequantize_int8_convrot_weight_dtype', 'dequantize_int8_embedding', 'dequantize_int8_simple', 'dequantize_int8_simple_dtype', 'dequantize_mxfp8', 'dequantize_nvfp4', 'dequantize_per_tensor_fp8', 'dequantize_w4a8_int8_weight', 'fp16_conv3d', 'fp16_conv3d_out', 'fp16_linear', 'gemv_awq_w4a16', 'group_norm_silu_pad3d', 'group_norm_silu_pad3d_out', 'group_norm_stats3d', 'int8_linear', 'int8_linear_modulated', 'int8_linear_rms_modulated', 'loha_bypass', 'loha_bypass_backward', 'loha_merge', 'loha_merge_backward', 'lokr_bypass', 'lokr_bypass_backward', 'lokr_merge', 'lokr_merge_backward', 'lora_bypass', 'lora_bypass_backward', 'lora_merge', 'lora_merge_backward', 'na3d', 'oft_apply', 'oft_apply_backward', 'prepare_int4_weight_for_int8_linear', 'quantize_and_rotate_rowwise', 'quantize_convrot_w4a4_weight', 'quantize_int8_convrot_weight', 'quantize_int8_rowwise', 'quantize_int8_tensorwise', 'quantize_mxfp8', 'quantize_nvfp4', 'quantize_per_tensor_fp8', 'quantize_svdquant_w4a4', 'quantize_w4a8_int8_weight', 'rms_adaln', 'rms_gated_residual', 'rms_rope', 'rms_rope1', 'rms_rope1_', 'rms_rope_', 'rms_rope_split_half', 'rms_rope_split_half1', 'rms_rope_split_half1_', 'rms_rope_split_half_', 'rotate_int8_convrot_weight', 'scaled_mm_mxfp8', 'scaled_mm_nvfp4', 'scaled_mm_svdquant_w4a4', 'sol_attn', 'stochastic_rounding_fp8', 'vsa2_attn', 'w4a8_int8_linear', 'w4a8_packed_linear', 'weight_decompose', 'weight_decompose_backward', 'window_attention']}
-[32m[INFO][0m Found comfy_kitchen backend ascend: {'available': False, 'disabled': False, 'unavailable_reason': "torch-npu is not installed: No module named 'torch_npu'", 'capabilities': []}
-[32m[INFO][0m Checkpoint files will always be loaded safely.
-[32m[INFO][0m Total VRAM 14913 MB, total RAM 12976 MB
-[32m[INFO][0m pytorch version: 2.14.1+cu130
-[32m[INFO][0m Set vram state to: NORMAL_VRAM
-[32m[INFO][0m Disabling smart memory management
-[32m[INFO][0m Device: cuda:0 Tesla T4 : cudaMallocAsync
-[32m[INFO][0m Using async weight offloading with 2 streams
-[32m[INFO][0m Enabled pinned memory 5190.0
-[32m[INFO][0m Using pytorch attention
-[32m[INFO][0m aimdo: /project/src/control.c:283:INFO:comfy-aimdo inited for GPU: Tesla T4 (VRAM: 14912 MB)
-[32m[INFO][0m DynamicVRAM support detected and enabled
-[32m[INFO][0m Python version: 3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]
-[32m[INFO][0m ComfyUI version: 0.49.0
-[32m[INFO][0m comfy-aimdo version: 0.6.2
-[32m[INFO][0m comfy-kitchen version: 0.2.44
-[32m[INFO][0m comfyui-frontend-package version: 1.62.3
-[32m[INFO][0m comfyui-workflow-templates version: 0.11.142
-[32m[INFO][0m comfyui-embedded-docs version: 0.5.20
-[32m[INFO][0m comfy-aimdo version: 0.6.2
-[32m[INFO][0m comfy-kitchen version: 0.2.44
-[32m[INFO][0m [Prompt Server] web root: /usr/local/lib/python3.13/dist-packages/comfyui_frontend_package/static
-[32m[INFO][0m Asset seeder disabled
-[32m[INFO][0m No OpenGL_accelerate module loaded: No module named 'OpenGL_accelerate'
-[1m[33m[WARNING][0m Warning: Could not load sageattention: No module named 'sageattention'
-[1m[33m[WARNING][0m sageattention package is not installed, sageattention will not be available
-[32m[INFO][0m NumExpr defaulting to 2 threads.
-WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
-I0000 00:00:1797789789.999647   22777 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
-To enable the following instructions: AVX2 AVX512F FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
-[1m[33m[WARNING][0m WanVideoWrapper WARNING: FantasyPortrait nodes not available: No module named 'onnx'
-[32m[INFO][0m 
-Import times for custom nodes:
-[32m[INFO][0m    0.0 seconds: /content/tmp/ComfyUI/custom_nodes/websocket_image_save.py
-[32m[INFO][0m    0.4 seconds: /content/tmp/ComfyUI/custom_nodes/ComfyUI-VideoHelperSuite
-[32m[INFO][0m   10.9 seconds: /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper
-[32m[INFO][0m 
-[32m[INFO][0m Disabling intermediate node cache.
-[32m[INFO][0m ComfyUI is developed by Comfy Org. We also offer commercial products to deploy ComfyUI as scalable cloud endpoints. Visit platform.comfy.org/ascii for more information.
-[32m[INFO][0m Starting server
-
-[32m[INFO][0m To see the GUI go to: http://127.0.0.1:8188
-[32m[INFO][0m got prompt
-[32m[INFO][0m Loading prompt embeds from cache: /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper/text_embed_cache/9ba2c59b28468e1da24c1b24a9e311e8b728fc6010524d62691f38bd51ad607d.pt
+/ComfyUI-WanVideoWrapper/text_embed_cache/55e4f50ce613655619d84f0a0d71f4b7cdb0328e97607b7260f7b35b7dd2b6f4.pt
 [32m[INFO][0m Loading prompt embeds from cache: /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper/text_embed_cache/0d70e39723cbc8b9268dba6a5f3265afe5623a9f7348dc87e93a7c8a4299b29e.pt
 [32m[INFO][0m [32mPrompt executed in 0.04 seconds[0m
-[32m[INFO][0m ComfyUI is developed by Comfy Org. We also offer commercial products to deploy ComfyUI as scalable cloud endpoints. Visit platform.comfy.org/ascii-job for more information.
 [32m[INFO][0m got prompt
-[32m[INFO][0m Loading prompt embeds from cache: /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper/text_embed_cache/99a0ac37d159b2a29e76bc41104013b955057e49c55de8dd21938fcf31ab6ede.pt
+[32m[INFO][0m Loading prompt embeds from cache: /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper/text_embed_cache/f6e39f05fa54d8fd6f67e22f99623e46c1ed5650d5a8f4c99f1c58c088e1b58a.pt
+[32m[INFO][0m Loading prompt embeds from cache: /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper/text_embed_cache/0d70e39723cbc8b9268dba6a5f3265afe5623a9f7348dc87e93a7c8a4299b29e.pt
+[32m[INFO][0m [32mPrompt executed in 0.02 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m Loading prompt embeds from cache: /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper/text_embed_cache/c8f86b1ff6ec6a1fba70c46cdcc66e1eebbe102ce651616b73e198903c775f95.pt
 [32m[INFO][0m Loading prompt embeds from cache: /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper/text_embed_cache/0d70e39723cbc8b9268dba6a5f3265afe5623a9f7348dc87e93a7c8a4299b29e.pt
 [32m[INFO][0m [32mPrompt executed in 0.03 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m Loading prompt embeds from cache: /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper/text_embed_cache/7e36a7f74ddea26c6a4fabe25cd85b94d31d29956319dcf41f5083ccbfa3a920.pt
+[32m[INFO][0m Loading prompt embeds from cache: /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper/text_embed_cache/0d70e39723cbc8b9268dba6a5f3265afe5623a9f7348dc87e93a7c8a4299b29e.pt
+[32m[INFO][0m [32mPrompt executed in 0.03 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m Loading prompt embeds from cache: /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper/text_embed_cache/d3e65d0b6d9c3eb95fc9870e348e6913a718b8c2a7c986fbb58909d249410d90.pt
+[32m[INFO][0m Loading prompt embeds from cache: /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper/text_embed_cache/0d70e39723cbc8b9268dba6a5f3265afe5623a9f7348dc87e93a7c8a4299b29e.pt
+[32m[INFO][0m [32mPrompt executed in 0.02 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m Loading prompt embeds from cache: /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper/text_embed_cache/a450da18e72d8cb98d788930b5583e397fee5aa59aaf367c6a6dfdab759fa445.pt
+[32m[INFO][0m Loading prompt embeds from cache: /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper/text_embed_cache/0d70e39723cbc8b9268dba6a5f3265afe5623a9f7348dc87e93a7c8a4299b29e.pt
+[32m[INFO][0m [32mPrompt executed in 0.03 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m Loading prompt embeds from cache: /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper/text_embed_cache/33028709387471e3850329f2fbd67804deece08e7f72a8990486464e2d65937b.pt
+[32m[INFO][0m Loading prompt embeds from cache: /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper/text_embed_cache/0d70e39723cbc8b9268dba6a5f3265afe5623a9f7348dc87e93a7c8a4299b29e.pt
+[32m[INFO][0m [32mPrompt executed in 0.02 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m Loading prompt embeds from cache: /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper/text_embed_cache/bbd7ddbcbf4771f429a7c10f1570cb1326015c22f85fdc2e201db768379ed077.pt
+[32m[INFO][0m Loading prompt embeds from cache: /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper/text_embed_cache/0d70e39723cbc8b9268dba6a5f3265afe5623a9f7348dc87e93a7c8a4299b29e.pt
+[32m[INFO][0m [32mPrompt executed in 0.02 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m Loading prompt embeds from cache: /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper/text_embed_cache/6eaaaf5440938d9297bbc998f9702680749a677a84bfcb663a602eaee2d1964d.pt
+[32m[INFO][0m Loading prompt embeds from cache: /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper/text_embed_cache/0d70e39723cbc8b9268dba6a5f3265afe5623a9f7348dc87e93a7c8a4299b29e.pt
+[32m[INFO][0m [32mPrompt executed in 0.02 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m Loading prompt embeds from cache: /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper/text_embed_cache/d2e6031841340cba96ef519efdb7389d573840243503e1a938ff7000a3091e87.pt
+[32m[INFO][0m Loading prompt embeds from cache: /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper/text_embed_cache/0d70e39723cbc8b9268dba6a5f3265afe5623a9f7348dc87e93a7c8a4299b29e.pt
+[32m[INFO][0m [32mPrompt executed in 0.02 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m Loading prompt embeds from cache: /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper/text_embed_cache/4b93e4e2cec68ac244fb0fc85c76472f0717b28f42b6bdc7089ab61c510b184d.pt
+[32m[INFO][0m Loading prompt embeds from cache: /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper/text_embed_cache/0d70e39723cbc8b9268dba6a5f3265afe5623a9f7348dc87e93a7c8a4299b29e.pt
+[32m[INFO][0m [32mPrompt executed in 0.02 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m Loading prompt embeds from cache: /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper/text_embed_cache/f6056c0a3d89b4b7201fbc722e9e05b30b06061e8f3e4d7d5a2a694030643697.pt
+[32m[INFO][0m Loading prompt embeds from cache: /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper/text_embed_cache/0d70e39723cbc8b9268dba6a5f3265afe5623a9f7348dc87e93a7c8a4299b29e.pt
+[32m[INFO][0m [32mPrompt executed in 0.03 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m Loading prompt embeds from cache: /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper/text_embed_cache/896ac75aa2f79558a2d4a4b26d64e267e3b52838a086a842ce0bd9630423ea23.pt
+[32m[INFO][0m Loading prompt embeds from cache: /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper/text_embed_cache/0d70e39723cbc8b9268dba6a5f3265afe5623a9f7348dc87e93a7c8a4299b29e.pt
+[32m[INFO][0m [32mPrompt executed in 0.02 seconds[0m
