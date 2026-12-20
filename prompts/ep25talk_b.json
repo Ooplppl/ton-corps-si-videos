@@ -1,0 +1,10 @@
+{
+ "videos": {
+  "E2_moussa": {
+   "image": "images/ep25/e2_moussa.jpg",
+   "prompt": "foot/lignes/E2_moussa.wav",
+   "desc": "A tall calm goalkeeper wrapped in a blanket talks with lively exaggerated facial expressions and natural head movements, frozen, barely moving his lips, sleepy; the camera stays still, fixed framing.",
+   "steps": 4
+  }
+ }
+}
