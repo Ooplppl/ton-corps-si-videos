@@ -13,8 +13,7 @@ textes encodés 638
 server up 680
 ok R4_duo 1191 s
 ===== comfy.txt
-81%|████████  | 17/21 [00:04<00:01,  3.58it/s][A[A
-
+    | 11/21 [00:01<00:01,  5.26it/s][A
 
 WanVAE decoding frames:  86%|████████▌ | 18/21 [00:04<00:00,  3.56it/s][A[A
 
@@ -120,56 +119,5 @@ WanVAE decoding frames:  57%|█████▋    | 12/21 [00:02<00:01,  4.62it
 WanVAE decoding frames:  62%|██████▏   | 13/21 [00:02<00:01,  4.52it/s][A[A
 
 
-WanVAE decoding frames:  67%|██████▋   | 14/21 [00:02<00:01,  4.44it/s][A[A
-
-
-WanVAE decoding frames:  71%|███████▏  | 15/21 [00:02<00:01,  4.38it/s][A[A
-
-
-WanVAE decoding frames:  76%|███████▌  | 16/21 [00:03<00:01,  4.36it/s][A[A
-
-
-WanVAE decoding frames:  81%|████████  | 17/21 [00:03<00:00,  4.34it/s][A[A
-
-
-WanVAE decoding frames:  86%|████████▌ | 18/21 [00:03<00:00,  4.33it/s][A[A
-
-
-WanVAE decoding frames:  90%|█████████ | 19/21 [00:03<00:00,  4.32it/s][A[A
-
-
-WanVAE decoding frames:  95%|█████████▌| 20/21 [00:04<00:00,  4.32it/s][A[A
-
-
-WanVAE decoding frames: 100%|██████████| 21/21 [00:04<00:00,  4.32it/s][A[A
-WanVAE decoding frames: 100%|██████████| 21/21 [00:04<00:00,  4.95it/s]
-
-
-VAE decoding: 100%|██████████| 15/15 [01:26<00:00,  5.42s/it][A
-VAE decoding: 100%|██████████| 15/15 [01:26<00:00,  5.76s/it]
-
-Sampling audio indices 0-81: 100%|██████████| 4/4 [17:46<00:00, 266.53s/it]
-[32m[INFO][0m [Sampling] Max allocated memory: max_memory=10.087 GB
-[32m[INFO][0m [Sampling] Max reserved memory: max_reserved=12.562 GB
-[32m[INFO][0m [32mPrompt executed in 00:19:42[0m
-[32m[INFO][0m ComfyUI is developed by Comfy Org. We also offer commercial products to deploy ComfyUI as scalable cloud endpoints. Visit platform.comfy.org/ascii-job for more information.
-[32m[INFO][0m got prompt
-[32m[INFO][0m [MultiTalk] --- Raw speaker lengths (samples) ---
-[32m[INFO][0m   speaker 1: 22720 samples (shape: torch.Size([1, 1, 22720]))
-[32m[INFO][0m [MultiTalk] Audio duration (35 frames) is shorter than requested (400 frames). Using 35 frames.
-[32m[INFO][0m [MultiTalk] total raw duration = 1.420s
-[32m[INFO][0m [MultiTalk] multi_audio_type=para | final waveform shape=torch.Size([1, 1, 22720]) | length=22720 samples | seconds=1.420s (expected max of raw)
-[32m[INFO][0m Loading prompt embeds from cache: /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper/text_embed_cache/270bebc4a6f91e02cb4d418712c97c2b2d1beb2d677b91f5a39c84a52f76d038.pt
-[32m[INFO][0m Loading prompt embeds from cache: /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper/text_embed_cache/0d70e39723cbc8b9268dba6a5f3265afe5623a9f7348dc87e93a7c8a4299b29e.pt
-[32m[INFO][0m Model storage policy: fast_disk=False paths=['/content/tmp/hf/split_files/clip_vision/clip_vision_h.safetensors']
-[32m[INFO][0m Requested to load CLIPVisionModelProjection
-[32m[INFO][0m Model CLIPVisionModelProjection prepared for dynamic VRAM loading. 1205MB Staged. 0 patches attached. Force pre-loaded 132 weights: 330 KB.
-[32m[INFO][0m Clip embeds shape: torch.Size([1, 257, 1280]), dtype: torch.float32
-[32m[INFO][0m Combined clip embeds shape: torch.Size([1, 257, 1280])
-[32m[INFO][0m CUDA Compute Capability: 7.5
-[32m[INFO][0m Detected model in_channels: 36
-[32m[INFO][0m Model cross attention type: i2v, num_heads: 40, num_layers: 40
-[32m[INFO][0m Model variant detected: i2v_480
-[32m[INFO][0m InfiniteTalk detected, patching model...
-[32m[INFO][0m Loading LoRA: lightx2v_I2V_14B_480p_cfg_step_distill_rank64_bf16 with strength: 1.0
-[32m[INFO][0m Using GGUF to load and assign model weights to device...
+Sampling audio indices 72-153:   0%|          | 0/4 [00:00<?, ?it/s]
+Sampling audio indices 72-153:  25%|██▌       | 1/4 [02:40<08:00, 160.02s/it]
