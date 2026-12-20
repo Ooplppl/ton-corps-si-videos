@@ -5,14 +5,14 @@ $ git clone -q --depth 1 https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite
 $ /usr/bin/python3 -m pip install -q -r /tmp/req.txt
 $ /usr/bin/python3 -m pip install -q torchsde "transformers>=4.49,<5" "diffusers>=0.33,<0.36" "huggingface_hub>=0.34,<1"
 $ /usr/bin/python3 -c "import transformers,diffusers,huggingface_hub as h;print(transformers.__version__,diffusers.__version__,h.__version__);from diffusers import AutoencoderKL"
-deps ok 107
-models ok 307
+deps ok 94
+models ok 230
 $ df -h /content/tmp | tail -1
-server up 353
-textes encodés 574
-server up 625
-ok E2_kylian 1632 s
-ok E2_coach 821 s
+server up 268
+textes encodés 638
+server up 680
+ok R4_duo 1191 s
+ok E4_yemma6 1162 s
 ===== comfy.txt
 rames:  43%|████▎     | 9/21 [00:01<00:02,  5.55it/s][A
 
