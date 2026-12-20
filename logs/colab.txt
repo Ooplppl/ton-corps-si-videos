@@ -16,10 +16,7 @@ ok V21_kylian 2001 s
 ok V22_coach 1031 s
 ok V23_kylian 1992 s
 ===== comfy.txt
-0:02,  4.26it/s][A[A
-
-
-WanVAE decoding frames:  52%|█████▏    | 11/21 [00:02<00:02,  4.09it/s][A[A
+s:  52%|█████▏    | 11/21 [00:02<00:02,  4.09it/s][A[A
 
 
 WanVAE decoding frames:  57%|█████▋    | 12/21 [00:02<00:02,  3.99it/s][A[A
@@ -165,3 +162,4 @@ Loading transformer parameters to cuda:0: 100%|██████████| 1
                                      
 
   0%|          | 0/4 [00:00<?, ?it/s]
+ 25%|██▌       | 1/4 [00:56<02:48, 56.27s/it]
