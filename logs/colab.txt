@@ -15,9 +15,7 @@ ok E2_kylian 1632 s
 ok E2_coach 821 s
 ok E2_said1 1582 s
 ===== comfy.txt
-frames:  38%|███▊      | 8/21 [00:01<00:02,  5.99it/s][A
-
-WanVAE encoding frames:  43%|████▎     | 9/21 [00:01<00:02,  5.57it/s][A
+ames:  52%|█████▏    | 11/21 [00:01<00:02,  4.66it/s][A
 
 WanVAE encoding frames:  48%|████▊     | 10/21 [00:01<00:02,  5.30it/s][A
 
@@ -172,3 +170,6 @@ Sampling audio indices 0-81:   0%|          | 0/4 [00:00<?, ?it/s]
                                                                   
 
 Sampling audio indices 0-81:   0%|          | 0/4 [00:00<?, ?it/s]
+Sampling audio indices 0-81:  25%|██▌       | 1/4 [04:07<12:21, 247.26s/it]
+Sampling audio indices 0-81:  50%|█████     | 2/4 [08:12<08:12, 246.30s/it]
+Sampling audio indices 0-81:  75%|███████▌  | 3/4 [12:24<04:08, 248.65s/it]
