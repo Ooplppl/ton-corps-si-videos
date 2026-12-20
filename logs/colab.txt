@@ -32,9 +32,7 @@ textes encodés 246
 server up 271
 ok E5_toni 1061 s
 ===== comfy.txt
-rames:  43%|████▎     | 9/21 [00:01<00:02,  5.29it/s][A
-
-WanVAE encoding frames:  48%|████▊     | 10/21 [00:01<00:02,  5.01it/s][A
+ames:  48%|████▊     | 10/21 [00:01<00:02,  5.01it/s][A
 
 WanVAE encoding frames:  52%|█████▏    | 11/21 [00:01<00:02,  4.83it/s][A
 
@@ -188,3 +186,4 @@ Sampling audio indices 0-81:   0%|          | 0/4 [00:00<?, ?it/s]
 
 Sampling audio indices 0-81:   0%|          | 0/4 [00:00<?, ?it/s]
 Sampling audio indices 0-81:  25%|██▌       | 1/4 [03:29<10:29, 209.87s/it]
+Sampling audio indices 0-81:  50%|█████     | 2/4 [07:09<07:11, 215.64s/it]
