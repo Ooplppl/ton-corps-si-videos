@@ -12,9 +12,7 @@ server up 353
 textes encodés 574
 server up 625
 ===== comfy.txt
-frames:  38%|███▊      | 8/21 [00:01<00:02,  6.45it/s][A
-
-WanVAE encoding frames:  43%|████▎     | 9/21 [00:01<00:02,  5.99it/s][A
+rames:  43%|████▎     | 9/21 [00:01<00:02,  5.26it/s][A
 
 WanVAE encoding frames:  48%|████▊     | 10/21 [00:01<00:01,  5.67it/s][A
 
@@ -169,3 +167,4 @@ Sampling audio indices 0-81:   0%|          | 0/4 [00:00<?, ?it/s]
                                                                   
 
 Sampling audio indices 0-81:   0%|          | 0/4 [00:00<?, ?it/s]
+Sampling audio indices 0-81:  25%|██▌       | 1/4 [03:58<11:54, 238.26s/it]
