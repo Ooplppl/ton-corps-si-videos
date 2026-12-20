@@ -1,0 +1,100 @@
+{
+ "videos": {
+  "E2_kylian": {
+   "image": "images/ep25/e2_kylian.jpg",
+   "prompt": "foot/lignes/E2_kylian.wav",
+   "desc": "A red-haired video game football player with glasses talks with lively exaggerated facial expressions and natural head movements, shivering with cold, teeth chattering; the camera stays still, fixed framing.",
+   "steps": 4
+  },
+  "E2_coach": {
+   "image": "images/ep25/e2_coach.jpg",
+   "prompt": "foot/lignes/E2_coach.wav",
+   "desc": "A stone-faced old football coach with a grey moustache talks with lively exaggerated facial expressions and natural head movements, deadpan, arms crossed; the camera stays still, fixed framing.",
+   "steps": 4
+  },
+  "E2_said1": {
+   "image": "images/ep25/e2_said.jpg",
+   "prompt": "foot/lignes/E2_said1.wav",
+   "desc": "An old Algerian man with a white beard and white cap talks with lively exaggerated facial expressions and natural head movements, sly smile, waving the question away; the camera stays still, fixed framing.",
+   "steps": 4
+  },
+  "E2_said2": {
+   "image": "images/ep25/e2_said.jpg",
+   "prompt": "foot/lignes/E2_said2.wav",
+   "desc": "An old Algerian man with a white beard and white cap talks with lively exaggerated facial expressions and natural head movements, shrugging innocently; the camera stays still, fixed framing.",
+   "steps": 4
+  },
+  "E2_said3": {
+   "image": "images/ep25/e2_said.jpg",
+   "prompt": "foot/lignes/E2_said3.wav",
+   "desc": "An old Algerian man with a white beard and white cap talks with lively exaggerated facial expressions and natural head movements, interested, rubbing his fingers together; the camera stays still, fixed framing.",
+   "steps": 4
+  },
+  "E2_ilyes": {
+   "image": "images/ep25/e2_ilyes.jpg",
+   "prompt": "foot/lignes/E2_ilyes.wav",
+   "desc": "A young man with spiky ice-blue hair talks with lively exaggerated facial expressions and natural head movements, shivering and annoyed; the camera stays still, fixed framing.",
+   "steps": 4
+  },
+  "E2_toni": {
+   "image": "images/ep25/e2_toni.jpg",
+   "prompt": "foot/lignes/E2_toni.wav",
+   "desc": "A chubby football player with a beard talks with lively exaggerated facial expressions and natural head movements, happy, chewing, not cold at all; the camera stays still, fixed framing.",
+   "steps": 4
+  },
+  "E2_ibou": {
+   "image": "images/ep25/e2_ibou.jpg",
+   "prompt": "foot/lignes/E2_ibou.wav",
+   "desc": "A football player with a yellow mohawk talks with lively exaggerated facial expressions and natural head movements, alarmed, pointing to the side; the camera stays still, fixed framing.",
+   "steps": 4
+  },
+  "E2_yemma1": {
+   "image": "images/ep25/e2_yemma.jpg",
+   "prompt": "foot/lignes/E2_yemma1.wav",
+   "desc": "An Algerian mother in a green headscarf talks with lively exaggerated facial expressions and natural head movements, proud and warm, lifting a steaming pot; the camera stays still, fixed framing.",
+   "steps": 4
+  },
+  "E2_yemma2": {
+   "image": "images/ep25/e2_yemma.jpg",
+   "prompt": "foot/lignes/E2_yemma2.wav",
+   "desc": "An Algerian mother in a green headscarf talks with lively exaggerated facial expressions and natural head movements, sharp and mocking, raising an eyebrow; the camera stays still, fixed framing.",
+   "steps": 4
+  },
+  "R2_groupe": {
+   "image": "images/ep25/e2_groupe.jpg",
+   "prompt": "foot/lignes/silence.wav",
+   "desc": "Football players shiver on the benches of a freezing changing room, breath vapour, small trembling movements, mouths closed; the camera stays still, fixed framing.",
+   "steps": 4
+  },
+  "E3_coach1": {
+   "image": "images/ep25/e3_coach.jpg",
+   "prompt": "foot/lignes/E3_coach1.wav",
+   "desc": "A stone-faced old football coach with a grey moustache driving a minibus talks with lively exaggerated facial expressions and natural head movements, calm, eyes on the road; the camera stays still, fixed framing.",
+   "steps": 4
+  },
+  "E3_coach2": {
+   "image": "images/ep25/e3_coach.jpg",
+   "prompt": "foot/lignes/E3_coach2.wav",
+   "desc": "A stone-faced old football coach with a grey moustache driving a minibus talks with lively exaggerated facial expressions and natural head movements, deadpan; the camera stays still, fixed framing.",
+   "steps": 4
+  },
+  "E3_coach3": {
+   "image": "images/ep25/e3_coach.jpg",
+   "prompt": "foot/lignes/E3_coach3.wav",
+   "desc": "A stone-faced old football coach with a grey moustache driving a minibus talks with lively exaggerated facial expressions and natural head movements, serious; the camera stays still, fixed framing.",
+   "steps": 4
+  },
+  "E3_coach4": {
+   "image": "images/ep25/e3_coach.jpg",
+   "prompt": "foot/lignes/E3_coach4.wav",
+   "desc": "A stone-faced old football coach with a grey moustache driving a minibus talks with lively exaggerated facial expressions and natural head movements, resigned, turning his head; the camera stays still, fixed framing.",
+   "steps": 4
+  },
+  "E3_ilyes": {
+   "image": "images/ep25/e3_ilyes.jpg",
+   "prompt": "foot/lignes/E3_ilyes.wav",
+   "desc": "A young man with spiky ice-blue hair talks with lively exaggerated facial expressions and natural head movements, half asleep, grumpy, head on the window; the camera stays still, fixed framing.",
+   "steps": 4
+  }
+ }
+}
