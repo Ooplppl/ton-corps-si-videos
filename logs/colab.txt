@@ -15,9 +15,7 @@ ok V20_yemma 1041 s
 ok V21_kylian 2001 s
 ok V22_coach 1031 s
 ===== comfy.txt
-rames:  43%|████▎     | 9/21 [00:01<00:02,  5.25it/s][A
-
-WanVAE encoding frames:  48%|████▊     | 10/21 [00:01<00:02,  4.99it/s][A
+ames:  48%|████▊     | 10/21 [00:01<00:02,  4.99it/s][A
 
 WanVAE encoding frames:  52%|█████▏    | 11/21 [00:01<00:02,  4.80it/s][A
 
@@ -171,3 +169,4 @@ Sampling audio indices 0-81:   0%|          | 0/4 [00:00<?, ?it/s]
 
 Sampling audio indices 0-81:   0%|          | 0/4 [00:00<?, ?it/s]
 Sampling audio indices 0-81:  25%|██▌       | 1/4 [03:19<09:57, 199.25s/it]
+Sampling audio indices 0-81:  50%|█████     | 2/4 [06:47<06:49, 204.67s/it]
