@@ -14,9 +14,7 @@ server up 680
 ok R4_duo 1191 s
 ok E4_yemma6 1162 s
 ===== comfy.txt
-ames:  48%|████▊     | 10/21 [00:01<00:02,  4.89it/s][A
-
-WanVAE encoding frames:  52%|█████▏    | 11/21 [00:01<00:02,  4.71it/s][A
+ames:  48%|████▊     | 10/21 [00:01<00:02,  5.26it/s][A
 
 WanVAE encoding frames:  57%|█████▋    | 12/21 [00:02<00:01,  4.60it/s][A
 
@@ -167,5 +165,5 @@ Sampling audio indices 0-81:   0%|          | 0/4 [00:00<?, ?it/s]
                                                                   
 
 Sampling audio indices 0-81:   0%|          | 0/4 [00:00<?, ?it/s]
-Sampling audio indices 0-81:  25%|██▌       | 1/4 [03:53<11:40, 233.34s/it]
-Sampling audio indices 0-81:  50%|█████     | 2/4 [07:48<07:48, 234.41s/it]
+Sampling audio indices 0-81:  25%|██▌       | 1/4 [02:39<07:59, 159.70s/it]
+Sampling audio indices 0-81:  50%|█████     | 2/4 [05:20<05:20, 160.35s/it]
