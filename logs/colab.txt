@@ -5,98 +5,167 @@ $ git clone -q --depth 1 https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite
 $ /usr/bin/python3 -m pip install -q -r /tmp/req.txt
 $ /usr/bin/python3 -m pip install -q torchsde "transformers>=4.49,<5" "diffusers>=0.33,<0.36" "huggingface_hub>=0.34,<1"
 $ /usr/bin/python3 -c "import transformers,diffusers,huggingface_hub as h;print(transformers.__version__,diffusers.__version__,h.__version__);from diffusers import AutoencoderKL"
-deps ok 107
-models ok 307
+deps ok 94
+models ok 230
 $ df -h /content/tmp | tail -1
-server up 353
+server up 268
+textes encodés 638
+server up 680
 ===== comfy.txt
-83ab9f34f1e9fab4b70a8f46c4f90.pt
-[32m[INFO][0m [32mPrompt executed in 6.98 seconds[0m
-[32m[INFO][0m got prompt
-[32m[INFO][0m Loading prompt embeds from cache: /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper/text_embed_cache/0d70e39723cbc8b9268dba6a5f3265afe5623a9f7348dc87e93a7c8a4299b29e.pt
-[32m[INFO][0m Model storage policy: fast_disk=False paths=['/content/tmp/hf/split_files/clip_vision/clip_vision_h.safetensors']
-[32m[INFO][0m Requested to load CLIPVisionModelProjection
-[32m[INFO][0m Model CLIPVisionModelProjection prepared for dynamic VRAM loading. 1205MB Staged. 0 patches attached. Force pre-loaded 132 weights: 330 KB.
-[32m[INFO][0m Clip embeds shape: torch.Size([1, 257, 1280]), dtype: torch.float32
-[32m[INFO][0m Combined clip embeds shape: torch.Size([1, 257, 1280])
-[32m[INFO][0m CUDA Compute Capability: 7.5
-[32m[INFO][0m Detected model in_channels: 36
-[32m[INFO][0m Model cross attention type: i2v, num_heads: 40, num_layers: 40
-[32m[INFO][0m Model variant detected: i2v_480
-[32m[INFO][0m InfiniteTalk detected, patching model...
-[32m[INFO][0m Loading LoRA: lightx2v_I2V_14B_480p_cfg_step_distill_rank64_bf16 with strength: 1.0
-[32m[INFO][0m Using GGUF to load and assign model weights to device...
+frames:  38%|███▊      | 8/21 [00:01<00:02,  5.65it/s][A
 
-Loading T5 parameters:   0%|          | 0/242 [00:00<?, ?it/s]
-Loading T5 parameters:   0%|          | 1/242 [00:00<02:19,  1.73it/s]
-Loading T5 parameters:   8%|▊         | 20/242 [00:00<00:05, 38.35it/s]
-Loading T5 parameters:  17%|█▋        | 40/242 [00:00<00:02, 71.94it/s]
-Loading T5 parameters:  25%|██▍       | 60/242 [00:00<00:01, 100.27it/s]
-Loading T5 parameters:  33%|███▎      | 80/242 [00:01<00:01, 123.09it/s]
-Loading T5 parameters:  41%|████▏     | 100/242 [00:01<00:01, 140.25it/s]
-Loading T5 parameters:  50%|████▉     | 120/242 [00:01<00:00, 153.78it/s]
-Loading T5 parameters:  57%|█████▋    | 139/242 [00:01<00:00, 163.63it/s]
-Loading T5 parameters:  66%|██████▌   | 159/242 [00:01<00:00, 170.57it/s]
-Loading T5 parameters:  74%|███████▍  | 179/242 [00:01<00:00, 176.06it/s]
-Loading T5 parameters:  82%|████████▏ | 199/242 [00:01<00:00, 178.80it/s]
-Loading T5 parameters:  90%|█████████ | 218/242 [00:01<00:00, 172.93it/s]
-Loading T5 parameters:  98%|█████████▊| 236/242 [00:01<00:00, 164.29it/s]
-Loading T5 parameters: 100%|██████████| 242/242 [00:01<00:00, 125.82it/s]
+WanVAE encoding frames:  43%|████▎     | 9/21 [00:01<00:02,  5.26it/s][A
 
-T5Encoder:   0%|          | 0/24 [00:00<?, ?it/s]
-T5Encoder:  62%|██████▎   | 15/24 [00:00<00:00, 106.50it/s]
-T5Encoder: 100%|██████████| 24/24 [00:00<00:00, 25.90it/s] 
-[32m[INFO][0m Saved prompt embeds to cache: /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper/text_embed_cache/4990f7c8848a359d999071b30a99447b4df3cdb443e3740d5b1085adb82040e4.pt
-[32m[INFO][0m [32mPrompt executed in 6.78 seconds[0m
-[32m[INFO][0m got prompt
-[32m[INFO][0m Loading prompt embeds from cache: /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper/text_embed_cache/0d70e39723cbc8b9268dba6a5f3265afe5623a9f7348dc87e93a7c8a4299b29e.pt
-[32m[INFO][0m Loading prompt embeds from cache: /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper/text_embed_cache/0d70e39723cbc8b9268dba6a5f3265afe5623a9f7348dc87e93a7c8a4299b29e.pt
-prompt token count: tensor([46], device='cuda:0')
+WanVAE encoding frames:  48%|████▊     | 10/21 [00:01<00:02,  5.01it/s][A
 
-Loading T5 parameters:   0%|          | 0/242 [00:00<?, ?it/s]
-Loading T5 parameters:   0%|          | 1/242 [00:00<02:20,  1.71it/s]
-Loading T5 parameters:   8%|▊         | 20/242 [00:00<00:05, 37.99it/s]
-Loading T5 parameters:  16%|█▌        | 39/242 [00:00<00:02, 70.44it/s]
-Loading T5 parameters:  24%|██▍       | 59/242 [00:00<00:01, 99.24it/s]
-Loading T5 parameters:  33%|███▎      | 79/242 [00:01<00:01, 122.64it/s]
-Loading T5 parameters:  41%|████      | 99/242 [00:01<00:01, 140.03it/s]
-Loading T5 parameters:  49%|████▉     | 119/242 [00:01<00:00, 154.11it/s]
-Loading T5 parameters:  57%|█████▋    | 139/242 [00:01<00:00, 163.91it/s]
-Loading T5 parameters:  66%|██████▌   | 159/242 [00:01<00:00, 169.95it/s]
-Loading T5 parameters:  74%|███████▍  | 179/242 [00:01<00:00, 175.05it/s]
-Loading T5 parameters:  82%|████████▏ | 199/242 [00:01<00:00, 177.67it/s]
-Loading T5 parameters:  90%|█████████ | 219/242 [00:01<00:00, 180.98it/s]
-Loading T5 parameters:  98%|█████████▊| 238/242 [00:01<00:00, 182.10it/s]
-Loading T5 parameters: 100%|██████████| 242/242 [00:01<00:00, 128.42it/s]
+WanVAE encoding frames:  52%|█████▏    | 11/21 [00:01<00:02,  4.83it/s][A
 
-T5Encoder:   0%|          | 0/24 [00:00<?, ?it/s]
-T5Encoder:  62%|██████▎   | 15/24 [00:00<00:00, 134.28it/s]
-T5Encoder: 100%|██████████| 24/24 [00:00<00:00, 26.52it/s] 
-[32m[INFO][0m Saved prompt embeds to cache: /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper/text_embed_cache/b60e85f98e179b5843c60a5c29e774ea0eb41f2e1968ee1559051a8bb355ba7f.pt
-[32m[INFO][0m [32mPrompt executed in 6.77 seconds[0m
-[32m[INFO][0m got prompt
-[32m[INFO][0m Loading prompt embeds from cache: /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper/text_embed_cache/0d70e39723cbc8b9268dba6a5f3265afe5623a9f7348dc87e93a7c8a4299b29e.pt
-[32m[INFO][0m Loading prompt embeds from cache: /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper/text_embed_cache/0d70e39723cbc8b9268dba6a5f3265afe5623a9f7348dc87e93a7c8a4299b29e.pt
-prompt token count: tensor([44], device='cuda:0')
+WanVAE encoding frames:  57%|█████▋    | 12/21 [00:02<00:01,  4.70it/s][A
 
-Loading T5 parameters:   0%|          | 0/242 [00:00<?, ?it/s]
-Loading T5 parameters:   0%|          | 1/242 [00:00<02:21,  1.71it/s]
-Loading T5 parameters:   8%|▊         | 20/242 [00:00<00:05, 37.90it/s]
-Loading T5 parameters:  17%|█▋        | 40/242 [00:00<00:02, 71.40it/s]
-Loading T5 parameters:  25%|██▍       | 60/242 [00:00<00:01, 99.72it/s]
-Loading T5 parameters:  33%|███▎      | 80/242 [00:01<00:01, 122.69it/s]
-Loading T5 parameters:  41%|████▏     | 100/242 [00:01<00:01, 139.94it/s]
-Loading T5 parameters:  50%|████▉     | 120/242 [00:01<00:00, 151.48it/s]
-Loading T5 parameters:  58%|█████▊    | 140/242 [00:01<00:00, 161.46it/s]
-Loading T5 parameters:  66%|██████▌   | 160/242 [00:01<00:00, 168.95it/s]
-Loading T5 parameters:  74%|███████▍  | 180/242 [00:01<00:00, 174.75it/s]
-Loading T5 parameters:  83%|████████▎ | 200/242 [00:01<00:00, 177.90it/s]
-Loading T5 parameters:  91%|█████████ | 220/242 [00:01<00:00, 180.17it/s]
-Loading T5 parameters:  99%|█████████▉| 240/242 [00:01<00:00, 181.30it/s]
-Loading T5 parameters: 100%|██████████| 242/242 [00:01<00:00, 128.74it/s]
+WanVAE encoding frames:  62%|██████▏   | 13/21 [00:02<00:01,  4.61it/s][A
 
-T5Encoder:   0%|          | 0/24 [00:00<?, ?it/s]
-T5Encoder:  62%|██████▎   | 15/24 [00:00<00:00, 121.92it/s]
-T5Encoder: 100%|██████████| 24/24 [00:00<00:00, 26.00it/s] 
-[32m[INFO][0m Saved prompt embeds to cache: /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper/text_embed_cache/788f6a9792baf71b420ca4d771a7128cbc3880ecb0a61a29c85e1114759a88e9.pt
-[32m[INFO][0m [32mPrompt executed in 6.62 seconds[0m
+WanVAE encoding frames:  67%|██████▋   | 14/21 [00:02<00:01,  4.56it/s][A
+
+WanVAE encoding frames:  71%|███████▏  | 15/21 [00:02<00:01,  4.54it/s][A
+
+WanVAE encoding frames:  76%|███████▌  | 16/21 [00:03<00:01,  4.52it/s][A
+
+WanVAE encoding frames:  81%|████████  | 17/21 [00:03<00:00,  4.52it/s][A
+
+WanVAE encoding frames:  86%|████████▌ | 18/21 [00:03<00:00,  4.51it/s][A
+
+WanVAE encoding frames:  90%|█████████ | 19/21 [00:03<00:00,  4.51it/s][A
+
+WanVAE encoding frames:  95%|█████████▌| 20/21 [00:03<00:00,  4.50it/s][A
+
+WanVAE encoding frames: 100%|██████████| 21/21 [00:04<00:00,  4.50it/s][A
+WanVAE encoding frames: 100%|██████████| 21/21 [00:04<00:00,  5.09it/s]
+
+VAE encoding:  78%|███████▊  | 7/9 [00:34<00:09,  4.85s/it]
+
+WanVAE encoding frames:   0%|          | 0/21 [00:00<?, ?it/s][A
+
+WanVAE encoding frames:  19%|█▉        | 4/21 [00:00<00:01, 14.16it/s][A
+
+WanVAE encoding frames:  29%|██▊       | 6/21 [00:00<00:02,  7.37it/s][A
+
+WanVAE encoding frames:  33%|███▎      | 7/21 [00:00<00:02,  6.41it/s][A
+
+WanVAE encoding frames:  38%|███▊      | 8/21 [00:01<00:02,  5.80it/s][A
+
+WanVAE encoding frames:  43%|████▎     | 9/21 [00:01<00:02,  5.39it/s][A
+
+WanVAE encoding frames:  48%|████▊     | 10/21 [00:01<00:02,  5.11it/s][A
+
+WanVAE encoding frames:  52%|█████▏    | 11/21 [00:01<00:02,  4.92it/s][A
+
+WanVAE encoding frames:  57%|█████▋    | 12/21 [00:02<00:01,  4.79it/s][A
+
+WanVAE encoding frames:  62%|██████▏   | 13/21 [00:02<00:01,  4.71it/s][A
+
+WanVAE encoding frames:  67%|██████▋   | 14/21 [00:02<00:01,  4.64it/s][A
+
+WanVAE encoding frames:  71%|███████▏  | 15/21 [00:02<00:01,  4.60it/s][A
+
+WanVAE encoding frames:  76%|███████▌  | 16/21 [00:02<00:01,  4.57it/s][A
+
+WanVAE encoding frames:  81%|████████  | 17/21 [00:03<00:00,  4.55it/s][A
+
+WanVAE encoding frames:  86%|████████▌ | 18/21 [00:03<00:00,  4.53it/s][A
+
+WanVAE encoding frames:  90%|█████████ | 19/21 [00:03<00:00,  4.52it/s][A
+
+WanVAE encoding frames:  95%|█████████▌| 20/21 [00:03<00:00,  4.51it/s][A
+
+WanVAE encoding frames: 100%|██████████| 21/21 [00:04<00:00,  4.51it/s][A
+WanVAE encoding frames: 100%|██████████| 21/21 [00:04<00:00,  5.15it/s]
+
+VAE encoding:  89%|████████▉ | 8/9 [00:39<00:04,  4.76s/it]
+
+WanVAE encoding frames:   0%|          | 0/21 [00:00<?, ?it/s][A
+
+WanVAE encoding frames:  19%|█▉        | 4/21 [00:00<00:01, 14.29it/s][A
+
+WanVAE encoding frames:  29%|██▊       | 6/21 [00:00<00:02,  7.46it/s][A
+
+WanVAE encoding frames:  33%|███▎      | 7/21 [00:00<00:02,  6.49it/s][A
+
+WanVAE encoding frames:  38%|███▊      | 8/21 [00:01<00:02,  5.86it/s][A
+
+WanVAE encoding frames:  43%|████▎     | 9/21 [00:01<00:02,  5.43it/s][A
+
+WanVAE encoding frames:  48%|████▊     | 10/21 [00:01<00:02,  5.18it/s][A
+
+WanVAE encoding frames:  52%|█████▏    | 11/21 [00:01<00:01,  5.02it/s][A
+
+WanVAE encoding frames:  57%|█████▋    | 12/21 [00:02<00:01,  4.90it/s][A
+
+WanVAE encoding frames:  62%|██████▏   | 13/21 [00:02<00:01,  4.80it/s][A
+
+WanVAE encoding frames:  67%|██████▋   | 14/21 [00:02<00:01,  4.75it/s][A
+
+WanVAE encoding frames:  71%|███████▏  | 15/21 [00:02<00:01,  4.69it/s][A
+
+WanVAE encoding frames:  76%|███████▌  | 16/21 [00:02<00:01,  4.66it/s][A
+
+WanVAE encoding frames:  81%|████████  | 17/21 [00:03<00:00,  4.63it/s][A
+
+WanVAE encoding frames:  86%|████████▌ | 18/21 [00:03<00:00,  4.64it/s][A
+
+WanVAE encoding frames:  90%|█████████ | 19/21 [00:03<00:00,  4.63it/s][A
+
+WanVAE encoding frames:  95%|█████████▌| 20/21 [00:03<00:00,  4.61it/s][A
+
+WanVAE encoding frames: 100%|██████████| 21/21 [00:04<00:00,  4.60it/s][A
+WanVAE encoding frames: 100%|██████████| 21/21 [00:04<00:00,  5.25it/s]
+
+VAE encoding: 100%|██████████| 9/9 [00:43<00:00,  4.67s/it]
+VAE encoding: 100%|██████████| 9/9 [00:43<00:00,  4.87s/it]
+
+VAE encoding:   0%|          | 0/9 [00:00<?, ?it/s]
+
+WanVAE encoding frames:   0%|          | 0/1 [00:00<?, ?it/s][A
+WanVAE encoding frames: 100%|██████████| 1/1 [00:00<00:00, 65.19it/s]
+
+
+WanVAE encoding frames:   0%|          | 0/1 [00:00<?, ?it/s][A
+WanVAE encoding frames: 100%|██████████| 1/1 [00:00<00:00, 65.00it/s]
+
+VAE encoding:  22%|██▏       | 2/9 [00:00<00:00, 15.61it/s]
+
+WanVAE encoding frames:   0%|          | 0/1 [00:00<?, ?it/s][A
+WanVAE encoding frames: 100%|██████████| 1/1 [00:00<00:00, 61.27it/s]
+
+
+WanVAE encoding frames:   0%|          | 0/1 [00:00<?, ?it/s][A
+WanVAE encoding frames: 100%|██████████| 1/1 [00:00<00:00, 69.04it/s]
+
+VAE encoding:  44%|████▍     | 4/9 [00:00<00:00, 15.09it/s]
+
+WanVAE encoding frames:   0%|          | 0/1 [00:00<?, ?it/s][A
+WanVAE encoding frames: 100%|██████████| 1/1 [00:00<00:00, 60.88it/s]
+
+
+WanVAE encoding frames:   0%|          | 0/1 [00:00<?, ?it/s][A
+WanVAE encoding frames: 100%|██████████| 1/1 [00:00<00:00, 66.64it/s]
+
+VAE encoding:  67%|██████▋   | 6/9 [00:00<00:00, 14.97it/s]
+
+WanVAE encoding frames:   0%|          | 0/1 [00:00<?, ?it/s][A
+WanVAE encoding frames: 100%|██████████| 1/1 [00:00<00:00, 65.01it/s]
+
+
+WanVAE encoding frames:   0%|          | 0/1 [00:00<?, ?it/s][A
+WanVAE encoding frames: 100%|██████████| 1/1 [00:00<00:00, 68.38it/s]
+
+VAE encoding:  89%|████████▉ | 8/9 [00:00<00:00, 14.83it/s]
+
+WanVAE encoding frames:   0%|          | 0/1 [00:00<?, ?it/s][A
+WanVAE encoding frames: 100%|██████████| 1/1 [00:00<00:00, 69.00it/s]
+
+VAE encoding: 100%|██████████| 9/9 [00:00<00:00, 14.92it/s]
+
+Sampling audio indices 0-81:   0%|          | 0/4 [00:00<?, ?it/s]
+                                                                  
+
+Sampling audio indices 0-81:   0%|          | 0/4 [00:00<?, ?it/s]
