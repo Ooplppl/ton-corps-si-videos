@@ -15,66 +15,9 @@ ok V20_yemma 1041 s
 ok V21_kylian 2001 s
 ok V22_coach 1031 s
 ok V23_kylian 1992 s
+ok B1_tir 321 s
 ===== comfy.txt
-█▋    | 12/21 [00:02<00:02,  3.99it/s][A[A
-
-
-WanVAE decoding frames:  62%|██████▏   | 13/21 [00:02<00:02,  3.90it/s][A[A
-
-
-WanVAE decoding frames:  67%|██████▋   | 14/21 [00:03<00:01,  3.87it/s][A[A
-
-
-WanVAE decoding frames:  71%|███████▏  | 15/21 [00:03<00:01,  3.83it/s][A[A
-
-
-WanVAE decoding frames:  76%|███████▌  | 16/21 [00:03<00:01,  3.80it/s][A[A
-
-
-WanVAE decoding frames:  81%|████████  | 17/21 [00:03<00:01,  3.78it/s][A[A
-
-
-WanVAE decoding frames:  86%|████████▌ | 18/21 [00:04<00:00,  3.76it/s][A[A
-
-
-WanVAE decoding frames:  90%|█████████ | 19/21 [00:04<00:00,  3.75it/s][A[A
-
-
-WanVAE decoding frames:  95%|█████████▌| 20/21 [00:04<00:00,  3.74it/s][A[A
-
-
-WanVAE decoding frames: 100%|██████████| 21/21 [00:04<00:00,  3.74it/s][A[A
-WanVAE decoding frames: 100%|██████████| 21/21 [00:04<00:00,  4.29it/s]
-
-
-VAE decoding:  93%|█████████▎| 14/15 [01:17<00:05,  5.43s/it][A
-
-
-WanVAE decoding frames:   0%|          | 0/21 [00:00<?, ?it/s][A[A
-
-
-WanVAE decoding frames:  19%|█▉        | 4/21 [00:00<00:01, 14.29it/s][A[A
-
-
-WanVAE decoding frames:  29%|██▊       | 6/21 [00:00<00:01,  7.53it/s][A[A
-
-
-WanVAE decoding frames:  33%|███▎      | 7/21 [00:00<00:02,  6.55it/s][A[A
-
-
-WanVAE decoding frames:  38%|███▊      | 8/21 [00:01<00:02,  5.91it/s][A[A
-
-
-WanVAE decoding frames:  43%|████▎     | 9/21 [00:01<00:02,  5.46it/s][A[A
-
-
-WanVAE decoding frames:  48%|████▊     | 10/21 [00:01<00:02,  5.19it/s][A[A
-
-
-WanVAE decoding frames:  52%|█████▏    | 11/21 [00:01<00:02,  4.99it/s][A[A
-
-
-WanVAE decoding frames:  57%|█████▋    | 12/21 [00:02<00:01,  4.84it/s][A[A
+VAE decoding frames:  57%|█████▋    | 12/21 [00:02<00:01,  4.84it/s][A[A
 
 
 WanVAE decoding frames:  62%|██████▏   | 13/21 [00:02<00:01,  4.74it/s][A[A
@@ -162,3 +105,30 @@ Loading transformer parameters to cuda:0: 100%|██████████| 1
  25%|██▌       | 1/4 [00:56<02:48, 56.27s/it]
  50%|█████     | 2/4 [01:48<01:47, 53.96s/it]
  75%|███████▌  | 3/4 [02:41<00:53, 53.56s/it]
+100%|██████████| 4/4 [03:34<00:00, 53.32s/it]
+100%|██████████| 4/4 [03:34<00:00, 53.66s/it]
+[32m[INFO][0m ---------- Sampling end ------------
+[32m[INFO][0m [Sampling] Max allocated memory: max_memory=8.177 GB
+[32m[INFO][0m [Sampling] Max reserved memory: max_reserved=8.812 GB
+Generated new RoPE frequencies
+
+VAE decoding:   0%|          | 0/15 [00:00<?, ?it/s]
+VAE decoding:   7%|▋         | 1/15 [00:02<00:35,  2.55s/it]
+VAE decoding:  13%|█▎        | 2/15 [00:05<00:32,  2.49s/it]
+VAE decoding:  20%|██        | 3/15 [00:07<00:27,  2.28s/it]
+VAE decoding:  27%|██▋       | 4/15 [00:09<00:25,  2.35s/it]
+VAE decoding:  33%|███▎      | 5/15 [00:11<00:23,  2.39s/it]
+VAE decoding:  40%|████      | 6/15 [00:13<00:20,  2.27s/it]
+VAE decoding:  47%|████▋     | 7/15 [00:16<00:18,  2.33s/it]
+VAE decoding:  53%|█████▎    | 8/15 [00:18<00:16,  2.38s/it]
+VAE decoding:  60%|██████    | 9/15 [00:20<00:13,  2.26s/it]
+VAE decoding:  67%|██████▋   | 10/15 [00:23<00:11,  2.33s/it]
+VAE decoding:  73%|███████▎  | 11/15 [00:25<00:09,  2.37s/it]
+VAE decoding:  80%|████████  | 12/15 [00:27<00:06,  2.26s/it]
+VAE decoding:  87%|████████▋ | 13/15 [00:30<00:04,  2.28s/it]
+VAE decoding:  93%|█████████▎| 14/15 [00:32<00:02,  2.29s/it]
+VAE decoding: 100%|██████████| 15/15 [00:34<00:00,  2.18s/it]
+VAE decoding: 100%|██████████| 15/15 [00:34<00:00,  2.30s/it]
+[VideoHelperSuite] - [0;33mWARNING[0m - Missing input for trim_to_audio has been set to False
+[32m[INFO][0m [32mPrompt executed in 316.47 seconds[0m
+[32m[INFO][0m got prompt
