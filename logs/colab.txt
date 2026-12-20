@@ -13,9 +13,7 @@ textes encodés 442
 server up 479
 ok V20_yemma 1041 s
 ===== comfy.txt
-▊     | 10/21 [00:01<00:02,  5.23it/s][A
-
-WanVAE encoding frames:  52%|█████▏    | 11/21 [00:01<00:01,  5.02it/s][A
+    | 11/21 [00:01<00:01,  5.02it/s][A
 
 WanVAE encoding frames:  57%|█████▋    | 12/21 [00:02<00:01,  4.88it/s][A
 
@@ -168,3 +166,4 @@ VAE encoding: 100%|██████████| 9/9 [00:04<00:00,  1.93it/s]
 VAE encoding: 100%|██████████| 9/9 [00:04<00:00,  1.93it/s]
 
 Sampling audio indices 72-153:   0%|          | 0/4 [00:00<?, ?it/s]
+Sampling audio indices 72-153:  25%|██▌       | 1/4 [03:21<10:04, 201.34s/it]
