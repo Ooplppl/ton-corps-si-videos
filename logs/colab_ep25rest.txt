@@ -15,11 +15,7 @@ E2_ilyes voix 1.88 s -> fenêtre 49
 ok E2_ilyes 361 s
 E2_toni voix 2.9 s -> fenêtre 77
 ===== comfy.txt
-7it/s]
-
-VAE encoding:  67%|██████▋   | 6/9 [00:18<00:09,  3.10s/it]
-
-WanVAE encoding frames:   0%|          | 0/20 [00:00<?, ?it/s][A
+encoding frames:   0%|          | 0/20 [00:00<?, ?it/s][A
 
 WanVAE encoding frames:  20%|██        | 4/20 [00:00<00:00, 19.73it/s][A
 
@@ -173,3 +169,4 @@ Sampling audio indices 0-77:   0%|          | 0/4 [00:00<?, ?it/s]
 
 Sampling audio indices 0-77:   0%|          | 0/4 [00:00<?, ?it/s]
 Sampling audio indices 0-77:  25%|██▌       | 1/4 [01:51<05:34, 111.37s/it]
+Sampling audio indices 0-77:  50%|█████     | 2/4 [03:37<03:37, 108.53s/it]
