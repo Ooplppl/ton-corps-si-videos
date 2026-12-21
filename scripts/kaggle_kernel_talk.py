@@ -72,7 +72,7 @@ if COLAB:
                'quantization': 'fp8_e4m3fn', 'use_disk_cache': True, 'device': 'gpu'}}, 'p': {'class_type': 'PreviewAny', 'inputs': {'source': ['9', 2]}}}
         wait(api('/prompt', {'prompt': P0})['prompt_id'])
     L('textes encodés', int(time.time() - t0))
-    srv.kill(); subprocess.run('pkill -f "main.py --listen"', shell=True); time.sleep(5); srv = start(False)   # sans --cache-none : les modèles restent chargés d'un clip à l'autre ; repart à vide : toute la RAM pour le gros modèle
+    srv.kill(); subprocess.run('pkill -f "main.py --listen"', shell=True); time.sleep(5); srv = start()   # 21/12 : sans --cache-none le modèle était rechargé en double -> OOM au 2e clip ; repart à vide : toute la RAM pour le gros modèle
 for j in JOBS:
     t = time.time()
     VW, VH = int(j.get('w', 384 if COLAB else 448)), int(j.get('h', 672 if COLAB else 784))   # Colab : 384x672 (~40 % plus rapide), agrandi au montage   # 21/12 : 448x784 (~20 % plus rapide, comme Ton Corps Si)
