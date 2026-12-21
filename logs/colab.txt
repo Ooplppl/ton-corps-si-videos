@@ -5,89 +5,14 @@ $ git clone -q --depth 1 https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite
 $ /usr/bin/python3 -m pip install -q -r /tmp/req.txt
 $ /usr/bin/python3 -m pip install -q torchsde "transformers>=4.49,<5" "diffusers>=0.33,<0.36" "huggingface_hub>=0.34,<1"
 $ /usr/bin/python3 -c "import transformers,diffusers,huggingface_hub as h;print(transformers.__version__,diffusers.__version__,h.__version__);from diffusers import AutoencoderKL"
-deps ok 92
-models ok 292
+deps ok 94
+models ok 237
 $ df -h /content/tmp | tail -1
-server up 326
 ===== comfy.txt
-eters:  31%|███       | 74/242 [00:09<00:12, 13.96it/s]
-Loading T5 parameters:  32%|███▏      | 77/242 [00:09<00:10, 15.59it/s]
-Loading T5 parameters:  33%|███▎      | 80/242 [00:10<00:15, 10.76it/s]
-Loading T5 parameters:  35%|███▍      | 84/242 [00:10<00:11, 13.82it/s]
-Loading T5 parameters:  36%|███▌      | 87/242 [00:10<00:10, 15.42it/s]
-Loading T5 parameters:  37%|███▋      | 90/242 [00:11<00:14, 10.75it/s]
-Loading T5 parameters:  39%|███▉      | 94/242 [00:11<00:10, 13.83it/s]
-Loading T5 parameters:  40%|████      | 97/242 [00:11<00:09, 15.40it/s]
-Loading T5 parameters:  41%|████▏     | 100/242 [00:11<00:13, 10.74it/s]
-Loading T5 parameters:  43%|████▎     | 104/242 [00:11<00:09, 13.81it/s]
-Loading T5 parameters:  44%|████▍     | 107/242 [00:12<00:08, 15.47it/s]
-Loading T5 parameters:  45%|████▌     | 110/242 [00:12<00:12, 10.71it/s]
-Loading T5 parameters:  47%|████▋     | 114/242 [00:12<00:09, 13.82it/s]
-Loading T5 parameters:  48%|████▊     | 117/242 [00:12<00:08, 15.44it/s]
-Loading T5 parameters:  50%|████▉     | 120/242 [00:13<00:11, 10.73it/s]
-Loading T5 parameters:  51%|█████     | 124/242 [00:13<00:08, 13.79it/s]
-Loading T5 parameters:  52%|█████▏    | 127/242 [00:13<00:07, 15.42it/s]
-Loading T5 parameters:  54%|█████▎    | 130/242 [00:14<00:10, 10.73it/s]
-Loading T5 parameters:  55%|█████▌    | 134/242 [00:14<00:07, 13.80it/s]
-Loading T5 parameters:  57%|█████▋    | 137/242 [00:14<00:06, 15.43it/s]
-Loading T5 parameters:  58%|█████▊    | 140/242 [00:14<00:09, 10.71it/s]
-Loading T5 parameters:  60%|█████▉    | 144/242 [00:15<00:07, 13.78it/s]
-Loading T5 parameters:  61%|██████    | 147/242 [00:15<00:06, 15.41it/s]
-Loading T5 parameters:  62%|██████▏   | 150/242 [00:15<00:08, 10.72it/s]
-Loading T5 parameters:  64%|██████▎   | 154/242 [00:15<00:06, 13.77it/s]
-Loading T5 parameters:  65%|██████▍   | 157/242 [00:15<00:05, 15.44it/s]
-Loading T5 parameters:  66%|██████▌   | 160/242 [00:16<00:07, 10.73it/s]
-Loading T5 parameters:  68%|██████▊   | 164/242 [00:16<00:05, 13.79it/s]
-Loading T5 parameters:  69%|██████▉   | 167/242 [00:16<00:04, 15.43it/s]
-Loading T5 parameters:  70%|███████   | 170/242 [00:17<00:06, 10.71it/s]
-Loading T5 parameters:  72%|███████▏  | 174/242 [00:17<00:04, 13.79it/s]
-Loading T5 parameters:  73%|███████▎  | 177/242 [00:17<00:04, 15.42it/s]
-Loading T5 parameters:  74%|███████▍  | 180/242 [00:17<00:05, 10.73it/s]
-Loading T5 parameters:  76%|███████▌  | 184/242 [00:18<00:04, 13.79it/s]
-Loading T5 parameters:  77%|███████▋  | 187/242 [00:18<00:03, 15.40it/s]
-Loading T5 parameters:  79%|███████▊  | 190/242 [00:18<00:04, 10.73it/s]
-Loading T5 parameters:  80%|████████  | 194/242 [00:18<00:03, 13.78it/s]
-Loading T5 parameters:  81%|████████▏ | 197/242 [00:18<00:02, 15.42it/s]
-Loading T5 parameters:  83%|████████▎ | 200/242 [00:19<00:03, 10.73it/s]
-Loading T5 parameters:  84%|████████▍ | 204/242 [00:19<00:02, 13.76it/s]
-Loading T5 parameters:  86%|████████▌ | 207/242 [00:19<00:02, 15.40it/s]
-Loading T5 parameters:  87%|████████▋ | 210/242 [00:20<00:02, 10.70it/s]
-Loading T5 parameters:  88%|████████▊ | 214/242 [00:20<00:02, 13.77it/s]
-Loading T5 parameters:  90%|████████▉ | 217/242 [00:20<00:01, 15.38it/s]
-Loading T5 parameters:  91%|█████████ | 220/242 [00:21<00:02, 10.71it/s]
-Loading T5 parameters:  93%|█████████▎| 224/242 [00:21<00:01, 13.77it/s]
-Loading T5 parameters:  94%|█████████▍| 227/242 [00:21<00:00, 15.38it/s]
-Loading T5 parameters:  95%|█████████▌| 230/242 [00:21<00:01, 10.72it/s]
-Loading T5 parameters:  97%|█████████▋| 234/242 [00:21<00:00, 13.77it/s]
-Loading T5 parameters:  98%|█████████▊| 237/242 [00:22<00:00, 15.38it/s]
-Loading T5 parameters:  99%|█████████▉| 240/242 [00:22<00:00, 10.73it/s]
-Loading T5 parameters: 100%|██████████| 242/242 [00:22<00:00, 10.72it/s]
-
-T5Encoder:   0%|          | 0/24 [00:00<?, ?it/s]
-T5Encoder:   4%|▍         | 1/24 [00:00<00:14,  1.56it/s]
-T5Encoder:  67%|██████▋   | 16/24 [00:00<00:00, 26.85it/s]
-T5Encoder:  96%|█████████▌| 23/24 [00:01<00:00, 18.14it/s]
-T5Encoder: 100%|██████████| 24/24 [00:01<00:00, 16.65it/s]
-prompt token count: tensor([44], device='cuda:0')
-
-T5Encoder:   0%|          | 0/24 [00:00<?, ?it/s]
-T5Encoder:  67%|██████▋   | 16/24 [00:00<00:00, 96.91it/s]
-T5Encoder: 100%|██████████| 24/24 [00:00<00:00, 29.55it/s]
-[32m[INFO][0m Saved prompt embeds to cache: /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper/text_embed_cache/99a0ac37d159b2a29e76bc41104013b955057e49c55de8dd21938fcf31ab6ede.pt
-[32m[INFO][0m Saved prompt embeds to cache: /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper/text_embed_cache/0d70e39723cbc8b9268dba6a5f3265afe5623a9f7348dc87e93a7c8a4299b29e.pt
-[32m[INFO][0m [32mPrompt executed in 30.39 seconds[0m
-[32m[INFO][0m ComfyUI is developed by Comfy Org. We also offer commercial products to deploy ComfyUI as scalable cloud endpoints. Visit platform.comfy.org/ascii-job for more information.
-[32m[INFO][0m got prompt
-[32m[INFO][0m Loading prompt embeds from cache: /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper/text_embed_cache/0d70e39723cbc8b9268dba6a5f3265afe5623a9f7348dc87e93a7c8a4299b29e.pt
-[32m[INFO][0m Loading prompt embeds from cache: /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper/text_embed_cache/0d70e39723cbc8b9268dba6a5f3265afe5623a9f7348dc87e93a7c8a4299b29e.pt
-prompt token count: tensor([43], device='cuda:0')
-
-Loading T5 parameters:   0%|          | 0/242 [00:00<?, ?it/s]
-Loading T5 parameters:   0%|          | 1/242 [00:07<31:45,  7.91s/it]
-Loading T5 parameters:   2%|▏         | 4/242 [00:08<06:04,  1.53s/it]
-Loading T5 parameters:   2%|▏         | 6/242 [00:08<03:30,  1.12it/s]
-Loading T5 parameters:   3%|▎         | 8/242 [00:08<02:16,  1.72it/s]
-Loading T5 parameters:   4%|▍         | 10/242 [00:08<01:41,  2.30it/s]
-Loading T5 parameters:   6%|▌         | 14/242 [00:08<00:53,  4.28it/s]
-Loading T5 parameters:   7%|▋         | 16/242 [00:08<00:42,  5.29it/s]
-Loading T5 parameters:   7%|▋         | 18/242 [00:09<00:35,  6.24it/s]
+[32m[INFO][0m setup plugin alembic.autogenerate.schemas
+[32m[INFO][0m setup plugin alembic.autogenerate.tables
+[32m[INFO][0m setup plugin alembic.autogenerate.types
+[32m[INFO][0m setup plugin alembic.autogenerate.constraints
+[32m[INFO][0m setup plugin alembic.autogenerate.defaults
+[32m[INFO][0m setup plugin alembic.autogenerate.comments
+[32m[INFO][0m setup plugin alembic.ext.checkconstraint_byname
