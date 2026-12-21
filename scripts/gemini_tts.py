@@ -88,7 +88,7 @@ if sys.argv[1] == 'test':
 if sys.argv[1] == 'cast':   # FC Pas Encore : un échantillon par perso (voix + consigne de jeu), modèle qui suit les consignes de style
     import time, subprocess
     m25 = sys.argv[2] if len(sys.argv) > 2 and sys.argv[2].startswith('models/') else next((m for m in ms if '2.5-flash' in m and 'tts' in m), None)
-    FALLBACK[:] = ['models/gemini-2.5-pro-preview-tts', 'models/gemini-2.5-flash-preview-tts', 'models/gemini-3.1-flash-tts-preview']   # les modèles 3.8 lisent la consigne à voix haute
+    FALLBACK[:] = ['models/gemini-2.5-pro-preview-tts', 'models/gemini-2.5-flash-preview-tts']   # 21/12 : plus de 3.1, sa voix ne ressemble pas aux voix validées   # les modèles 3.8 lisent la consigne à voix haute
     os.makedirs('voices/foot', exist_ok=True)
     for c in json.load(open('foot/voices.json'))['voices']:
         out = f"voices/foot/{c['name']}.wav"
