@@ -13,11 +13,7 @@ textes encodés 467
 server up 500
 E2_ilyes voix 1.88 s -> fenêtre 49
 ===== comfy.txt
-it/s]
-
-VAE encoding:  33%|███▎      | 3/9 [00:05<00:10,  1.80s/it]
-
-WanVAE encoding frames:   0%|          | 0/13 [00:00<?, ?it/s][A
+encoding frames:   0%|          | 0/13 [00:00<?, ?it/s][A
 
 WanVAE encoding frames:  31%|███       | 4/13 [00:00<00:00, 21.94it/s][A
 
@@ -171,3 +167,4 @@ Sampling audio indices 0-49:   0%|          | 0/4 [00:00<?, ?it/s]
 
 Sampling audio indices 0-49:   0%|          | 0/4 [00:00<?, ?it/s]
 Sampling audio indices 0-49:  25%|██▌       | 1/4 [01:01<03:05, 61.70s/it]
+Sampling audio indices 0-49:  50%|█████     | 2/4 [01:59<01:59, 59.64s/it]
