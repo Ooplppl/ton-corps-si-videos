@@ -19,9 +19,7 @@ E3_toni2 voix 2.25 s -> fenêtre 61
 ok E3_toni2 351 s
 E2_said4 voix 3.25 s -> fenêtre 81
 ===== comfy.txt
- 0%|          | 0/21 [00:00<?, ?it/s][A
-
-WanVAE encoding frames:  19%|█▉        | 4/21 [00:00<00:00, 20.06it/s][A
+     | 4/21 [00:00<00:00, 20.06it/s][A
 
 WanVAE encoding frames:  33%|███▎      | 7/21 [00:00<00:01,  9.41it/s][A
 
@@ -175,3 +173,4 @@ Sampling audio indices 0-81:   0%|          | 0/4 [00:00<?, ?it/s]
 Sampling audio indices 0-81:   0%|          | 0/4 [00:00<?, ?it/s]
 Sampling audio indices 0-81:  25%|██▌       | 1/4 [01:43<05:09, 103.26s/it]
 Sampling audio indices 0-81:  50%|█████     | 2/4 [03:24<03:23, 101.81s/it]
+Sampling audio indices 0-81:  75%|███████▌  | 3/4 [05:04<01:41, 101.32s/it]
