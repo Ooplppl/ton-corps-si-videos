@@ -10,3 +10,4 @@ queued too long, replacing it
 pending 15
 push Kernel version 2 successfully pushed.  Please check progress at https://www.kaggle.com/code/tktpas4/tcs-ep-a
  
+status TKTPAS4/TCS-EP-A HAS STATUS "KERNELWORKERSTATUS.QUEUED"
