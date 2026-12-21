@@ -1,17 +1,10 @@
 ===== log.txt
-$ git clone -q --depth 1 https://github.com/comfyanonymous/ComfyUI /content/tmp/ComfyUI
-$ git clone -q --depth 1 https://github.com/kijai/ComfyUI-WanVideoWrapper /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper
-$ git clone -q --depth 1 https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite /content/tmp/ComfyUI/custom_nodes/ComfyUI-VideoHelperSuite
-$ /usr/bin/python3 -m pip install -q -r /tmp/req.txt
-$ /usr/bin/python3 -m pip install -q torchsde "transformers>=4.49,<5" "diffusers>=0.33,<0.36" "huggingface_hub>=0.34,<1"
-$ /usr/bin/python3 -c "import transformers,diffusers,huggingface_hub as h;print(transformers.__version__,diffusers.__version__,h.__version__);from diffusers import AutoencoderKL"
-deps ok 94
-models ok 237
-$ df -h /content/tmp | tail -1
-server up 273
-textes encodés 573
-server up 612
-E3_kylian1 voix 4.4 s -> fenêtre 81
+8491e-01,  ..., -1.6174e-01,\n           3.2129e-01, -8.8379e-02],\n         [-5.8350e-02, -1.4141e+00,  1.5930e-02,  ...,  2.8763e-02,\n           1.2047e-02, -2.2449e-01],\n         [-1.7395e-01, -1.9150e+00,  1.2537e-01,  ...,  1.5076e-01,\n           6.0242e-02, -3.1235e-02],\n         ...,\n         [-2.4072e-01, -5.3125e-01,  4.8126e-02,  ..., -1.2744e-01,\n          -1.4038e-01,  1.4697e-01],\n         [-1.9592e-02, -5.7465e-02,  6.5308e-02,  ..., -1.4252e-02,\n           9.3994e-03,  1.5967e-01],\n         [-1.5930e-02,  1.8494e-02, -2.1240e-02,  ..., -3.4149e-02,\n          -1.5454e-01,  9.4891e-04]],\n\n        ...,\n\n        [[ 3.4088e-02,  1.0767e-01, -3.5980e-02,  ..., -2.1558e-01,\n          -2.0905e-02, -5.3040e-02],\n         [ 3.5553e-02,  2.0386e-02,  9.9182e-02,  ..., -2.1265e-01,\n           1.8457e-01,  6.8909e-02],\n         [-2.0508e-01, -1.4172e-01, -6.2622e-02,  ..., -1.0809e-01,\n           9.1492e-02, -1.0455e-01],\n         ...,\n         [-7.6843e-02, -9.9365e-02,  3.0228e-02,  ..., -9.7778e-02,\n          -3.6774e-02,  1.2769e-01],\n         [-1.8481e-01, -9.7717e-02,  3.5522e-02,  ..., -2.2964e-02,\n          -3.0624e-02,  3.6816e-01],\n         [ 3.5038e-03, -3.5736e-02, -4.5227e-02,  ..., -2.3926e-02,\n          -1.5955e-01,  4.6356e-02]],\n\n        [[ 9.4910e-03,  2.9517e-01,  1.2634e-01,  ..., -1.7725e-01,\n          -7.5073e-02,  2.0706e-02],\n         [ 3.8385e-04,  3.0737e-01,  1.1584e-01,  ..., -1.1609e-01,\n           1.9116e-01, -3.6049e-03],\n         [-3.9648e-01,  1.1884e-01,  9.6863e-02,  ...,  2.3804e-02,\n           4.2310e-01, -8.6548e-02],\n         ...,\n         [-5.4535e-02, -8.1177e-02,  1.0963e-02,  ..., -7.9651e-02,\n          -4.0405e-02,  1.8689e-01],\n         [-1.5356e-01, -8.9661e-02,  2.3010e-02,  ..., -1.5503e-02,\n          -2.8519e-02,  3.1909e-01],\n         [ 9.0179e-03, -3.4454e-02, -4.9103e-02,  ..., -2.0676e-02,\n          -1.6370e-01,  4.0100e-02]],\n\n        [[-6.6910e-03,  1.2769e-01,  2.4841e-01,  ..., -1.0614e-03,\n          -9.0088e-02, -1.4636e-01],\n         [ 1.2444e-02,  1.3721e-01,  1.3367e-01,  ..., -6.2805e-02,\n           1.5405e-01,  6.1951e-02],\n         [-2.9419e-01,  1.5961e-02, -1.0278e-01,  ..., -1.3135e-01,\n           2.3572e-01, -4.2297e-02],\n         ...,\n         [-4.0436e-02, -7.1838e-02,  2.0432e-02,  ..., -6.0760e-02,\n          -3.1235e-02,  1.4563e-01],\n         [-1.8140e-01, -1.0315e-01,  2.6947e-02,  ..., -1.4175e-02,\n          -3.7079e-02,  3.7231e-01],\n         [ 6.2065e-03, -4.8676e-02, -4.6997e-02,  ..., -1.6464e-02,\n          -1.5344e-01,  4.5837e-02]]], dtype=torch.float16)], 'audio_scale': 1.0, 'audio_cfg_scale': 1.0, 'ref_target_masks': None}"], "rope_function": ["comfy"]}, "current_outputs": ["9", "2", "3", "14", "5", "15", "7", "11", "6", "1", "12", "16", "13", "8", "4", "10"], "timestamp": 1797818501502}]]
+echec E4_ilyes2 30 s
+E4_ilyes3 voix 2.66 s -> fenêtre 69
+ERREUR 0048e-02, -4.4128e-02,  ...,  8.1329e-03,\n          -1.8567e-01,  5.6274e-02]],\n\n        [[-4.0833e-02, -2.4268e-01, -2.1057e-01,  ..., -3.4766e-01,\n          -5.8105e-02, -9.8083e-02],\n         [-9.9670e-02, -4.8950e-01,  1.5190e-02,  ..., -3.2324e-01,\n          -9.0698e-02,  1.1298e-01],\n         [-1.6248e-01, -5.1611e-01,  5.5267e-02,  ..., -3.1055e-01,\n           1.1926e-01,  1.2378e-01],\n         ...,\n         [-5.9631e-02, -1.1615e-01,  3.4332e-03,  ..., -7.1960e-02,\n          -3.4149e-02,  1.5393e-01],\n         [-1.8323e-01, -1.3232e-01,  1.3039e-02,  ..., -3.5889e-02,\n          -3.4210e-02,  4.0356e-01],\n         [-3.4332e-02, -1.5518e-02, -3.9734e-02,  ...,  5.6915e-03,\n          -1.8665e-01,  6.0089e-02]],\n\n        ...,\n\n        [[-6.3354e-02,  2.9736e-01, -1.3708e-01,  ..., -5.3528e-02,\n          -6.0089e-02, -8.0750e-02],\n         [-4.7424e-02,  6.8359e-01, -1.9623e-02,  ..., -1.3281e-01,\n          -3.5553e-02,  2.1338e-01],\n         [-9.6252e-02,  1.1084e+00, -2.8572e-03,  ..., -4.9713e-02,\n           1.4172e-01,  3.3398e-01],\n         ...,\n         [-2.8671e-02, -3.0945e-02, -1.2770e-03,  ..., -5.1422e-02,\n          -3.6285e-02,  1.9153e-01],\n         [-1.8262e-01, -1.2445e-01,  5.3406e-03,  ..., -3.6987e-02,\n          -3.8208e-02,  4.0186e-01],\n         [-3.1433e-02, -1.3870e-02, -4.1138e-02,  ...,  6.2332e-03,\n          -1.8628e-01,  6.1279e-02]],\n\n        [[ 1.5656e-02,  2.7441e-01, -1.3489e-01,  ..., -5.9204e-02,\n          -6.2378e-02,  3.5706e-02],\n         [-6.4026e-02,  7.4463e-01, -2.5635e-02,  ..., -5.1117e-02,\n          -8.2397e-02,  2.0276e-01],\n         [-8.0505e-02,  1.0244e+00,  1.4061e-02,  ...,  5.4504e-02,\n           3.3179e-01,  2.5635e-01],\n         ...,\n         [-3.0273e-02, -3.7079e-02, -3.0708e-03,  ..., -5.1880e-02,\n          -3.6102e-02,  1.8982e-01],\n         [-1.7993e-01, -1.2360e-01,  5.2567e-03,  ..., -3.4454e-02,\n          -3.5583e-02,  3.9917e-01],\n         [-3.1281e-02, -1.2901e-02, -4.1077e-02,  ...,  7.0648e-03,\n          -1.8579e-01,  6.1462e-02]],\n\n        [[ 2.2232e-02, -1.8030e-01,  1.4697e-01,  ..., -2.8152e-02,\n           2.0599e-02,  6.8420e-02],\n         [-5.1453e-02,  4.6936e-02, -3.3512e-03,  ...,  1.1375e-02,\n           4.7729e-02,  2.4316e-01],\n         [-1.5234e-01,  1.5784e-01, -9.5764e-02,  ..., -7.5867e-02,\n           1.4392e-01,  2.1582e-01],\n         ...,\n         [-4.0985e-02, -6.0822e-02,  1.2024e-02,  ..., -5.3314e-02,\n          -3.9124e-02,  1.7725e-01],\n         [-2.0447e-01, -1.4172e-01,  9.0332e-03,  ..., -4.4800e-02,\n          -4.2023e-02,  4.5337e-01],\n         [-3.3356e-02, -3.1860e-02, -3.1860e-02,  ...,  8.3113e-04,\n          -1.8677e-01,  6.7139e-02]]], dtype=torch.float16)], 'audio_scale': 1.0, 'audio_cfg_scale': 1.0, 'ref_target_masks': None}"], "rope_function": ["comfy"]}, "current_outputs": ["9", "2", "3", "14", "5", "15", "7", "11", "6", "1", "12", "16", "13", "8", "4", "10"], "timestamp": 1797818532114}]]
+echec E4_ilyes3 30 s
+E4_ilyes4 voix 2.06 s -> fenêtre 53
 ===== comfy.txt
  process_inputs(input_dict, i)
   File "/content/tmp/ComfyUI/execution.py", line 316, in process_inputs
@@ -31,16 +24,63 @@ Free (according to CUDA): 3.75 MiB
 PyTorch limit (set by user-supplied memory fraction)
                         : 17179869184.00 GiB
 
-WanVAE encoding frames:   0%|          | 0/21 [00:00<?, ?it/s][A
+[32m[INFO][0m Memory summary:
+|===========================================================================|
+|                  PyTorch CUDA memory summary, device ID 0                 |
+|---------------------------------------------------------------------------|
+|            CUDA OOMs: 0            |        cudaMalloc retries: 0         |
+|===========================================================================|
+|        Metric         | Cur Usage  | Peak Usage | Tot Alloc  | Tot Freed  |
+|---------------------------------------------------------------------------|
+| Allocated memory      |  14728 MiB |  14728 MiB |      0 B   |      0 B   |
+|       from large pool |      0 MiB |      0 MiB |      0 B   |      0 B   |
+|       from small pool |      0 MiB |      0 MiB |      0 B   |      0 B   |
+|---------------------------------------------------------------------------|
+| Active memory         |  14728 MiB |  14728 MiB |      0 B   |      0 B   |
+|       from large pool |      0 MiB |      0 MiB |      0 B   |      0 B   |
+|       from small pool |      0 MiB |      0 MiB |      0 B   |      0 B   |
+|---------------------------------------------------------------------------|
+| Requested memory      |      0 B   |      0 B   |      0 B   |      0 B   |
+|       from large pool |      0 B   |      0 B   |      0 B   |      0 B   |
+|       from small pool |      0 B   |      0 B   |      0 B   |      0 B   |
+|---------------------------------------------------------------------------|
+| GPU reserved memory   |  14752 MiB |  14752 MiB |      0 B   |      0 B   |
+|       from large pool |      0 MiB |      0 MiB |      0 B   |      0 B   |
+|       from small pool |      0 MiB |      0 MiB |      0 B   |      0 B   |
+|---------------------------------------------------------------------------|
+| Non-releasable memory |      0 B   |      0 B   |      0 B   |      0 B   |
+|       from large pool |      0 B   |      0 B   |      0 B   |      0 B   |
+|       from small pool |      0 B   |      0 B   |      0 B   |      0 B   |
+|---------------------------------------------------------------------------|
+| Allocations           |       0    |       0    |       0    |       0    |
+|       from large pool |       0    |       0    |       0    |       0    |
+|       from small pool |       0    |       0    |       0    |       0    |
+|---------------------------------------------------------------------------|
+| Active allocs         |       0    |       0    |       0    |       0    |
+|       from large pool |       0    |       0    |       0    |       0    |
+|       from small pool |       0    |       0    |       0    |       0    |
+|---------------------------------------------------------------------------|
+| GPU reserved segments |       0    |       0    |       0    |       0    |
+|       from large pool |       0    |       0    |       0    |       0    |
+|       from small pool |       0    |       0    |       0    |       0    |
+|---------------------------------------------------------------------------|
+| Non-releasable allocs |       0    |       0    |       0    |       0    |
+|       from large pool |       0    |       0    |       0    |       0    |
+|       from small pool |       0    |       0    |       0    |       0    |
+|---------------------------------------------------------------------------|
+| Oversize allocations  |       0    |       0    |       0    |       0    |
+|---------------------------------------------------------------------------|
+| Oversize GPU segments |       0    |       0    |       0    |       0    |
+|===========================================================================|
 
 [1m[31m[ERROR][0m Got an OOM, unloading all loaded models.
-[32m[INFO][0m [32mPrompt executed in 28.60 seconds[0m
+[32m[INFO][0m [32mPrompt executed in 27.46 seconds[0m
 [32m[INFO][0m got prompt
 [32m[INFO][0m [MultiTalk] --- Raw speaker lengths (samples) ---
-[32m[INFO][0m   speaker 1: 20160 samples (shape: torch.Size([1, 1, 20160]))
-[32m[INFO][0m [MultiTalk] Audio duration (31 frames) is shorter than requested (400 frames). Using 31 frames.
-[32m[INFO][0m [MultiTalk] total raw duration = 1.260s
-[32m[INFO][0m [MultiTalk] multi_audio_type=para | final waveform shape=torch.Size([1, 1, 20160]) | length=20160 samples | seconds=1.260s (expected max of raw)
-[32m[INFO][0m Loading prompt embeds from cache: /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper/text_embed_cache/43fe367f6c505d3abe9b6d6b15b459b32a1218a0de609cf175198d17c4eebb1a.pt
+[32m[INFO][0m   speaker 1: 32960 samples (shape: torch.Size([1, 1, 32960]))
+[32m[INFO][0m [MultiTalk] Audio duration (51 frames) is shorter than requested (400 frames). Using 51 frames.
+[32m[INFO][0m [MultiTalk] total raw duration = 2.060s
+[32m[INFO][0m [MultiTalk] multi_audio_type=para | final waveform shape=torch.Size([1, 1, 32960]) | length=32960 samples | seconds=2.060s (expected max of raw)
+[32m[INFO][0m Loading prompt embeds from cache: /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper/text_embed_cache/30653c4db4410df9f1cb320f5fd6dcd9c9186fb62b452950863b87f5c0c54070.pt
 [32m[INFO][0m Loading prompt embeds from cache: /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper/text_embed_cache/0d70e39723cbc8b9268dba6a5f3265afe5623a9f7348dc87e93a7c8a4299b29e.pt
 [32m[INFO][0m Using GGUF to load and assign model weights to device...
