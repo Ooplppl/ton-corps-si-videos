@@ -40,9 +40,7 @@ ok E3_nassim2 350 s
 ok B3_pousse 300 s
 E5_said3 voix 5.86 s -> fenêtre 81
 ===== comfy.txt
-encoding frames: 100%|██████████| 21/21 [00:02<00:00,  7.73it/s]
-
-VAE encoding:  67%|██████▋   | 6/9 [00:18<00:09,  3.03s/it]
+:  67%|██████▋   | 6/9 [00:18<00:09,  3.03s/it]
 
 WanVAE encoding frames:   0%|          | 0/21 [00:00<?, ?it/s][A
 
@@ -195,3 +193,4 @@ VAE encoding: 100%|██████████| 9/9 [00:03<00:00,  2.77it/s]
 VAE encoding: 100%|██████████| 9/9 [00:03<00:00,  2.78it/s]
 
 Sampling audio indices 72-153:   0%|          | 0/4 [00:00<?, ?it/s]
+Sampling audio indices 72-153:  25%|██▌       | 1/4 [01:42<05:06, 102.21s/it]
