@@ -1,0 +1,169 @@
+{
+ "videos": {
+  "E3_kylian2": {
+   "image": "images/ep25/e3_kylian.jpg",
+   "prompt": "foot/lignes/E3_kylian2.wav",
+   "steps": 4,
+   "desc": "A red-haired video game football player with glasses talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing.",
+   "also": [
+    "ep25v2",
+    "ep25v2_a",
+    "ep25v2_b"
+   ]
+  },
+  "E2_kylian2": {
+   "image": "images/ep25/e2_kylian.jpg",
+   "prompt": "foot/lignes/E2_kylian2.wav",
+   "steps": 4,
+   "desc": "A red-haired video game football player with glasses talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing.",
+   "also": [
+    "ep25v2",
+    "ep25v2_a",
+    "ep25v2_b"
+   ]
+  },
+  "E2_kylian3": {
+   "image": "images/ep25/e2_kylian.jpg",
+   "prompt": "foot/lignes/E2_kylian3.wav",
+   "steps": 4,
+   "desc": "A red-haired video game football player with glasses talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing.",
+   "also": [
+    "ep25v2",
+    "ep25v2_a",
+    "ep25v2_b"
+   ]
+  },
+  "E3_kylian3": {
+   "image": "images/ep25/e3_kylian.jpg",
+   "prompt": "foot/lignes/E3_kylian3.wav",
+   "steps": 4,
+   "desc": "A red-haired video game football player with glasses talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing.",
+   "also": [
+    "ep25v2",
+    "ep25v2_a",
+    "ep25v2_b"
+   ]
+  },
+  "E2_coach2": {
+   "image": "images/ep25/e2_coach.jpg",
+   "prompt": "foot/lignes/E2_coach2.wav",
+   "steps": 4,
+   "desc": "A stone-faced football coach with a moustache talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing.",
+   "also": [
+    "ep25v2",
+    "ep25v2_a",
+    "ep25v2_b"
+   ]
+  },
+  "E2_coach3": {
+   "image": "images/ep25/e2_coach.jpg",
+   "prompt": "foot/lignes/E2_coach3.wav",
+   "steps": 4,
+   "desc": "A stone-faced football coach with a moustache talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing.",
+   "also": [
+    "ep25v2",
+    "ep25v2_a",
+    "ep25v2_b"
+   ]
+  },
+  "E3_coach5": {
+   "image": "images/ep25/e3_coach.jpg",
+   "prompt": "foot/lignes/E3_coach5.wav",
+   "steps": 4,
+   "desc": "A stone-faced football coach with a moustache talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing.",
+   "also": [
+    "ep25v2",
+    "ep25v2_a",
+    "ep25v2_b"
+   ]
+  },
+  "E3_coach6": {
+   "image": "images/ep25/e3_coach.jpg",
+   "prompt": "foot/lignes/E3_coach6.wav",
+   "steps": 4,
+   "desc": "A stone-faced football coach with a moustache talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing.",
+   "also": [
+    "ep25v2",
+    "ep25v2_a",
+    "ep25v2_b"
+   ]
+  },
+  "E3_coach7": {
+   "image": "images/ep25/e3_coach.jpg",
+   "prompt": "foot/lignes/E3_coach7.wav",
+   "steps": 4,
+   "desc": "A stone-faced football coach with a moustache talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing.",
+   "also": [
+    "ep25v2",
+    "ep25v2_a",
+    "ep25v2_b"
+   ]
+  },
+  "E2_ilyes2": {
+   "image": "images/ep25/e2_ilyes.jpg",
+   "prompt": "foot/lignes/E2_ilyes2.wav",
+   "steps": 4,
+   "desc": "A cocky young football player with spiky light-blue hair talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing.",
+   "also": [
+    "ep25v2",
+    "ep25v2_a",
+    "ep25v2_b"
+   ]
+  },
+  "E2_ilyes3": {
+   "image": "images/ep25/e2_ilyes.jpg",
+   "prompt": "foot/lignes/E2_ilyes3.wav",
+   "steps": 4,
+   "desc": "A cocky young football player with spiky light-blue hair talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing.",
+   "also": [
+    "ep25v2",
+    "ep25v2_a",
+    "ep25v2_b"
+   ]
+  },
+  "E3_ilyes2": {
+   "image": "images/ep25/e3_ilyes.jpg",
+   "prompt": "foot/lignes/E3_ilyes2.wav",
+   "steps": 4,
+   "desc": "A cocky young football player with spiky light-blue hair talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing.",
+   "also": [
+    "ep25v2",
+    "ep25v2_a",
+    "ep25v2_b"
+   ]
+  },
+  "E4_ilyes6": {
+   "image": "images/ep25/e4_ilyes.jpg",
+   "prompt": "foot/lignes/E4_ilyes6.wav",
+   "steps": 4,
+   "desc": "A cocky young football player with spiky light-blue hair talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing.",
+   "also": [
+    "ep25v2",
+    "ep25v2_a",
+    "ep25v2_b"
+   ]
+  },
+  "E4_ilyes7": {
+   "image": "images/ep25/e4_ilyes.jpg",
+   "prompt": "foot/lignes/E4_ilyes7.wav",
+   "steps": 4,
+   "desc": "A cocky young football player with spiky light-blue hair talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing.",
+   "also": [
+    "ep25v2",
+    "ep25v2_a",
+    "ep25v2_b"
+   ]
+  },
+  "E5_ilyes2": {
+   "image": "images/ep25/e5_ilyes.jpg",
+   "prompt": "foot/lignes/E5_ilyes2.wav",
+   "steps": 4,
+   "desc": "A cocky young football player with spiky light-blue hair talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing.",
+   "also": [
+    "ep25v2",
+    "ep25v2_a",
+    "ep25v2_b"
+   ]
+  }
+ }
+}

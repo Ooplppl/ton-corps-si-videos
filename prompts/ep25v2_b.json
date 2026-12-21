@@ -1,0 +1,171 @@
+{
+ "videos": {
+  "E5_ilyes3": {
+   "image": "images/ep25/e5_ilyes.jpg",
+   "prompt": "foot/lignes/E5_ilyes3.wav",
+   "steps": 4,
+   "desc": "A cocky young football player with spiky light-blue hair talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing.",
+   "also": [
+    "ep25v2",
+    "ep25v2_a",
+    "ep25v2_b"
+   ]
+  },
+  "E2_toni2": {
+   "image": "images/ep25/e2_toni.jpg",
+   "prompt": "foot/lignes/E2_toni2.wav",
+   "steps": 4,
+   "desc": "A big cheerful chubby football player talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing.",
+   "also": [
+    "ep25v2",
+    "ep25v2_a",
+    "ep25v2_b"
+   ]
+  },
+  "E3_toni2": {
+   "image": "images/ep25/e3_toni.jpg",
+   "prompt": "foot/lignes/E3_toni2.wav",
+   "steps": 4,
+   "desc": "A big cheerful chubby football player talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing.",
+   "also": [
+    "ep25v2",
+    "ep25v2_a",
+    "ep25v2_b"
+   ]
+  },
+  "E2_said4": {
+   "image": "images/ep25/e2_said.jpg",
+   "prompt": "foot/lignes/E2_said4.wav",
+   "steps": 4,
+   "desc": "An old Algerian man with a white beard and white cap talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing.",
+   "also": [
+    "ep25v2",
+    "ep25v2_a",
+    "ep25v2_b"
+   ]
+  },
+  "E2_said5": {
+   "image": "images/ep25/e2_said.jpg",
+   "prompt": "foot/lignes/E2_said5.wav",
+   "steps": 4,
+   "desc": "An old Algerian man with a white beard and white cap talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing.",
+   "also": [
+    "ep25v2",
+    "ep25v2_a",
+    "ep25v2_b"
+   ]
+  },
+  "E2_yemma3": {
+   "image": "images/ep25/e2_yemma.jpg",
+   "prompt": "foot/lignes/E2_yemma3.wav",
+   "steps": 4,
+   "desc": "An Algerian mother with a green headscarf and glasses talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing.",
+   "also": [
+    "ep25v2",
+    "ep25v2_a",
+    "ep25v2_b"
+   ]
+  },
+  "E4_yemma7": {
+   "image": "images/ep25/e4_yemma.jpg",
+   "prompt": "foot/lignes/E4_yemma7.wav",
+   "steps": 4,
+   "desc": "An Algerian mother with a green headscarf and glasses talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing.",
+   "also": [
+    "ep25v2",
+    "ep25v2_a",
+    "ep25v2_b"
+   ]
+  },
+  "E4_yemma8": {
+   "image": "images/ep25/e4_yemma.jpg",
+   "prompt": "foot/lignes/E4_yemma8.wav",
+   "steps": 4,
+   "desc": "An Algerian mother with a green headscarf and glasses talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing.",
+   "also": [
+    "ep25v2",
+    "ep25v2_a",
+    "ep25v2_b"
+   ]
+  },
+  "E4_yemma9": {
+   "image": "images/ep25b/e4_yemma_crampons.jpg",
+   "prompt": "foot/lignes/E4_yemma9.wav",
+   "steps": 4,
+   "desc": "An Algerian mother with a green headscarf and glasses talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing.",
+   "also": [
+    "ep25v2",
+    "ep25v2_a",
+    "ep25v2_b"
+   ]
+  },
+  "E4_yemma10": {
+   "image": "images/ep25b/e4_yemma_crampons.jpg",
+   "prompt": "foot/lignes/E4_yemma10.wav",
+   "steps": 4,
+   "desc": "An Algerian mother with a green headscarf and glasses talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing.",
+   "also": [
+    "ep25v2",
+    "ep25v2_a",
+    "ep25v2_b"
+   ]
+  },
+  "E4_yemma11": {
+   "image": "images/ep25b/e4_yemma_crampons.jpg",
+   "prompt": "foot/lignes/E4_yemma11.wav",
+   "steps": 4,
+   "desc": "An Algerian mother with a green headscarf and glasses talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing.",
+   "also": [
+    "ep25v2",
+    "ep25v2_a",
+    "ep25v2_b"
+   ]
+  },
+  "E3_ibou2": {
+   "image": "images/ep25/e3_ibou.jpg",
+   "prompt": "foot/lignes/E3_ibou2.wav",
+   "steps": 4,
+   "desc": "A young defender with blond hair and a black headband talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing.",
+   "also": [
+    "ep25v2",
+    "ep25v2_a",
+    "ep25v2_b"
+   ]
+  },
+  "E3_nassim2": {
+   "image": "images/ep25/e3_nassim.jpg",
+   "prompt": "foot/lignes/E3_nassim2.wav",
+   "steps": 4,
+   "desc": "A slick young man with black hair and a moustache talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing.",
+   "also": [
+    "ep25v2",
+    "ep25v2_a",
+    "ep25v2_b"
+   ]
+  },
+  "B3_pousse": {
+   "image": "images/ep25/e3_pousse.jpg",
+   "mode": "i2v",
+   "frames": 49,
+   "steps": 4,
+   "desc": "The football players push the broken-down white minibus up the road with all their strength, straining and leaning forward; the minibus slowly rolls forward. Nobody enters or leaves the frame. Static shot, the framing stays exactly the same. Lively motion at normal speed, not slow motion. Keep exactly the look of the image.",
+   "prompt": "",
+   "also": [
+    "ep25v2",
+    "ep25v2_a",
+    "ep25v2_b"
+   ]
+  },
+  "E5_said3": {
+   "image": "images/ep25/e5_said.jpg",
+   "prompt": "foot/lignes/E5_said3.wav",
+   "steps": 4,
+   "desc": "An old Algerian man with a white beard and white cap laughs and talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing.",
+   "also": [
+    "ep25v2",
+    "ep25v2_a",
+    "ep25v2_b"
+   ]
+  }
+ }
+}
