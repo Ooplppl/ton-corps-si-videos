@@ -13,9 +13,7 @@ textes encodés 483
 server up 522
 E3_toni voix 3.26 s -> fenêtre 81
 ===== comfy.txt
-encoding frames:  71%|███████▏  | 15/21 [00:01<00:00,  8.38it/s][A
-
-WanVAE encoding frames:  76%|███████▌  | 16/21 [00:01<00:00,  8.26it/s][A
+ encoding frames:  76%|███████▌  | 16/21 [00:01<00:00,  8.26it/s][A
 
 WanVAE encoding frames:  81%|████████  | 17/21 [00:01<00:00,  8.14it/s][A
 
@@ -170,3 +168,4 @@ Sampling audio indices 0-81:   0%|          | 0/4 [00:00<?, ?it/s]
                                                                   
 
 Sampling audio indices 0-81:   0%|          | 0/4 [00:00<?, ?it/s]
+Sampling audio indices 0-81:  25%|██▌       | 1/4 [01:16<03:49, 76.55s/it]
