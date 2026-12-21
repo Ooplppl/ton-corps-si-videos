@@ -8,7 +8,7 @@ def git(*a): return subprocess.run(['git', *a], capture_output=True, text=True)
 V = json.load(open(f'prompts/{Q}.json'))['videos']; os.makedirs(f'videos/{Q}', exist_ok=True)
 jobs = []
 for n, v in V.items():
-    if os.path.exists(v['image']) and not os.path.exists(f'videos/{Q}/{n}.mp4'):
+    if os.path.exists(v['image']) and not any(os.path.exists(f'videos/{d}/{n}.mp4') for d in [Q] + v.get('also', [])):
         jobs.append({'url': 'https://raw.githubusercontent.com/Ooplppl/ton-corps-si-videos/main/' + v['image'], 'prompt': v.get('prompt', ''), 'out': n,
                      **{k: v[k] for k in ('desc', 'swap', 'steps', 'mode', 'last', 'frames') if k in v}})
 print(len(jobs), 'clips à faire :', ', '.join(j['out'] for j in jobs), flush=True)
@@ -21,7 +21,7 @@ def push():
     os.makedirs('logs', exist_ok=True); txt = ''
     for lf in ('log.txt', 'comfy.txt'):
         if os.path.exists(f'{KW}/{lf}'): txt += f'===== {lf}\n' + open(f'{KW}/{lf}', errors='ignore').read()[-6000:]
-    open('logs/colab.txt', 'w').write(txt); git('add', 'logs/colab.txt')
+    open(f'logs/colab_{Q}.txt', 'w').write(txt); git('add', f'logs/colab_{Q}.txt')
     if not new:
         if git('commit', '-qm', 'colab : journal').returncode == 0: git('pull', '-q', '--rebase', '-X', 'theirs'); git('push', '-q')
         return

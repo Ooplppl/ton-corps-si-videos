@@ -73,7 +73,8 @@ if COLAB:
         wait(api('/prompt', {'prompt': P0})['prompt_id'])
     L('textes encodés', int(time.time() - t0))
     srv.kill(); subprocess.run('pkill -f "main.py --listen"', shell=True); time.sleep(5); srv = start()   # 21/12 : sans --cache-none le modèle était rechargé en double -> OOM au 2e clip ; repart à vide : toute la RAM pour le gros modèle
-for j in JOBS:
+def run_job(j):
+    global srv
     t = time.time()
     VW, VH = int(j.get('w', 384 if COLAB else 448)), int(j.get('h', 672 if COLAB else 784))   # Colab : 384x672 (~40 % plus rapide), agrandi au montage   # 21/12 : 448x784 (~20 % plus rapide, comme Ton Corps Si)
     try:
@@ -134,9 +135,14 @@ for j in JOBS:
                 break
         outs = sorted(glob.glob(f'{C}/output/{j["out"]}*.mp4'), key=os.path.getmtime)
         outs = [o for o in outs if not o.endswith('-audio.mp4')] or outs
-        if outs: shutil.copy(outs[-1], f"{W}/{j['out']}.mp4"); L('ok', j['out'], int(time.time() - t), 's')
-        else: L('echec', j['out'], int(time.time() - t), 's')
+        if outs: shutil.copy(outs[-1], f"{W}/{j['out']}.mp4"); L('ok', j['out'], int(time.time() - t), 's'); return True
+        L('echec', j['out'], int(time.time() - t), 's')
     except Exception:
         L('echec', j['out'], traceback.format_exc()[-1500:])
+    return False
+for j in JOBS:
+    if not run_job(j):   # 21/12 : un plantage (OOM) ne doit plus faire échouer tous les clips suivants
+        L('redémarrage de ComfyUI puis 2e essai', j['out'])
+        srv.kill(); subprocess.run('pkill -f "main.py --listen"', shell=True); time.sleep(5); srv = start(); run_job(j)
 L('--- comfy ---'); L(open(f'{W}/comfy.txt', errors='ignore').read()[-5000:])
 L('fini', int(time.time() - t0), 's')
