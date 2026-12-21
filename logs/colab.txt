@@ -1,169 +1,70 @@
 ===== log.txt
-$ git clone -q --depth 1 https://github.com/comfyanonymous/ComfyUI /content/tmp/ComfyUI
-$ git clone -q --depth 1 https://github.com/kijai/ComfyUI-WanVideoWrapper /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper
-$ git clone -q --depth 1 https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite /content/tmp/ComfyUI/custom_nodes/ComfyUI-VideoHelperSuite
-$ /usr/bin/python3 -m pip install -q -r /tmp/req.txt
-$ /usr/bin/python3 -m pip install -q torchsde "transformers>=4.49,<5" "diffusers>=0.33,<0.36" "huggingface_hub>=0.34,<1"
-$ /usr/bin/python3 -c "import transformers,diffusers,huggingface_hub as h;print(transformers.__version__,diffusers.__version__,h.__version__);from diffusers import AutoencoderKL"
-deps ok 94
-models ok 237
-$ df -h /content/tmp | tail -1
-server up 273
-textes encodés 573
-server up 612
-E3_kylian1 voix 4.4 s -> fenêtre 81
+.7773e-01,  ..., -2.2595e-01,\n          -1.1871e-01,  5.0812e-02],\n         [-1.2134e-01, -6.9458e-02,  9.7351e-02,  ..., -2.7832e-01,\n          -1.1676e-01,  1.5125e-01],\n         [-2.4353e-01, -1.3171e-01,  1.3025e-01,  ..., -2.8589e-01,\n           1.0565e-01,  2.3254e-01],\n         ...,\n         [-6.1523e-02, -1.1163e-01,  4.4022e-03,  ..., -5.6671e-02,\n          -5.5634e-02,  1.7896e-01],\n         [-1.3147e-01, -8.7219e-02,  1.9470e-02,  ..., -2.4933e-02,\n          -2.3590e-02,  3.0444e-01],\n         [-2.4128e-03, -2.9587e-02, -3.4790e-02,  ..., -4.8340e-02,\n          -1.8616e-01,  1.9302e-02]],\n\n        ...,\n\n        [[-9.7595e-02, -2.7466e-02, -1.1292e-01,  ..., -1.3818e-01,\n          -1.2091e-01, -2.0504e-04],\n         [-1.1279e-01,  3.0899e-02,  1.1914e-01,  ..., -2.7832e-01,\n           1.0126e-01,  8.5327e-02],\n         [-2.6538e-01,  9.6619e-02,  1.0889e-01,  ..., -9.5459e-02,\n           1.5540e-01,  3.1543e-01],\n         ...,\n         [-6.0638e-02, -8.7830e-02,  9.1629e-03,  ..., -5.5878e-02,\n          -7.4036e-02,  2.0874e-01],\n         [-1.2122e-01, -8.0750e-02,  1.7731e-02,  ..., -2.4170e-02,\n          -2.3788e-02,  2.8369e-01],\n         [-3.0575e-03, -2.4704e-02, -3.4149e-02,  ..., -5.0934e-02,\n          -1.8945e-01,  1.6235e-02]],\n\n        [[-9.5398e-02,  1.0883e-01,  6.1127e-02,  ..., -2.9083e-02,\n          -8.1970e-02,  7.2327e-02],\n         [-2.3389e-01,  1.7371e-01,  4.3549e-02,  ...,  3.1555e-02,\n           2.2461e-01,  3.9154e-02],\n         [-1.3135e-01,  1.6638e-01,  9.1614e-02,  ..., -1.3504e-02,\n           3.0371e-01,  5.1971e-02],\n         ...,\n         [-4.7211e-02, -7.1655e-02,  4.2801e-03,  ..., -5.3925e-02,\n          -4.8065e-02,  2.0764e-01],\n         [-1.2805e-01, -8.5022e-02,  1.7380e-02,  ..., -2.3895e-02,\n          -2.6016e-02,  2.9980e-01],\n         [-1.2817e-03, -2.9434e-02, -3.5461e-02,  ..., -4.8279e-02,\n          -1.9006e-01,  1.9974e-02]],\n\n        [[-3.6835e-02, -1.5674e-01,  4.7607e-02,  ...,  1.1826e-02,\n          -6.4331e-02,  1.4008e-02],\n         [-2.6871e-02, -3.0411e-02,  1.2451e-01,  ..., -1.3672e-01,\n           8.0872e-02,  1.5405e-01],\n         [-1.7688e-01, -8.8577e-03, -5.5817e-02,  ..., -1.4946e-02,\n           1.7676e-01,  1.8555e-01],\n         ...,\n         [-5.7587e-02, -8.1604e-02,  1.9409e-02,  ..., -5.5969e-02,\n          -6.4209e-02,  2.0264e-01],\n         [-1.4624e-01, -9.4482e-02,  1.4259e-02,  ..., -2.7420e-02,\n          -3.1525e-02,  3.3789e-01],\n         [-3.9005e-03, -4.1016e-02, -3.1616e-02,  ..., -4.7882e-02,\n          -1.9629e-01,  2.6978e-02]]], dtype=torch.float16)], 'audio_scale': 1.0, 'audio_cfg_scale': 1.0, 'ref_target_masks': None}"], "rope_function": ["comfy"]}, "current_outputs": ["9", "2", "3", "14", "5", "15", "7", "11", "6", "1", "12", "16", "13", "8", "4", "10"], "timestamp": 1797818256031}]]
+echec E3_coach2 30 s
+E3_coach3 voix 1.8 s -> fenêtre 49
+ERREUR 4399e-02, -4.0802e-02,  ..., -1.0933e-02,\n          -1.6235e-01,  6.3477e-02]],\n\n        [[-1.0254e-01, -1.3542e-02,  1.6922e-02,  ..., -1.8799e-01,\n          -1.1072e-01, -4.8431e-02],\n         [-3.5522e-02, -2.7405e-02, -2.4979e-02,  ..., -2.3352e-01,\n          -1.0834e-01, -8.4839e-03],\n         [ 3.5548e-04, -1.2097e-01, -9.6497e-02,  ..., -1.1224e-01,\n          -1.2451e-01, -5.5054e-02],\n         ...,\n         [-7.4280e-02, -9.2102e-02,  2.2217e-02,  ..., -9.0576e-02,\n          -6.6452e-03,  1.0730e-01],\n         [-2.3584e-01, -1.3867e-01,  3.2196e-02,  ..., -5.4810e-02,\n          -4.5197e-02,  4.6313e-01],\n         [-2.3148e-02, -3.2196e-02, -3.7201e-02,  ..., -1.1192e-02,\n          -1.6040e-01,  6.4514e-02]],\n\n        ...,\n\n        [[ 1.0811e-02,  2.8589e-01,  4.3091e-02,  ...,  2.4829e-01,\n          -8.4656e-02, -8.8318e-02],\n         [-1.0815e-01,  6.9092e-01,  1.3806e-01,  ...,  1.1334e-01,\n          -1.8967e-02,  4.6814e-02],\n         [-1.6992e-01,  9.6143e-01,  1.4966e-01,  ..., -8.1873e-04,\n           4.4092e-01,  2.2375e-01],\n         ...,\n         [-3.6041e-02, -2.4567e-02, -1.1871e-02,  ..., -5.5145e-02,\n          -2.6291e-02,  1.8066e-01],\n         [-1.8530e-01, -1.1078e-01,  1.6327e-02,  ..., -3.3997e-02,\n          -3.3020e-02,  3.7744e-01],\n         [-1.5358e-02, -1.4412e-02, -4.8920e-02,  ...,  7.1669e-04,\n          -1.5674e-01,  5.7709e-02]],\n\n        [[-2.1033e-01,  3.6426e-01,  1.2891e-01,  ...,  1.4709e-01,\n          -2.6025e-01,  4.6631e-02],\n         [-2.3608e-01,  7.4463e-01,  9.4360e-02,  ...,  3.6865e-02,\n          -2.1216e-01,  3.7476e-01],\n         [-2.2717e-01,  1.0186e+00,  1.2549e-01,  ..., -1.6992e-01,\n           9.1797e-02,  5.1074e-01],\n         ...,\n         [-7.2998e-02, -2.2217e-02,  1.2770e-03,  ..., -5.2948e-02,\n          -7.2205e-02,  1.9373e-01],\n         [-1.7383e-01, -9.8145e-02,  1.6418e-02,  ..., -3.8177e-02,\n          -3.1403e-02,  3.4595e-01],\n         [-1.9302e-02,  2.1324e-03, -4.8248e-02,  ..., -2.0695e-03,\n          -1.6455e-01,  5.1758e-02]],\n\n        [[-1.2512e-01, -2.0483e-01,  7.0557e-02,  ..., -4.5715e-02,\n          -1.4929e-01, -6.9008e-03],\n         [-1.0736e-01,  4.2305e-03,  4.9225e-02,  ..., -4.6356e-02,\n          -3.0460e-03,  3.0957e-01],\n         [-1.9373e-01,  7.8125e-02, -1.5434e-02,  ..., -1.5454e-01,\n           8.9905e-02,  3.7402e-01],\n         ...,\n         [-6.8542e-02, -9.0454e-02,  1.9196e-02,  ..., -4.8035e-02,\n          -9.4177e-02,  1.9189e-01],\n         [-1.8311e-01, -1.1334e-01,  1.3359e-02,  ..., -4.6844e-02,\n          -3.5858e-02,  3.7231e-01],\n         [-1.8631e-02, -1.3344e-02, -4.3243e-02,  ..., -6.3095e-03,\n          -1.6870e-01,  5.6824e-02]]], dtype=torch.float16)], 'audio_scale': 1.0, 'audio_cfg_scale': 1.0, 'ref_target_masks': None}"], "rope_function": ["comfy"]}, "current_outputs": ["9", "2", "3", "14", "5", "15", "7", "11", "6", "1", "12", "16", "13", "8", "4", "10"], "timestamp": 1797818286557}]]
+echec E3_coach3 30 s
+E3_coach4 voix 1.52 s -> fenêtre 41
 ===== comfy.txt
 ng frames:  95%|█████████▌| 20/21 [00:02<00:00,  7.19it/s][A
 
-WanVAE encoding frames: 100%|██████████| 21/21 [00:02<00:00,  7.19it/s][A
-WanVAE encoding frames: 100%|██████████| 21/21 [00:02<00:00,  8.18it/s]
-
-VAE encoding:  67%|██████▋   | 6/9 [00:17<00:08,  2.86s/it]
-
-WanVAE encoding frames:   0%|          | 0/21 [00:00<?, ?it/s][A
-
-WanVAE encoding frames:  19%|█▉        | 4/21 [00:00<00:00, 23.06it/s][A
-
-WanVAE encoding frames:  33%|███▎      | 7/21 [00:00<00:01, 10.63it/s][A
-
-WanVAE encoding frames:  43%|████▎     | 9/21 [00:00<00:01,  9.14it/s][A
-
-WanVAE encoding frames:  52%|█████▏    | 11/21 [00:01<00:01,  8.35it/s][A
-
-WanVAE encoding frames:  57%|█████▋    | 12/21 [00:01<00:01,  8.11it/s][A
-
-WanVAE encoding frames:  62%|██████▏   | 13/21 [00:01<00:01,  7.89it/s][A
-
-WanVAE encoding frames:  67%|██████▋   | 14/21 [00:01<00:00,  7.68it/s][A
-
-WanVAE encoding frames:  71%|███████▏  | 15/21 [00:01<00:00,  7.53it/s][A
-
-WanVAE encoding frames:  76%|███████▌  | 16/21 [00:01<00:00,  7.41it/s][A
-
-WanVAE encoding frames:  81%|████████  | 17/21 [00:02<00:00,  7.32it/s][A
-
-WanVAE encoding frames:  86%|████████▌ | 18/21 [00:02<00:00,  7.23it/s][A
-
-WanVAE encoding frames:  90%|█████████ | 19/21 [00:02<00:00,  7.22it/s][A
-
-WanVAE encoding frames:  95%|█████████▌| 20/21 [00:02<00:00,  7.20it/s][A
-
-WanVAE encoding frames: 100%|██████████| 21/21 [00:02<00:00,  7.17it/s][A
-WanVAE encoding frames: 100%|██████████| 21/21 [00:02<00:00,  8.18it/s]
-
-VAE encoding:  78%|███████▊  | 7/9 [00:20<00:05,  2.86s/it]
-
-WanVAE encoding frames:   0%|          | 0/21 [00:00<?, ?it/s][A
-
-WanVAE encoding frames:  19%|█▉        | 4/21 [00:00<00:00, 23.11it/s][A
-
-WanVAE encoding frames:  33%|███▎      | 7/21 [00:00<00:01, 10.76it/s][A
-
-WanVAE encoding frames:  43%|████▎     | 9/21 [00:00<00:01,  9.22it/s][A
-
-WanVAE encoding frames:  52%|█████▏    | 11/21 [00:01<00:01,  8.42it/s][A
-
-WanVAE encoding frames:  57%|█████▋    | 12/21 [00:01<00:01,  8.12it/s][A
-
-WanVAE encoding frames:  62%|██████▏   | 13/21 [00:01<00:01,  7.94it/s][A
-
-WanVAE encoding frames:  67%|██████▋   | 14/21 [00:01<00:00,  7.72it/s][A
-
-WanVAE encoding frames:  71%|███████▏  | 15/21 [00:01<00:00,  7.53it/s][A
-
-WanVAE encoding frames:  76%|███████▌  | 16/21 [00:01<00:00,  7.40it/s][A
-
-WanVAE encoding frames:  81%|████████  | 17/21 [00:01<00:00,  7.30it/s][A
-
-WanVAE encoding frames:  86%|████████▌ | 18/21 [00:02<00:00,  7.28it/s][A
-
-WanVAE encoding frames:  90%|█████████ | 19/21 [00:02<00:00,  7.23it/s][A
-
-WanVAE encoding frames:  95%|█████████▌| 20/21 [00:02<00:00,  7.18it/s][A
-
-WanVAE encoding frames: 100%|██████████| 21/21 [00:02<00:00,  7.16it/s][A
-WanVAE encoding frames: 100%|██████████| 21/21 [00:02<00:00,  8.20it/s]
-
-VAE encoding:  89%|████████▉ | 8/9 [00:22<00:02,  2.86s/it]
-
-WanVAE encoding frames:   0%|          | 0/21 [00:00<?, ?it/s][A
-
-WanVAE encoding frames:  19%|█▉        | 4/21 [00:00<00:00, 23.12it/s][A
-
-WanVAE encoding frames:  33%|███▎      | 7/21 [00:00<00:01, 10.60it/s][A
-
-WanVAE encoding frames:  43%|████▎     | 9/21 [00:00<00:01,  9.23it/s][A
-
-WanVAE encoding frames:  52%|█████▏    | 11/21 [00:01<00:01,  8.42it/s][A
-
-WanVAE encoding frames:  57%|█████▋    | 12/21 [00:01<00:01,  8.13it/s][A
-
-WanVAE encoding frames:  62%|██████▏   | 13/21 [00:01<00:01,  7.87it/s][A
-
-WanVAE encoding frames:  67%|██████▋   | 14/21 [00:01<00:00,  7.67it/s][A
-
-WanVAE encoding frames:  71%|███████▏  | 15/21 [00:01<00:00,  7.51it/s][A
-
-WanVAE encoding frames:  76%|███████▌  | 16/21 [00:01<00:00,  7.39it/s][A
-
-WanVAE encoding frames:  81%|████████  | 17/21 [00:02<00:00,  7.30it/s][A
-
-WanVAE encoding frames:  86%|████████▌ | 18/21 [00:02<00:00,  7.23it/s][A
-
-WanVAE encoding frames:  90%|█████████ | 19/21 [00:02<00:00,  7.20it/s][A
-
-WanVAE encoding frames:  95%|█████████▌| 20/21 [00:02<00:00,  7.17it/s][A
-
-WanVAE encoding frames: 100%|██████████| 21/21 [00:02<00:00,  7.12it/s][A
-WanVAE encoding frames: 100%|██████████| 21/21 [00:02<00:00,  8.17it/s]
-
-VAE encoding: 100%|██████████| 9/9 [00:25<00:00,  2.87s/it]
-VAE encoding: 100%|██████████| 9/9 [00:25<00:00,  2.87s/it]
-
-VAE encoding:   0%|          | 0/9 [00:00<?, ?it/s]
-
-WanVAE encoding frames:   0%|          | 0/3 [00:00<?, ?it/s][A
-WanVAE encoding frames: 100%|██████████| 3/3 [00:00<00:00, 68.24it/s]
-
-VAE encoding:  11%|█         | 1/9 [00:00<00:02,  3.07it/s]
-
-WanVAE encoding frames:   0%|          | 0/3 [00:00<?, ?it/s][A
-WanVAE encoding frames: 100%|██████████| 3/3 [00:00<00:00, 72.92it/s]
-
-VAE encoding:  22%|██▏       | 2/9 [00:00<00:02,  3.05it/s]
-
-WanVAE encoding frames:   0%|          | 0/3 [00:00<?, ?it/s][A
-WanVAE encoding frames: 100%|██████████| 3/3 [00:00<00:00, 72.63it/s]
-
-VAE encoding:  33%|███▎      | 3/9 [00:00<00:01,  3.03it/s]
-
-WanVAE encoding frames:   0%|          | 0/3 [00:00<?, ?it/s][A
-WanVAE encoding frames: 100%|██████████| 3/3 [00:00<00:00, 71.44it/s]
-
-VAE encoding:  44%|████▍     | 4/9 [00:01<00:01,  3.03it/s]
-
-WanVAE encoding frames:   0%|          | 0/3 [00:00<?, ?it/s][A
-WanVAE encoding frames: 100%|██████████| 3/3 [00:00<00:00, 73.24it/s]
-
-VAE encoding:  56%|█████▌    | 5/9 [00:01<00:01,  3.04it/s]
-
-WanVAE encoding frames:   0%|          | 0/3 [00:00<?, ?it/s][A
-WanVAE encoding frames: 100%|██████████| 3/3 [00:00<00:00, 71.12it/s]
-
-VAE encoding:  67%|██████▋   | 6/9 [00:01<00:00,  3.03it/s]
-
-WanVAE encoding frames:   0%|          | 0/3 [00:00<?, ?it/s][A
-WanVAE encoding frames: 100%|██████████| 3/3 [00:00<00:00, 71.62it/s]
-
-VAE encoding:  78%|███████▊  | 7/9 [00:02<00:00,  3.02it/s]
-
-WanVAE encoding frames:   0%|          | 0/3 [00:00<?, ?it/s][A
-WanVAE encoding frames: 100%|██████████| 3/3 [00:00<00:00, 74.97it/s]
-
-VAE encoding:  89%|████████▉ | 8/9 [00:02<00:00,  3.04it/s]
-
-WanVAE encoding frames:   0%|          | 0/3 [00:00<?, ?it/s][A
-WanVAE encoding frames: 100%|██████████| 3/3 [00:00<00:00, 69.97it/s]
-
-VAE encoding: 100%|██████████| 9/9 [00:02<00:00,  3.02it/s]
-VAE encoding: 100%|██████████| 9/9 [00:02<00:00,  3.03it/s]
+[32m[INFO][0m Memory summary:
+|===========================================================================|
+|                  PyTorch CUDA memory summary, device ID 0                 |
+|---------------------------------------------------------------------------|
+|            CUDA OOMs: 0            |        cudaMalloc retries: 0         |
+|===========================================================================|
+|        Metric         | Cur Usage  | Peak Usage | Tot Alloc  | Tot Freed  |
+|---------------------------------------------------------------------------|
+| Allocated memory      |  14728 MiB |  14728 MiB |      0 B   |      0 B   |
+|       from large pool |      0 MiB |      0 MiB |      0 B   |      0 B   |
+|       from small pool |      0 MiB |      0 MiB |      0 B   |      0 B   |
+|---------------------------------------------------------------------------|
+| Active memory         |  14728 MiB |  14728 MiB |      0 B   |      0 B   |
+|       from large pool |      0 MiB |      0 MiB |      0 B   |      0 B   |
+|       from small pool |      0 MiB |      0 MiB |      0 B   |      0 B   |
+|---------------------------------------------------------------------------|
+| Requested memory      |      0 B   |      0 B   |      0 B   |      0 B   |
+|       from large pool |      0 B   |      0 B   |      0 B   |      0 B   |
+|       from small pool |      0 B   |      0 B   |      0 B   |      0 B   |
+|---------------------------------------------------------------------------|
+| GPU reserved memory   |  14752 MiB |  14752 MiB |      0 B   |      0 B   |
+|       from large pool |      0 MiB |      0 MiB |      0 B   |      0 B   |
+|       from small pool |      0 MiB |      0 MiB |      0 B   |      0 B   |
+|---------------------------------------------------------------------------|
+| Non-releasable memory |      0 B   |      0 B   |      0 B   |      0 B   |
+|       from large pool |      0 B   |      0 B   |      0 B   |      0 B   |
+|       from small pool |      0 B   |      0 B   |      0 B   |      0 B   |
+|---------------------------------------------------------------------------|
+| Allocations           |       0    |       0    |       0    |       0    |
+|       from large pool |       0    |       0    |       0    |       0    |
+|       from small pool |       0    |       0    |       0    |       0    |
+|---------------------------------------------------------------------------|
+| Active allocs         |       0    |       0    |       0    |       0    |
+|       from large pool |       0    |       0    |       0    |       0    |
+|       from small pool |       0    |       0    |       0    |       0    |
+|---------------------------------------------------------------------------|
+| GPU reserved segments |       0    |       0    |       0    |       0    |
+|       from large pool |       0    |       0    |       0    |       0    |
+|       from small pool |       0    |       0    |       0    |       0    |
+|---------------------------------------------------------------------------|
+| Non-releasable allocs |       0    |       0    |       0    |       0    |
+|       from large pool |       0    |       0    |       0    |       0    |
+|       from small pool |       0    |       0    |       0    |       0    |
+|---------------------------------------------------------------------------|
+| Oversize allocations  |       0    |       0    |       0    |       0    |
+|---------------------------------------------------------------------------|
+| Oversize GPU segments |       0    |       0    |       0    |       0    |
+|===========================================================================|
+
+[1m[31m[ERROR][0m Got an OOM, unloading all loaded models.
+[32m[INFO][0m [32mPrompt executed in 27.54 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m [MultiTalk] --- Raw speaker lengths (samples) ---
+[32m[INFO][0m   speaker 1: 24320 samples (shape: torch.Size([1, 1, 24320]))
+[32m[INFO][0m [MultiTalk] Audio duration (38 frames) is shorter than requested (400 frames). Using 38 frames.
+[32m[INFO][0m [MultiTalk] total raw duration = 1.520s
+[32m[INFO][0m [MultiTalk] multi_audio_type=para | final waveform shape=torch.Size([1, 1, 24320]) | length=24320 samples | seconds=1.520s (expected max of raw)
+[32m[INFO][0m Loading prompt embeds from cache: /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper/text_embed_cache/4b93e4e2cec68ac244fb0fc85c76472f0717b28f42b6bdc7089ab61c510b184d.pt
+[32m[INFO][0m Loading prompt embeds from cache: /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper/text_embed_cache/0d70e39723cbc8b9268dba6a5f3265afe5623a9f7348dc87e93a7c8a4299b29e.pt
+[32m[INFO][0m Using GGUF to load and assign model weights to device...
