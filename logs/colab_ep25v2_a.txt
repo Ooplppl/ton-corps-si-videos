@@ -21,9 +21,7 @@ E3_kylian3 voix 2.7 s -> fenêtre 69
 ok E3_kylian3 361 s
 E2_coach2 voix 2.3 s -> fenêtre 61
 ===== comfy.txt
-00<00:00,  9.36it/s][A
-
-WanVAE encoding frames:  69%|██████▉   | 11/16 [00:01<00:00,  8.63it/s][A
+:01<00:00,  8.63it/s][A
 
 WanVAE encoding frames:  75%|███████▌  | 12/16 [00:01<00:00,  8.39it/s][A
 
@@ -178,3 +176,4 @@ Sampling audio indices 0-61:   0%|          | 0/4 [00:00<?, ?it/s]
 
 Sampling audio indices 0-61:   0%|          | 0/4 [00:00<?, ?it/s]
 Sampling audio indices 0-61:  25%|██▌       | 1/4 [00:49<02:27, 49.07s/it]
+Sampling audio indices 0-61:  50%|█████     | 2/4 [01:37<01:37, 48.68s/it]
