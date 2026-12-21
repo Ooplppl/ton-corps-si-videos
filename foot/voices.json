@@ -573,6 +573,25 @@
    "lignes": [
     "Au bled, on part l'avant-veille."
    ]
+  },
+  {
+   "name": "s4b_said",
+   "voice": "Algenib",
+   "style": "Say it slowly in a raspy old voice with a sly little laugh, like a 65-year-old Algerian man with an Arabic accent. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Toi ? Un makrout.\nSans miel.",
+   "lignes": [
+    "Toi ? Un makrout.",
+    "Sans miel."
+   ]
+  },
+  {
+   "name": "s4b_coach",
+   "voice": "Orus",
+   "style": "Say it at a natural conversational pace, lively and human, in a deep and firm voice, deadpan and dry like a serious Algerian football coach with a North African Arabic accent. Not slow, not robotic. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Tonton Saïd a faim.",
+   "lignes": [
+    "Tonton Saïd a faim."
+   ]
   }
  ],
  "regle": "Pas de wallah ni de jurons à répétition dans les dialogues."
