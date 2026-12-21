@@ -15,9 +15,7 @@ E2_toni voix 2.9 s -> fenêtre 77
 ok E2_toni 430 s
 E2_ibou voix 2.5 s -> fenêtre 65
 ===== comfy.txt
-:01<00:00,  7.73it/s][A
-
-WanVAE encoding frames: 100%|██████████| 17/17 [00:01<00:00,  7.61it/s][A
+0:01<00:00,  7.61it/s][A
 WanVAE encoding frames: 100%|██████████| 17/17 [00:01<00:00,  8.83it/s]
 
 VAE encoding:  56%|█████▌    | 5/9 [00:11<00:08,  2.21s/it]
@@ -171,3 +169,4 @@ Sampling audio indices 0-65:   0%|          | 0/4 [00:00<?, ?it/s]
 Sampling audio indices 0-65:   0%|          | 0/4 [00:00<?, ?it/s]
 Sampling audio indices 0-65:  25%|██▌       | 1/4 [01:00<03:01, 60.63s/it]
 Sampling audio indices 0-65:  50%|█████     | 2/4 [01:59<01:59, 59.88s/it]
+Sampling audio indices 0-65:  75%|███████▌  | 3/4 [02:58<00:59, 59.33s/it]
