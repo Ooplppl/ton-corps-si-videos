@@ -29,9 +29,7 @@ E3_coach6 voix 1.4 s -> fenêtre 37
 ok E3_coach6 200 s
 E3_coach7 voix 2.24 s -> fenêtre 61
 ===== comfy.txt
-▍     | 4/9 [00:07<00:09,  1.96s/it]
-
-WanVAE encoding frames:   0%|          | 0/16 [00:00<?, ?it/s][A
+  | 0/16 [00:00<?, ?it/s][A
 
 WanVAE encoding frames:  25%|██▌       | 4/16 [00:00<00:00, 24.30it/s][A
 
@@ -185,3 +183,4 @@ Sampling audio indices 0-61:   0%|          | 0/4 [00:00<?, ?it/s]
 Sampling audio indices 0-61:   0%|          | 0/4 [00:00<?, ?it/s]
 Sampling audio indices 0-61:  25%|██▌       | 1/4 [00:46<02:18, 46.17s/it]
 Sampling audio indices 0-61:  50%|█████     | 2/4 [01:33<01:33, 46.68s/it]
+Sampling audio indices 0-61:  75%|███████▌  | 3/4 [02:21<00:47, 47.19s/it]
