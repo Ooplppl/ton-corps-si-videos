@@ -37,43 +37,7 @@ E3_ibou2 voix 3.6 s -> fenêtre 81
 ok E3_ibou2 1041 s
 E3_nassim2 voix 2.24 s -> fenêtre 61
 ===== comfy.txt
-:01<00:00,  7.20it/s][A
-
-WanVAE encoding frames: 100%|██████████| 16/16 [00:01<00:00,  7.10it/s][A
-WanVAE encoding frames: 100%|██████████| 16/16 [00:01<00:00,  8.23it/s]
-
-VAE encoding:  56%|█████▌    | 5/9 [00:11<00:08,  2.23s/it]
-
-WanVAE encoding frames:   0%|          | 0/16 [00:00<?, ?it/s][A
-
-WanVAE encoding frames:  25%|██▌       | 4/16 [00:00<00:00, 21.45it/s][A
-
-WanVAE encoding frames:  44%|████▍     | 7/16 [00:00<00:00, 10.00it/s][A
-
-WanVAE encoding frames:  56%|█████▋    | 9/16 [00:00<00:00,  8.59it/s][A
-
-WanVAE encoding frames:  62%|██████▎   | 10/16 [00:01<00:00,  8.18it/s][A
-
-WanVAE encoding frames:  69%|██████▉   | 11/16 [00:01<00:00,  7.76it/s][A
-
-WanVAE encoding frames:  75%|███████▌  | 12/16 [00:01<00:00,  7.50it/s][A
-
-WanVAE encoding frames:  81%|████████▏ | 13/16 [00:01<00:00,  7.31it/s][A
-
-WanVAE encoding frames:  88%|████████▊ | 14/16 [00:01<00:00,  7.12it/s][A
-
-WanVAE encoding frames:  94%|█████████▍| 15/16 [00:01<00:00,  7.04it/s][A
-
-WanVAE encoding frames: 100%|██████████| 16/16 [00:01<00:00,  6.94it/s][A
-WanVAE encoding frames: 100%|██████████| 16/16 [00:01<00:00,  8.09it/s]
-
-VAE encoding:  67%|██████▋   | 6/9 [00:13<00:06,  2.25s/it]
-
-WanVAE encoding frames:   0%|          | 0/16 [00:00<?, ?it/s][A
-
-WanVAE encoding frames:  25%|██▌       | 4/16 [00:00<00:00, 21.43it/s][A
-
-WanVAE encoding frames:  44%|████▍     | 7/16 [00:00<00:00,  9.89it/s][A
+nVAE encoding frames:  44%|████▍     | 7/16 [00:00<00:00,  9.89it/s][A
 
 WanVAE encoding frames:  56%|█████▋    | 9/16 [00:00<00:00,  8.50it/s][A
 
@@ -193,3 +157,48 @@ Sampling audio indices 0-61:   0%|          | 0/4 [00:00<?, ?it/s]
 Sampling audio indices 0-61:   0%|          | 0/4 [00:00<?, ?it/s]
 Sampling audio indices 0-61:  25%|██▌       | 1/4 [00:58<02:55, 58.50s/it]
 Sampling audio indices 0-61:  50%|█████     | 2/4 [01:55<01:54, 57.47s/it]
+Sampling audio indices 0-61:  75%|███████▌  | 3/4 [02:51<00:56, 56.72s/it]
+Sampling audio indices 0-61: 100%|██████████| 4/4 [03:47<00:00, 56.44s/it]Generated new RoPE frequencies
+
+
+VAE decoding:   0%|          | 0/8 [00:00<?, ?it/s][A
+
+
+WanVAE decoding frames:   0%|          | 0/16 [00:00<?, ?it/s][A[A
+
+
+WanVAE decoding frames:  25%|██▌       | 4/16 [00:00<00:01, 10.39it/s][A[A
+
+
+WanVAE decoding frames:  38%|███▊      | 6/16 [00:01<00:01,  5.35it/s][A[A
+
+
+WanVAE decoding frames:  44%|████▍     | 7/16 [00:01<00:01,  4.64it/s][A[A
+
+
+WanVAE decoding frames:  50%|█████     | 8/16 [00:01<00:01,  4.18it/s][A[A
+
+
+WanVAE decoding frames:  56%|█████▋    | 9/16 [00:01<00:01,  3.87it/s][A[A
+
+
+WanVAE decoding frames:  62%|██████▎   | 10/16 [00:02<00:01,  3.65it/s][A[A
+
+
+WanVAE decoding frames:  69%|██████▉   | 11/16 [00:02<00:01,  3.51it/s][A[A
+
+
+WanVAE decoding frames:  75%|███████▌  | 12/16 [00:02<00:01,  3.41it/s][A[A
+
+
+WanVAE decoding frames:  81%|████████▏ | 13/16 [00:03<00:00,  3.35it/s][A[A
+
+
+WanVAE decoding frames:  88%|████████▊ | 14/16 [00:03<00:00,  3.30it/s][A[A
+
+
+WanVAE decoding frames:  94%|█████████▍| 15/16 [00:03<00:00,  3.27it/s][A[A
+
+
+WanVAE decoding frames: 100%|██████████| 16/16 [00:04<00:00,  3.25it/s][A[A
+WanVAE decoding frames: 100%|██████████| 16/16 [00:04<00:00,  3.86it/s]
