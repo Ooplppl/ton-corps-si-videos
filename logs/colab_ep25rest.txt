@@ -17,9 +17,7 @@ E2_ibou voix 2.5 s -> fenêtre 65
 ok E2_ibou 360 s
 E2_yemma1 voix 3.14 s -> fenêtre 81
 ===== comfy.txt
- encoding frames:  90%|█████████ | 19/21 [00:02<00:00,  7.42it/s][A
-
-WanVAE encoding frames:  95%|█████████▌| 20/21 [00:02<00:00,  7.36it/s][A
+E encoding frames:  95%|█████████▌| 20/21 [00:02<00:00,  7.36it/s][A
 
 WanVAE encoding frames: 100%|██████████| 21/21 [00:02<00:00,  7.32it/s][A
 WanVAE encoding frames: 100%|██████████| 21/21 [00:02<00:00,  8.39it/s]
@@ -173,3 +171,4 @@ Sampling audio indices 0-81:   0%|          | 0/4 [00:00<?, ?it/s]
 
 Sampling audio indices 0-81:   0%|          | 0/4 [00:00<?, ?it/s]
 Sampling audio indices 0-81:  25%|██▌       | 1/4 [01:20<04:00, 80.17s/it]
+Sampling audio indices 0-81:  50%|█████     | 2/4 [02:39<02:39, 79.81s/it]
