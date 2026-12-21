@@ -1,11 +1,12 @@
 # Colab : recale le timbre de chaque réplique sur la voix validée du personnage (Seed-VC), sans changer le texte ni le rythme
 import os, glob, re, subprocess, sys, time
 R = '/content/r'; os.chdir(R)
-if not os.path.exists('/content/seed-vc'):
-    subprocess.run('git clone -q https://github.com/Plachtaa/seed-vc /content/seed-vc', shell=True, check=True)
+if not os.path.exists('/content/vc_ok'):
+    subprocess.run('rm -rf /content/seed-vc; git clone -q https://github.com/Plachtaa/seed-vc /content/seed-vc', shell=True, check=True)
     print('installation des paquets (2-4 min)…', flush=True)
     # 21/12 : pas le requirements.txt (index PyTorch nightly + versions figées = pip bloqué sur Colab)
     subprocess.run('pip install -q librosa descript-audio-codec munch einops hydra-core pydub soundfile accelerate "transformers==4.46.3" huggingface_hub pyyaml python-dotenv', shell=True)
+    open('/content/vc_ok', 'w').write('1')
 print('paquets prêts', flush=True)
 os.makedirs('foot/lignes_vc', exist_ok=True); out = '/content/vc_out'; os.makedirs(out, exist_ok=True)
 todo = [f for f in sorted(glob.glob('foot/lignes/E[2-5]_*.wav')) if not os.path.exists('foot/lignes_vc/' + os.path.basename(f))]
