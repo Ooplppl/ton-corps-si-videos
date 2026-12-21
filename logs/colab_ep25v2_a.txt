@@ -32,88 +32,10 @@ ok E3_coach7 311 s
 E2_ilyes2 voix 1.6 s -> fenêtre 41
 ok E2_ilyes2 221 s
 E2_ilyes3 voix 1.0 s -> fenêtre 29
+ok E2_ilyes3 170 s
+E3_ilyes2 voix 1.85 s -> fenêtre 49
 ===== comfy.txt
-]
-
-
-WanVAE encoding frames:   0%|          | 0/1 [00:00<?, ?it/s][A
-WanVAE encoding frames: 100%|██████████| 1/1 [00:00<00:00, 90.28it/s]
-
-
-WanVAE encoding frames:   0%|          | 0/1 [00:00<?, ?it/s][A
-WanVAE encoding frames: 100%|██████████| 1/1 [00:00<00:00, 89.03it/s]
-
-VAE encoding:  33%|███▎      | 3/9 [00:00<00:00, 24.57it/s]
-
-WanVAE encoding frames:   0%|          | 0/1 [00:00<?, ?it/s][A
-WanVAE encoding frames: 100%|██████████| 1/1 [00:00<00:00, 91.14it/s]
-
-
-WanVAE encoding frames:   0%|          | 0/1 [00:00<?, ?it/s][A
-WanVAE encoding frames: 100%|██████████| 1/1 [00:00<00:00, 74.04it/s]
-
-
-WanVAE encoding frames:   0%|          | 0/1 [00:00<?, ?it/s][A
-WanVAE encoding frames: 100%|██████████| 1/1 [00:00<00:00, 86.33it/s]
-
-VAE encoding:  67%|██████▋   | 6/9 [00:00<00:00, 24.92it/s]
-
-WanVAE encoding frames:   0%|          | 0/1 [00:00<?, ?it/s][A
-WanVAE encoding frames: 100%|██████████| 1/1 [00:00<00:00, 84.15it/s]
-
-
-WanVAE encoding frames:   0%|          | 0/1 [00:00<?, ?it/s][A
-WanVAE encoding frames: 100%|██████████| 1/1 [00:00<00:00, 89.62it/s]
-
-
-WanVAE encoding frames:   0%|          | 0/1 [00:00<?, ?it/s][A
-WanVAE encoding frames: 100%|██████████| 1/1 [00:00<00:00, 86.89it/s]
-
-VAE encoding: 100%|██████████| 9/9 [00:00<00:00, 25.08it/s]
-VAE encoding: 100%|██████████| 9/9 [00:00<00:00, 24.99it/s]
-
-Sampling audio indices 0-29:   0%|          | 0/4 [00:00<?, ?it/s]
-                                                                  
-
-Sampling audio indices 0-29:   0%|          | 0/4 [00:00<?, ?it/s]
-Sampling audio indices 0-29:  25%|██▌       | 1/4 [00:19<00:58, 19.44s/it]
-Sampling audio indices 0-29:  50%|█████     | 2/4 [00:39<00:39, 19.65s/it]
-Sampling audio indices 0-29:  75%|███████▌  | 3/4 [00:59<00:19, 19.85s/it]
-Sampling audio indices 0-29: 100%|██████████| 4/4 [01:19<00:00, 19.97s/it]Generated new RoPE frequencies
-
-
-VAE decoding:   0%|          | 0/8 [00:00<?, ?it/s][A
-
-
-WanVAE decoding frames:   0%|          | 0/8 [00:00<?, ?it/s][A[A
-
-
-WanVAE decoding frames:  50%|█████     | 4/8 [00:00<00:00, 11.93it/s][A[A
-
-
-WanVAE decoding frames:  75%|███████▌  | 6/8 [00:00<00:00,  6.27it/s][A[A
-
-
-WanVAE decoding frames:  88%|████████▊ | 7/8 [00:01<00:00,  5.43it/s][A[A
-
-
-WanVAE decoding frames: 100%|██████████| 8/8 [00:01<00:00,  4.88it/s][A[A
-WanVAE decoding frames: 100%|██████████| 8/8 [00:01<00:00,  5.71it/s]
-
-
-VAE decoding:  12%|█▎        | 1/8 [00:01<00:13,  1.98s/it][A
-
-
-WanVAE decoding frames:   0%|          | 0/8 [00:00<?, ?it/s][A[A
-
-
-WanVAE decoding frames:  50%|█████     | 4/8 [00:00<00:00, 12.58it/s][A[A
-
-
-WanVAE decoding frames:  75%|███████▌  | 6/8 [00:00<00:00,  6.65it/s][A[A
-
-
-WanVAE decoding frames:  88%|████████▊ | 7/8 [00:01<00:00,  5.77it/s][A[A
+ [00:01<00:00,  5.77it/s][A[A
 
 
 WanVAE decoding frames: 100%|██████████| 8/8 [00:01<00:00,  5.19it/s][A[A
@@ -232,3 +154,40 @@ WanVAE decoding frames:  88%|████████▊ | 7/8 [00:00<00:00,  6.
 
 WanVAE decoding frames: 100%|██████████| 8/8 [00:01<00:00,  5.85it/s][A[A
 WanVAE decoding frames: 100%|██████████| 8/8 [00:01<00:00,  6.83it/s]
+
+
+VAE decoding: 100%|██████████| 8/8 [00:14<00:00,  1.76s/it][A
+VAE decoding: 100%|██████████| 8/8 [00:14<00:00,  1.84s/it]
+
+Sampling audio indices 0-29: 100%|██████████| 4/4 [01:34<00:00, 23.63s/it]
+[32m[INFO][0m [Sampling] Max allocated memory: max_memory=9.768 GB
+[32m[INFO][0m [Sampling] Max reserved memory: max_reserved=10.375 GB
+[32m[INFO][0m [32mPrompt executed in 163.90 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m [MultiTalk] --- Raw speaker lengths (samples) ---
+[32m[INFO][0m   speaker 1: 29600 samples (shape: torch.Size([1, 1, 29600]))
+[32m[INFO][0m [MultiTalk] Audio duration (46 frames) is shorter than requested (400 frames). Using 46 frames.
+[32m[INFO][0m [MultiTalk] total raw duration = 1.850s
+[32m[INFO][0m [MultiTalk] multi_audio_type=para | final waveform shape=torch.Size([1, 1, 29600]) | length=29600 samples | seconds=1.850s (expected max of raw)
+[32m[INFO][0m Loading prompt embeds from cache: /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper/text_embed_cache/f6597709d547bc7788a091cece21fc2dc49378dc5f597ffd345c5d18183c9ab5.pt
+[32m[INFO][0m Loading prompt embeds from cache: /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper/text_embed_cache/0d70e39723cbc8b9268dba6a5f3265afe5623a9f7348dc87e93a7c8a4299b29e.pt
+[32m[INFO][0m Model storage policy: fast_disk=False paths=['/content/tmp/hf/split_files/clip_vision/clip_vision_h.safetensors']
+[32m[INFO][0m Requested to load CLIPVisionModelProjection
+[32m[INFO][0m Model CLIPVisionModelProjection prepared for dynamic VRAM loading. 1205MB Staged. 0 patches attached. Force pre-loaded 132 weights: 330 KB.
+[32m[INFO][0m Clip embeds shape: torch.Size([1, 257, 1280]), dtype: torch.float32
+[32m[INFO][0m Combined clip embeds shape: torch.Size([1, 257, 1280])
+[32m[INFO][0m CUDA Compute Capability: 7.5
+[32m[INFO][0m Detected model in_channels: 36
+[32m[INFO][0m Model cross attention type: i2v, num_heads: 40, num_layers: 40
+[32m[INFO][0m Model variant detected: i2v_480
+[32m[INFO][0m InfiniteTalk detected, patching model...
+[32m[INFO][0m Loading LoRA: lightx2v_I2V_14B_480p_cfg_step_distill_rank64_bf16 with strength: 1.0
+[32m[INFO][0m Using GGUF to load and assign model weights to device...
+
+Loading transformer parameters to cuda:0:   0%|          | 0/1633 [00:00<?, ?it/s]
+Loading transformer parameters to cuda:0:  83%|████████▎ | 1350/1633 [00:00<00:00, 13499.56it/s]
+Loading transformer parameters to cuda:0: 100%|██████████| 1633/1633 [00:00<00:00, 13159.61it/s]
+[32m[INFO][0m -------------------------
+[32m[INFO][0m Transformer weights loaded:
+[32m[INFO][0m Device: cuda:0   | Memory: 6,359,551.09 MB
+[32m[INFO][0m Device: cpu      | Memory: 1,786,965.90 MB
