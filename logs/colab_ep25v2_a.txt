@@ -25,11 +25,7 @@ E2_coach3 voix 1.75 s -> fenêtre 45
 ok E2_coach3 231 s
 E3_coach5 voix 1.32 s -> fenêtre 37
 ===== comfy.txt
------------------------
-[32m[INFO][0m Multitalk audio features shapes (per speaker): [(33, 12, 768)]
-[32m[INFO][0m Rope function: comfy
-[32m[INFO][0m Multitalk mode: infinitetalk
-[32m[INFO][0m Sampling 33 frames in 1 windows, at 384x672 with 4 steps
+windows, at 384x672 with 4 steps
 
 VAE encoding:   0%|          | 0/9 [00:00<?, ?it/s]
 
@@ -181,3 +177,6 @@ Sampling audio indices 0-37:   0%|          | 0/4 [00:00<?, ?it/s]
                                                                   
 
 Sampling audio indices 0-37:   0%|          | 0/4 [00:00<?, ?it/s]
+Sampling audio indices 0-37:  25%|██▌       | 1/4 [00:25<01:16, 25.36s/it]
+Sampling audio indices 0-37:  50%|█████     | 2/4 [00:51<00:51, 25.72s/it]
+Sampling audio indices 0-37:  75%|███████▌  | 3/4 [01:17<00:25, 25.87s/it]
