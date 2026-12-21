@@ -3,9 +3,10 @@ import os, glob, re, subprocess, sys, time
 R = '/content/r'; os.chdir(R)
 if not os.path.exists('/content/seed-vc'):
     subprocess.run('git clone -q https://github.com/Plachtaa/seed-vc /content/seed-vc', shell=True, check=True)
-    req = [l for l in open('/content/seed-vc/requirements.txt').read().splitlines() if l.strip() and not re.match(r'(torch|torchaudio|torchvision|numpy)\b', l)]
-    open('/content/req.txt', 'w').write('\n'.join(req))
-    subprocess.run('pip install -q -r /content/req.txt', shell=True)
+    print('installation des paquets (2-4 min)…', flush=True)
+    # 21/12 : pas le requirements.txt (index PyTorch nightly + versions figées = pip bloqué sur Colab)
+    subprocess.run('pip install -q librosa descript-audio-codec munch einops hydra-core pydub soundfile accelerate "transformers==4.46.3" huggingface_hub pyyaml python-dotenv', shell=True)
+print('paquets prêts', flush=True)
 os.makedirs('foot/lignes_vc', exist_ok=True); out = '/content/vc_out'; os.makedirs(out, exist_ok=True)
 todo = [f for f in sorted(glob.glob('foot/lignes/E[2-5]_*.wav')) if not os.path.exists('foot/lignes_vc/' + os.path.basename(f))]
 print(len(todo), 'répliques à convertir', flush=True)
