@@ -23,19 +23,7 @@ R2_groupe voix 2.6 s -> fenêtre 69
 ok R2_groupe 381 s
 E3_coach1 voix 1.62 s -> fenêtre 45
 ===== comfy.txt
-0:03<00:10,  1.53s/it]
 
-WanVAE encoding frames:   0%|          | 0/12 [00:00<?, ?it/s][A
-
-WanVAE encoding frames:  33%|███▎      | 4/12 [00:00<00:00, 24.07it/s][A
-
-WanVAE encoding frames:  58%|█████▊    | 7/12 [00:00<00:00, 11.18it/s][A
-
-WanVAE encoding frames:  75%|███████▌  | 9/12 [00:00<00:00,  9.60it/s][A
-
-WanVAE encoding frames:  92%|█████████▏| 11/12 [00:01<00:00,  8.80it/s][A
-
-WanVAE encoding frames: 100%|██████████| 12/12 [00:01<00:00,  8.53it/s][A
 WanVAE encoding frames: 100%|██████████| 12/12 [00:01<00:00,  9.70it/s]
 
 VAE encoding:  33%|███▎      | 3/9 [00:04<00:09,  1.53s/it]
@@ -179,3 +167,17 @@ Sampling audio indices 0-45:   0%|          | 0/4 [00:00<?, ?it/s]
 Sampling audio indices 0-45:   0%|          | 0/4 [00:00<?, ?it/s]
 Sampling audio indices 0-45:  25%|██▌       | 1/4 [00:35<01:47, 35.97s/it]
 Sampling audio indices 0-45:  50%|█████     | 2/4 [01:10<01:09, 34.89s/it]
+Sampling audio indices 0-45:  75%|███████▌  | 3/4 [01:44<00:34, 34.80s/it]
+Sampling audio indices 0-45: 100%|██████████| 4/4 [02:19<00:00, 34.75s/it]Generated new RoPE frequencies
+
+
+VAE decoding:   0%|          | 0/8 [00:00<?, ?it/s][A
+
+
+WanVAE decoding frames:   0%|          | 0/12 [00:00<?, ?it/s][A[A
+
+
+WanVAE decoding frames:  33%|███▎      | 4/12 [00:00<00:00, 11.62it/s][A[A
+
+
+WanVAE decoding frames:  50%|█████     | 6/12 [00:00<00:00,  6.11it/s][A[A
