@@ -173,7 +173,8 @@
    "mode": "i2v",
    "frames": 49,
    "steps": 4,
-   "desc": "Football players push a broken-down white minibus up a road with all their strength, straining, leaning forward; the minibus slowly rolls forward; the camera stays still."
+   "desc": "The football players push the broken-down white minibus up the road with all their strength, straining and leaning forward; the minibus slowly rolls forward. Nobody enters or leaves the frame. Static shot, the framing stays exactly the same. Lively motion at normal speed, not slow motion. Keep exactly the look of the image.",
+   "prompt": ""
   }
  }
 }
