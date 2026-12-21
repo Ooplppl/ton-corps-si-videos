@@ -13,64 +13,161 @@ textes encodés 573
 server up 612
 E3_kylian1 voix 4.4 s -> fenêtre 81
 ===== comfy.txt
-_awq_w4a16', 'group_norm_silu_pad3d', 'group_norm_silu_pad3d_out', 'group_norm_stats3d', 'int8_linear', 'int8_linear_modulated', 'int8_linear_rms_modulated', 'loha_bypass', 'loha_bypass_backward', 'loha_merge', 'loha_merge_backward', 'lokr_bypass', 'lokr_bypass_backward', 'lokr_merge', 'lokr_merge_backward', 'lora_bypass', 'lora_bypass_backward', 'lora_merge', 'lora_merge_backward', 'na3d', 'oft_apply', 'oft_apply_backward', 'prepare_int4_weight_for_int8_linear', 'quantize_and_rotate_rowwise', 'quantize_convrot_w4a4_weight', 'quantize_int8_convrot_weight', 'quantize_int8_rowwise', 'quantize_int8_tensorwise', 'quantize_mxfp8', 'quantize_nvfp4', 'quantize_per_tensor_fp8', 'quantize_svdquant_w4a4', 'quantize_w4a8_int8_weight', 'rms_adaln', 'rms_gated_residual', 'rms_rope', 'rms_rope1', 'rms_rope1_', 'rms_rope_', 'rms_rope_split_half', 'rms_rope_split_half1', 'rms_rope_split_half1_', 'rms_rope_split_half_', 'rotate_int8_convrot_weight', 'scaled_mm_mxfp8', 'scaled_mm_nvfp4', 'scaled_mm_svdquant_w4a4', 'sol_attn', 'stochastic_rounding_fp8', 'vsa2_attn', 'w4a8_int8_linear', 'w4a8_packed_linear', 'weight_decompose', 'weight_decompose_backward', 'window_attention']}
-[32m[INFO][0m Found comfy_kitchen backend ascend: {'available': False, 'disabled': False, 'unavailable_reason': "torch-npu is not installed: No module named 'torch_npu'", 'capabilities': []}
-[32m[INFO][0m Found comfy_kitchen backend tilelang: {'available': False, 'disabled': False, 'unavailable_reason': 'TileLang is not installed', 'capabilities': []}
-[32m[INFO][0m Checkpoint files will always be loaded safely.
-[32m[INFO][0m Total VRAM 14913 MB, total RAM 12976 MB
-[32m[INFO][0m pytorch version: 2.14.1+cu130
-[32m[INFO][0m Set vram state to: NORMAL_VRAM
-[32m[INFO][0m Disabling smart memory management
-[32m[INFO][0m Device: cuda:0 Tesla T4 : cudaMallocAsync
-[32m[INFO][0m Using async weight offloading with 2 streams
-[32m[INFO][0m Enabled pinned memory 5190.0
-[32m[INFO][0m Using pytorch attention
-[32m[INFO][0m aimdo: /project/src/control.c:283:INFO:comfy-aimdo inited for GPU: Tesla T4 (VRAM: 14912 MB)
-[32m[INFO][0m DynamicVRAM support detected and enabled
-[32m[INFO][0m Python version: 3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]
-[32m[INFO][0m ComfyUI version: 0.49.0
-[32m[INFO][0m comfy-aimdo version: 0.6.2
-[32m[INFO][0m comfy-kitchen version: 0.2.44
-[32m[INFO][0m comfyui-frontend-package version: 1.62.3
-[32m[INFO][0m comfyui-workflow-templates version: 0.11.142
-[32m[INFO][0m comfyui-embedded-docs version: 0.5.20
-[32m[INFO][0m comfy-aimdo version: 0.6.2
-[32m[INFO][0m comfy-kitchen version: 0.2.44
-[32m[INFO][0m [Prompt Server] web root: /usr/local/lib/python3.13/dist-packages/comfyui_frontend_package/static
-[32m[INFO][0m Asset seeder disabled
-[32m[INFO][0m No OpenGL_accelerate module loaded: No module named 'OpenGL_accelerate'
-[1m[33m[WARNING][0m Warning: Could not load sageattention: No module named 'sageattention'
-[1m[33m[WARNING][0m sageattention package is not installed, sageattention will not be available
-[32m[INFO][0m NumExpr defaulting to 2 threads.
-WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
-I0000 00:00:1797817751.011247    5016 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
-To enable the following instructions: AVX2 AVX512F FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
-[1m[33m[WARNING][0m WanVideoWrapper WARNING: FantasyPortrait nodes not available: No module named 'onnx'
-[32m[INFO][0m 
-Import times for custom nodes:
-[32m[INFO][0m    0.0 seconds: /content/tmp/ComfyUI/custom_nodes/websocket_image_save.py
-[32m[INFO][0m    0.5 seconds: /content/tmp/ComfyUI/custom_nodes/ComfyUI-VideoHelperSuite
-[32m[INFO][0m   20.4 seconds: /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper
-[32m[INFO][0m 
-[32m[INFO][0m Using RAM pressure cache.
-[32m[INFO][0m ComfyUI is developed by Comfy Org. We also offer commercial products to deploy ComfyUI as scalable cloud endpoints. Visit platform.comfy.org/ascii for more information.
-[32m[INFO][0m Starting server
+00<00:00, 11.14it/s][A
 
-[32m[INFO][0m To see the GUI go to: http://127.0.0.1:8188
-[32m[INFO][0m got prompt
-[32m[INFO][0m Downloading Qwen model to: /content/tmp/ComfyUI/models/transformers/TencentGameMate/chinese-wav2vec2-base
-/usr/local/lib/python3.13/dist-packages/huggingface_hub/file_download.py:986: UserWarning: `local_dir_use_symlinks` parameter is deprecated and will be ignored. The process to download files to a local folder has been updated and do not rely on symlinks anymore. You only need to pass a destination folder as`local_dir`.
-For more details, check out https://huggingface.co/docs/huggingface_hub/main/en/guides/download#download-files-to-local-folder.
-  warnings.warn(
+WanVAE encoding frames:  56%|█████▋    | 9/16 [00:00<00:00,  9.55it/s][A
 
-Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]
-Fetching 5 files:  20%|██        | 1/5 [00:00<00:00,  5.01it/s]
-Fetching 5 files:  80%|████████  | 4/5 [00:00<00:00, 13.96it/s]
-Fetching 5 files: 100%|██████████| 5/5 [00:03<00:00,  1.49it/s]
-[32m[INFO][0m [MultiTalk] --- Raw speaker lengths (samples) ---
-[32m[INFO][0m   speaker 1: 70400 samples (shape: torch.Size([1, 1, 70400]))
-[32m[INFO][0m [MultiTalk] Audio duration (110 frames) is shorter than requested (400 frames). Using 110 frames.
-[32m[INFO][0m [MultiTalk] total raw duration = 4.400s
-[32m[INFO][0m [MultiTalk] multi_audio_type=para | final waveform shape=torch.Size([1, 1, 70400]) | length=70400 samples | seconds=4.400s (expected max of raw)
-[32m[INFO][0m Loading prompt embeds from cache: /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper/text_embed_cache/3275859793d1f55b49e87d61fbcd83644a00013b035cdf9ed0ce6e95ed83b83b.pt
-[32m[INFO][0m Loading prompt embeds from cache: /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper/text_embed_cache/0d70e39723cbc8b9268dba6a5f3265afe5623a9f7348dc87e93a7c8a4299b29e.pt
+WanVAE encoding frames:  69%|██████▉   | 11/16 [00:01<00:00,  8.75it/s][A
+
+WanVAE encoding frames:  75%|███████▌  | 12/16 [00:01<00:00,  8.48it/s][A
+
+WanVAE encoding frames:  81%|████████▏ | 13/16 [00:01<00:00,  8.25it/s][A
+
+WanVAE encoding frames:  88%|████████▊ | 14/16 [00:01<00:00,  8.08it/s][A
+
+WanVAE encoding frames:  94%|█████████▍| 15/16 [00:01<00:00,  7.94it/s][A
+
+WanVAE encoding frames: 100%|██████████| 16/16 [00:01<00:00,  7.76it/s][A
+WanVAE encoding frames: 100%|██████████| 16/16 [00:01<00:00,  8.99it/s]
+
+VAE encoding:  56%|█████▌    | 5/9 [00:10<00:08,  2.06s/it]
+
+WanVAE encoding frames:   0%|          | 0/16 [00:00<?, ?it/s][A
+
+WanVAE encoding frames:  25%|██▌       | 4/16 [00:00<00:00, 23.84it/s][A
+
+WanVAE encoding frames:  44%|████▍     | 7/16 [00:00<00:00, 11.13it/s][A
+
+WanVAE encoding frames:  56%|█████▋    | 9/16 [00:00<00:00,  9.56it/s][A
+
+WanVAE encoding frames:  69%|██████▉   | 11/16 [00:01<00:00,  8.74it/s][A
+
+WanVAE encoding frames:  75%|███████▌  | 12/16 [00:01<00:00,  8.46it/s][A
+
+WanVAE encoding frames:  81%|████████▏ | 13/16 [00:01<00:00,  8.19it/s][A
+
+WanVAE encoding frames:  88%|████████▊ | 14/16 [00:01<00:00,  7.98it/s][A
+
+WanVAE encoding frames:  94%|█████████▍| 15/16 [00:01<00:00,  7.83it/s][A
+
+WanVAE encoding frames: 100%|██████████| 16/16 [00:01<00:00,  7.72it/s][A
+WanVAE encoding frames: 100%|██████████| 16/16 [00:01<00:00,  8.94it/s]
+
+VAE encoding:  67%|██████▋   | 6/9 [00:12<00:06,  2.07s/it]
+
+WanVAE encoding frames:   0%|          | 0/16 [00:00<?, ?it/s][A
+
+WanVAE encoding frames:  25%|██▌       | 4/16 [00:00<00:00, 23.87it/s][A
+
+WanVAE encoding frames:  44%|████▍     | 7/16 [00:00<00:00, 10.97it/s][A
+
+WanVAE encoding frames:  56%|█████▋    | 9/16 [00:00<00:00,  9.50it/s][A
+
+WanVAE encoding frames:  69%|██████▉   | 11/16 [00:01<00:00,  8.66it/s][A
+
+WanVAE encoding frames:  75%|███████▌  | 12/16 [00:01<00:00,  8.39it/s][A
+
+WanVAE encoding frames:  81%|████████▏ | 13/16 [00:01<00:00,  8.18it/s][A
+
+WanVAE encoding frames:  88%|████████▊ | 14/16 [00:01<00:00,  7.94it/s][A
+
+WanVAE encoding frames:  94%|█████████▍| 15/16 [00:01<00:00,  7.82it/s][A
+
+WanVAE encoding frames: 100%|██████████| 16/16 [00:01<00:00,  7.74it/s][A
+WanVAE encoding frames: 100%|██████████| 16/16 [00:01<00:00,  8.91it/s]
+
+VAE encoding:  78%|███████▊  | 7/9 [00:14<00:04,  2.08s/it]
+
+WanVAE encoding frames:   0%|          | 0/16 [00:00<?, ?it/s][A
+
+WanVAE encoding frames:  25%|██▌       | 4/16 [00:00<00:00, 23.99it/s][A
+
+WanVAE encoding frames:  44%|████▍     | 7/16 [00:00<00:00, 10.96it/s][A
+
+WanVAE encoding frames:  56%|█████▋    | 9/16 [00:00<00:00,  9.43it/s][A
+
+WanVAE encoding frames:  69%|██████▉   | 11/16 [00:01<00:00,  8.67it/s][A
+
+WanVAE encoding frames:  75%|███████▌  | 12/16 [00:01<00:00,  8.40it/s][A
+
+WanVAE encoding frames:  81%|████████▏ | 13/16 [00:01<00:00,  8.17it/s][A
+
+WanVAE encoding frames:  88%|████████▊ | 14/16 [00:01<00:00,  7.98it/s][A
+
+WanVAE encoding frames:  94%|█████████▍| 15/16 [00:01<00:00,  7.84it/s][A
+
+WanVAE encoding frames: 100%|██████████| 16/16 [00:01<00:00,  7.64it/s][A
+WanVAE encoding frames: 100%|██████████| 16/16 [00:01<00:00,  8.88it/s]
+
+VAE encoding:  89%|████████▉ | 8/9 [00:16<00:02,  2.08s/it]
+
+WanVAE encoding frames:   0%|          | 0/16 [00:00<?, ?it/s][A
+
+WanVAE encoding frames:  25%|██▌       | 4/16 [00:00<00:00, 23.88it/s][A
+
+WanVAE encoding frames:  44%|████▍     | 7/16 [00:00<00:00, 10.83it/s][A
+
+WanVAE encoding frames:  56%|█████▋    | 9/16 [00:00<00:00,  9.34it/s][A
+
+WanVAE encoding frames:  69%|██████▉   | 11/16 [00:01<00:00,  8.56it/s][A
+
+WanVAE encoding frames:  75%|███████▌  | 12/16 [00:01<00:00,  8.30it/s][A
+
+WanVAE encoding frames:  81%|████████▏ | 13/16 [00:01<00:00,  8.09it/s][A
+
+WanVAE encoding frames:  88%|████████▊ | 14/16 [00:01<00:00,  7.88it/s][A
+
+WanVAE encoding frames:  94%|█████████▍| 15/16 [00:01<00:00,  7.77it/s][A
+
+WanVAE encoding frames: 100%|██████████| 16/16 [00:01<00:00,  7.60it/s][A
+WanVAE encoding frames: 100%|██████████| 16/16 [00:01<00:00,  8.80it/s]
+
+VAE encoding: 100%|██████████| 9/9 [00:18<00:00,  2.10s/it]
+VAE encoding: 100%|██████████| 9/9 [00:18<00:00,  2.08s/it]
+
+VAE encoding:   0%|          | 0/9 [00:00<?, ?it/s]
+
+WanVAE encoding frames:   0%|          | 0/1 [00:00<?, ?it/s][A
+WanVAE encoding frames: 100%|██████████| 1/1 [00:00<00:00, 20.17it/s]
+
+
+WanVAE encoding frames:   0%|          | 0/1 [00:00<?, ?it/s][A
+WanVAE encoding frames: 100%|██████████| 1/1 [00:00<00:00, 23.89it/s]
+
+VAE encoding:  22%|██▏       | 2/9 [00:00<00:00, 17.56it/s]
+
+WanVAE encoding frames:   0%|          | 0/1 [00:00<?, ?it/s][A
+WanVAE encoding frames: 100%|██████████| 1/1 [00:00<00:00, 47.36it/s]
+
+
+WanVAE encoding frames:   0%|          | 0/1 [00:00<?, ?it/s][A
+WanVAE encoding frames: 100%|██████████| 1/1 [00:00<00:00, 49.89it/s]
+
+
+WanVAE encoding frames:   0%|          | 0/1 [00:00<?, ?it/s][A
+WanVAE encoding frames: 100%|██████████| 1/1 [00:00<00:00, 48.34it/s]
+
+VAE encoding:  56%|█████▌    | 5/9 [00:00<00:00, 21.39it/s]
+
+WanVAE encoding frames:   0%|          | 0/1 [00:00<?, ?it/s][A
+WanVAE encoding frames: 100%|██████████| 1/1 [00:00<00:00, 47.70it/s]
+
+
+WanVAE encoding frames:   0%|          | 0/1 [00:00<?, ?it/s][A
+WanVAE encoding frames: 100%|██████████| 1/1 [00:00<00:00, 60.89it/s]
+
+
+WanVAE encoding frames:   0%|          | 0/1 [00:00<?, ?it/s][A
+WanVAE encoding frames: 100%|██████████| 1/1 [00:00<00:00, 61.63it/s]
+
+VAE encoding:  89%|████████▉ | 8/9 [00:00<00:00, 22.56it/s]
+
+WanVAE encoding frames:   0%|          | 0/1 [00:00<?, ?it/s][A
+WanVAE encoding frames: 100%|██████████| 1/1 [00:00<00:00, 58.79it/s]
+
+VAE encoding: 100%|██████████| 9/9 [00:00<00:00, 22.15it/s]
+
+Sampling audio indices 0-61:   0%|          | 0/4 [00:00<?, ?it/s]
+                                                                  
+
+Sampling audio indices 0-61:   0%|          | 0/4 [00:00<?, ?it/s]
