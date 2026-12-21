@@ -5,42 +5,15 @@ $ git clone -q --depth 1 https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite
 $ /usr/bin/python3 -m pip install -q -r /tmp/req.txt
 $ /usr/bin/python3 -m pip install -q torchsde "transformers>=4.49,<5" "diffusers>=0.33,<0.36" "huggingface_hub>=0.34,<1"
 $ /usr/bin/python3 -c "import transformers,diffusers,huggingface_hub as h;print(transformers.__version__,diffusers.__version__,h.__version__);from diffusers import AutoencoderKL"
-deps ok 94
-models ok 237
+deps ok 92
+models ok 292
 $ df -h /content/tmp | tail -1
-server up 273
-textes encodés 573
-server up 612
-E3_kylian1 voix 4.4 s -> fenêtre 81
+server up 326
+textes encodés 637
+server up 676
+E2_said3 voix 2.27 s -> fenêtre 61
 ===== comfy.txt
- We also offer commercial products to deploy ComfyUI as scalable cloud endpoints. Visit platform.comfy.org/ascii for more information.
-[32m[INFO][0m Starting server
-
-WanVAE encoding frames:  56%|█████▋    | 9/16 [00:00<00:00,  9.55it/s][A
-
-Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]
-Fetching 5 files:  20%|██        | 1/5 [00:00<00:00,  5.01it/s]
-Fetching 5 files:  80%|████████  | 4/5 [00:00<00:00, 13.96it/s]
-Fetching 5 files: 100%|██████████| 5/5 [00:03<00:00,  1.49it/s]
-[32m[INFO][0m [MultiTalk] --- Raw speaker lengths (samples) ---
-[32m[INFO][0m   speaker 1: 70400 samples (shape: torch.Size([1, 1, 70400]))
-[32m[INFO][0m [MultiTalk] Audio duration (110 frames) is shorter than requested (400 frames). Using 110 frames.
-[32m[INFO][0m [MultiTalk] total raw duration = 4.400s
-[32m[INFO][0m [MultiTalk] multi_audio_type=para | final waveform shape=torch.Size([1, 1, 70400]) | length=70400 samples | seconds=4.400s (expected max of raw)
-[32m[INFO][0m Loading prompt embeds from cache: /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper/text_embed_cache/3275859793d1f55b49e87d61fbcd83644a00013b035cdf9ed0ce6e95ed83b83b.pt
-[32m[INFO][0m Loading prompt embeds from cache: /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper/text_embed_cache/0d70e39723cbc8b9268dba6a5f3265afe5623a9f7348dc87e93a7c8a4299b29e.pt
-[32m[INFO][0m Model storage policy: fast_disk=False paths=['/content/tmp/hf/split_files/clip_vision/clip_vision_h.safetensors']
-[32m[INFO][0m Requested to load CLIPVisionModelProjection
-[32m[INFO][0m Model CLIPVisionModelProjection prepared for dynamic VRAM loading. 1205MB Staged. 0 patches attached. Force pre-loaded 132 weights: 330 KB.
-[32m[INFO][0m Clip embeds shape: torch.Size([1, 257, 1280]), dtype: torch.float32
-[32m[INFO][0m Combined clip embeds shape: torch.Size([1, 257, 1280])
-[32m[INFO][0m CUDA Compute Capability: 7.5
-[32m[INFO][0m Detected model in_channels: 36
-[32m[INFO][0m Model cross attention type: i2v, num_heads: 40, num_layers: 40
-[32m[INFO][0m Model variant detected: i2v_480
-[32m[INFO][0m InfiniteTalk detected, patching model...
-[32m[INFO][0m Loading LoRA: lightx2v_I2V_14B_480p_cfg_step_distill_rank64_bf16 with strength: 1.0
-[32m[INFO][0m Using GGUF to load and assign model weights to device...
+:01<00:00,  8.75it/s][A
 
 Loading transformer parameters to cuda:0:   0%|          | 0/1633 [00:00<?, ?it/s]
 Loading transformer parameters to cuda:0:  82%|████████▏ | 1344/1633 [00:00<00:00, 13435.40it/s]
@@ -100,14 +73,6 @@ WanVAE encoding frames: 100%|██████████| 21/21 [00:02<00:00,
 
 VAE encoding:  11%|█         | 1/9 [00:02<00:23,  2.95s/it]
 
-WanVAE encoding frames:   0%|          | 0/21 [00:00<?, ?it/s][A
-
-WanVAE encoding frames:  19%|█▉        | 4/21 [00:00<00:00, 23.98it/s][A
-
-WanVAE encoding frames:  33%|███▎      | 7/21 [00:00<00:01, 10.87it/s][A
-
-WanVAE encoding frames:  43%|████▎     | 9/21 [00:00<00:01,  9.34it/s][A
-
-WanVAE encoding frames:  52%|█████▏    | 11/21 [00:01<00:01,  8.51it/s][A
-
-WanVAE encoding frames:  57%|█████▋    | 12/21 [00:01<00:01,  8.19it/s][A
+Sampling audio indices 0-61:   0%|          | 0/4 [00:00<?, ?it/s]
+Sampling audio indices 0-61:  25%|██▌       | 1/4 [00:53<02:41, 53.74s/it]
+Sampling audio indices 0-61:  50%|█████     | 2/4 [01:46<01:46, 53.01s/it]
