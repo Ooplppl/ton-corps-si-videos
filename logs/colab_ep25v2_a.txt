@@ -23,24 +23,7 @@ E2_coach2 voix 2.3 s -> fenêtre 61
 ok E2_coach2 311 s
 E2_coach3 voix 1.75 s -> fenêtre 45
 ===== comfy.txt
-?it/s]
-
-WanVAE encoding frames:   0%|          | 0/12 [00:00<?, ?it/s][A
-
-WanVAE encoding frames:  33%|███▎      | 4/12 [00:00<00:00, 16.78it/s][A
-
-WanVAE encoding frames:  50%|█████     | 6/12 [00:00<00:00, 11.41it/s][A
-
-WanVAE encoding frames:  67%|██████▋   | 8/12 [00:00<00:00,  9.75it/s][A
-
-WanVAE encoding frames:  75%|███████▌  | 9/12 [00:00<00:00,  9.28it/s][A
-
-WanVAE encoding frames:  83%|████████▎ | 10/12 [00:01<00:00,  8.88it/s][A
-
-WanVAE encoding frames:  92%|█████████▏| 11/12 [00:01<00:00,  8.63it/s][A
-
-WanVAE encoding frames: 100%|██████████| 12/12 [00:01<00:00,  8.45it/s][A
-WanVAE encoding frames: 100%|██████████| 12/12 [00:01<00:00,  9.56it/s]
+AE encoding frames: 100%|██████████| 12/12 [00:01<00:00,  9.56it/s]
 
 VAE encoding:  11%|█         | 1/9 [00:01<00:12,  1.52s/it]
 
@@ -182,3 +165,17 @@ WanVAE encoding frames: 100%|██████████| 1/1 [00:00<00:00, 7
 
 
 WanVAE encoding frames:   0%|          | 0/1 [00:00<?, ?it/s][A
+WanVAE encoding frames: 100%|██████████| 1/1 [00:00<00:00, 70.45it/s]
+
+
+WanVAE encoding frames:   0%|          | 0/1 [00:00<?, ?it/s][A
+WanVAE encoding frames: 100%|██████████| 1/1 [00:00<00:00, 60.35it/s]
+
+VAE encoding: 100%|██████████| 9/9 [00:00<00:00, 25.22it/s]
+VAE encoding: 100%|██████████| 9/9 [00:00<00:00, 25.34it/s]
+
+Sampling audio indices 0-45:   0%|          | 0/4 [00:00<?, ?it/s]
+                                                                  
+
+Sampling audio indices 0-45:   0%|          | 0/4 [00:00<?, ?it/s]
+Sampling audio indices 0-45:  25%|██▌       | 1/4 [00:32<01:36, 32.11s/it]
