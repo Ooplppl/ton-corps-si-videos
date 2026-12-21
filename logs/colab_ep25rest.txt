@@ -23,10 +23,7 @@ R2_groupe voix 2.6 s -> fenêtre 69
 ok R2_groupe 381 s
 E3_coach1 voix 1.62 s -> fenêtre 45
 ===== comfy.txt
-████| 12/12 [00:01<00:00,  8.57it/s][A
-WanVAE encoding frames: 100%|██████████| 12/12 [00:01<00:00,  9.75it/s]
-
-VAE encoding:  22%|██▏       | 2/9 [00:03<00:10,  1.53s/it]
+0:03<00:10,  1.53s/it]
 
 WanVAE encoding frames:   0%|          | 0/12 [00:00<?, ?it/s][A
 
@@ -180,3 +177,5 @@ Sampling audio indices 0-45:   0%|          | 0/4 [00:00<?, ?it/s]
                                                                   
 
 Sampling audio indices 0-45:   0%|          | 0/4 [00:00<?, ?it/s]
+Sampling audio indices 0-45:  25%|██▌       | 1/4 [00:35<01:47, 35.97s/it]
+Sampling audio indices 0-45:  50%|█████     | 2/4 [01:10<01:09, 34.89s/it]
