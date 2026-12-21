@@ -23,7 +23,8 @@ def collect():
 if user:
     for i in range(300):
         st = status()
-        if os.environ.get('SKIP_WAIT') and 'QUEUED' in st: L('queued too long, replacing it'); break
+        if 'QUEUED' in st and not os.environ.get('FORCE_NEW'):   # 21/12 : ne plus remplacer un noyau en file (il repartait en fin de file)
+            L('toujours en file, on garde sa place', st.strip()[:150]); raise SystemExit(0)
         if 'RUNNING' in st or 'QUEUED' in st:
             if i % 15 == 0: L('previous run still going', st.strip()[:150])
             time.sleep(60); continue
