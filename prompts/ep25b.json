@@ -1,0 +1,24 @@
+{
+ "engine": "agnes",
+ "try": 4,
+ "size": [
+  768,
+  1344
+ ],
+ "style": "Single in-game cutscene shot from a mid-2000s PS2/early-PS3 Japanese action-adventure video game, vertical 9:16 frame, same 3D style as the referenced character images: low-poly models with visible polygon edges, hair in sharp angular polygon chunks, low-resolution textures, slightly glossy skin, realistic adult proportions, angular faces, soft game lighting with warm late-afternoon sun. Characters must look exactly like their referenced character images (same face, hair, skin, clothes) but appear once each inside the scene. Places match the referenced environment image. Feet on the ground, natural real-world scale: a football goal is 7.32 m wide and 2.44 m high, taller than every adult. Association football (soccer) only. No text, no subtitles, no logos, no watermark, no HUD. Full-frame vertical image with no black bars. Only the characters named in the shot appear, nobody else. The background is always the real location (outdoor pitch or changing room), never a plain grey studio background.",
+ "images": {
+  "e4_yemma_crampons": {
+   "refs": [
+    "@decor_salon_yemma",
+    "@yemma_v2"
+   ],
+   "prompt": "INSIDE the Algerian family living room from the referenced environment image (sofa, rug, cushions), warm afternoon light, absolutely no grey studio backdrop. MEDIUM CLOSE-UP from the chest up, Yemma Fatiha (emerald green headscarf, gold-rimmed glasses, beige djellaba) alone, standing proudly, holding up with both hands a pair of very old cracked brown leather football boots with rusty metal studs, tied together by their laces, proud nostalgic smile. "
+  },
+  "e4_crampons": {
+   "refs": [
+    "@decor_salon_yemma"
+   ],
+   "prompt": "INSIDE the Algerian family living room from the referenced environment image, on the patterned rug. CLOSE-UP insert shot of a pair of very old cracked brown leather football boots from the 1980s with rusty metal nail studs, dusty, tied together by their laces, lying on the rug, dramatic warm light. No person. "
+  }
+ }
+}

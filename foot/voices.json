@@ -455,6 +455,124 @@
    "lignes": [
     "Coach, en vrai de vrai… le match il est à quelle heure ?"
    ]
+  },
+  {
+   "name": "s4_kylian",
+   "voice": "Charon",
+   "style": "Say it in a lighter, younger and slightly higher voice than usual, like a cheerful 19-year-old French guy, still clearly masculine (medium pitch), naive and a bit unsure of the Arabic words. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Coach, je sens plus mes doigts.\nCoach, en vrai de vrai… pourquoi il fait chaud maintenant ?\nCoach, en vrai de vrai… on est en retard ?",
+   "lignes": [
+    "Coach, je sens plus mes doigts.",
+    "Coach, en vrai de vrai… pourquoi il fait chaud maintenant ?",
+    "Coach, en vrai de vrai… on est en retard ?"
+   ]
+  },
+  {
+   "name": "s4_coach_1",
+   "voice": "Orus",
+   "style": "Say it at a natural conversational pace, lively and human, in a deep and firm voice, deadpan and dry like a serious Algerian football coach with a North African Arabic accent. Not slow, not robotic. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "T'es ailier. T'en as pas besoin.\nGarde-les pour les arrêts.\nTonton Saïd a faim.",
+   "lignes": [
+    "T'es ailier. T'en as pas besoin.",
+    "Garde-les pour les arrêts.",
+    "Tonton Saïd a faim."
+   ]
+  },
+  {
+   "name": "s4_coach_2",
+   "voice": "Orus",
+   "style": "Say it at a natural conversational pace, lively and human, in a deep and firm voice, deadpan and dry like a serious Algerian football coach with a North African Arabic accent. Not slow, not robotic. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "…Il démarre plus.\nPousse plus fort.\nNon. Le match est fini.",
+   "lignes": [
+    "…Il démarre plus.",
+    "Pousse plus fort.",
+    "Non. Le match est fini."
+   ]
+  },
+  {
+   "name": "s4_ilyes_1",
+   "voice": "Alnilam",
+   "style": "Say it in a DEEP, low and confident voice, like a cocky 20-year-old French football star from the Paris suburbs, relaxed and slightly mocking. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Tu manges tout le temps, toi.\nQuoi ?!\nToni, t'as ramené quoi ?",
+   "lignes": [
+    "Tu manges tout le temps, toi.",
+    "Quoi ?!",
+    "Toni, t'as ramené quoi ?"
+   ]
+  },
+  {
+   "name": "s4_ilyes_2",
+   "voice": "Alnilam",
+   "style": "Say it in a DEEP, low and confident voice, like a cocky 20-year-old French football star from the Paris suburbs, relaxed and slightly mocking. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Yemma, tout le monde en a.\nYemma… ils ont des clous.\nCoach… et moi, je vaux combien ?\nUn seul ?",
+   "lignes": [
+    "Yemma, tout le monde en a.",
+    "Yemma… ils ont des clous.",
+    "Coach… et moi, je vaux combien ?",
+    "Un seul ?"
+   ]
+  },
+  {
+   "name": "s4_toni",
+   "voice": "Umbriel",
+   "style": "Say it in a warm, jolly and slightly breathless voice, like a big cheerful football player who loves food, with a light Portuguese accent. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "C'est pour ça que j'ai jamais froid.\nEt le goûter, au cas où.",
+   "lignes": [
+    "C'est pour ça que j'ai jamais froid.",
+    "Et le goûter, au cas où."
+   ]
+  },
+  {
+   "name": "s4_said",
+   "voice": "Algenib",
+   "style": "Say it slowly in a raspy old voice with a sly little laugh, like a 65-year-old Algerian man with an Arabic accent. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Le chauffage, il marche depuis dix ans.\nMais le bouton, il est chez moi.\nToi ? Un makrout.\nSans miel.",
+   "lignes": [
+    "Le chauffage, il marche depuis dix ans.",
+    "Mais le bouton, il est chez moi.",
+    "Toi ? Un makrout.",
+    "Sans miel."
+   ]
+  },
+  {
+   "name": "s4_yemma_1",
+   "voice": "Gacrux",
+   "style": "Say it loud, fast and bossy but warm, like a 50-year-old Algerian mother with a strong North African Arabic accent. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Saïd. La chorba ou le bouton.\nTout le monde, c'est pas mon fils.\nAttends.",
+   "lignes": [
+    "Saïd. La chorba ou le bouton.",
+    "Tout le monde, c'est pas mon fils.",
+    "Attends."
+   ]
+  },
+  {
+   "name": "s4_yemma_2",
+   "voice": "Gacrux",
+   "style": "Say it loud, fast and bossy but warm, like a 50-year-old Algerian mother with a strong North African Arabic accent. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Les crampons de ton père.\nIl a gagné avec, lui.\nMoi.",
+   "lignes": [
+    "Les crampons de ton père.",
+    "Il a gagné avec, lui.",
+    "Moi."
+   ]
+  },
+  {
+   "name": "s4_ibou",
+   "voice": "Sadachbia",
+   "style": "Say it loud, fast and full of energy, laughing a little, like an excited 22-year-old defender. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Je pousse avec quoi ? Mes larmes ?",
+   "lignes": [
+    "Je pousse avec quoi ? Mes larmes ?"
+   ]
+  },
+  {
+   "name": "s4_nassim",
+   "voice": "Algieba",
+   "style": "Say it calmly and confidently, a little arrogant, with a light Algerian Arabic accent, clear and easy to understand. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Au bled, on part l'avant-veille.",
+   "lignes": [
+    "Au bled, on part l'avant-veille."
+   ]
   }
  ],
  "regle": "Pas de wallah ni de jurons à répétition dans les dialogues."
