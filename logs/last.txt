@@ -1,2 +1,0 @@
-ok agnes-ref images/ep25b/e4_yemma_crampons.jpg 2 3041930
-ok agnes-ref images/ep25b/e4_crampons.jpg 1 4516771
