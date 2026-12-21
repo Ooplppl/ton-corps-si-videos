@@ -25,10 +25,7 @@ E4_ilyes4 voix 2.06 s -> fenêtre 53
 ok E4_ilyes4 291 s
 E4_ilyes5 voix 1.56 s -> fenêtre 41
 ===== comfy.txt
-AE encoding frames: 100%|██████████| 11/11 [00:01<00:00,  8.25it/s][A
-WanVAE encoding frames: 100%|██████████| 11/11 [00:01<00:00,  9.46it/s]
-
-VAE encoding:  11%|█         | 1/9 [00:01<00:11,  1.44s/it]
+coding:  11%|█         | 1/9 [00:01<00:11,  1.44s/it]
 
 WanVAE encoding frames:   0%|          | 0/11 [00:00<?, ?it/s][A
 
@@ -181,3 +178,5 @@ Sampling audio indices 0-41:   0%|          | 0/4 [00:00<?, ?it/s]
                                                                   
 
 Sampling audio indices 0-41:   0%|          | 0/4 [00:00<?, ?it/s]
+Sampling audio indices 0-41:  25%|██▌       | 1/4 [00:31<01:34, 31.65s/it]
+Sampling audio indices 0-41:  50%|█████     | 2/4 [01:01<01:01, 30.73s/it]
