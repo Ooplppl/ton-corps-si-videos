@@ -592,6 +592,106 @@
    "lignes": [
     "Tonton Saïd a faim."
    ]
+  },
+  {
+   "name": "s5a_coach",
+   "voice": "Orus",
+   "style": "Say it at a natural conversational pace, lively and human, in a deep and firm voice, deadpan and dry like a serious Algerian football coach with a North African Arabic accent. Not slow, not robotic. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "T'es ailier. T'en as pas besoin.\nTout le monde pousse.\nIl joue mieux.",
+   "lignes": [
+    "T'es ailier. T'en as pas besoin.",
+    "Tout le monde pousse.",
+    "Il joue mieux."
+   ]
+  },
+  {
+   "name": "s5b_coach",
+   "voice": "Orus",
+   "style": "Say it at a natural conversational pace, lively and human, in a deep and firm voice, deadpan and dry like a serious Algerian football coach with a North African Arabic accent. Not slow, not robotic. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "T'es ailier. T'en as pas besoin.\nTout le monde pousse.\nIl joue mieux.",
+   "lignes": [
+    "T'es ailier. T'en as pas besoin.",
+    "Tout le monde pousse.",
+    "Il joue mieux."
+   ]
+  },
+  {
+   "name": "s5a_ilyes",
+   "voice": "Alnilam",
+   "style": "Say it in a DEEP, low and confident voice, like a cocky 20-year-old French football star from the Paris suburbs, relaxed and slightly mocking. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Quoi ?!\nLe pain, c'est un euro…\nUn seul ?",
+   "lignes": [
+    "Quoi ?!",
+    "Le pain, c'est un euro…",
+    "Un seul ?"
+   ]
+  },
+  {
+   "name": "s5b_ilyes",
+   "voice": "Alnilam",
+   "style": "Say it in a DEEP, low and confident voice, like a cocky 20-year-old French football star from the Paris suburbs, relaxed and slightly mocking. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Quoi ?!\nLe pain, c'est un euro…\nUn seul ?",
+   "lignes": [
+    "Quoi ?!",
+    "Le pain, c'est un euro…",
+    "Un seul ?"
+   ]
+  },
+  {
+   "name": "s5a_toni",
+   "voice": "Umbriel",
+   "style": "Say it in a warm, jolly and slightly breathless voice, like a big cheerful football player who loves food, with a light Portuguese accent. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Et le goûter, au cas où.",
+   "lignes": [
+    "Et le goûter, au cas où."
+   ]
+  },
+  {
+   "name": "s5b_toni",
+   "voice": "Umbriel",
+   "style": "Say it in a warm, jolly and slightly breathless voice, like a big cheerful football player who loves food, with a light Portuguese accent. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Et le goûter, au cas où.",
+   "lignes": [
+    "Et le goûter, au cas où."
+   ]
+  },
+  {
+   "name": "s5a_yemma",
+   "voice": "Gacrux",
+   "style": "Say it loud, fast and bossy but warm, like a 50-year-old Algerian mother with a strong North African Arabic accent. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Attends.\nMoi.",
+   "lignes": [
+    "Attends.",
+    "Moi."
+   ]
+  },
+  {
+   "name": "s5b_yemma",
+   "voice": "Gacrux",
+   "style": "Say it loud, fast and bossy but warm, like a 50-year-old Algerian mother with a strong North African Arabic accent. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Attends.\nMoi.",
+   "lignes": [
+    "Attends.",
+    "Moi."
+   ]
+  },
+  {
+   "name": "s5a_ibou",
+   "voice": "Sadachbia",
+   "style": "Say it loud, fast and full of energy, laughing a little, like an excited 22-year-old defender. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "C'est tout ?",
+   "lignes": [
+    "C'est tout ?"
+   ]
+  },
+  {
+   "name": "s5b_ibou",
+   "voice": "Sadachbia",
+   "style": "Say it loud, fast and full of energy, laughing a little, like an excited 22-year-old defender. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "C'est tout ?",
+   "lignes": [
+    "C'est tout ?"
+   ]
   }
  ],
  "regle": "Pas de wallah ni de jurons à répétition dans les dialogues."
