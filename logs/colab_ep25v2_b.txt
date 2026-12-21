@@ -38,7 +38,7 @@ ok E3_ibou2 1041 s
 E3_nassim2 voix 2.24 s -> fenêtre 61
 ok E3_nassim2 350 s
 ===== comfy.txt
-g frames: 100%|██████████| 13/13 [00:01<00:00,  8.73it/s]
+  8.73it/s]
 
 VAE encoding:  33%|███▎      | 3/9 [00:05<00:10,  1.78s/it]
 
@@ -180,3 +180,4 @@ Loading transformer parameters to cuda:0: 100%|██████████| 1
 
   0%|          | 0/4 [00:00<?, ?it/s]
  25%|██▌       | 1/4 [00:52<02:36, 52.00s/it]
+ 50%|█████     | 2/4 [01:41<01:41, 50.73s/it]
