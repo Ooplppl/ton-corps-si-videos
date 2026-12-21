@@ -8,12 +8,12 @@ def git(*a): return subprocess.run(['git', *a], capture_output=True, text=True)
 V = json.load(open(f'prompts/{Q}.json'))['videos']; os.makedirs(f'videos/{Q}', exist_ok=True)
 jobs = []
 for n, v in V.items():
-    if os.path.exists(v['image']) and not any(os.path.exists(f'videos/{d}/{n}.mp4') for d in [Q] + v.get('also', [])):
+    if os.path.exists(v['image']) and (v.get('mode') == 'i2v' or os.path.exists(v.get('prompt', ''))) and not os.path.exists(f'{KW}/{n}.mp4') and not any(os.path.exists(f'videos/{d}/{n}.mp4') for d in [Q] + v.get('also', [])):
         jobs.append({'url': 'https://raw.githubusercontent.com/Ooplppl/ton-corps-si-videos/main/' + v['image'], 'prompt': v.get('prompt', ''), 'out': n,
                      **{k: v[k] for k in ('desc', 'swap', 'steps', 'mode', 'last', 'frames') if k in v}})
 print(len(jobs), 'clips à faire :', ', '.join(j['out'] for j in jobs), flush=True)
 if not jobs: sys.exit()
-src = open('scripts/kaggle_kernel_talk.py').read().replace('__JOBS__', json.dumps(jobs))
+src = open('scripts/kaggle_kernel_talk.py').read().replace('__JOBS__', 'json.loads(%r)' % json.dumps(jobs))
 open('/content/kernel.py', 'w').write(src)
 done = set()
 def push():
