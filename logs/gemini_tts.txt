@@ -1,39 +1,10 @@
 modèles TTS : ['models/gemini-2.5-flash-preview-tts', 'models/gemini-2.5-pro-preview-tts', 'models/gemini-3.1-flash-tts-preview', 'models/gemini-3.8-flash-tts', 'models/gemini-3.8-flash-lite-tts']
-ok voices/foot/s3b_kylian.wav models/gemini-2.5-flash-preview-tts
+ok voices/foot/s4b_said.wav models/gemini-2.5-flash-preview-tts
 error: cannot pull with rebase: You have unstaged changes.
 error: Please commit or stash them.
-ok voices/foot/s4_kylian.wav models/gemini-2.5-flash-preview-tts
-error: cannot pull with rebase: You have unstaged changes.
-error: Please commit or stash them.
-ok voices/foot/s4_coach_1.wav models/gemini-2.5-flash-preview-tts
-error: cannot pull with rebase: You have unstaged changes.
-error: Please commit or stash them.
-ok voices/foot/s4_coach_2.wav models/gemini-2.5-flash-preview-tts
-error: cannot pull with rebase: You have unstaged changes.
-error: Please commit or stash them.
-ok voices/foot/s4_ilyes_1.wav models/gemini-2.5-flash-preview-tts
-error: cannot pull with rebase: You have unstaged changes.
-error: Please commit or stash them.
-ok voices/foot/s4_ilyes_2.wav models/gemini-2.5-flash-preview-tts
-error: cannot pull with rebase: You have unstaged changes.
-error: Please commit or stash them.
-ok voices/foot/s4_toni.wav models/gemini-2.5-flash-preview-tts
-error: cannot pull with rebase: You have unstaged changes.
-error: Please commit or stash them.
-ok voices/foot/s4_said.wav models/gemini-2.5-flash-preview-tts
-error: cannot pull with rebase: You have unstaged changes.
-error: Please commit or stash them.
-ok voices/foot/s4_yemma_1.wav models/gemini-2.5-flash-preview-tts
-error: cannot pull with rebase: You have unstaged changes.
-error: Please commit or stash them.
-ok voices/foot/s4_yemma_2.wav models/gemini-2.5-flash-preview-tts
-error: cannot pull with rebase: You have unstaged changes.
-error: Please commit or stash them.
-err Sadachbia models/gemini-2.5-flash-preview-tts 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do'
-ok voices/foot/s4_ibou.wav models/gemini-2.5-flash-preview-tts
-error: cannot pull with rebase: You have unstaged changes.
-error: Please commit or stash them.
-err Algieba models/gemini-2.5-flash-preview-tts 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do'
-ok voices/foot/s4_nassim.wav models/gemini-2.5-flash-preview-tts
-error: cannot pull with rebase: You have unstaged changes.
-error: Please commit or stash them.
+err Orus models/gemini-2.5-flash-preview-tts 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do'
+err Orus models/gemini-2.5-flash-preview-tts 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do'
+err Orus models/gemini-2.5-flash-preview-tts 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do'
+-> modèle models/gemini-2.5-pro-preview-tts
+err Orus models/gemini-2.5-pro-preview-tts 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do'
+-> modèle models/gemini-3.1-flash-tts-preview
