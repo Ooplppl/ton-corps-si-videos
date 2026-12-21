@@ -21,9 +21,7 @@ E2_yemma2 voix 3.32 s -> fenêtre 81
 ok E2_yemma2 850 s
 R2_groupe voix 2.6 s -> fenêtre 69
 ===== comfy.txt
-<00:00,  8.69it/s]
-
-VAE encoding:  56%|█████▌    | 5/9 [00:11<00:09,  2.35s/it]
+/it]
 
 WanVAE encoding frames:   0%|          | 0/18 [00:00<?, ?it/s][A
 
@@ -180,3 +178,4 @@ Sampling audio indices 0-69:   0%|          | 0/4 [00:00<?, ?it/s]
                                                                   
 
 Sampling audio indices 0-69:   0%|          | 0/4 [00:00<?, ?it/s]
+Sampling audio indices 0-69:  25%|██▌       | 1/4 [01:05<03:15, 65.11s/it]
