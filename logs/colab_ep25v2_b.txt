@@ -35,9 +35,7 @@ E4_yemma11 voix 0.88 s -> fenêtre 25
 ok E4_yemma11 180 s
 E3_ibou2 voix 3.6 s -> fenêtre 81
 ===== comfy.txt
-coding frames: 100%|██████████| 21/21 [00:02<00:00,  7.80it/s]
-
-VAE encoding:  67%|██████▋   | 6/9 [00:18<00:09,  3.01s/it]
+ 67%|██████▋   | 6/9 [00:18<00:09,  3.01s/it]
 
 WanVAE encoding frames:   0%|          | 0/21 [00:00<?, ?it/s][A
 
@@ -189,3 +187,4 @@ VAE encoding: 100%|██████████| 9/9 [00:03<00:00,  2.79it/s]
 
 Sampling audio indices 72-153:   0%|          | 0/4 [00:00<?, ?it/s]
 Sampling audio indices 72-153:  25%|██▌       | 1/4 [01:40<05:00, 100.01s/it]
+Sampling audio indices 72-153:  50%|█████     | 2/4 [03:20<03:21, 100.56s/it]
