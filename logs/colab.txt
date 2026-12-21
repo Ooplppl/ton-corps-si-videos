@@ -1,13 +1,8 @@
 ===== log.txt
-.2186e-02,  ..., -2.6880e-01,\n          -7.4341e-02, -7.8857e-02],\n         [-1.6382e-01, -6.5771e-01, -3.9032e-02,  ..., -6.7871e-02,\n           1.0193e-01, -1.0779e-01],\n         [-3.7354e-02, -2.6172e-01, -8.0414e-03,  ..., -3.5004e-02,\n           7.0374e-02,  3.1982e-02],\n         ...,\n         [-6.3843e-02, -8.6670e-02,  2.4445e-02,  ..., -7.9590e-02,\n           1.3428e-03,  8.7891e-02],\n         [-3.3252e-01, -1.9214e-01,  5.5969e-02,  ..., -4.2725e-02,\n          -9.6069e-02,  6.2061e-01],\n         [-4.0436e-02, -7.9346e-02, -1.1055e-02,  ..., -7.2861e-03,\n          -1.7078e-01,  8.1299e-02]],\n\n        ...,\n\n        [[-2.1130e-01,  8.2703e-02, -8.6182e-02,  ...,  3.0322e-01,\n          -1.0272e-01, -1.1713e-01],\n         [-1.8970e-01,  1.2469e-01, -8.2703e-02,  ...,  2.8809e-01,\n           1.8213e-01, -6.2485e-03],\n         [-4.3799e-01,  8.0811e-02, -9.0393e-02,  ...,  1.8323e-01,\n           3.3057e-01, -5.7770e-02],\n         ...,\n         [-1.0297e-01, -1.2561e-01,  2.9602e-02,  ..., -1.0883e-01,\n          -8.4045e-02,  2.4939e-01],\n         [-8.5754e-02, -6.7261e-02,  9.9869e-03,  ..., -9.3307e-03,\n          -1.5205e-02,  2.0178e-01],\n         [-3.1891e-02,  1.6754e-02, -5.4688e-02,  ...,  2.0386e-02,\n          -1.5234e-01,  3.0746e-02]],\n\n        [[-1.0583e-01,  2.5610e-01,  1.5112e-01,  ...,  2.4979e-02,\n           3.9795e-01,  9.5520e-02],\n         [-1.6455e-01,  1.0895e-01,  1.8884e-01,  ...,  3.6548e-01,\n           5.3857e-01,  3.0054e-01],\n         [-2.5562e-01,  1.2372e-01,  2.7588e-01,  ..., -1.6222e-03,\n           3.4619e-01,  2.5269e-01],\n         ...,\n         [-1.0443e-01, -1.1664e-01,  2.0096e-02,  ..., -1.3086e-01,\n          -6.6895e-02,  2.9712e-01],\n         [-9.1370e-02, -6.3477e-02,  1.0246e-02,  ..., -1.9913e-02,\n          -1.2184e-02,  1.9739e-01],\n         [-3.6896e-02,  2.0950e-02, -5.8685e-02,  ...,  1.3130e-02,\n          -1.5601e-01,  2.9953e-02]],\n\n        [[ 1.9934e-01,  8.9111e-02,  1.2427e-01,  ...,  1.1810e-01,\n           2.2729e-01,  6.1554e-02],\n         [ 7.3669e-02,  5.4596e-02,  9.6741e-02,  ...,  1.4575e-01,\n           3.3911e-01,  2.5732e-01],\n         [ 5.8868e-02,  3.6743e-02,  1.5735e-01,  ..., -1.8042e-01,\n           2.3828e-01, -3.1158e-02],\n         ...,\n         [-3.8239e-02, -7.4463e-02,  2.3407e-02,  ..., -3.9734e-02,\n          -1.2115e-02,  1.3342e-01],\n         [-3.2690e-01, -2.0007e-01,  4.6906e-02,  ..., -4.2694e-02,\n          -1.0266e-01,  6.3770e-01],\n         [-3.9856e-02, -9.0271e-02, -1.2108e-02,  ..., -8.1024e-03,\n          -1.6968e-01,  8.6975e-02]]], dtype=torch.float16)], 'audio_scale': 1.0, 'audio_cfg_scale': 1.0, 'ref_target_masks': None}"], "rope_function": ["comfy"]}, "current_outputs": ["11", "2", "8", "4", "13", "16", "6", "9", "5", "12", "1", "10", "15", "3", "7", "14"], "timestamp": 1797818711089}]]
-echec E4_yemma3 30 s
-E4_yemma2 voix 2.14 s -> fenêtre 57
-ERREUR dio_features': [tensor([[[-0.2537, -0.3062, -0.1250,  ..., -0.0945, -0.1555,  0.1130],\n         [-0.1533, -0.5278,  0.0072,  ...,  0.0820,  0.0569,  0.1398],\n         [-0.1792, -0.5186, -0.0031,  ..., -0.0420,  0.0761,  0.0160],\n         ...,\n         [-0.0847, -0.0850,  0.0144,  ..., -0.1127, -0.0103,  0.1166],\n         [-0.2219, -0.1368,  0.0326,  ..., -0.0283, -0.0319,  0.4426],\n         [-0.0295, -0.0226, -0.0328,  ...,  0.0098, -0.1648,  0.0671]],\n\n        [[-0.3005, -0.0944, -0.0223,  ..., -0.0212, -0.0623,  0.0677],\n         [-0.1995, -0.1798,  0.0218,  ...,  0.0928,  0.0933,  0.0130],\n         [-0.0512, -0.1506,  0.0202,  ..., -0.0126,  0.0854,  0.0277],\n         ...,\n         [-0.0850, -0.0848,  0.0143,  ..., -0.1130, -0.0070,  0.1131],\n         [-0.2281, -0.1394,  0.0342,  ..., -0.0296, -0.0334,  0.4512],\n         [-0.0300, -0.0247, -0.0312,  ...,  0.0090, -0.1648,  0.0676]],\n\n        [[-0.2571,  0.1241,  0.0992,  ..., -0.0151, -0.1270, -0.0543],\n         [-0.1266,  0.2264,  0.1504,  ...,  0.0847, -0.0633, -0.0626],\n         [-0.0692,  0.1283,  0.0318,  ..., -0.0938, -0.0128, -0.1209],\n         ...,\n         [-0.0576, -0.0641,  0.0095,  ..., -0.0607, -0.0425,  0.1501],\n         [-0.1902, -0.1232,  0.0253,  ..., -0.0140, -0.0302,  0.3940],\n         [-0.0252, -0.0182, -0.0387,  ...,  0.0178, -0.1644,  0.0651]],\n\n        ...,\n\n        [[-0.0457, -0.1573, -0.1731,  ..., -0.4138, -0.0245, -0.1510],\n         [-0.0412, -0.4976,  0.0160,  ..., -0.2581,  0.1449, -0.0968],\n         [-0.1569, -0.4785,  0.1398,  ..., -0.2761,  0.2720,  0.1053],\n         ...,\n         [-0.0502, -0.1270, -0.0105,  ..., -0.0729, -0.0489,  0.1731],\n         [-0.1617, -0.1127,  0.0173,  ..., -0.0207, -0.0178,  0.3372],\n         [-0.0241, -0.0044, -0.0483,  ...,  0.0169, -0.1639,  0.0585]],\n\n        [[-0.0597, -0.1283, -0.1214,  ..., -0.3879, -0.0205, -0.1439],\n         [-0.0475, -0.4160,  0.0426,  ..., -0.2196,  0.1445, -0.0877],\n         [-0.1304, -0.3552,  0.1100,  ..., -0.2415,  0.2839,  0.0965],\n         ...,\n         [-0.0514, -0.1312, -0.0100,  ..., -0.0750, -0.0490,  0.1750],\n         [-0.1635, -0.1148,  0.0176,  ..., -0.0222, -0.0188,  0.3401],\n         [-0.0241, -0.0072, -0.0475,  ...,  0.0162, -0.1644,  0.0590]],\n\n        [[-0.0822, -0.2949, -0.0760,  ..., -0.4226, -0.0733, -0.1498],\n         [-0.0264, -0.5610,  0.0219,  ..., -0.2676,  0.1425, -0.0646],\n         [-0.1445, -0.5396,  0.0317,  ..., -0.2333,  0.3088,  0.0937],\n         ...,\n         [-0.0741, -0.1870, -0.0060,  ..., -0.0945, -0.0638,  0.1838],\n         [-0.1694, -0.1262,  0.0189,  ..., -0.0287, -0.0199,  0.3569],\n         [-0.0260, -0.0217, -0.0405,  ...,  0.0127, -0.1693,  0.0631]]],\n       dtype=torch.float16)], 'audio_scale': 1.0, 'audio_cfg_scale': 1.0, 'ref_target_masks': None}"], "rope_function": ["comfy"]}, "current_outputs": ["11", "2", "8", "4", "13", "16", "6", "9", "5", "12", "1", "10", "15", "3", "7", "14"], "timestamp": 1797818740618}]]
-echec E4_yemma2 30 s
-E4_yemma1 voix 2.0 s -> fenêtre 53
-===== comfy.txt
- process_inputs(input_dict, i)
-  File "/content/tmp/ComfyUI/execution.py", line 316, in process_inputs
+       ...,\n         [-0.0415, -0.1246,  0.0102,  ..., -0.0699, -0.0510,  0.2153],\n         [-0.1628, -0.1288,  0.0143,  ..., -0.0355, -0.0226,  0.3684],\n         [-0.0311, -0.0399, -0.0305,  ..., -0.0055, -0.2050,  0.0584]],\n\n        [[-0.1219, -0.1931, -0.1048,  ..., -0.3530,  0.0016, -0.0923],\n         [-0.0059, -0.4092, -0.0127,  ..., -0.3171,  0.2084, -0.0845],\n         [-0.1506, -0.4463, -0.0201,  ..., -0.2681,  0.3079,  0.0392],\n         ...,\n         [-0.0531, -0.1456,  0.0181,  ..., -0.0724, -0.0581,  0.1934],\n         [-0.1859, -0.1484,  0.0171,  ..., -0.0416, -0.0284,  0.4207],\n         [-0.0335, -0.0582, -0.0208,  ..., -0.0091, -0.2078,  0.0657]]],\n       dtype=torch.float16)], 'audio_scale': 1.0, 'audio_cfg_scale': 1.0, 'ref_target_masks': None}"], "rope_function": ["comfy"]}, "current_outputs": ["9", "2", "3", "14", "5", "15", "7", "11", "6", "1", "12", "16", "13", "8", "4", "10"], "timestamp": 1797818748604}]]
+echec E3_kylian1 31 s
+--- comfy ---
+ontent/tmp/ComfyUI/execution.py", line 316, in process_inputs
     result = f(**inputs)
   File "/content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper/nodes_sampler.py", line 129, in process
     load_weights(transformer, patcher.model["sd"], base_dtype=dtype, transformer_load_device=device, patcher=patcher, gguf=True,
@@ -20,7 +15,7 @@ torch.OutOfMemoryError: Allocation on device 0 would exceed allowed memory. (out
 Currently allocated     : 14.38 GiB
 Requested               : 10.74 MiB
 Device limit            : 14.56 GiB
-Free (according to CUDA): 3.81 MiB
+Free (according to CUDA): 3.75 MiB
 PyTorch limit (set by user-supplied memory fraction)
                         : 17179869184.00 GiB
 
@@ -74,13 +69,82 @@ PyTorch limit (set by user-supplied memory fraction)
 |===========================================================================|
 
 [1m[31m[ERROR][0m Got an OOM, unloading all loaded models.
-[32m[INFO][0m [32mPrompt executed in 27.02 seconds[0m
-[32m[INFO][0m got prompt
-[32m[INFO][0m [MultiTalk] --- Raw speaker lengths (samples) ---
-[32m[INFO][0m   speaker 1: 32000 samples (shape: torch.Size([1, 1, 32000]))
-[32m[INFO][0m [MultiTalk] Audio duration (50 frames) is shorter than requested (400 frames). Using 50 frames.
-[32m[INFO][0m [MultiTalk] total raw duration = 2.000s
-[32m[INFO][0m [MultiTalk] multi_audio_type=para | final waveform shape=torch.Size([1, 1, 32000]) | length=32000 samples | seconds=2.000s (expected max of raw)
-[32m[INFO][0m Loading prompt embeds from cache: /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper/text_embed_cache/c6a2287b4afb58bf0c7920f189799b5ab6d8c10aad53f35d32cd176c83c2a956.pt
-[32m[INFO][0m Loading prompt embeds from cache: /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper/text_embed_cache/0d70e39723cbc8b9268dba6a5f3265afe5623a9f7348dc87e93a7c8a4299b29e.pt
-[32m[INFO][0m Using GGUF to load and assign model weights to device...
+[32m[INFO][0m [32mPrompt executed in 28.77 seconds[0m
+
+fini 1754 s
+===== comfy.txt
+t_output_data(prompt_id, unique_id, obj, input_data_all, execution_block_cb=execution_block_cb, pre_execute_cb=pre_execute_cb, v3_data=v3_data)
+                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/content/tmp/ComfyUI/execution.py", line 354, in get_output_data
+    return_values = await _async_map_node_over_list(prompt_id, unique_id, obj, input_data_all, obj.FUNCTION, allow_interrupt=True, execution_block_cb=execution_block_cb, pre_execute_cb=pre_execute_cb, v3_data=v3_data)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/content/tmp/ComfyUI/execution.py", line 328, in _async_map_node_over_list
+    await process_inputs(input_dict, i)
+  File "/content/tmp/ComfyUI/execution.py", line 316, in process_inputs
+    result = f(**inputs)
+  File "/content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper/nodes_sampler.py", line 129, in process
+    load_weights(transformer, patcher.model["sd"], base_dtype=dtype, transformer_load_device=device, patcher=patcher, gguf=True,
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 reader=gguf_reader, block_swap_args=block_swap_args, compile_args=model["compile_args"])
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper/nodes_model_loading.py", line 848, in load_weights
+    weights = torch.from_numpy(tensor.data.copy()).to(load_device)
+torch.OutOfMemoryError: Allocation on device 0 would exceed allowed memory. (out of memory)
+Currently allocated     : 14.38 GiB
+Requested               : 10.74 MiB
+Device limit            : 14.56 GiB
+Free (according to CUDA): 3.75 MiB
+PyTorch limit (set by user-supplied memory fraction)
+                        : 17179869184.00 GiB
+
+[32m[INFO][0m Memory summary:
+|===========================================================================|
+|                  PyTorch CUDA memory summary, device ID 0                 |
+|---------------------------------------------------------------------------|
+|            CUDA OOMs: 0            |        cudaMalloc retries: 0         |
+|===========================================================================|
+|        Metric         | Cur Usage  | Peak Usage | Tot Alloc  | Tot Freed  |
+|---------------------------------------------------------------------------|
+| Allocated memory      |  14728 MiB |  14728 MiB |      0 B   |      0 B   |
+|       from large pool |      0 MiB |      0 MiB |      0 B   |      0 B   |
+|       from small pool |      0 MiB |      0 MiB |      0 B   |      0 B   |
+|---------------------------------------------------------------------------|
+| Active memory         |  14728 MiB |  14728 MiB |      0 B   |      0 B   |
+|       from large pool |      0 MiB |      0 MiB |      0 B   |      0 B   |
+|       from small pool |      0 MiB |      0 MiB |      0 B   |      0 B   |
+|---------------------------------------------------------------------------|
+| Requested memory      |      0 B   |      0 B   |      0 B   |      0 B   |
+|       from large pool |      0 B   |      0 B   |      0 B   |      0 B   |
+|       from small pool |      0 B   |      0 B   |      0 B   |      0 B   |
+|---------------------------------------------------------------------------|
+| GPU reserved memory   |  14752 MiB |  14752 MiB |      0 B   |      0 B   |
+|       from large pool |      0 MiB |      0 MiB |      0 B   |      0 B   |
+|       from small pool |      0 MiB |      0 MiB |      0 B   |      0 B   |
+|---------------------------------------------------------------------------|
+| Non-releasable memory |      0 B   |      0 B   |      0 B   |      0 B   |
+|       from large pool |      0 B   |      0 B   |      0 B   |      0 B   |
+|       from small pool |      0 B   |      0 B   |      0 B   |      0 B   |
+|---------------------------------------------------------------------------|
+| Allocations           |       0    |       0    |       0    |       0    |
+|       from large pool |       0    |       0    |       0    |       0    |
+|       from small pool |       0    |       0    |       0    |       0    |
+|---------------------------------------------------------------------------|
+| Active allocs         |       0    |       0    |       0    |       0    |
+|       from large pool |       0    |       0    |       0    |       0    |
+|       from small pool |       0    |       0    |       0    |       0    |
+|---------------------------------------------------------------------------|
+| GPU reserved segments |       0    |       0    |       0    |       0    |
+|       from large pool |       0    |       0    |       0    |       0    |
+|       from small pool |       0    |       0    |       0    |       0    |
+|---------------------------------------------------------------------------|
+| Non-releasable allocs |       0    |       0    |       0    |       0    |
+|       from large pool |       0    |       0    |       0    |       0    |
+|       from small pool |       0    |       0    |       0    |       0    |
+|---------------------------------------------------------------------------|
+| Oversize allocations  |       0    |       0    |       0    |       0    |
+|---------------------------------------------------------------------------|
+| Oversize GPU segments |       0    |       0    |       0    |       0    |
+|===========================================================================|
+
+[1m[31m[ERROR][0m Got an OOM, unloading all loaded models.
+[32m[INFO][0m [32mPrompt executed in 28.77 seconds[0m
