@@ -997,6 +997,64 @@
     "Le Real de Bondy.",
     "Depuis mardi."
    ]
+  },
+  {
+   "name": "s7_kylian_1",
+   "voice": "Charon",
+   "style": "Say it in a lighter, younger and slightly higher voice than usual, like a cheerful 19-year-old French guy, still clearly masculine (medium pitch), naive and a bit unsure of the Arabic words. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Coach, en vrai de vrai… on peut pas acheter un autre ballon ?\nCoach, en vrai de vrai… il coûte combien un carreau ?",
+   "lignes": [
+    "Coach, en vrai de vrai… on peut pas acheter un autre ballon ?",
+    "Coach, en vrai de vrai… il coûte combien un carreau ?"
+   ]
+  },
+  {
+   "name": "s7_kylian_2",
+   "voice": "Charon",
+   "style": "Say it in a lighter, younger and slightly higher voice than usual, like a cheerful 19-year-old French guy, still clearly masculine (medium pitch), naive and a bit unsure of the Arabic words. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Coach, en vrai de vrai… on peut pas juste faire un dessin ?\nCoach, en vrai de vrai… on le prend ?",
+   "lignes": [
+    "Coach, en vrai de vrai… on peut pas juste faire un dessin ?",
+    "Coach, en vrai de vrai… on le prend ?"
+   ]
+  },
+  {
+   "name": "s7_toni_1",
+   "voice": "Umbriel",
+   "style": "Say it in a warm, jolly and slightly breathless voice, like a big cheerful football player who loves food, with a light Portuguese accent. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Au Real ?!",
+   "lignes": [
+    "Au Real ?!"
+   ]
+  },
+  {
+   "name": "s7_yemma_1",
+   "voice": "Gacrux",
+   "style": "Say it loud, fast and bossy but warm, like a 50-year-old Algerian mother with a strong North African Arabic accent. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Le match, il attend. Le rhume, il attend pas.\nQuoi ?! Qui a dit jaune ?!",
+   "lignes": [
+    "Le match, il attend. Le rhume, il attend pas.",
+    "Quoi ?! Qui a dit jaune ?!"
+   ]
+  },
+  {
+   "name": "s7_yemma_2",
+   "voice": "Gacrux",
+   "style": "Say it loud, fast and bossy but warm, like a 50-year-old Algerian mother with a strong North African Arabic accent. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Tu as mangé ce midi ?",
+   "lignes": [
+    "Tu as mangé ce midi ?"
+   ]
+  },
+  {
+   "name": "s7_arbitre_1",
+   "voice": "Rasalgethi",
+   "style": "Say it like a strict 40-year-old French football referee; say the second line quietly and embarrassed. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "…Non.\nMerci madame. Pardon madame.",
+   "lignes": [
+    "…Non.",
+    "Merci madame. Pardon madame."
+   ]
   }
  ],
  "regle": "Pas de wallah ni de jurons à répétition dans les dialogues."
