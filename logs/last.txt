@@ -1,2 +1,0 @@
-ok agnes-ref images/ep610/e8_vieux.jpg 1 3114615
-ok agnes-ref images/ep610/e10_rayan.jpg 2 2837308
