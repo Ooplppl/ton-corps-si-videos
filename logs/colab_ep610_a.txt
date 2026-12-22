@@ -17,9 +17,7 @@ G6_kylian_1 voix 10.58 s -> fenêtre 81
 ok G6_kylian_1 1631 s
 G8_kylian_porte_1 voix 9.23 s -> fenêtre 81
 ===== comfy.txt
-oding frames: 100%|██████████| 21/21 [00:02<00:00,  8.41it/s]
-
-VAE encoding:  67%|██████▋   | 6/9 [00:16<00:08,  2.78s/it]
+67%|██████▋   | 6/9 [00:16<00:08,  2.78s/it]
 
 WanVAE encoding frames:   0%|          | 0/21 [00:00<?, ?it/s][A
 
@@ -171,3 +169,4 @@ VAE encoding: 100%|██████████| 9/9 [00:02<00:00,  3.09it/s]
 
 Sampling audio indices 144-225:   0%|          | 0/4 [00:00<?, ?it/s]
 Sampling audio indices 144-225:  25%|██▌       | 1/4 [01:19<03:57, 79.19s/it]
+Sampling audio indices 144-225:  50%|█████     | 2/4 [02:38<02:38, 79.19s/it]
