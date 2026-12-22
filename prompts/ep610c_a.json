@@ -1,0 +1,76 @@
+{
+ "videos": {
+  "G10_rayan_1": {
+   "image": "images/ep610/e10_rayan.jpg",
+   "prompt": "foot/groupes/G10_rayan_1.wav",
+   "steps": 4,
+   "also": [
+    "ep610_a",
+    "ep610_b",
+    "ep610c_a",
+    "ep610c_b"
+   ],
+   "desc": "A cocky teenage boy talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "G9_ilyes_1": {
+   "image": "images/ep610/e9_ilyes.jpg",
+   "prompt": "foot/groupes/G9_ilyes_1.wav",
+   "steps": 4,
+   "also": [
+    "ep610_a",
+    "ep610_b",
+    "ep610c_a",
+    "ep610c_b"
+   ],
+   "desc": "A cocky young football player with spiky ice-blue hair talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "G8_vieux_1": {
+   "image": "images/ep610/e8_vieux.jpg",
+   "prompt": "foot/groupes/G8_vieux_1.wav",
+   "steps": 4,
+   "also": [
+    "ep610_a",
+    "ep610_b",
+    "ep610c_a",
+    "ep610c_b"
+   ],
+   "desc": "A grumpy very old man with thick glasses talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "G8_vieux_3": {
+   "image": "images/ep610/e8_vieux.jpg",
+   "prompt": "foot/groupes/G8_vieux_3.wav",
+   "steps": 4,
+   "also": [
+    "ep610_a",
+    "ep610_b",
+    "ep610c_a",
+    "ep610c_b"
+   ],
+   "desc": "A grumpy very old man with thick glasses talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "G10_toni_1": {
+   "image": "images/ep610/e10_toni.jpg",
+   "prompt": "foot/groupes/G10_toni_1.wav",
+   "steps": 4,
+   "also": [
+    "ep610_a",
+    "ep610_b",
+    "ep610c_a",
+    "ep610c_b"
+   ],
+   "desc": "A big cheerful chubby football player talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "G9_toni_1": {
+   "image": "images/ep610/e9_toni.jpg",
+   "prompt": "foot/groupes/G9_toni_1.wav",
+   "steps": 4,
+   "also": [
+    "ep610_a",
+    "ep610_b",
+    "ep610c_a",
+    "ep610c_b"
+   ],
+   "desc": "A big cheerful chubby football player talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  }
+ }
+}
