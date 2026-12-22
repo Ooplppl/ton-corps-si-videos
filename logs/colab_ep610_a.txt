@@ -17,11 +17,7 @@ G10_ilyes_1 voix 2.26 s -> fenêtre 61
 ok G10_ilyes_1 331 s
 G9_ibou_1 voix 1.96 s -> fenêtre 53
 ===== comfy.txt
-mes:  50%|█████     | 7/14 [00:00<00:00, 10.85it/s][A
-
-WanVAE encoding frames:  64%|██████▍   | 9/14 [00:00<00:00,  9.30it/s][A
-
-WanVAE encoding frames:  79%|███████▊  | 11/14 [00:01<00:00,  8.51it/s][A
+mes:  79%|███████▊  | 11/14 [00:01<00:00,  8.51it/s][A
 
 WanVAE encoding frames:  86%|████████▌ | 12/14 [00:01<00:00,  8.25it/s][A
 
@@ -174,3 +170,5 @@ Sampling audio indices 0-53:   0%|          | 0/4 [00:00<?, ?it/s]
                                                                   
 
 Sampling audio indices 0-53:   0%|          | 0/4 [00:00<?, ?it/s]
+Sampling audio indices 0-53:  25%|██▌       | 1/4 [00:49<02:27, 49.05s/it]
+Sampling audio indices 0-53:  50%|█████     | 2/4 [01:36<01:36, 48.27s/it]
