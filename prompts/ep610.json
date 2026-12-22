@@ -19,7 +19,7 @@
     "@decor_vestiaire",
     "@coach_v2"
    ],
-   "prompt": "INSIDE the shabby changing room from the referenced environment image (lockers, benches, peeling paint), absolutely no grey studio backdrop. MEDIUM CLOSE-UP from the chest up, head and shoulders filling the upper half of the frame, Coach Mourad (grey moustache, burgundy tracksuit, gold whistle) alone, arms crossed, stone-faced, deadpan."
+   "prompt": "INSIDE the shabby changing room from the referenced environment image (lockers, benches, peeling paint), absolutely no grey studio backdrop, no plain grey background: the background must clearly show the place described. MEDIUM CLOSE-UP from the chest up, head and shoulders filling the upper half of the frame, Coach Mourad (grey moustache, burgundy tracksuit, gold whistle) alone, arms crossed, stone-faced, deadpan."
   },
   "e6_said": {
    "refs": [
@@ -47,7 +47,7 @@
     "@decor_vestiaire",
     "@ibou_v2"
    ],
-   "prompt": "INSIDE the shabby changing room from the referenced environment image (lockers, benches, peeling paint), absolutely no grey studio backdrop. MEDIUM CLOSE-UP from the chest up, head and shoulders filling the upper half of the frame, Ibou (dark skin, bleached yellow mohawk, black headband, orange jersey) alone, panicked, pointing to the side, shouting."
+   "prompt": "INSIDE the shabby changing room from the referenced environment image (lockers, benches, peeling paint), absolutely no grey studio backdrop, no plain grey background: the background must clearly show the place described. MEDIUM CLOSE-UP from the chest up, head and shoulders filling the upper half of the frame, Ibou (dark skin, bleached yellow mohawk, black headband, orange jersey) alone, panicked, pointing to the side, shouting."
   },
   "e6_moussa": {
    "refs": [
@@ -129,7 +129,7 @@
   },
   "e8_vieux": {
    "refs": [],
-   "prompt": "INSIDE the dark doorway of a ground-floor HLM apartment, old wallpaper, dim yellow light, absolutely no grey studio backdrop. MEDIUM CLOSE-UP from the chest up, head and shoulders filling the upper half of the frame, a grumpy very old man of 80 (bald on top with white tufts, big white eyebrows, thick glasses, brown cardigan, slippers) alone, half-opened door, suspicious frown."
+   "prompt": "INSIDE the dark doorway of a ground-floor HLM apartment, old wallpaper, dim yellow light, absolutely no grey studio backdrop. TIGHT MEDIUM CLOSE-UP from the chest up (NOT full body), face large and clearly visible, head and shoulders filling the upper half of the frame, a grumpy very old man of 80 (bald on top with white tufts, big white eyebrows, thick glasses, brown cardigan, slippers) alone, half-opened door, suspicious frown."
   },
   "e8_kylian_porte": {
    "refs": [
@@ -167,7 +167,7 @@
     "@decor_terrain",
     "@toni_v2"
    ],
-   "prompt": "OUTDOOR SCENE on the football pitch from the referenced environment image at sunset (grass, goal, fence and tower blocks behind), absolutely no grey studio backdrop. MEDIUM CLOSE-UP from the chest up, head and shoulders filling the upper half of the frame, Toni (chubby, curly dark hair, short beard, burgundy jersey) alone, posing for a team photo with cheeks full of food, chewing."
+   "prompt": "OUTDOOR SCENE on the football pitch from the referenced environment image at sunset (grass, goal, fence and tower blocks behind), absolutely no grey studio backdrop, no plain grey background: the background must clearly show the place described. MEDIUM CLOSE-UP from the chest up, head and shoulders filling the upper half of the frame, Toni (chubby, curly dark hair, short beard, burgundy jersey) alone, posing for a team photo with cheeks full of food, chewing."
   },
   "e9_ibou": {
    "refs": [
@@ -200,7 +200,7 @@
    "refs": [
     "@decor_terrain"
    ],
-   "prompt": "OUTDOOR SCENE on the football pitch from the referenced environment image at sunset (grass, goal, fence and tower blocks behind), absolutely no grey studio backdrop. MEDIUM CLOSE-UP from the chest up, head and shoulders filling the upper half of the frame, Rayan (a 16-year-old cocky boy, short black hair with a sharp fade and a lightning bolt shaved on the side, thin chain necklace, white football shirt of a fake club with no logo, black shorts, flashy gold football boots) alone, very confident, chin up, smug smile."
+   "prompt": "OUTDOOR SCENE on the football pitch from the referenced environment image at sunset (grass, goal, fence and tower blocks behind), absolutely no grey studio backdrop. TIGHT MEDIUM CLOSE-UP from the chest up (NOT full body), face large and clearly visible, head and shoulders filling the upper half of the frame, Rayan (a 16-year-old cocky boy, short black hair with a sharp fade and a lightning bolt shaved on the side, thin chain necklace, white football shirt of a fake club with no logo, black shorts, flashy gold football boots) alone, very confident, chin up, smug smile."
   },
   "e10_rayan_chute": {
    "refs": [
@@ -213,7 +213,7 @@
     "@decor_terrain",
     "@kylian_v2"
    ],
-   "prompt": "OUTDOOR SCENE on the football pitch from the referenced environment image at sunset (grass, goal, fence and tower blocks behind), absolutely no grey studio backdrop. MEDIUM CLOSE-UP from the chest up, head and shoulders filling the upper half of the frame, Kylian (ginger spiky hair, freckles, black sports glasses, burgundy jersey without number) alone, proud, presenting someone with an open hand."
+   "prompt": "OUTDOOR SCENE on the football pitch from the referenced environment image at sunset (grass, goal, fence and tower blocks behind), absolutely no grey studio backdrop, no plain grey background: the background must clearly show the place described. MEDIUM CLOSE-UP from the chest up, head and shoulders filling the upper half of the frame, Kylian (ginger spiky hair, freckles, black sports glasses, burgundy jersey without number) alone, proud, presenting someone with an open hand."
   },
   "e10_toni": {
    "refs": [
