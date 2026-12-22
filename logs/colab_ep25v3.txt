@@ -19,10 +19,7 @@ E4_yemma8 voix 0.96 s -> fenêtre 25
 ok E4_yemma8 170 s
 E4_yemma11 voix 1.16 s -> fenêtre 33
 ===== comfy.txt
-----
-[32m[INFO][0m Multitalk audio features shapes (per speaker): [(28, 12, 768)]
-[32m[INFO][0m Rope function: comfy
-[32m[INFO][0m Multitalk mode: infinitetalk
+e: infinitetalk
 [32m[INFO][0m Sampling 28 frames in 1 windows, at 384x672 with 4 steps
 
 VAE encoding:   0%|          | 0/9 [00:00<?, ?it/s]
@@ -176,3 +173,5 @@ Sampling audio indices 0-33:   0%|          | 0/4 [00:00<?, ?it/s]
 
 Sampling audio indices 0-33:   0%|          | 0/4 [00:00<?, ?it/s]
 Sampling audio indices 0-33:  25%|██▌       | 1/4 [00:29<01:27, 29.16s/it]
+Sampling audio indices 0-33:  50%|█████     | 2/4 [00:55<00:55, 27.58s/it]
+Sampling audio indices 0-33:  75%|███████▌  | 3/4 [01:22<00:27, 27.17s/it]
