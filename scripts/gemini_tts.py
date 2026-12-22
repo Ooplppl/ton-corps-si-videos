@@ -100,7 +100,7 @@ if sys.argv[1] == 'cast':   # FC Pas Encore : un échantillon par perso (voix + 
         out = f"voices/foot/{c['name']}.wav"
         if os.path.exists(out) or c.get('valide'): continue
         tts(c['style'] + '\n' + c['text'], c['voice'], out, style=False, model=m25)
-        if os.path.exists(out): subprocess.run(f'git add {out} && git -c user.email=a@b -c user.name=voice-bot commit -qm voix && git pull -q --rebase --autostash && git push -q', shell=True)   # enregistré tout de suite
+        if os.path.exists(out): subprocess.run(f'git add {out} && git -c user.email=a@b -c user.name=voice-bot commit -qm voix && git -c user.email=a@b -c user.name=voice-bot pull -q --rebase --autostash && git push -q', shell=True)   # enregistré tout de suite
         time.sleep(22)   # limite gratuite : 3 requêtes/min
 if sys.argv[1] == 'fimg':   # FC Pas Encore : test d'image par l'API (gratuit ?) avec Ilyes en référence de style
     im = [m['name'] for m in get(f'{B}/models?key={K}&pageSize=200').get('models', []) if 'image' in m['name']]
