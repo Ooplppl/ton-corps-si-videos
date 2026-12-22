@@ -1074,6 +1074,33 @@
    "lignes": [
     "Il est tombé tout seul !"
    ]
+  },
+  {
+   "name": "s8_ilyes",
+   "voice": "Alnilam",
+   "style": "Say it in a DEEP, low and confident voice, like a cocky 20-year-old French football star from the Paris suburbs, relaxed and slightly mocking. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Fais voir… Tonton, y'a ton doigt devant !",
+   "lignes": [
+    "Fais voir… Tonton, y'a ton doigt devant !"
+   ]
+  },
+  {
+   "name": "s8_arbitre_1",
+   "voice": "Rasalgethi",
+   "style": "Say it like a strict 40-year-old French football referee; say the second line quietly and embarrassed. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "…Non.",
+   "lignes": [
+    "…Non."
+   ]
+  },
+  {
+   "name": "s8_arbitre_2",
+   "voice": "Rasalgethi",
+   "style": "Say it like a strict 40-year-old French football referee; say the second line quietly and embarrassed. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Merci madame. Pardon madame.",
+   "lignes": [
+    "Merci madame. Pardon madame."
+   ]
   }
  ],
  "regle": "Pas de wallah ni de jurons à répétition dans les dialogues."
