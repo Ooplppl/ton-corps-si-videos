@@ -23,9 +23,7 @@ G7_ilyes_1 voix 6.42 s -> fenêtre 81
 ok G7_ilyes_1 1241 s
 G7_coach_1 voix 5.78 s -> fenêtre 81
 ===== comfy.txt
-:  67%|██████▋   | 6/9 [00:16<00:08,  2.79s/it]
-
-WanVAE encoding frames:   0%|          | 0/21 [00:00<?, ?it/s][A
+|          | 0/21 [00:00<?, ?it/s][A
 
 WanVAE encoding frames:  19%|█▉        | 4/21 [00:00<00:00, 23.38it/s][A
 
@@ -176,3 +174,4 @@ VAE encoding: 100%|██████████| 9/9 [00:02<00:00,  3.10it/s]
 Sampling audio indices 72-153:   0%|          | 0/4 [00:00<?, ?it/s]
 Sampling audio indices 72-153:  25%|██▌       | 1/4 [01:19<03:59, 79.68s/it]
 Sampling audio indices 72-153:  50%|█████     | 2/4 [02:38<02:38, 79.46s/it]
+Sampling audio indices 72-153:  75%|███████▌  | 3/4 [03:58<01:19, 79.33s/it]
