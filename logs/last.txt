@@ -1,6 +1,2 @@
-ok agnes-ref images/ep610/e6_coach.jpg 2 3234115
-ok agnes-ref images/ep610/e6_ibou.jpg 2 3006330
-ok agnes-ref images/ep610/e8_vieux.jpg 0 1254131
-ok agnes-ref images/ep610/e9_toni.jpg 2 3628948
-ok agnes-ref images/ep610/e10_rayan.jpg 1 3955333
-ok agnes-ref images/ep610/e10_kylian.jpg 2 3654529
+ok agnes-ref images/ep610/e8_vieux.jpg 1 3114615
+ok agnes-ref images/ep610/e10_rayan.jpg 2 2837308
