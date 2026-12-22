@@ -34,7 +34,9 @@ def tts(text, voice, out, style=True, model=None):
             else: import time; time.sleep(30)
             r = urllib.request.Request(f'{B}/{MODEL}:generateContent?key={K}', data=json.dumps(body).encode(), headers={'Content-Type': 'application/json'})
     if d is None: return
-    p = d['candidates'][0]['content']['parts'][0]['inlineData']
+    try: p = d['candidates'][0]['content']['parts'][0]['inlineData']
+    except (KeyError, IndexError):   # 22/12 : réponse vide (refus ou bug) -> on saute au lieu de tout arrêter
+        print('réponse sans audio', voice, out, str(d.get('candidates', d))[:300], flush=True); return
     sr = int(p['mimeType'].split('rate=')[-1].split(';')[0]) if 'rate=' in p.get('mimeType', '') else 24000
     w = wave.open(out, 'wb'); w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr); w.writeframes(base64.b64decode(p['data'])); w.close(); print('ok', out, MODEL, flush=True)
 def norm(t): return ''.join(c for c in t.lower() if c.isalnum())
@@ -98,7 +100,7 @@ if sys.argv[1] == 'cast':   # FC Pas Encore : un échantillon par perso (voix + 
         out = f"voices/foot/{c['name']}.wav"
         if os.path.exists(out) or c.get('valide'): continue
         tts(c['style'] + '\n' + c['text'], c['voice'], out, style=False, model=m25)
-        if os.path.exists(out): subprocess.run(f'git add {out} && git -c user.email=a@b -c user.name=voice-bot commit -qm voix && git pull -q --rebase && git push -q', shell=True)   # enregistré tout de suite
+        if os.path.exists(out): subprocess.run(f'git add {out} && git -c user.email=a@b -c user.name=voice-bot commit -qm voix && git pull -q --rebase --autostash && git push -q', shell=True)   # enregistré tout de suite
         time.sleep(22)   # limite gratuite : 3 requêtes/min
 if sys.argv[1] == 'fimg':   # FC Pas Encore : test d'image par l'API (gratuit ?) avec Ilyes en référence de style
     im = [m['name'] for m in get(f'{B}/models?key={K}&pageSize=200').get('models', []) if 'image' in m['name']]
