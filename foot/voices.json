@@ -1055,6 +1055,25 @@
     "…Non.",
     "Merci madame. Pardon madame."
    ]
+  },
+  {
+   "name": "s7_ilyes_1",
+   "voice": "Alnilam",
+   "style": "Say it in a DEEP, low and confident voice, like a cocky 20-year-old French football star from the Paris suburbs, relaxed and slightly mocking. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Tonton, ça fait vingt minutes !\nFais voir… Tonton, y'a ton doigt devant !",
+   "lignes": [
+    "Tonton, ça fait vingt minutes !",
+    "Fais voir… Tonton, y'a ton doigt devant !"
+   ]
+  },
+  {
+   "name": "s7_ilyes_2",
+   "voice": "Alnilam",
+   "style": "Say it in a DEEP, low and confident voice, like a cocky 20-year-old French football star from the Paris suburbs, relaxed and slightly mocking. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Il est tombé tout seul !",
+   "lignes": [
+    "Il est tombé tout seul !"
+   ]
   }
  ],
  "regle": "Pas de wallah ni de jurons à répétition dans les dialogues."
