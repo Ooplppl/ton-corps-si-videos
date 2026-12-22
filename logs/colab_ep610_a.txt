@@ -17,8 +17,7 @@ G9_coach_1 voix 5.22 s -> fenêtre 81
 ok G9_coach_1 1021 s
 G8_coach_1 voix 3.56 s -> fenêtre 81
 ===== comfy.txt
- encoding frames: 100%|██████████| 21/21 [00:02<00:00,  6.92it/s][A
-WanVAE encoding frames: 100%|██████████| 21/21 [00:02<00:00,  7.86it/s]
+ncoding frames: 100%|██████████| 21/21 [00:02<00:00,  7.86it/s]
 
 VAE encoding:  67%|██████▋   | 6/9 [00:17<00:08,  2.98s/it]
 
@@ -171,3 +170,4 @@ VAE encoding: 100%|██████████| 9/9 [00:03<00:00,  2.83it/s]
 VAE encoding: 100%|██████████| 9/9 [00:03<00:00,  2.84it/s]
 
 Sampling audio indices 72-153:   0%|          | 0/4 [00:00<?, ?it/s]
+Sampling audio indices 72-153:  25%|██▌       | 1/4 [01:39<04:59, 99.75s/it]
