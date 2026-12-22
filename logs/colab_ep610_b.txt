@@ -23,9 +23,7 @@ G10_nassim_1 voix 2.56 s -> fenêtre 65
 ok G10_nassim_1 380 s
 G9_said_3 voix 2.39 s -> fenêtre 61
 ===== comfy.txt
-00<00:00, 10.81it/s][A
-
-WanVAE encoding frames:  56%|█████▋    | 9/16 [00:00<00:00,  9.32it/s][A
+00<00:00,  9.32it/s][A
 
 WanVAE encoding frames:  69%|██████▉   | 11/16 [00:01<00:00,  8.56it/s][A
 
@@ -181,3 +179,4 @@ Sampling audio indices 0-61:   0%|          | 0/4 [00:00<?, ?it/s]
                                                                   
 
 Sampling audio indices 0-61:   0%|          | 0/4 [00:00<?, ?it/s]
+Sampling audio indices 0-61:  25%|██▌       | 1/4 [00:52<02:37, 52.55s/it]
