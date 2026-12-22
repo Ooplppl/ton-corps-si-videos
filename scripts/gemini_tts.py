@@ -4,7 +4,8 @@ usage : python3 scripts/gemini_tts.py test   -> voices/gem_<voix>.mp3 (3 phrases
                                                   (intonation continue), puis découpe en voices/<vid>/NN.mp3 (une par phrase, comme gen7 l'attend).
 Voix de la chaîne (choix de l'utilisateur, 9/12) : Puck, modèle gemini-3.8-flash-tts, SANS consigne de style (ce modèle lit la consigne à voix haute)."""
 import os, sys, json, base64, wave, urllib.request
-K = os.environ['GEMINI_API_KEY']; B = 'https://generativelanguage.googleapis.com/v1beta'
+KEYS = [os.environ[k] for k in ['GEMINI_API_KEY'] + [f'GEMINI_API_KEY_{i}' for i in range(2, 9)] if os.environ.get(k)]   # 22/12 : plusieurs clés gratuites = plusieurs quotas
+K = KEYS[0]; B = 'https://generativelanguage.googleapis.com/v1beta'
 def get(u): return json.load(urllib.request.urlopen(u))
 ms = [m['name'] for m in get(f'{B}/models?key={K}&pageSize=200').get('models', []) if 'tts' in m['name']]
 print('modèles TTS :', ms, flush=True)
@@ -12,20 +13,23 @@ MODEL = next((m for m in ms if 'flash-tts' in m and 'lite' not in m and 'preview
 FALLBACK = ['models/gemini-3.8-flash-tts', 'models/gemini-3.8-flash-lite-tts', 'models/gemini-3.1-flash-tts-preview', 'models/gemini-2.5-flash-preview-tts']; TRIED = set()
 STYLE = "Say in an upbeat, lively and expressive tone, like a French science YouTube narrator, at a brisk natural pace:\n"
 def tts(text, voice, out, style=True, model=None):
-    global MODEL
+    global MODEL, K
     if model: MODEL = model
     body = {'contents': [{'parts': [{'text': (STYLE if style else '') + text}]}],
             'generationConfig': {'responseModalities': ['AUDIO'], 'speechConfig': {'voiceConfig': {'prebuiltVoiceConfig': {'voiceName': voice}}}}}
     r = urllib.request.Request(f'{B}/{MODEL}:generateContent?key={K}', data=json.dumps(body).encode(), headers={'Content-Type': 'application/json'})
     d = None
-    for att in range(4):   # limite gratuite : 3 requêtes/min et 10/jour PAR MODÈLE -> on attend, puis on passe au modèle suivant
+    for att in range(4 + 3 * len(KEYS)):   # limite gratuite : 3 requêtes/min et 10/jour PAR MODÈLE -> on attend, puis on passe au modèle suivant
         try: d = json.load(urllib.request.urlopen(r, timeout=300)); break
         except urllib.error.HTTPError as e:
             msg = e.read()[:600]; print('err', voice, MODEL, e.code, msg[:200], flush=True)
             if e.code != 429: return
             if b'PerDay' in msg or b'per_day' in msg.lower() or att >= 2:
                 nxt = [m for m in FALLBACK if m in ms and m != MODEL and m not in TRIED]
-                if not nxt: return
+                if not nxt:
+                    if KEYS.index(K) + 1 >= len(KEYS): return
+                    K = KEYS[KEYS.index(K) + 1]; TRIED.clear(); MODEL = FALLBACK[0]; print('-> clé suivante', KEYS.index(K) + 1, '/', len(KEYS), flush=True)
+                    r = urllib.request.Request(f'{B}/{MODEL}:generateContent?key={K}', data=json.dumps(body).encode(), headers={'Content-Type': 'application/json'}); continue
                 TRIED.add(MODEL); MODEL = nxt[0]; print('-> modèle', MODEL, flush=True)
             else: import time; time.sleep(30)
             r = urllib.request.Request(f'{B}/{MODEL}:generateContent?key={K}', data=json.dumps(body).encode(), headers={'Content-Type': 'application/json'})
