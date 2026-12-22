@@ -15,22 +15,7 @@ G7_arbitre_1 voix 4.6 s -> fenêtre 81
 ok G7_arbitre_1 912 s
 G6_said_2 voix 4.0 s -> fenêtre 81
 ===== comfy.txt
-AE encoding frames: 100%|██████████| 21/21 [00:02<00:00,  7.32it/s][A
-WanVAE encoding frames: 100%|██████████| 21/21 [00:02<00:00,  8.36it/s]
-
-VAE encoding:  67%|██████▋   | 6/9 [00:16<00:08,  2.79s/it]
-
-WanVAE encoding frames:   0%|          | 0/21 [00:00<?, ?it/s][A
-
-WanVAE encoding frames:  19%|█▉        | 4/21 [00:00<00:00, 23.06it/s][A
-
-WanVAE encoding frames:  33%|███▎      | 7/21 [00:00<00:01, 10.83it/s][A
-
-WanVAE encoding frames:  43%|████▎     | 9/21 [00:00<00:01,  9.26it/s][A
-
-WanVAE encoding frames:  52%|█████▏    | 11/21 [00:01<00:01,  8.46it/s][A
-
-WanVAE encoding frames:  57%|█████▋    | 12/21 [00:01<00:01,  8.20it/s][A
+:01,  8.20it/s][A
 
 WanVAE encoding frames:  62%|██████▏   | 13/21 [00:01<00:01,  7.98it/s][A
 
@@ -169,3 +154,25 @@ Sampling audio indices 0-81:   0%|          | 0/4 [00:00<?, ?it/s]
 Sampling audio indices 0-81:  25%|██▌       | 1/4 [01:26<04:20, 86.73s/it]
 Sampling audio indices 0-81:  50%|█████     | 2/4 [02:53<02:53, 86.86s/it]
 Sampling audio indices 0-81:  75%|███████▌  | 3/4 [04:19<01:26, 86.60s/it]
+Sampling audio indices 0-81: 100%|██████████| 4/4 [05:46<00:00, 86.43s/it]Generated new RoPE frequencies
+
+
+VAE decoding:   0%|          | 0/8 [00:00<?, ?it/s][A
+
+
+WanVAE decoding frames:   0%|          | 0/21 [00:00<?, ?it/s][A[A
+
+
+WanVAE decoding frames:  14%|█▍        | 3/21 [00:00<00:00, 28.06it/s][A[A
+
+
+WanVAE decoding frames:  29%|██▊       | 6/21 [00:00<00:02,  5.49it/s][A[A
+
+
+WanVAE decoding frames:  38%|███▊      | 8/21 [00:01<00:02,  4.58it/s][A[A
+
+
+WanVAE decoding frames:  43%|████▎     | 9/21 [00:01<00:02,  4.32it/s][A[A
+
+
+WanVAE decoding frames:  48%|████▊     | 10/21 [00:02<00:02,  4.10it/s][A[A
