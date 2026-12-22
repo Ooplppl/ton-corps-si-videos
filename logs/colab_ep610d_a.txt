@@ -17,17 +17,7 @@ G7_yemma_2 voix 8.06 s -> fenêtre 81
 ok G7_yemma_2 1201 s
 G10_ilyes_2 voix 1.6 s -> fenêtre 41
 ===== comfy.txt
-AE encoding frames: 100%|██████████| 11/11 [00:01<00:00,  9.84it/s]
-
-VAE encoding:  11%|█         | 1/9 [00:01<00:11,  1.39s/it]
-
-WanVAE encoding frames:   0%|          | 0/11 [00:00<?, ?it/s][A
-
-WanVAE encoding frames:  36%|███▋      | 4/11 [00:00<00:00, 23.89it/s][A
-
-WanVAE encoding frames:  64%|██████▎   | 7/11 [00:00<00:00, 11.23it/s][A
-
-WanVAE encoding frames:  82%|████████▏ | 9/11 [00:00<00:00,  9.72it/s][A
+█▏ | 9/11 [00:00<00:00,  9.72it/s][A
 
 WanVAE encoding frames: 100%|██████████| 11/11 [00:01<00:00,  8.94it/s][A
 WanVAE encoding frames: 100%|██████████| 11/11 [00:01<00:00, 10.08it/s]
@@ -173,3 +163,12 @@ Sampling audio indices 0-41:   0%|          | 0/4 [00:00<?, ?it/s]
 
 Sampling audio indices 0-41:   0%|          | 0/4 [00:00<?, ?it/s]
 Sampling audio indices 0-41:  25%|██▌       | 1/4 [00:30<01:32, 30.94s/it]
+Sampling audio indices 0-41:  50%|█████     | 2/4 [01:01<01:01, 30.55s/it]
+Sampling audio indices 0-41:  75%|███████▌  | 3/4 [01:31<00:30, 30.24s/it]
+Sampling audio indices 0-41: 100%|██████████| 4/4 [02:01<00:00, 30.20s/it]Generated new RoPE frequencies
+
+
+VAE decoding:   0%|          | 0/8 [00:00<?, ?it/s][A
+
+
+WanVAE decoding frames:   0%|          | 0/11 [00:00<?, ?it/s][A[A
