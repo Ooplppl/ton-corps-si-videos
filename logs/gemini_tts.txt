@@ -1,4 +1,2 @@
 modèles TTS : ['models/gemini-2.5-flash-preview-tts', 'models/gemini-2.5-pro-preview-tts', 'models/gemini-3.1-flash-tts-preview', 'models/gemini-3.8-flash-tts', 'models/gemini-3.8-flash-lite-tts']
-réponse sans audio Rasalgethi voices/foot/s7_arbitre_1.wav [{'finishReason': 'OTHER', 'index': 0}]
-err Alnilam models/gemini-2.5-flash-preview-tts 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do'
-ok voices/foot/s8_ilyes.wav models/gemini-2.5-flash-preview-tts
+ok voices/foot/s7_arbitre_1.wav models/gemini-2.5-flash-preview-tts
