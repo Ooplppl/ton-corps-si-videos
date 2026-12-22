@@ -13,9 +13,7 @@ textes encodés 452
 server up 499
 G10_coach_1 voix 8.9 s -> fenêtre 81
 ===== comfy.txt
-ding frames:  95%|█████████▌| 20/21 [00:02<00:00,  7.91it/s][A
-
-WanVAE encoding frames: 100%|██████████| 21/21 [00:02<00:00,  7.88it/s][A
+ng frames: 100%|██████████| 21/21 [00:02<00:00,  7.88it/s][A
 WanVAE encoding frames: 100%|██████████| 21/21 [00:02<00:00,  8.95it/s]
 
 VAE encoding:  67%|██████▋   | 6/9 [00:15<00:07,  2.62s/it]
@@ -165,3 +163,4 @@ VAE encoding: 100%|██████████| 9/9 [00:02<00:00,  3.31it/s]
 Sampling audio indices 144-225:   0%|          | 0/4 [00:00<?, ?it/s]
 Sampling audio indices 144-225:  25%|██▌       | 1/4 [01:10<03:30, 70.32s/it]
 Sampling audio indices 144-225:  50%|█████     | 2/4 [02:21<02:21, 70.60s/it]
+Sampling audio indices 144-225:  75%|███████▌  | 3/4 [03:31<01:10, 70.61s/it]
