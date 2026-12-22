@@ -207,9 +207,10 @@
   },
   "e10_rayan_chute": {
    "refs": [
-    "@decor_terrain"
+    "@decor_terrain",
+    "@e10_rayan"
    ],
-   "prompt": "OUTDOOR SCENE on the football pitch from the referenced environment image at sunset (grass, goal, fence and tower blocks behind), absolutely no grey studio backdrop. FULL BODY WIDE SHOT from the side: Rayan (a 16-year-old cocky boy, short black hair with a sharp fade and a lightning bolt shaved on the side, thin chain necklace, white football shirt of a fake club with no logo, black shorts, flashy gold football boots) alone on the grass with a football at his feet, starting a flashy trick, one foot on the ball, arms spread, show-off pose."
+   "prompt": "OUTDOOR SCENE on the football pitch from the referenced environment image at sunset, absolutely no grey studio backdrop. FULL BODY WIDE SHOT from the side: exactly the boy from the referenced character image (same face, same lightning-bolt fade haircut, thin chain, plain white shirt), black shorts, flashy gold football boots, alone on the grass with a football at his feet, starting a flashy trick, one foot on the ball, arms spread, show-off pose."
   },
   "e10_kylian": {
    "refs": [
