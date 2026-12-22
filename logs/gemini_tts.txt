@@ -1,4 +1,48 @@
 modèles TTS : ['models/gemini-2.5-flash-preview-tts', 'models/gemini-2.5-pro-preview-tts', 'models/gemini-3.1-flash-tts-preview', 'models/gemini-3.8-flash-tts', 'models/gemini-3.8-flash-lite-tts']
-ok voices/foot/s4b_coach.wav models/gemini-2.5-flash-preview-tts
+ok voices/foot/s5a_coach.wav models/gemini-2.5-flash-preview-tts
 error: cannot pull with rebase: You have unstaged changes.
 error: Please commit or stash them.
+ok voices/foot/s5b_coach.wav models/gemini-2.5-flash-preview-tts
+error: cannot pull with rebase: You have unstaged changes.
+error: Please commit or stash them.
+err Alnilam models/gemini-2.5-flash-preview-tts 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do'
+ok voices/foot/s5a_ilyes.wav models/gemini-2.5-flash-preview-tts
+error: cannot pull with rebase: You have unstaged changes.
+error: Please commit or stash them.
+err Alnilam models/gemini-2.5-flash-preview-tts 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do'
+err Alnilam models/gemini-2.5-flash-preview-tts 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do'
+err Alnilam models/gemini-2.5-flash-preview-tts 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do'
+-> modèle models/gemini-2.5-pro-preview-tts
+err Alnilam models/gemini-2.5-pro-preview-tts 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do'
+-> clé suivante 2 / 3
+err Alnilam models/gemini-2.5-pro-preview-tts 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do'
+-> modèle models/gemini-2.5-flash-preview-tts
+ok voices/foot/s5b_ilyes.wav models/gemini-2.5-flash-preview-tts
+error: cannot pull with rebase: You have unstaged changes.
+error: Please commit or stash them.
+ok voices/foot/s5a_toni.wav models/gemini-2.5-flash-preview-tts
+error: cannot pull with rebase: You have unstaged changes.
+error: Please commit or stash them.
+ok voices/foot/s5b_toni.wav models/gemini-2.5-flash-preview-tts
+error: cannot pull with rebase: You have unstaged changes.
+error: Please commit or stash them.
+ok voices/foot/s5a_yemma.wav models/gemini-2.5-flash-preview-tts
+error: cannot pull with rebase: You have unstaged changes.
+error: Please commit or stash them.
+ok voices/foot/s5b_yemma.wav models/gemini-2.5-flash-preview-tts
+error: cannot pull with rebase: You have unstaged changes.
+error: Please commit or stash them.
+ok voices/foot/s5a_ibou.wav models/gemini-2.5-flash-preview-tts
+error: cannot pull with rebase: You have unstaged changes.
+error: Please commit or stash them.
+ok voices/foot/s5b_ibou.wav models/gemini-2.5-flash-preview-tts
+error: cannot pull with rebase: You have unstaged changes.
+error: Please commit or stash them.
+Traceback (most recent call last):
+  File "/home/runner/work/ton-corps-si-videos/ton-corps-si-videos/scripts/gemini_tts.py", line 100, in <module>
+    tts(c['style'] + '\n' + c['text'], c['voice'], out, style=False, model=m25)
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/ton-corps-si-videos/ton-corps-si-videos/scripts/gemini_tts.py", line 37, in tts
+    p = d['candidates'][0]['content']['parts'][0]['inlineData']
+        ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+KeyError: 'content'
