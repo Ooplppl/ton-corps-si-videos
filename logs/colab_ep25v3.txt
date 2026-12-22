@@ -13,11 +13,7 @@ textes encodés 391
 server up 438
 E5_coach2 voix 1.44 s -> fenêtre 37
 ===== comfy.txt
-windows, at 384x672 with 4 steps
-
-VAE encoding:   0%|          | 0/9 [00:00<?, ?it/s]
-
-WanVAE encoding frames:   0%|          | 0/10 [00:00<?, ?it/s][A
+[A
 
 WanVAE encoding frames:  10%|█         | 1/10 [00:00<00:01,  8.12it/s][A
 
@@ -170,3 +166,5 @@ Sampling audio indices 0-37:   0%|          | 0/4 [00:00<?, ?it/s]
 
 Sampling audio indices 0-37:   0%|          | 0/4 [00:00<?, ?it/s]
 Sampling audio indices 0-37:  25%|██▌       | 1/4 [00:32<01:37, 32.49s/it]
+Sampling audio indices 0-37:  50%|█████     | 2/4 [01:03<01:03, 31.54s/it]
+Sampling audio indices 0-37:  75%|███████▌  | 3/4 [01:33<00:30, 30.73s/it]
