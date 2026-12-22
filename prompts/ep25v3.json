@@ -1,0 +1,58 @@
+{
+ "videos": {
+  "E2_coach2": {
+   "image": "images/ep25/e2_coach.jpg",
+   "prompt": "foot/lignes/E2_coach2.wav",
+   "steps": 4,
+   "desc": "A stone-faced football coach with a moustache talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "E3_coach4": {
+   "image": "images/ep25/e3_coach.jpg",
+   "prompt": "foot/lignes/E3_coach4.wav",
+   "desc": "A stone-faced old football coach with a grey moustache driving a minibus talks with lively exaggerated facial expressions and natural head movements, resigned, turning his head; the camera stays still, fixed framing.",
+   "steps": 4
+  },
+  "E5_coach2": {
+   "image": "images/foot1v3/s02_coach.jpg",
+   "prompt": "foot/lignes/E5_coach2.wav",
+   "desc": "A stone-faced old football coach with a grey moustache talks with lively exaggerated facial expressions and natural head movements, deadpan, tiny nod; the camera stays still, fixed framing.",
+   "steps": 4
+  },
+  "E2_ilyes3": {
+   "image": "images/ep25/e2_ilyes.jpg",
+   "prompt": "foot/lignes/E2_ilyes3.wav",
+   "steps": 4,
+   "desc": "A cocky young football player with spiky light-blue hair talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "E5_ilyes3": {
+   "image": "images/ep25/e5_ilyes.jpg",
+   "prompt": "foot/lignes/E5_ilyes3.wav",
+   "steps": 4,
+   "desc": "A cocky young football player with spiky light-blue hair talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "E3_toni2": {
+   "image": "images/ep25/e3_toni.jpg",
+   "prompt": "foot/lignes/E3_toni2.wav",
+   "steps": 4,
+   "desc": "A big cheerful chubby football player talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "E4_yemma8": {
+   "image": "images/ep25/e4_yemma.jpg",
+   "prompt": "foot/lignes/E4_yemma8.wav",
+   "steps": 4,
+   "desc": "An Algerian mother with a green headscarf and glasses talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "E4_yemma11": {
+   "image": "images/ep25b/e4_yemma_crampons.jpg",
+   "prompt": "foot/lignes/E4_yemma11.wav",
+   "steps": 4,
+   "desc": "An Algerian mother with a green headscarf and glasses talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "E5_ibou": {
+   "image": "images/ep25/e5_ibou.jpg",
+   "prompt": "foot/lignes/E5_ibou.wav",
+   "desc": "A football player with a yellow mohawk talks with lively exaggerated facial expressions and natural head movements, disappointed, arms open; the camera stays still, fixed framing.",
+   "steps": 4
+  }
+ }
+}
