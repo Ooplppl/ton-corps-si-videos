@@ -1,0 +1,156 @@
+{
+ "videos": {
+  "G6_said_1": {
+   "image": "images/ep610/e6_said.jpg",
+   "prompt": "foot/groupes/G6_said_1.wav",
+   "steps": 4,
+   "also": [
+    "ep610_a",
+    "ep610_b"
+   ],
+   "desc": "An old Algerian man with a white beard and white cap talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "G7_yemma_1": {
+   "image": "images/ep610/e7_yemma.jpg",
+   "prompt": "foot/groupes/G7_yemma_1.wav",
+   "steps": 4,
+   "also": [
+    "ep610_a",
+    "ep610_b"
+   ],
+   "desc": "An Algerian mother with a green headscarf and glasses talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "G6_ilyes_1": {
+   "image": "images/ep610/e6_ilyes.jpg",
+   "prompt": "foot/groupes/G6_ilyes_1.wav",
+   "steps": 4,
+   "also": [
+    "ep610_a",
+    "ep610_b"
+   ],
+   "desc": "A cocky young football player with spiky ice-blue hair talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "G10_coach_1": {
+   "image": "images/ep610/e10_coach.jpg",
+   "prompt": "foot/groupes/G10_coach_1.wav",
+   "steps": 4,
+   "also": [
+    "ep610_a",
+    "ep610_b"
+   ],
+   "desc": "A stone-faced football coach with a grey moustache talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "G8_nassim_1": {
+   "image": "images/ep610/e8_nassim.jpg",
+   "prompt": "foot/groupes/G8_nassim_1.wav",
+   "steps": 4,
+   "also": [
+    "ep610_a",
+    "ep610_b"
+   ],
+   "desc": "A slick young man with black hair and a moustache talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "G9_kylian_1": {
+   "image": "images/ep610/e9_kylian.jpg",
+   "prompt": "foot/groupes/G9_kylian_1.wav",
+   "steps": 4,
+   "also": [
+    "ep610_a",
+    "ep610_b"
+   ],
+   "desc": "A ginger-haired football player with black sports glasses talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "G7_kylian_1": {
+   "image": "images/ep610/e7_kylian.jpg",
+   "prompt": "foot/groupes/G7_kylian_1.wav",
+   "steps": 4,
+   "also": [
+    "ep610_a",
+    "ep610_b"
+   ],
+   "desc": "A ginger-haired football player with black sports glasses talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "G7_arbitre_1": {
+   "image": "images/ep610/e7_arbitre.jpg",
+   "prompt": "foot/groupes/G7_arbitre_1.wav",
+   "steps": 4,
+   "also": [
+    "ep610_a",
+    "ep610_b"
+   ],
+   "desc": "A football referee talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "G6_said_2": {
+   "image": "images/ep610/e6_said.jpg",
+   "prompt": "foot/groupes/G6_said_2.wav",
+   "steps": 4,
+   "also": [
+    "ep610_a",
+    "ep610_b"
+   ],
+   "desc": "An old Algerian man with a white beard and white cap talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "G6_moussa_1": {
+   "image": "images/ep610/e6_moussa.jpg",
+   "prompt": "foot/groupes/G6_moussa_1.wav",
+   "steps": 4,
+   "also": [
+    "ep610_a",
+    "ep610_b"
+   ],
+   "desc": "A sleepy football player with dark skin and dreadlocks talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "G8_ilyes_1": {
+   "image": "images/ep610/e8_ilyes.jpg",
+   "prompt": "foot/groupes/G8_ilyes_1.wav",
+   "steps": 4,
+   "also": [
+    "ep610_a",
+    "ep610_b"
+   ],
+   "desc": "A cocky young football player with spiky ice-blue hair talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "G10_nassim_1": {
+   "image": "images/ep610/e10_nassim.jpg",
+   "prompt": "foot/groupes/G10_nassim_1.wav",
+   "steps": 4,
+   "also": [
+    "ep610_a",
+    "ep610_b"
+   ],
+   "desc": "A slick young man with black hair and a moustache talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "G9_said_3": {
+   "image": "images/ep610/e9_said.jpg",
+   "prompt": "foot/groupes/G9_said_3.wav",
+   "steps": 4,
+   "also": [
+    "ep610_a",
+    "ep610_b"
+   ],
+   "desc": "An old Algerian man with a white beard and white cap talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "G9_moussa_1": {
+   "image": "images/ep610/e9_moussa.jpg",
+   "prompt": "foot/groupes/G9_moussa_1.wav",
+   "steps": 4,
+   "also": [
+    "ep610_a",
+    "ep610_b"
+   ],
+   "desc": "A sleepy football player with dark skin and dreadlocks talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "B10_rayan_chute": {
+   "image": "images/ep610/e10_rayan_chute.jpg",
+   "prompt": "",
+   "mode": "i2v",
+   "frames": 49,
+   "steps": 4,
+   "also": [
+    "ep610_a",
+    "ep610_b"
+   ],
+   "desc": "The cocky teenage boy tries a flashy football trick, steps on the ball, slips and falls flat on his back on the grass at normal real-time speed; static camera, the framing stays the same, nobody else enters the frame."
+  }
+ }
+}

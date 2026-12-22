@@ -1,0 +1,154 @@
+{
+ "videos": {
+  "G9_said_2": {
+   "image": "images/ep610/e9_said.jpg",
+   "prompt": "foot/groupes/G9_said_2.wav",
+   "steps": 4,
+   "also": [
+    "ep610_a",
+    "ep610_b"
+   ],
+   "desc": "An old Algerian man with a white beard and white cap talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "G6_kylian_1": {
+   "image": "images/ep610/e6_kylian.jpg",
+   "prompt": "foot/groupes/G6_kylian_1.wav",
+   "steps": 4,
+   "also": [
+    "ep610_a",
+    "ep610_b"
+   ],
+   "desc": "A ginger-haired football player with black sports glasses talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "G8_kylian_porte_1": {
+   "image": "images/ep610/e8_kylian_porte.jpg",
+   "prompt": "foot/groupes/G8_kylian_porte_1.wav",
+   "steps": 4,
+   "also": [
+    "ep610_a",
+    "ep610_b"
+   ],
+   "desc": "A ginger-haired young man with black sports glasses talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "G9_said_1": {
+   "image": "images/ep610/e9_said.jpg",
+   "prompt": "foot/groupes/G9_said_1.wav",
+   "steps": 4,
+   "also": [
+    "ep610_a",
+    "ep610_b"
+   ],
+   "desc": "An old Algerian man with a white beard and white cap talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "G7_ilyes_1": {
+   "image": "images/ep610/e7_ilyes.jpg",
+   "prompt": "foot/groupes/G7_ilyes_1.wav",
+   "steps": 4,
+   "also": [
+    "ep610_a",
+    "ep610_b"
+   ],
+   "desc": "A cocky young football player with spiky ice-blue hair talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "G7_coach_1": {
+   "image": "images/ep610/e7_coach.jpg",
+   "prompt": "foot/groupes/G7_coach_1.wav",
+   "steps": 4,
+   "also": [
+    "ep610_a",
+    "ep610_b"
+   ],
+   "desc": "A stone-faced football coach with a grey moustache talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "G6_toni_1": {
+   "image": "images/ep610/e6_toni.jpg",
+   "prompt": "foot/groupes/G6_toni_1.wav",
+   "steps": 4,
+   "also": [
+    "ep610_a",
+    "ep610_b"
+   ],
+   "desc": "A big cheerful chubby football player talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "G9_coach_1": {
+   "image": "images/ep610/e9_coach.jpg",
+   "prompt": "foot/groupes/G9_coach_1.wav",
+   "steps": 4,
+   "also": [
+    "ep610_a",
+    "ep610_b"
+   ],
+   "desc": "A stone-faced football coach with a grey moustache talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "G8_coach_1": {
+   "image": "images/ep610/e8_coach.jpg",
+   "prompt": "foot/groupes/G8_coach_1.wav",
+   "steps": 4,
+   "also": [
+    "ep610_a",
+    "ep610_b"
+   ],
+   "desc": "A stone-faced football coach with a grey moustache talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "G10_ibou_1": {
+   "image": "images/ep610/e10_ibou.jpg",
+   "prompt": "foot/groupes/G10_ibou_1.wav",
+   "steps": 4,
+   "also": [
+    "ep610_a",
+    "ep610_b"
+   ],
+   "desc": "A young football player with a bleached yellow mohawk talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "G8_toni_1": {
+   "image": "images/ep610/e8_toni.jpg",
+   "prompt": "foot/groupes/G8_toni_1.wav",
+   "steps": 4,
+   "also": [
+    "ep610_a",
+    "ep610_b"
+   ],
+   "desc": "A big cheerful chubby football player talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "G8_ibou_1": {
+   "image": "images/ep610/e8_ibou.jpg",
+   "prompt": "foot/groupes/G8_ibou_1.wav",
+   "steps": 4,
+   "also": [
+    "ep610_a",
+    "ep610_b"
+   ],
+   "desc": "A young football player with a bleached yellow mohawk talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "G10_ilyes_1": {
+   "image": "images/ep610/e10_ilyes.jpg",
+   "prompt": "foot/groupes/G10_ilyes_1.wav",
+   "steps": 4,
+   "also": [
+    "ep610_a",
+    "ep610_b"
+   ],
+   "desc": "A cocky young football player with spiky ice-blue hair talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "G9_ibou_1": {
+   "image": "images/ep610/e9_ibou.jpg",
+   "prompt": "foot/groupes/G9_ibou_1.wav",
+   "steps": 4,
+   "also": [
+    "ep610_a",
+    "ep610_b"
+   ],
+   "desc": "A young football player with a bleached yellow mohawk talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "G8_kylian_1": {
+   "image": "images/ep610/e8_kylian.jpg",
+   "prompt": "foot/groupes/G8_kylian_1.wav",
+   "steps": 4,
+   "also": [
+    "ep610_a",
+    "ep610_b"
+   ],
+   "desc": "A ginger-haired football player with black sports glasses talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  }
+ }
+}
