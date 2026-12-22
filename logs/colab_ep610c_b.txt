@@ -13,18 +13,7 @@ textes encodés 396
 server up 429
 G8_vieux_2 voix 11.58 s -> fenêtre 81
 ===== comfy.txt
-AE encoding frames:  86%|████████▌ | 18/21 [00:01<00:00,  8.20it/s][A
-
-WanVAE encoding frames:  90%|█████████ | 19/21 [00:02<00:00,  8.13it/s][A
-
-WanVAE encoding frames:  95%|█████████▌| 20/21 [00:02<00:00,  8.08it/s][A
-
-WanVAE encoding frames: 100%|██████████| 21/21 [00:02<00:00,  8.05it/s][A
-WanVAE encoding frames: 100%|██████████| 21/21 [00:02<00:00,  9.16it/s]
-
-VAE encoding:  67%|██████▋   | 6/9 [00:15<00:07,  2.57s/it]
-
-WanVAE encoding frames:   0%|          | 0/21 [00:00<?, ?it/s][A
+  | 0/21 [00:00<?, ?it/s][A
 
 WanVAE encoding frames:  19%|█▉        | 4/21 [00:00<00:00, 25.83it/s][A
 
@@ -167,3 +156,19 @@ Sampling audio indices 0-81:   0%|          | 0/4 [00:00<?, ?it/s]
 Sampling audio indices 0-81:  25%|██▌       | 1/4 [01:11<03:35, 71.75s/it]
 Sampling audio indices 0-81:  50%|█████     | 2/4 [02:22<02:22, 71.08s/it]
 Sampling audio indices 0-81:  75%|███████▌  | 3/4 [03:33<01:10, 70.93s/it]
+Sampling audio indices 0-81: 100%|██████████| 4/4 [04:43<00:00, 70.86s/it]Generated new RoPE frequencies
+
+
+VAE decoding:   0%|          | 0/8 [00:00<?, ?it/s][A
+
+
+WanVAE decoding frames:   0%|          | 0/21 [00:00<?, ?it/s][A[A
+
+
+WanVAE decoding frames:  10%|▉         | 2/21 [00:00<00:01, 16.41it/s][A[A
+
+
+WanVAE decoding frames:  19%|█▉        | 4/21 [00:00<00:01, 10.22it/s][A[A
+
+
+WanVAE decoding frames:  29%|██▊       | 6/21 [00:00<00:02,  5.83it/s][A[A
