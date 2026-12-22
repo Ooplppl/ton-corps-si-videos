@@ -23,8 +23,7 @@ G10_toni_1 voix 2.42 s -> fenêtre 65
 ok G10_toni_1 351 s
 G9_toni_1 voix 2.14 s -> fenêtre 57
 ===== comfy.txt
-s: 100%|██████████| 15/15 [00:01<00:00,  7.91it/s][A
-WanVAE encoding frames: 100%|██████████| 15/15 [00:01<00:00,  9.12it/s]
+s: 100%|██████████| 15/15 [00:01<00:00,  9.12it/s]
 
 VAE encoding:  44%|████▍     | 4/9 [00:07<00:09,  1.92s/it]
 
@@ -180,3 +179,4 @@ Sampling audio indices 0-57:   0%|          | 0/4 [00:00<?, ?it/s]
                                                                   
 
 Sampling audio indices 0-57:   0%|          | 0/4 [00:00<?, ?it/s]
+Sampling audio indices 0-57:  25%|██▌       | 1/4 [00:49<02:28, 49.62s/it]
