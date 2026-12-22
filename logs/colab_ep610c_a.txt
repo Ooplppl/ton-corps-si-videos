@@ -13,29 +13,7 @@ textes encodés 574
 server up 617
 G10_rayan_1 voix 11.69 s -> fenêtre 81
 ===== comfy.txt
- 9.44it/s][A
-
-WanVAE encoding frames:  52%|█████▏    | 11/21 [00:01<00:01,  8.66it/s][A
-
-WanVAE encoding frames:  57%|█████▋    | 12/21 [00:01<00:01,  8.38it/s][A
-
-WanVAE encoding frames:  62%|██████▏   | 13/21 [00:01<00:00,  8.15it/s][A
-
-WanVAE encoding frames:  67%|██████▋   | 14/21 [00:01<00:00,  7.94it/s][A
-
-WanVAE encoding frames:  71%|███████▏  | 15/21 [00:01<00:00,  7.77it/s][A
-
-WanVAE encoding frames:  76%|███████▌  | 16/21 [00:01<00:00,  7.69it/s][A
-
-WanVAE encoding frames:  81%|████████  | 17/21 [00:01<00:00,  7.61it/s][A
-
-WanVAE encoding frames:  86%|████████▌ | 18/21 [00:02<00:00,  7.55it/s][A
-
-WanVAE encoding frames:  90%|█████████ | 19/21 [00:02<00:00,  7.51it/s][A
-
-WanVAE encoding frames:  95%|█████████▌| 20/21 [00:02<00:00,  7.48it/s][A
-
-WanVAE encoding frames: 100%|██████████| 21/21 [00:02<00:00,  7.46it/s][A
+encoding frames: 100%|██████████| 21/21 [00:02<00:00,  7.46it/s][A
 WanVAE encoding frames: 100%|██████████| 21/21 [00:02<00:00,  8.48it/s]
 
 VAE encoding:  67%|██████▋   | 6/9 [00:16<00:08,  2.77s/it]
@@ -169,3 +147,23 @@ VAE encoding:  56%|█████▌    | 5/9 [00:01<00:01,  3.11it/s]
 
 WanVAE encoding frames:   0%|          | 0/3 [00:00<?, ?it/s][A
 WanVAE encoding frames: 100%|██████████| 3/3 [00:00<00:00, 66.53it/s]
+
+VAE encoding:  67%|██████▋   | 6/9 [00:01<00:00,  3.11it/s]
+
+WanVAE encoding frames:   0%|          | 0/3 [00:00<?, ?it/s][A
+WanVAE encoding frames: 100%|██████████| 3/3 [00:00<00:00, 52.42it/s]
+
+VAE encoding:  78%|███████▊  | 7/9 [00:02<00:00,  3.11it/s]
+
+WanVAE encoding frames:   0%|          | 0/3 [00:00<?, ?it/s][A
+WanVAE encoding frames: 100%|██████████| 3/3 [00:00<00:00, 59.84it/s]
+
+VAE encoding:  89%|████████▉ | 8/9 [00:02<00:00,  3.11it/s]
+
+WanVAE encoding frames:   0%|          | 0/3 [00:00<?, ?it/s][A
+WanVAE encoding frames: 100%|██████████| 3/3 [00:00<00:00, 60.08it/s]
+
+VAE encoding: 100%|██████████| 9/9 [00:02<00:00,  3.12it/s]
+VAE encoding: 100%|██████████| 9/9 [00:02<00:00,  3.12it/s]
+
+Sampling audio indices 216-297:   0%|          | 0/4 [00:00<?, ?it/s]
