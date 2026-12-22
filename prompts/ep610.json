@@ -1,0 +1,254 @@
+{
+ "engine": "agnes",
+ "try": 4,
+ "size": [
+  768,
+  1344
+ ],
+ "style": "Single in-game cutscene shot from a mid-2000s PS2/early-PS3 Japanese action-adventure video game, vertical 9:16 frame, same 3D style as the referenced character images: low-poly models with visible polygon edges, hair in sharp angular polygon chunks, low-resolution textures, slightly glossy skin, realistic adult proportions, angular faces, soft game lighting with warm late-afternoon sun. Characters must look exactly like their referenced character images (same face, hair, skin, clothes) but appear once each inside the scene. Places match the referenced environment image. Feet on the ground, natural real-world scale: a football goal is 7.32 m wide and 2.44 m high, taller than every adult. Association football (soccer) only. No text, no subtitles, no logos, no watermark, no HUD. Full-frame vertical image with no black bars. Only the characters named in the shot appear, nobody else. The background is always the real location (outdoor pitch or changing room), never a plain grey studio background.",
+ "images": {
+  "e6_kylian": {
+   "refs": [
+    "@decor_vestiaire",
+    "@kylian_v2"
+   ],
+   "prompt": "INSIDE the shabby changing room from the referenced environment image (lockers, benches, peeling paint), absolutely no grey studio backdrop. MEDIUM CLOSE-UP from the chest up, head and shoulders filling the upper half of the frame, Kylian (ginger spiky hair, freckles, black sports glasses, a bright orange football jersey) alone, holding up a strange orange jersey, puzzled, frowning."
+  },
+  "e6_coach": {
+   "refs": [
+    "@decor_vestiaire",
+    "@coach_v2"
+   ],
+   "prompt": "INSIDE the shabby changing room from the referenced environment image (lockers, benches, peeling paint), absolutely no grey studio backdrop. MEDIUM CLOSE-UP from the chest up, head and shoulders filling the upper half of the frame, Coach Mourad (grey moustache, burgundy tracksuit, gold whistle) alone, arms crossed, stone-faced, deadpan."
+  },
+  "e6_said": {
+   "refs": [
+    "@decor_vestiaire",
+    "@said_v2"
+   ],
+   "prompt": "INSIDE the shabby changing room from the referenced environment image (lockers, benches, peeling paint), absolutely no grey studio backdrop. MEDIUM CLOSE-UP from the chest up, head and shoulders filling the upper half of the frame, Tonton Said (old, white beard, white chechia, beige vest) alone, proudly holding a big pile of folded bright orange football jerseys, big generous smile."
+  },
+  "e6_ilyes": {
+   "refs": [
+    "@decor_vestiaire",
+    "@ilyes_v2"
+   ],
+   "prompt": "INSIDE the shabby changing room from the referenced environment image (lockers, benches, peeling paint), absolutely no grey studio backdrop. MEDIUM CLOSE-UP from the chest up, head and shoulders filling the upper half of the frame, Ilyes (ice-blue spiky hair, white plaster on the nose, burgundy number 10 jersey, yellow captain armband) alone, holding up in one hand a tiny child-size orange jersey and in the other a gigantic orange jersey, outraged."
+  },
+  "e6_toni": {
+   "refs": [
+    "@decor_vestiaire",
+    "@toni_v2"
+   ],
+   "prompt": "INSIDE the shabby changing room from the referenced environment image (lockers, benches, peeling paint), absolutely no grey studio backdrop. MEDIUM CLOSE-UP from the chest up, head and shoulders filling the upper half of the frame, Toni (chubby, curly dark hair, short beard) alone, squeezed into a far too small orange jersey that stops above his belly, cheeks red, holding his breath, trying to look fine."
+  },
+  "e6_ibou": {
+   "refs": [
+    "@decor_vestiaire",
+    "@ibou_v2"
+   ],
+   "prompt": "INSIDE the shabby changing room from the referenced environment image (lockers, benches, peeling paint), absolutely no grey studio backdrop. MEDIUM CLOSE-UP from the chest up, head and shoulders filling the upper half of the frame, Ibou (dark skin, bleached yellow mohawk, black headband, orange jersey) alone, panicked, pointing to the side, shouting."
+  },
+  "e6_moussa": {
+   "refs": [
+    "@decor_vestiaire",
+    "@moussa_v2"
+   ],
+   "prompt": "INSIDE the shabby changing room from the referenced environment image (lockers, benches, peeling paint), absolutely no grey studio backdrop. MEDIUM CLOSE-UP from the chest up, head and shoulders filling the upper half of the frame, Moussa (DARK BROWN skin, short dreadlocks) alone, wearing a gigantic orange jersey that falls to his knees like a tent, sleepy happy face."
+  },
+  "e7_coach": {
+   "refs": [
+    "@decor_terrain",
+    "@coach_v2"
+   ],
+   "prompt": "OUTDOOR SCENE on the football pitch from the referenced environment image at sunset (grass, goal, fence and tower blocks behind), absolutely no grey studio backdrop. MEDIUM CLOSE-UP from the chest up, head and shoulders filling the upper half of the frame, Coach Mourad (grey moustache, burgundy tracksuit, gold whistle) alone, on the touchline, deadpan, slightly worried."
+  },
+  "e7_ilyes": {
+   "refs": [
+    "@decor_terrain",
+    "@ilyes_v2"
+   ],
+   "prompt": "OUTDOOR SCENE on the football pitch from the referenced environment image at sunset (grass, goal, fence and tower blocks behind), absolutely no grey studio backdrop. MEDIUM CLOSE-UP from the chest up, head and shoulders filling the upper half of the frame, Ilyes (ice-blue spiky hair, white plaster on the nose, burgundy number 10 jersey, yellow captain armband) alone, mid-match, sweaty, embarrassed, covering his face with one hand."
+  },
+  "e7_yemma": {
+   "refs": [
+    "@decor_terrain",
+    "@yemma_v2"
+   ],
+   "prompt": "OUTDOOR SCENE on the football pitch from the referenced environment image at sunset (grass, goal, fence and tower blocks behind), absolutely no grey studio backdrop. MEDIUM CLOSE-UP from the chest up, head and shoulders filling the upper half of the frame, Yemma Fatiha (emerald green headscarf, gold-rimmed glasses, beige djellaba) alone, standing at the touchline behind the fence, a knitted beanie hat and a foil-wrapped galette in her hands, shouting, furious and motherly."
+  },
+  "e7_kylian": {
+   "refs": [
+    "@decor_terrain",
+    "@kylian_v2"
+   ],
+   "prompt": "OUTDOOR SCENE on the football pitch from the referenced environment image at sunset (grass, goal, fence and tower blocks behind), absolutely no grey studio backdrop. MEDIUM CLOSE-UP from the chest up, head and shoulders filling the upper half of the frame, Kylian (ginger spiky hair, freckles, black sports glasses, burgundy jersey without number) alone, on the pitch, worried, whispering."
+  },
+  "e7_arbitre": {
+   "refs": [
+    "@decor_terrain",
+    "@n04_arbitre"
+   ],
+   "prompt": "OUTDOOR SCENE on the football pitch from the referenced environment image at sunset (grass, goal, fence and tower blocks behind), absolutely no grey studio backdrop. MEDIUM CLOSE-UP from the chest up, head and shoulders filling the upper half of the frame, the referee from the referenced image alone, on the pitch, black referee shirt, whistle, holding up a yellow card, then looking intimidated."
+  },
+  "e8_toni": {
+   "refs": [
+    "@toni_rue"
+   ],
+   "prompt": "OUTDOOR SCENE at the foot of a grey 1970s French housing-estate tower block (HLM) in the 93 suburbs: concrete, small lawn, ground-floor windows with old curtains, a bench, evening light, absolutely no grey studio backdrop. MEDIUM CLOSE-UP from the chest up, head and shoulders filling the upper half of the frame, Toni (chubby, curly dark hair, short beard, street clothes as in his referenced street-outfit image) alone, looking up at a ground-floor window, worried, pointing."
+  },
+  "e8_ibou": {
+   "refs": [
+    "@ibou_rue"
+   ],
+   "prompt": "OUTDOOR SCENE at the foot of a grey 1970s French housing-estate tower block (HLM) in the 93 suburbs: concrete, small lawn, ground-floor windows with old curtains, a bench, evening light, absolutely no grey studio backdrop. MEDIUM CLOSE-UP from the chest up, head and shoulders filling the upper half of the frame, Ibou (dark skin, bleached yellow mohawk, black headband, street clothes as in his referenced street-outfit image) alone, stepping back, scared, hands up."
+  },
+  "e8_ilyes": {
+   "refs": [
+    "@ilyes_rue"
+   ],
+   "prompt": "OUTDOOR SCENE at the foot of a grey 1970s French housing-estate tower block (HLM) in the 93 suburbs: concrete, small lawn, ground-floor windows with old curtains, a bench, evening light, absolutely no grey studio backdrop. MEDIUM CLOSE-UP from the chest up, head and shoulders filling the upper half of the frame, Ilyes (ice-blue spiky hair, white plaster on the nose, street clothes as in his referenced street-outfit image) alone, smirking, pointing to the side."
+  },
+  "e8_kylian": {
+   "refs": [
+    "@kylian_rue"
+   ],
+   "prompt": "OUTDOOR SCENE at the foot of a grey 1970s French housing-estate tower block (HLM) in the 93 suburbs: concrete, small lawn, ground-floor windows with old curtains, a bench, evening light, absolutely no grey studio backdrop. MEDIUM CLOSE-UP from the chest up, head and shoulders filling the upper half of the frame, Kylian (ginger spiky hair, freckles, black sports glasses, street clothes as in his referenced street-outfit image) alone, nervous, hands in pockets."
+  },
+  "e8_coach": {
+   "refs": [
+    "@coach_rue"
+   ],
+   "prompt": "OUTDOOR SCENE at the foot of a grey 1970s French housing-estate tower block (HLM) in the 93 suburbs: concrete, small lawn, ground-floor windows with old curtains, a bench, evening light, absolutely no grey studio backdrop. MEDIUM CLOSE-UP from the chest up, head and shoulders filling the upper half of the frame, Coach Mourad (grey moustache, street clothes as in his referenced street-outfit image) alone, arms crossed, deadpan."
+  },
+  "e8_nassim": {
+   "refs": [
+    "@nassim_rue"
+   ],
+   "prompt": "OUTDOOR SCENE at the foot of a grey 1970s French housing-estate tower block (HLM) in the 93 suburbs: concrete, small lawn, ground-floor windows with old curtains, a bench, evening light, absolutely no grey studio backdrop. MEDIUM CLOSE-UP from the chest up, head and shoulders filling the upper half of the frame, Nassim (thin moustache, slicked black hair, leather jacket) alone, sly smile, finger raised like a wise man."
+  },
+  "e8_vieux": {
+   "refs": [],
+   "prompt": "INSIDE the dark doorway of a ground-floor HLM apartment, old wallpaper, dim yellow light, absolutely no grey studio backdrop. MEDIUM CLOSE-UP from the chest up, head and shoulders filling the upper half of the frame, a grumpy very old man of 80 (bald on top with white tufts, big white eyebrows, thick glasses, brown cardigan, slippers) alone, half-opened door, suspicious frown."
+  },
+  "e8_kylian_porte": {
+   "refs": [
+    "@kylian_rue"
+   ],
+   "prompt": "INSIDE a dim HLM corridor in front of an apartment door, old wallpaper, dim yellow light, absolutely no grey studio backdrop. MEDIUM CLOSE-UP from the chest up, head and shoulders filling the upper half of the frame, Kylian (ginger spiky hair, freckles, black sports glasses, street clothes as in his referenced street-outfit image) alone, standing at the door, nervous polite smile."
+  },
+  "e8_ballons": {
+   "refs": [],
+   "prompt": "INSIDE a dim old apartment room in a HLM, CLOSE insert shot of shelves and piles filled with dozens of old footballs of every era (1980s leather balls, 1998 and 2006 styles), dusty, dramatic yellow light, no person, no text."
+  },
+  "e9_coach": {
+   "refs": [
+    "@decor_terrain",
+    "@coach_v2"
+   ],
+   "prompt": "OUTDOOR SCENE on the football pitch from the referenced environment image at sunset (grass, goal, fence and tower blocks behind), absolutely no grey studio backdrop. MEDIUM CLOSE-UP from the chest up, head and shoulders filling the upper half of the frame, Coach Mourad (grey moustache, burgundy tracksuit, gold whistle) alone, clapping his hands, organising."
+  },
+  "e9_said": {
+   "refs": [
+    "@decor_terrain",
+    "@said_v2"
+   ],
+   "prompt": "OUTDOOR SCENE on the football pitch from the referenced environment image at sunset (grass, goal, fence and tower blocks behind), absolutely no grey studio backdrop. MEDIUM CLOSE-UP from the chest up, head and shoulders filling the upper half of the frame, Tonton Said (old, white beard, white chechia, beige vest) alone, holding an old smartphone up horizontally to take a photo, squinting, tongue out in concentration."
+  },
+  "e9_moussa": {
+   "refs": [
+    "@decor_terrain",
+    "@moussa_v2"
+   ],
+   "prompt": "OUTDOOR SCENE on the football pitch from the referenced environment image at sunset (grass, goal, fence and tower blocks behind), absolutely no grey studio backdrop. MEDIUM CLOSE-UP from the chest up, head and shoulders filling the upper half of the frame, Moussa (DARK BROWN skin, short dreadlocks, burgundy jersey) alone, posing for a team photo, eyes closed, calm."
+  },
+  "e9_toni": {
+   "refs": [
+    "@decor_terrain",
+    "@toni_v2"
+   ],
+   "prompt": "OUTDOOR SCENE on the football pitch from the referenced environment image at sunset (grass, goal, fence and tower blocks behind), absolutely no grey studio backdrop. MEDIUM CLOSE-UP from the chest up, head and shoulders filling the upper half of the frame, Toni (chubby, curly dark hair, short beard, burgundy jersey) alone, posing for a team photo with cheeks full of food, chewing."
+  },
+  "e9_ibou": {
+   "refs": [
+    "@decor_terrain",
+    "@ibou_v2"
+   ],
+   "prompt": "OUTDOOR SCENE on the football pitch from the referenced environment image at sunset (grass, goal, fence and tower blocks behind), absolutely no grey studio backdrop. MEDIUM CLOSE-UP from the chest up, head and shoulders filling the upper half of the frame, Ibou (dark skin, bleached yellow mohawk, black headband, burgundy jersey) alone, posing for a team photo with a fierce exaggerated grimace."
+  },
+  "e9_ilyes": {
+   "refs": [
+    "@decor_terrain",
+    "@ilyes_v2"
+   ],
+   "prompt": "OUTDOOR SCENE on the football pitch from the referenced environment image at sunset (grass, goal, fence and tower blocks behind), absolutely no grey studio backdrop. MEDIUM CLOSE-UP from the chest up, head and shoulders filling the upper half of the frame, Ilyes (ice-blue spiky hair, white plaster on the nose, burgundy number 10 jersey, yellow captain armband) alone, posing for a team photo, impatient, exasperated."
+  },
+  "e9_kylian": {
+   "refs": [
+    "@decor_terrain",
+    "@kylian_v2"
+   ],
+   "prompt": "OUTDOOR SCENE on the football pitch from the referenced environment image at sunset (grass, goal, fence and tower blocks behind), absolutely no grey studio backdrop. MEDIUM CLOSE-UP from the chest up, head and shoulders filling the upper half of the frame, Kylian (ginger spiky hair, freckles, black sports glasses, burgundy jersey without number) alone, posing for a team photo, bored, hopeful idea."
+  },
+  "e9_doigt": {
+   "refs": [
+    "@decor_terrain"
+   ],
+   "prompt": "CLOSE insert shot of an old smartphone screen showing a team photo of amateur football players in burgundy jerseys on a pitch, almost completely hidden by a giant blurry finger covering the lens. No text."
+  },
+  "e10_rayan": {
+   "refs": [
+    "@decor_terrain"
+   ],
+   "prompt": "OUTDOOR SCENE on the football pitch from the referenced environment image at sunset (grass, goal, fence and tower blocks behind), absolutely no grey studio backdrop. MEDIUM CLOSE-UP from the chest up, head and shoulders filling the upper half of the frame, Rayan (a 16-year-old cocky boy, short black hair with a sharp fade and a lightning bolt shaved on the side, thin chain necklace, white football shirt of a fake club with no logo, black shorts, flashy gold football boots) alone, very confident, chin up, smug smile."
+  },
+  "e10_rayan_chute": {
+   "refs": [
+    "@decor_terrain"
+   ],
+   "prompt": "OUTDOOR SCENE on the football pitch from the referenced environment image at sunset (grass, goal, fence and tower blocks behind), absolutely no grey studio backdrop. FULL BODY WIDE SHOT from the side: Rayan (a 16-year-old cocky boy, short black hair with a sharp fade and a lightning bolt shaved on the side, thin chain necklace, white football shirt of a fake club with no logo, black shorts, flashy gold football boots) alone on the grass with a football at his feet, starting a flashy trick, one foot on the ball, arms spread, show-off pose."
+  },
+  "e10_kylian": {
+   "refs": [
+    "@decor_terrain",
+    "@kylian_v2"
+   ],
+   "prompt": "OUTDOOR SCENE on the football pitch from the referenced environment image at sunset (grass, goal, fence and tower blocks behind), absolutely no grey studio backdrop. MEDIUM CLOSE-UP from the chest up, head and shoulders filling the upper half of the frame, Kylian (ginger spiky hair, freckles, black sports glasses, burgundy jersey without number) alone, proud, presenting someone with an open hand."
+  },
+  "e10_toni": {
+   "refs": [
+    "@decor_terrain",
+    "@toni_v2"
+   ],
+   "prompt": "OUTDOOR SCENE on the football pitch from the referenced environment image at sunset (grass, goal, fence and tower blocks behind), absolutely no grey studio backdrop. MEDIUM CLOSE-UP from the chest up, head and shoulders filling the upper half of the frame, Toni (chubby, curly dark hair, short beard, burgundy jersey) alone, amazed, mouth wide open."
+  },
+  "e10_ibou": {
+   "refs": [
+    "@decor_terrain",
+    "@ibou_v2"
+   ],
+   "prompt": "OUTDOOR SCENE on the football pitch from the referenced environment image at sunset (grass, goal, fence and tower blocks behind), absolutely no grey studio backdrop. MEDIUM CLOSE-UP from the chest up, head and shoulders filling the upper half of the frame, Ibou (dark skin, bleached yellow mohawk, black headband, burgundy jersey) alone, eyes wide, excited."
+  },
+  "e10_coach": {
+   "refs": [
+    "@decor_terrain",
+    "@coach_v2"
+   ],
+   "prompt": "OUTDOOR SCENE on the football pitch from the referenced environment image at sunset (grass, goal, fence and tower blocks behind), absolutely no grey studio backdrop. MEDIUM CLOSE-UP from the chest up, head and shoulders filling the upper half of the frame, Coach Mourad (grey moustache, burgundy tracksuit, gold whistle) alone, sceptical, one eyebrow raised."
+  },
+  "e10_nassim": {
+   "refs": [
+    "@decor_terrain",
+    "@nassim_v2"
+   ],
+   "prompt": "OUTDOOR SCENE on the football pitch from the referenced environment image at sunset (grass, goal, fence and tower blocks behind), absolutely no grey studio backdrop. MEDIUM CLOSE-UP from the chest up, head and shoulders filling the upper half of the frame, Nassim (thin moustache, slicked black hair, burgundy jersey) alone, sly smile, finger raised like a wise man."
+  },
+  "e10_ilyes": {
+   "refs": [
+    "@decor_terrain",
+    "@ilyes_v2"
+   ],
+   "prompt": "OUTDOOR SCENE on the football pitch from the referenced environment image at sunset (grass, goal, fence and tower blocks behind), absolutely no grey studio backdrop. MEDIUM CLOSE-UP from the chest up, head and shoulders filling the upper half of the frame, Ilyes (ice-blue spiky hair, white plaster on the nose, burgundy number 10 jersey, yellow captain armband) alone, laughing and pointing at someone on the ground."
+  }
+ }
+}
