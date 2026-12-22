@@ -1,0 +1,537 @@
+{
+ "engine": "agnes",
+ "try": 1,
+ "size": [
+  768,
+  1344
+ ],
+ "style": "Single in-game cutscene shot from a mid-2000s PS2/early-PS3 Japanese action-adventure video game, vertical 9:16 frame, same 3D style as the referenced character images: low-poly models with visible polygon edges, hair in sharp angular polygon chunks, low-resolution textures, slightly glossy skin, realistic adult proportions, angular faces, soft game lighting with warm late-afternoon sun. Characters must look exactly like their referenced character images (same face, hair, skin, clothes) but appear once each inside the scene. Places match the referenced environment image. Feet on the ground, natural real-world scale. Association football only. No text, no letters, no subtitles, no logos, no watermark, no HUD, no collage, no multiple panels, one single full-frame vertical picture. Only the characters named in the shot appear, each once, nobody else. Never a plain grey studio background.",
+ "images": {
+  "salon": {
+   "refs": [
+    "@sheet_salon_yemma"
+   ],
+   "prompt": "One single view of the family living room of the referenced sheet (red velvet sofas with lace, round wooden table with tea set, patterned red rug, framed photos, old TV), seen from standing height, empty, no people."
+  },
+  "bus_int": {
+   "refs": [
+    "@sheet_minibus"
+   ],
+   "prompt": "One single view from the front looking back inside the old club minibus of the referenced sheet (torn grey seats, sports bags, windows, a ball on the floor), empty, no people."
+  },
+  "bus_ext": {
+   "refs": [
+    "@sheet_minibus"
+   ],
+   "prompt": "One single view of the old rusty white club minibus of the referenced sheet (burgundy and gold stripes, side mirror wrapped in grey tape) parked in a suburban French street with tower blocks, afternoon sun, no people."
+  },
+  "rue": {
+   "refs": [],
+   "prompt": "A lively French suburb street with HLM tower blocks, a bakery with a plain awning, parked cars, warm afternoon sun, no people."
+  },
+  "boucherie": {
+   "refs": [
+    "@rue"
+   ],
+   "prompt": "The front of a small neighbourhood butcher shop with a red awning and a meat counter in the window, on the street of the referenced image, no people, no sign lettering."
+  },
+  "e11_bus_rue": {
+   "refs": [
+    "@bus_ext"
+   ],
+   "prompt": "The same old white minibus driving down the suburban street, wide shot, small black smoke from the exhaust, dynamic, no people visible."
+  },
+  "e11_coach": {
+   "refs": [
+    "@bus_ext",
+    "@coach_v2"
+   ],
+   "prompt": "Scene in the place of the first referenced image. MEDIUM CLOSE-UP from the chest up, the face large in the upper half of the frame, mouth visible, facing the camera: Coach Mourad (grey moustache, burgundy tracksuit, gold whistle), alone, pointing to the open minibus door, urging everyone."
+  },
+  "e11_kylian": {
+   "refs": [
+    "@bus_int",
+    "@kylian_rue"
+   ],
+   "prompt": "Scene in the place of the first referenced image. MEDIUM CLOSE-UP from the chest up, the face large in the upper half of the frame, mouth visible, facing the camera: Kylian in street clothes exactly as in his referenced image (ginger spiky hair, freckles, black glasses), alone, sitting on a torn seat, worried, leaning forward to ask a question."
+  },
+  "e11_said": {
+   "refs": [
+    "@bus_int",
+    "@said"
+   ],
+   "prompt": "Scene in the place of the first referenced image. MEDIUM CLOSE-UP from the chest up, the face large in the upper half of the frame, mouth visible, facing the camera: Tonton Said (old, white beard, white chechia, beige vest), alone, at the steering wheel turned toward the back, open hand asking for coins, big smile."
+  },
+  "e11_ilyes": {
+   "refs": [
+    "@bus_int",
+    "@ilyes_rue"
+   ],
+   "prompt": "Scene in the place of the first referenced image. MEDIUM CLOSE-UP from the chest up, the face large in the upper half of the frame, mouth visible, facing the camera: Ilyes in street clothes exactly as in his referenced image (ice-blue spiky hair, white plaster on the nose), alone, sitting, arms raised, outraged."
+  },
+  "e11_scotch": {
+   "refs": [
+    "@bus_ext"
+   ],
+   "prompt": "CLOSE insert shot of the side mirror of the minibus, held by many layers of grey duct tape, dangling."
+  },
+  "e11_ibou": {
+   "refs": [
+    "@bus_int",
+    "@ibou_rue"
+   ],
+   "prompt": "Scene in the place of the first referenced image. MEDIUM CLOSE-UP from the chest up, the face large in the upper half of the frame, mouth visible, facing the camera: Ibou in street clothes exactly as in his referenced image (dark skin, yellow mohawk), alone, gripping the seat, scared, pointing outside."
+  },
+  "e11_peur": {
+   "refs": [
+    "@bus_int",
+    "@ibou_rue",
+    "@toni_rue",
+    "@nassim_rue"
+   ],
+   "prompt": "Scene in the place of the first referenced image. GROUP SHOT, waist up, 3 different people side by side: Ibou in street clothes exactly as in his referenced image (dark skin, yellow mohawk); Toni in street clothes exactly as in his referenced image (chubby, curly dark hair, short beard); Nassim in street clothes exactly as in his referenced image. All three clinging to the seats, terrified faces, the bus shaking."
+  },
+  "e11_nassim": {
+   "refs": [
+    "@bus_int",
+    "@nassim_rue"
+   ],
+   "prompt": "Scene in the place of the first referenced image. MEDIUM CLOSE-UP from the chest up, the face large in the upper half of the frame, mouth visible, facing the camera: Nassim in street clothes exactly as in his referenced image, alone, relaxed, proud, one finger raised."
+  },
+  "e11_moussa": {
+   "refs": [
+    "@bus_int",
+    "@moussa_rue"
+   ],
+   "prompt": "Scene in the place of the first referenced image. MEDIUM CLOSE-UP from the chest up, the face large in the upper half of the frame, mouth visible, facing the camera: Moussa in street clothes exactly as in his referenced image (dark brown skin, short dreadlocks), alone, lying back on the seat with eyes closed, calm, speaking while half asleep."
+  },
+  "e11_choc": {
+   "refs": [
+    "@bus_int",
+    "@ilyes_rue",
+    "@kylian_rue",
+    "@coach_v2"
+   ],
+   "prompt": "Scene in the place of the first referenced image. GROUP SHOT, waist up, 3 different people side by side: Ilyes in street clothes exactly as in his referenced image (ice-blue spiky hair, white plaster on the nose); Kylian in street clothes exactly as in his referenced image (ginger spiky hair, freckles, black glasses); Coach Mourad (grey moustache, burgundy tracksuit, gold whistle). All three staring at the camera in total shock, mouths open."
+  },
+  "e11_toni": {
+   "refs": [
+    "@bus_int",
+    "@toni_rue"
+   ],
+   "prompt": "Scene in the place of the first referenced image. MEDIUM CLOSE-UP from the chest up, the face large in the upper half of the frame, mouth visible, facing the camera: Toni in street clothes exactly as in his referenced image (chubby, curly dark hair, short beard), alone, eyes closed, sniffing the air with delight."
+  },
+  "e11_arrivee": {
+   "refs": [
+    "@boucherie",
+    "@bus_ext"
+   ],
+   "prompt": "The old white minibus stopping in front of the butcher shop, wide shot, no people visible."
+  },
+  "e11_ilyes_ext": {
+   "refs": [
+    "@boucherie",
+    "@ilyes_rue"
+   ],
+   "prompt": "Scene in the place of the first referenced image. MEDIUM CLOSE-UP from the chest up, the face large in the upper half of the frame, mouth visible, facing the camera: Ilyes in street clothes exactly as in his referenced image (ice-blue spiky hair, white plaster on the nose), alone, standing on the pavement, deadpan and annoyed."
+  },
+  "e11_said_ext": {
+   "refs": [
+    "@boucherie",
+    "@said"
+   ],
+   "prompt": "Scene in the place of the first referenced image. MEDIUM CLOSE-UP from the chest up, the face large in the upper half of the frame, mouth visible, facing the camera: Tonton Said (old, white beard, white chechia, beige vest), alone, shrugging, carrying a big cardboard box in his arms."
+  },
+  "e11_coach_ext": {
+   "refs": [
+    "@boucherie",
+    "@coach_v2"
+   ],
+   "prompt": "Scene in the place of the first referenced image. MEDIUM CLOSE-UP from the chest up, the face large in the upper half of the frame, mouth visible, facing the camera: Coach Mourad (grey moustache, burgundy tracksuit, gold whistle), alone, looking at his wristwatch, desperate."
+  },
+  "e11_arbitre": {
+   "refs": [
+    "@boucherie",
+    "@arbitre"
+   ],
+   "prompt": "Scene in the place of the first referenced image. MEDIUM CLOSE-UP from the chest up, the face large in the upper half of the frame, mouth visible, facing the camera: the referee exactly as in the referenced image (short brown hair, strict face), in a casual jacket over his black kit, alone, leaning toward the camera at the bus window, holding a two euro coin."
+  },
+  "e12_toni_rue": {
+   "refs": [
+    "@rue",
+    "@toni_rue"
+   ],
+   "prompt": "Scene in the place of the first referenced image. FULL BODY SHOT: Toni in street clothes exactly as in his referenced image (chubby, curly dark hair, short beard), alone, walking fast on the pavement, nose in the air, following a delicious smell."
+  },
+  "e12_yemma": {
+   "refs": [
+    "@salon",
+    "@yemma"
+   ],
+   "prompt": "Scene in the living room of the first referenced image. MEDIUM CLOSE-UP from the chest up, facing the camera: Yemma Fatiha (emerald green headscarf, gold-rimmed glasses, beige djellaba), alone, holding a big wooden spoon, loving but firm."
+  },
+  "e12_ilyes": {
+   "refs": [
+    "@salon",
+    "@ilyes_rue"
+   ],
+   "prompt": "Scene in the place of the first referenced image. MEDIUM CLOSE-UP from the chest up, the face large in the upper half of the frame, mouth visible, facing the camera: Ilyes in street clothes exactly as in his referenced image (ice-blue spiky hair, white plaster on the nose), alone, sitting on the red sofa, hands up, protesting."
+  },
+  "e12_montagne": {
+   "refs": [
+    "@salon"
+   ],
+   "prompt": "CLOSE insert shot of an absurdly gigantic mountain of couscous with vegetables and chicken on a huge plate on the round wooden table, steaming."
+  },
+  "e12_sonnette": {
+   "refs": [],
+   "prompt": "CLOSE insert shot of a finger pressing a doorbell next to an apartment door in an HLM corridor."
+  },
+  "e12_toni_porte": {
+   "refs": [
+    "@rue",
+    "@toni_rue"
+   ],
+   "prompt": "Scene in the place of the first referenced image. MEDIUM CLOSE-UP from the chest up, the face large in the upper half of the frame, mouth visible, facing the camera: Toni in street clothes exactly as in his referenced image (chubby, curly dark hair, short beard), alone, standing at an apartment front door, innocent smile, a fork already in his hand."
+  },
+  "e12_toni": {
+   "refs": [
+    "@salon",
+    "@toni_rue"
+   ],
+   "prompt": "Scene in the place of the first referenced image. MEDIUM CLOSE-UP from the chest up, the face large in the upper half of the frame, mouth visible, facing the camera: Toni in street clothes exactly as in his referenced image (chubby, curly dark hair, short beard), alone, sitting at the table, eyes closed, holding a spoon of couscous like an expert taster."
+  },
+  "e12_choc": {
+   "refs": [
+    "@salon",
+    "@yemma",
+    "@ilyes_rue"
+   ],
+   "prompt": "Scene in the place of the first referenced image. GROUP SHOT, waist up, 2 different people side by side: Yemma Fatiha (emerald green headscarf, gold-rimmed glasses, beige djellaba); Ilyes in street clothes exactly as in his referenced image (ice-blue spiky hair, white plaster on the nose). Both staring in amazement, mouths open."
+  },
+  "e12_kylian": {
+   "refs": [
+    "@salon",
+    "@kylian_rue"
+   ],
+   "prompt": "Scene in the place of the first referenced image. MEDIUM CLOSE-UP from the chest up, the face large in the upper half of the frame, mouth visible, facing the camera: Kylian in street clothes exactly as in his referenced image (ginger spiky hair, freckles, black glasses), alone, holding an empty plate and a spoon, shy smile."
+  },
+  "e12_coach": {
+   "refs": [
+    "@salon",
+    "@coach_v2"
+   ],
+   "prompt": "Scene in the place of the first referenced image. MEDIUM CLOSE-UP from the chest up, the face large in the upper half of the frame, mouth visible, facing the camera: Coach Mourad (grey moustache, burgundy tracksuit, gold whistle), alone, sitting on the sofa with a napkin tucked in his collar, full plate, very serious."
+  },
+  "e12_table": {
+   "refs": [
+    "@salon",
+    "@coach_v2",
+    "@kylian_rue",
+    "@toni_rue"
+   ],
+   "prompt": "Scene in the place of the first referenced image. GROUP SHOT, waist up, 3 different people side by side: Coach Mourad (grey moustache, burgundy tracksuit, gold whistle); Kylian in street clothes exactly as in his referenced image (ginger spiky hair, freckles, black glasses); Toni in street clothes exactly as in his referenced image (chubby, curly dark hair, short beard). All three eating couscous around the round table with huge happiness."
+  },
+  "e12_sieste": {
+   "refs": [
+    "@salon",
+    "@coach_v2",
+    "@toni_rue",
+    "@kylian_rue"
+   ],
+   "prompt": "Scene in the place of the first referenced image. GROUP SHOT, waist up, 3 different people side by side: Coach Mourad (grey moustache, burgundy tracksuit, gold whistle); Toni in street clothes exactly as in his referenced image (chubby, curly dark hair, short beard); Kylian in street clothes exactly as in his referenced image (ginger spiky hair, freckles, black glasses). All three fast asleep on the red sofas, bellies full."
+  },
+  "e12_ibou": {
+   "refs": [
+    "@salon",
+    "@ibou_rue"
+   ],
+   "prompt": "Scene in the place of the first referenced image. MEDIUM CLOSE-UP from the chest up, the face large in the upper half of the frame, mouth visible, facing the camera: Ibou in street clothes exactly as in his referenced image (dark skin, yellow mohawk), alone, holding a smartphone, sad face, announcing bad news."
+  },
+  "e13_coach": {
+   "refs": [
+    "@terrain",
+    "@coach_v2"
+   ],
+   "prompt": "Scene in the place of the first referenced image. MEDIUM CLOSE-UP from the chest up, the face large in the upper half of the frame, mouth visible, facing the camera: Coach Mourad (grey moustache, burgundy tracksuit, gold whistle), alone, holding a stopwatch, severe."
+  },
+  "e13_toni": {
+   "refs": [
+    "@terrain",
+    "@toni_v2"
+   ],
+   "prompt": "Scene in the place of the first referenced image. MEDIUM CLOSE-UP from the chest up, the face large in the upper half of the frame, mouth visible, facing the camera: Toni (chubby, curly dark hair, short beard, orange football jersey), alone, worried, hand on his belly."
+  },
+  "e13_choc": {
+   "refs": [
+    "@terrain",
+    "@toni_v2",
+    "@ibou_v2",
+    "@kylian_v2"
+   ],
+   "prompt": "Scene in the place of the first referenced image. GROUP SHOT, waist up, 3 different people side by side: Toni (chubby, curly dark hair, short beard, orange football jersey); Ibou (dark skin, bleached yellow mohawk, black headband, orange jersey); Kylian (ginger spiky hair, freckles, black sports glasses, orange football jersey). All three horrified, mouths open."
+  },
+  "e13_ibou": {
+   "refs": [
+    "@terrain",
+    "@ibou_v2"
+   ],
+   "prompt": "Scene in the place of the first referenced image. MEDIUM CLOSE-UP from the chest up, the face large in the upper half of the frame, mouth visible, facing the camera: Ibou (dark skin, bleached yellow mohawk, black headband, orange jersey), alone, fake suffering face, hand on his chest."
+  },
+  "e13_nassim": {
+   "refs": [
+    "@terrain",
+    "@nassim_v2"
+   ],
+   "prompt": "Scene in the place of the first referenced image. MEDIUM CLOSE-UP from the chest up, the face large in the upper half of the frame, mouth visible, facing the camera: Nassim, exactly as in his referenced character image, alone, proud, chin up, telling a story."
+  },
+  "e13_ilyes": {
+   "refs": [
+    "@terrain",
+    "@ilyes_v2"
+   ],
+   "prompt": "Scene in the place of the first referenced image. MEDIUM CLOSE-UP from the chest up, the face large in the upper half of the frame, mouth visible, facing the camera: Ilyes (ice-blue spiky hair, white plaster on the nose, burgundy number 10 jersey, yellow captain armband), alone, one eyebrow raised, mocking."
+  },
+  "e13_course": {
+   "refs": [
+    "@terrain",
+    "@ilyes_v2",
+    "@ibou_v2",
+    "@kylian_v2"
+   ],
+   "prompt": "On the pitch of the first referenced image. WIDE SHOT from the side: Ilyes (ice-blue spiky hair, white plaster on the nose, burgundy number 10 jersey, yellow captain armband), Ibou (dark skin, bleached yellow mohawk, black headband, orange jersey) and Kylian (ginger spiky hair, freckles, black sports glasses, orange football jersey) jogging in a line, exhausted."
+  },
+  "e13_moussa": {
+   "refs": [
+    "@terrain",
+    "@moussa_v2"
+   ],
+   "prompt": "Scene in the place of the first referenced image. MEDIUM CLOSE-UP from the chest up, the face large in the upper half of the frame, mouth visible, facing the camera: Moussa (dark brown skin, short dreadlocks, sleepy face), alone, sitting comfortably on a wooden bench at the side of the pitch, eyes closed, peaceful."
+  },
+  "e13_kylian": {
+   "refs": [
+    "@terrain",
+    "@kylian_v2"
+   ],
+   "prompt": "Scene in the place of the first referenced image. MEDIUM CLOSE-UP from the chest up, the face large in the upper half of the frame, mouth visible, facing the camera: Kylian (ginger spiky hair, freckles, black sports glasses, orange football jersey), alone, out of breath, asking a question."
+  },
+  "e13_toni_yeux": {
+   "refs": [
+    "@terrain",
+    "@toni_v2"
+   ],
+   "prompt": "Scene in the place of the first referenced image. EXTREME CLOSE-UP of the face: Toni (chubby, curly dark hair, short beard, orange football jersey), alone, eyes suddenly wide open and shining with determination."
+  },
+  "e13_toni_sprint": {
+   "refs": [
+    "@terrain",
+    "@toni_v2"
+   ],
+   "prompt": "Scene in the place of the first referenced image. FULL BODY WIDE SHOT: Toni (chubby, curly dark hair, short beard, orange football jersey), alone, sprinting at incredible speed, dust behind him, side view, motion blur."
+  },
+  "e13_chrono": {
+   "refs": [],
+   "prompt": "CLOSE insert shot of a hand holding a round analog stopwatch on a football pitch, no numbers readable."
+  },
+  "e13_said": {
+   "refs": [
+    "@terrain",
+    "@said"
+   ],
+   "prompt": "Scene in the place of the first referenced image. MEDIUM CLOSE-UP from the chest up, the face large in the upper half of the frame, mouth visible, facing the camera: Tonton Said (old, white beard, white chechia, beige vest), alone, holding a wrapped sandwich and a stopwatch, amazed."
+  },
+  "e13_toni_dead": {
+   "refs": [
+    "@terrain",
+    "@toni_v2"
+   ],
+   "prompt": "EXTREME CLOSE-UP of the face of Toni (chubby, curly dark hair, short beard, orange football jersey), frozen, empty stare, heartbroken, on the pitch."
+  },
+  "e14_coach": {
+   "refs": [
+    "@vestiaire",
+    "@coach_v2"
+   ],
+   "prompt": "Scene in the place of the first referenced image. MEDIUM CLOSE-UP from the chest up, the face large in the upper half of the frame, mouth visible, facing the camera: Coach Mourad (grey moustache, burgundy tracksuit, gold whistle), alone, holding an open old metal biscuit tin toward the camera."
+  },
+  "e14_boite": {
+   "refs": [
+    "@vestiaire"
+   ],
+   "prompt": "CLOSE insert shot of an old metal biscuit tin, completely empty except for one small coin and a button, on a wooden bench."
+  },
+  "e14_ilyes": {
+   "refs": [
+    "@vestiaire",
+    "@ilyes_v2"
+   ],
+   "prompt": "Scene in the place of the first referenced image. MEDIUM CLOSE-UP from the chest up, the face large in the upper half of the frame, mouth visible, facing the camera: Ilyes (ice-blue spiky hair, white plaster on the nose, burgundy number 10 jersey, yellow captain armband), alone, fake innocent smile, hands behind his back."
+  },
+  "e14_kylian": {
+   "refs": [
+    "@vestiaire",
+    "@kylian_v2"
+   ],
+   "prompt": "Scene in the place of the first referenced image. MEDIUM CLOSE-UP from the chest up, the face large in the upper half of the frame, mouth visible, facing the camera: Kylian (ginger spiky hair, freckles, black sports glasses, orange football jersey), alone, proudly showing a fan of collectible cards with blank designs."
+  },
+  "e14_toni": {
+   "refs": [
+    "@vestiaire",
+    "@toni_v2"
+   ],
+   "prompt": "Scene in the place of the first referenced image. MEDIUM CLOSE-UP from the chest up, the face large in the upper half of the frame, mouth visible, facing the camera: Toni (chubby, curly dark hair, short beard, orange football jersey), alone, holding a half eaten kebab in one hand and a banknote in the other."
+  },
+  "e14_ibou_fuite": {
+   "refs": [
+    "@vestiaire",
+    "@ibou_v2"
+   ],
+   "prompt": "Scene in the place of the first referenced image. FULL BODY SHOT: Ibou (dark skin, bleached yellow mohawk, black headband, orange jersey), alone, climbing out through the small changing room window, one leg outside, caught, looking back."
+  },
+  "e14_ibou": {
+   "refs": [
+    "@vestiaire",
+    "@ibou_v2"
+   ],
+   "prompt": "Scene in the place of the first referenced image. MEDIUM CLOSE-UP from the chest up, the face large in the upper half of the frame, mouth visible, facing the camera: Ibou (dark skin, bleached yellow mohawk, black headband, orange jersey), alone, half out of the window, guilty grin."
+  },
+  "e14_rayan": {
+   "refs": [
+    "@vestiaire",
+    "@rayan"
+   ],
+   "prompt": "Scene in the place of the first referenced image. MEDIUM CLOSE-UP from the chest up, the face large in the upper half of the frame, mouth visible, facing the camera: Rayan exactly as in the referenced image (16-year-old, short black hair with lightning bolt shaved on the side, thin chain, white shirt), alone, arms crossed, smug."
+  },
+  "e14_nassim": {
+   "refs": [
+    "@vestiaire",
+    "@nassim_v2"
+   ],
+   "prompt": "Scene in the place of the first referenced image. MEDIUM CLOSE-UP from the chest up, the face large in the upper half of the frame, mouth visible, facing the camera: Nassim, exactly as in his referenced character image, alone, calm, confident, shrugging."
+  },
+  "e14_yemma": {
+   "refs": [
+    "@vestiaire",
+    "@yemma"
+   ],
+   "prompt": "Scene in the changing room of the first referenced image. MEDIUM CLOSE-UP from the chest up, facing the camera: Yemma Fatiha (emerald green headscarf, gold-rimmed glasses, beige djellaba), alone, holding a knitted beanie and a big basket of galettes."
+  },
+  "e14_galettes": {
+   "refs": [
+    "@vestiaire"
+   ],
+   "prompt": "CLOSE insert shot of a big wicker basket overflowing with golden round Algerian galettes on a bench."
+  },
+  "e14_said": {
+   "refs": [
+    "@vestiaire",
+    "@said"
+   ],
+   "prompt": "Scene in the place of the first referenced image. MEDIUM CLOSE-UP from the chest up, the face large in the upper half of the frame, mouth visible, facing the camera: Tonton Said (old, white beard, white chechia, beige vest), alone, rubbing his hands, greedy smile."
+  },
+  "e14_said_peur": {
+   "refs": [
+    "@vestiaire",
+    "@said"
+   ],
+   "prompt": "Scene in the place of the first referenced image. EXTREME CLOSE-UP of the face: Tonton Said (old, white beard, white chechia, beige vest), alone, terrified, hands raised in surrender."
+  },
+  "e15_rayan": {
+   "refs": [
+    "@terrain",
+    "@rayan"
+   ],
+   "prompt": "Scene in the place of the first referenced image. MEDIUM CLOSE-UP from the chest up, the face large in the upper half of the frame, mouth visible, facing the camera: Rayan exactly as in the referenced image (16-year-old, short black hair with lightning bolt shaved on the side, thin chain, white shirt), alone, holding a smartphone on a selfie stick, big presenter smile."
+  },
+  "e15_ilyes": {
+   "refs": [
+    "@terrain",
+    "@ilyes_v2"
+   ],
+   "prompt": "Scene in the place of the first referenced image. MEDIUM CLOSE-UP from the chest up, the face large in the upper half of the frame, mouth visible, facing the camera: Ilyes (ice-blue spiky hair, white plaster on the nose, burgundy number 10 jersey, yellow captain armband), alone, skeptical, one eyebrow raised."
+  },
+  "e15_telephone": {
+   "refs": [],
+   "prompt": "CLOSE insert shot of an old smartphone with a cracked screen on a cheap selfie stick, held over a football pitch, screen dark."
+  },
+  "e15_coach": {
+   "refs": [
+    "@terrain",
+    "@coach_v2"
+   ],
+   "prompt": "Scene in the place of the first referenced image. MEDIUM CLOSE-UP from the chest up, the face large in the upper half of the frame, mouth visible, facing the camera: Coach Mourad (grey moustache, burgundy tracksuit, gold whistle), alone, arms crossed, deadpan."
+  },
+  "e15_toni": {
+   "refs": [
+    "@terrain",
+    "@toni_v2"
+   ],
+   "prompt": "Scene in the place of the first referenced image. MEDIUM CLOSE-UP from the chest up, the face large in the upper half of the frame, mouth visible, facing the camera: Toni (chubby, curly dark hair, short beard, orange football jersey), alone, proud, holding a sandwich like a microphone."
+  },
+  "e15_ibou": {
+   "refs": [
+    "@terrain",
+    "@ibou_v2"
+   ],
+   "prompt": "Scene in the place of the first referenced image. MEDIUM CLOSE-UP from the chest up, the face large in the upper half of the frame, mouth visible, facing the camera: Ibou (dark skin, bleached yellow mohawk, black headband, orange jersey), alone, begging, palms together, nervous."
+  },
+  "e15_moussa_dort": {
+   "refs": [
+    "@terrain",
+    "@moussa_v2"
+   ],
+   "prompt": "Scene in the place of the first referenced image. FULL BODY SHOT: Moussa (dark brown skin, short dreadlocks, sleepy face), alone, asleep standing against the goal post."
+  },
+  "e15_moussa": {
+   "refs": [
+    "@terrain",
+    "@moussa_v2"
+   ],
+   "prompt": "Scene in the place of the first referenced image. MEDIUM CLOSE-UP from the chest up, the face large in the upper half of the frame, mouth visible, facing the camera: Moussa (dark brown skin, short dreadlocks, sleepy face), alone, eyes closed, mumbling in his sleep."
+  },
+  "e15_kylian": {
+   "refs": [
+    "@terrain",
+    "@kylian_v2"
+   ],
+   "prompt": "Scene in the place of the first referenced image. MEDIUM CLOSE-UP from the chest up, the face large in the upper half of the frame, mouth visible, facing the camera: Kylian (ginger spiky hair, freckles, black sports glasses, orange football jersey), alone, thinking hard, puzzled."
+  },
+  "e15_porte": {
+   "refs": [
+    "@rue",
+    "@rayan",
+    "@ilyes_v2"
+   ],
+   "prompt": "On the street of the first referenced image. WIDE SHOT from behind: two boys, one in a white shirt and one with ice-blue spiky hair in a burgundy jersey, walking toward the ground-floor window of a tower block."
+  },
+  "e15_vieux": {
+   "refs": [
+    "@rue",
+    "@vieux"
+   ],
+   "prompt": "Scene in the place of the first referenced image. MEDIUM CLOSE-UP from the chest up, the face large in the upper half of the frame, mouth visible, facing the camera: the grumpy old man exactly as in the referenced image (bald with white tufts, bushy eyebrows, square glasses, brown cardigan), alone, leaning out of a ground-floor window, grumpy, one finger raised."
+  },
+  "e15_carnet": {
+   "refs": [],
+   "prompt": "CLOSE insert shot of a thick old notebook full of handwritten scribbles and drawn football scores, with old glasses on it, on a window sill."
+  },
+  "e15_choc": {
+   "refs": [
+    "@rue",
+    "@rayan",
+    "@ilyes_v2",
+    "@kylian_v2"
+   ],
+   "prompt": "Scene in the place of the first referenced image. GROUP SHOT, waist up, 3 different people side by side: Rayan exactly as in the referenced image (16-year-old, short black hair with lightning bolt shaved on the side, thin chain, white shirt); Ilyes (ice-blue spiky hair, white plaster on the nose, burgundy number 10 jersey, yellow captain armband); Kylian (ginger spiky hair, freckles, black sports glasses, orange football jersey). All three frozen in shock, mouths open."
+  },
+  "e15_fuite": {
+   "refs": [
+    "@rue",
+    "@rayan",
+    "@ilyes_v2",
+    "@kylian_v2"
+   ],
+   "prompt": "On the street of the first referenced image. WIDE SHOT: the three boys from the referenced images running away toward the camera at full speed, panicked."
+  }
+ }
+}
