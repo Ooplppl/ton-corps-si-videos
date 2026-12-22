@@ -692,6 +692,311 @@
    "lignes": [
     "C'est tout ?"
    ]
+  },
+  {
+   "name": "s6_kylian_1",
+   "voice": "Charon",
+   "style": "Say it in a lighter, younger and slightly higher voice than usual, like a cheerful 19-year-old French guy, still clearly masculine (medium pitch), naive and a bit unsure of the Arabic words. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Coach, en vrai de vrai… c'est quoi ces maillots ?\nTonton, pourquoi y'a écrit « Boucherie Saïd » dans le dos ?\nCoach, en vrai de vrai… qui a choisi les tailles ?\nCoach, en vrai de vrai… elle a le droit d'être là ?",
+   "lignes": [
+    "Coach, en vrai de vrai… c'est quoi ces maillots ?",
+    "Tonton, pourquoi y'a écrit « Boucherie Saïd » dans le dos ?",
+    "Coach, en vrai de vrai… qui a choisi les tailles ?",
+    "Coach, en vrai de vrai… elle a le droit d'être là ?"
+   ]
+  },
+  {
+   "name": "s6_kylian_2",
+   "voice": "Charon",
+   "style": "Say it in a lighter, younger and slightly higher voice than usual, like a cheerful 19-year-old French guy, still clearly masculine (medium pitch), naive and a bit unsure of the Arabic words. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Coach, il est passé où le carton ?\nCoach, en vrai de vrai… on peut pas acheter un autre ballon ?\nCoach, en vrai de vrai… il coûte combien un carreau ?\nCoach, en vrai de vrai… on peut pas juste faire un dessin ?",
+   "lignes": [
+    "Coach, il est passé où le carton ?",
+    "Coach, en vrai de vrai… on peut pas acheter un autre ballon ?",
+    "Coach, en vrai de vrai… il coûte combien un carreau ?",
+    "Coach, en vrai de vrai… on peut pas juste faire un dessin ?"
+   ]
+  },
+  {
+   "name": "s6_kylian_3",
+   "voice": "Charon",
+   "style": "Say it in a lighter, younger and slightly higher voice than usual, like a cheerful 19-year-old French guy, still clearly masculine (medium pitch), naive and a bit unsure of the Arabic words. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Coach, en vrai de vrai… on fait le dessin ?\nCoach, en vrai de vrai… j'ai ramené mon cousin.\nCoach, en vrai de vrai… on le prend ?",
+   "lignes": [
+    "Coach, en vrai de vrai… on fait le dessin ?",
+    "Coach, en vrai de vrai… j'ai ramené mon cousin.",
+    "Coach, en vrai de vrai… on le prend ?"
+   ]
+  },
+  {
+   "name": "s6_coach_1",
+   "voice": "Orus",
+   "style": "Say it at a natural conversational pace, lively and human, in a deep and firm voice, deadpan and dry like a serious Algerian football coach with a North African Arabic accent. Not slow, not robotic. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Tonton Saïd.\nMoussa, c'est un maillot, pas une tente.\nIlyes, ta mère est là.\nPersonne a le droit de lui dire non.",
+   "lignes": [
+    "Tonton Saïd.",
+    "Moussa, c'est un maillot, pas une tente.",
+    "Ilyes, ta mère est là.",
+    "Personne a le droit de lui dire non."
+   ]
+  },
+  {
+   "name": "s6_coach_2",
+   "voice": "Orus",
+   "style": "Say it at a natural conversational pace, lively and human, in a deep and firm voice, deadpan and dry like a serious Algerian football coach with a North African Arabic accent. Not slow, not robotic. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Il l'a rangé.\nAvec quel argent ?\nPlus cher qu'un ballon.\nTout le monde se met en place. Photo d'équipe.",
+   "lignes": [
+    "Il l'a rangé.",
+    "Avec quel argent ?",
+    "Plus cher qu'un ballon.",
+    "Tout le monde se met en place. Photo d'équipe."
+   ]
+  },
+  {
+   "name": "s6_coach_3",
+   "voice": "Orus",
+   "style": "Say it at a natural conversational pace, lively and human, in a deep and firm voice, deadpan and dry like a serious Algerian football coach with a North African Arabic accent. Not slow, not robotic. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Ramène tes crayons.\nMontre-nous ce que tu sais faire.\nIl est où ton terrain, au Real ?\nOn a pas le choix. C'est le seul qui a des crampons.",
+   "lignes": [
+    "Ramène tes crayons.",
+    "Montre-nous ce que tu sais faire.",
+    "Il est où ton terrain, au Real ?",
+    "On a pas le choix. C'est le seul qui a des crampons."
+   ]
+  },
+  {
+   "name": "s6_said_1",
+   "voice": "Algenib",
+   "style": "Say it slowly in a raspy old voice with a sly little laugh, like a 65-year-old Algerian man with an Arabic accent. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Cadeau ! Que des tailles neuves.\nComme ça, y'a pour tout le monde.\nLe sponsor.\nLe sponsor, c'est moi.",
+   "lignes": [
+    "Cadeau ! Que des tailles neuves.",
+    "Comme ça, y'a pour tout le monde.",
+    "Le sponsor.",
+    "Le sponsor, c'est moi."
+   ]
+  },
+  {
+   "name": "s6_said_2",
+   "voice": "Algenib",
+   "style": "Say it slowly in a raspy old voice with a sly little laugh, like a 65-year-old Algerian man with an Arabic accent. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Mon fils.\nSix ans.\nJe la prends avec mon téléphone. Souriez !\nMoussa, t'as les yeux fermés.",
+   "lignes": [
+    "Mon fils.",
+    "Six ans.",
+    "Je la prends avec mon téléphone. Souriez !",
+    "Moussa, t'as les yeux fermés."
+   ]
+  },
+  {
+   "name": "s6_said_3",
+   "voice": "Algenib",
+   "style": "Say it slowly in a raspy old voice with a sly little laugh, like a 65-year-old Algerian man with an Arabic accent. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Encore une. Souriez ! Toni, t'as la bouche pleine.\nIbou, pourquoi tu fais la grimace ?\nDernière ! Trois, deux, un… Parfaite !\nC'est le doigt de la victoire.",
+   "lignes": [
+    "Encore une. Souriez ! Toni, t'as la bouche pleine.",
+    "Ibou, pourquoi tu fais la grimace ?",
+    "Dernière ! Trois, deux, un… Parfaite !",
+    "C'est le doigt de la victoire."
+   ]
+  },
+  {
+   "name": "s6_ilyes_1",
+   "voice": "Alnilam",
+   "style": "Say it in a DEEP, low and confident voice, like a cocky 20-year-old French football star from the Paris suburbs, relaxed and slightly mocking. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Tonton… y'a que du XS et du 4XL.\nToni… t'es sûr ?\nC'est ta boucherie !\nIl a quel âge ?",
+   "lignes": [
+    "Tonton… y'a que du XS et du 4XL.",
+    "Toni… t'es sûr ?",
+    "C'est ta boucherie !",
+    "Il a quel âge ?"
+   ]
+  },
+  {
+   "name": "s6_ilyes_2",
+   "voice": "Alnilam",
+   "style": "Say it in a DEEP, low and confident voice, like a cocky 20-year-old French football star from the Paris suburbs, relaxed and slightly mocking. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Non… non non non.\nYemma, on est en plein match !\nYemma, rentre à la maison !\nKylian, vas-y toi.",
+   "lignes": [
+    "Non… non non non.",
+    "Yemma, on est en plein match !",
+    "Yemma, rentre à la maison !",
+    "Kylian, vas-y toi."
+   ]
+  },
+  {
+   "name": "s6_ilyes_3",
+   "voice": "Alnilam",
+   "style": "Say it in a DEEP, low and confident voice, like a cocky 20-year-old French football star from the Paris suburbs, relaxed and slightly mocking. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "On est pas au bled.\nTonton, ça fait vingt minutes !\nFais voir… Tonton, y'a ton doigt devant !\nIl est tombé tout seul !",
+   "lignes": [
+    "On est pas au bled.",
+    "Tonton, ça fait vingt minutes !",
+    "Fais voir… Tonton, y'a ton doigt devant !",
+    "Il est tombé tout seul !"
+   ]
+  },
+  {
+   "name": "s6_ilyes_4",
+   "voice": "Alnilam",
+   "style": "Say it in a DEEP, low and confident voice, like a cocky 20-year-old French football star from the Paris suburbs, relaxed and slightly mocking. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Le Real… de où ?",
+   "lignes": [
+    "Le Real… de où ?"
+   ]
+  },
+  {
+   "name": "s6_toni_1",
+   "voice": "Umbriel",
+   "style": "Say it in a warm, jolly and slightly breathless voice, like a big cheerful football player who loves food, with a light Portuguese accent. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Moi je prends le XS.\nIl me serre un peu, c'est tout.\nOh… le ballon est parti chez le vieux.\nC'est un sourire gourmand.",
+   "lignes": [
+    "Moi je prends le XS.",
+    "Il me serre un peu, c'est tout.",
+    "Oh… le ballon est parti chez le vieux.",
+    "C'est un sourire gourmand."
+   ]
+  },
+  {
+   "name": "s6_toni_2",
+   "voice": "Umbriel",
+   "style": "Say it in a warm, jolly and slightly breathless voice, like a big cheerful football player who loves food, with a light Portuguese accent. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Au Real ?!",
+   "lignes": [
+    "Au Real ?!"
+   ]
+  },
+  {
+   "name": "s6_ibou_1",
+   "voice": "Sadachbia",
+   "style": "Say it loud, fast and full of energy, laughing a little, like an excited 22-year-old defender. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Coach, Toni il respire plus !\nPas moi. Je suis trop jeune pour mourir.\nC'est ma tête de défenseur.\nLe Real Madrid ?!",
+   "lignes": [
+    "Coach, Toni il respire plus !",
+    "Pas moi. Je suis trop jeune pour mourir.",
+    "C'est ma tête de défenseur.",
+    "Le Real Madrid ?!"
+   ]
+  },
+  {
+   "name": "s6_ibou_2",
+   "voice": "Sadachbia",
+   "style": "Say it loud, fast and full of energy, laughing a little, like an excited 22-year-old defender. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Ça existe ça ?",
+   "lignes": [
+    "Ça existe ça ?"
+   ]
+  },
+  {
+   "name": "s6_moussa_1",
+   "voice": "Schedar",
+   "style": "Say it at a natural pace, relaxed and warm, in a deep soft voice, like a calm laid-back goalkeeper who never stresses. Not slow, not robotic. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Moi je mets le 4XL. Je dors dedans.\nNon, je réfléchis.",
+   "lignes": [
+    "Moi je mets le 4XL. Je dors dedans.",
+    "Non, je réfléchis."
+   ]
+  },
+  {
+   "name": "s6_yemma_1",
+   "voice": "Gacrux",
+   "style": "Say it loud, fast and bossy but warm, like a 50-year-old Algerian mother with a strong North African Arabic accent. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Ilyes ! T'as mis ton bonnet ?!\nLe match, il attend. Le rhume, il attend pas.\nQuoi ?! Qui a dit jaune ?!\nTu as mangé ce midi ?",
+   "lignes": [
+    "Ilyes ! T'as mis ton bonnet ?!",
+    "Le match, il attend. Le rhume, il attend pas.",
+    "Quoi ?! Qui a dit jaune ?!",
+    "Tu as mangé ce midi ?"
+   ]
+  },
+  {
+   "name": "s6_yemma_2",
+   "voice": "Gacrux",
+   "style": "Say it loud, fast and bossy but warm, like a 50-year-old Algerian mother with a strong North African Arabic accent. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Tiens. Une galette.\nAprès le match. L'arbitre, il est sous ma responsabilité maintenant.",
+   "lignes": [
+    "Tiens. Une galette.",
+    "Après le match. L'arbitre, il est sous ma responsabilité maintenant."
+   ]
+  },
+  {
+   "name": "s6_arbitre_1",
+   "voice": "Rasalgethi",
+   "style": "Say it like a strict 40-year-old French football referee; say the second line quietly and embarrassed. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Faute ! Carton jaune pour le numéro dix !\n…Madame, c'est le règlement.\n…Non.\nMerci madame. Pardon madame.",
+   "lignes": [
+    "Faute ! Carton jaune pour le numéro dix !",
+    "…Madame, c'est le règlement.",
+    "…Non.",
+    "Merci madame. Pardon madame."
+   ]
+  },
+  {
+   "name": "s6_nassim_1",
+   "voice": "Algieba",
+   "style": "Say it calmly and confidently, a little arrogant, with a light Algerian Arabic accent, clear and easy to understand. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Au bled, on toque une fois, et on court.\nLe principe, il est le même.\nAu bled, ça c'est un penalty.",
+   "lignes": [
+    "Au bled, on toque une fois, et on court.",
+    "Le principe, il est le même.",
+    "Au bled, ça c'est un penalty."
+   ]
+  },
+  {
+   "name": "s6_vieux_1",
+   "voice": "Enceladus",
+   "style": "Lis ces répliques en français, dans un sketch comique de cité : un vieux voisin grincheux de 80 ans, voix grave, rauque et lente, méfiant, un peu effrayant, chaque réplique séparée par une pause.",
+   "text": "…Qui c'est ?\nTon ballon ? Lequel ?\nEntre.\nÇa, c'est 1998. Ça, c'est 2006. Ça, c'est ton père.",
+   "lignes": [
+    "…Qui c'est ?",
+    "Ton ballon ? Lequel ?",
+    "Entre.",
+    "Ça, c'est 1998. Ça, c'est 2006. Ça, c'est ton père."
+   ]
+  },
+  {
+   "name": "s6_vieux_2",
+   "voice": "Enceladus",
+   "style": "Lis ces répliques en français, dans un sketch comique de cité : un vieux voisin grincheux de 80 ans, voix grave, rauque et lente, méfiant, un peu effrayant, chaque réplique séparée par une pause.",
+   "text": "Il me doit toujours un carreau.\nBien sûr. Le jour où vous rendez le carreau.",
+   "lignes": [
+    "Il me doit toujours un carreau.",
+    "Bien sûr. Le jour où vous rendez le carreau."
+   ]
+  },
+  {
+   "name": "s6_kylian_porte_1",
+   "voice": "Charon",
+   "style": "Say it in a lighter, younger and slightly higher voice than usual, like a cheerful 19-year-old French guy, still clearly masculine (medium pitch), naive and a bit unsure of the Arabic words. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Bonjour monsieur… c'est pour notre ballon.\nComment ça, lequel ?\nMon père ?!\nMonsieur… vous pouvez me rendre le nôtre ?",
+   "lignes": [
+    "Bonjour monsieur… c'est pour notre ballon.",
+    "Comment ça, lequel ?",
+    "Mon père ?!",
+    "Monsieur… vous pouvez me rendre le nôtre ?"
+   ]
+  },
+  {
+   "name": "s6_rayan_1",
+   "voice": "Fenrir",
+   "style": "Lis ces répliques en français, dans un sketch comique de cité : un ado frimeur de 16 ans du 93, très sûr de lui, rythme rapide, accent de banlieue naturel, chaque réplique séparée par une pause.",
+   "text": "Wesh. Moi c'est Rayan. Je joue au Real.\nLe Real.\nC'est le terrain. Au Real, il est mieux.\nDerrière le Lidl.",
+   "lignes": [
+    "Wesh. Moi c'est Rayan. Je joue au Real.",
+    "Le Real.",
+    "C'est le terrain. Au Real, il est mieux.",
+    "Derrière le Lidl."
+   ]
+  },
+  {
+   "name": "s6_rayan_2",
+   "voice": "Fenrir",
+   "style": "Lis ces répliques en français, dans un sketch comique de cité : un ado frimeur de 16 ans du 93, très sûr de lui, rythme rapide, accent de banlieue naturel, chaque réplique séparée par une pause.",
+   "text": "Le Real de Bondy.\nDepuis mardi.",
+   "lignes": [
+    "Le Real de Bondy.",
+    "Depuis mardi."
+   ]
   }
  ],
  "regle": "Pas de wallah ni de jurons à répétition dans les dialogues."
