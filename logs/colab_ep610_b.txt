@@ -13,9 +13,7 @@ textes encodés 500
 server up 545
 G6_said_1 voix 11.78 s -> fenêtre 81
 ===== comfy.txt
-67%|██████▋   | 6/9 [00:17<00:08,  2.94s/it]
-
-WanVAE encoding frames:   0%|          | 0/21 [00:00<?, ?it/s][A
+       | 0/21 [00:00<?, ?it/s][A
 
 WanVAE encoding frames:  19%|█▉        | 4/21 [00:00<00:00, 22.03it/s][A
 
@@ -166,3 +164,4 @@ VAE encoding: 100%|██████████| 9/9 [00:03<00:00,  2.86it/s]
 Sampling audio indices 216-297:   0%|          | 0/4 [00:00<?, ?it/s]
 Sampling audio indices 216-297:  25%|██▌       | 1/4 [01:38<04:56, 98.74s/it]
 Sampling audio indices 216-297:  50%|█████     | 2/4 [03:16<03:16, 98.17s/it]
+Sampling audio indices 216-297:  75%|███████▌  | 3/4 [04:53<01:37, 97.81s/it]
