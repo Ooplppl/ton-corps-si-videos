@@ -21,8 +21,7 @@ G9_said_1 voix 8.42 s -> fenêtre 81
 ok G9_said_1 1231 s
 G7_ilyes_1 voix 6.42 s -> fenêtre 81
 ===== comfy.txt
-encoding frames: 100%|██████████| 21/21 [00:02<00:00,  7.36it/s][A
-WanVAE encoding frames: 100%|██████████| 21/21 [00:02<00:00,  8.39it/s]
+oding frames: 100%|██████████| 21/21 [00:02<00:00,  8.39it/s]
 
 VAE encoding:  67%|██████▋   | 6/9 [00:16<00:08,  2.79s/it]
 
@@ -175,3 +174,4 @@ VAE encoding: 100%|██████████| 9/9 [00:02<00:00,  3.10it/s]
 VAE encoding: 100%|██████████| 9/9 [00:02<00:00,  3.09it/s]
 
 Sampling audio indices 144-225:   0%|          | 0/4 [00:00<?, ?it/s]
+Sampling audio indices 144-225:  25%|██▌       | 1/4 [01:19<03:59, 79.67s/it]
