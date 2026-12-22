@@ -13,9 +13,7 @@ textes encodés 450
 server up 487
 G7_arbitre_2 voix 11.86 s -> fenêtre 81
 ===== comfy.txt
-oding frames: 100%|██████████| 21/21 [00:02<00:00,  8.53it/s]
-
-VAE encoding:  67%|██████▋   | 6/9 [00:16<00:08,  2.75s/it]
+67%|██████▋   | 6/9 [00:16<00:08,  2.75s/it]
 
 WanVAE encoding frames:   0%|          | 0/21 [00:00<?, ?it/s][A
 
@@ -167,3 +165,4 @@ VAE encoding: 100%|██████████| 9/9 [00:02<00:00,  3.14it/s]
 
 Sampling audio indices 216-297:   0%|          | 0/4 [00:00<?, ?it/s]
 Sampling audio indices 216-297:  25%|██▌       | 1/4 [01:16<03:48, 76.10s/it]
+Sampling audio indices 216-297:  50%|█████     | 2/4 [02:32<02:32, 76.26s/it]
