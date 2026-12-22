@@ -26,9 +26,7 @@ ok G9_said_3 321 s
 G9_moussa_1 voix 1.92 s -> fenêtre 49
 ok G9_moussa_1 290 s
 ===== comfy.txt
-s][A
-
-WanVAE encoding frames:  54%|█████▍    | 7/13 [00:00<00:00, 10.98it/s][A
+| 7/13 [00:00<00:00, 10.98it/s][A
 
 WanVAE encoding frames:  69%|██████▉   | 9/13 [00:00<00:00,  9.44it/s][A
 
@@ -170,3 +168,4 @@ Loading transformer parameters to cuda:0: 100%|██████████| 1
 
   0%|          | 0/4 [00:00<?, ?it/s]
  25%|██▌       | 1/4 [00:44<02:13, 44.66s/it]
+ 50%|█████     | 2/4 [01:24<01:24, 42.09s/it]
