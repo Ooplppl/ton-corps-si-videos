@@ -13,9 +13,7 @@ textes encodés 383
 server up 422
 G8_ibou_1 voix 2.54 s -> fenêtre 65
 ===== comfy.txt
-00<00:00, 11.73it/s][A
-
-WanVAE encoding frames:  53%|█████▎    | 9/17 [00:00<00:00, 10.08it/s][A
+00<00:00, 10.08it/s][A
 
 WanVAE encoding frames:  65%|██████▍   | 11/17 [00:01<00:00,  9.25it/s][A
 
@@ -171,3 +169,4 @@ Sampling audio indices 0-65:   0%|          | 0/4 [00:00<?, ?it/s]
                                                                   
 
 Sampling audio indices 0-65:   0%|          | 0/4 [00:00<?, ?it/s]
+Sampling audio indices 0-65:  25%|██▌       | 1/4 [00:55<02:47, 55.77s/it]
