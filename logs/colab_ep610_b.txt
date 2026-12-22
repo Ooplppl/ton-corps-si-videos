@@ -28,25 +28,6 @@ ok G9_moussa_1 290 s
 ===== comfy.txt
 s][A
 
-WanVAE encoding frames:  31%|███       | 4/13 [00:00<00:00, 23.38it/s][A
-
-WanVAE encoding frames:  54%|█████▍    | 7/13 [00:00<00:00, 11.04it/s][A
-
-WanVAE encoding frames:  69%|██████▉   | 9/13 [00:00<00:00,  9.54it/s][A
-
-WanVAE encoding frames:  85%|████████▍ | 11/13 [00:01<00:00,  8.73it/s][A
-
-WanVAE encoding frames:  92%|█████████▏| 12/13 [00:01<00:00,  8.46it/s][A
-
-WanVAE encoding frames: 100%|██████████| 13/13 [00:01<00:00,  8.20it/s][A
-WanVAE encoding frames: 100%|██████████| 13/13 [00:01<00:00,  9.39it/s]
-
-VAE encoding:  22%|██▏       | 2/9 [00:03<00:11,  1.67s/it]
-
-WanVAE encoding frames:   0%|          | 0/13 [00:00<?, ?it/s][A
-
-WanVAE encoding frames:  31%|███       | 4/13 [00:00<00:00, 23.37it/s][A
-
 WanVAE encoding frames:  54%|█████▍    | 7/13 [00:00<00:00, 10.98it/s][A
 
 WanVAE encoding frames:  69%|██████▉   | 9/13 [00:00<00:00,  9.44it/s][A
@@ -175,3 +156,17 @@ Loading transformer parameters to cuda:0: 100%|██████████| 1
 [32m[INFO][0m Transformer weights loaded:
 [32m[INFO][0m Device: cuda:0   | Memory: 3,811,602.67 MB
 [32m[INFO][0m Device: cpu      | Memory: 1,063,362.89 MB
+[32m[INFO][0m ------- Scheduler info -------
+[32m[INFO][0m Total timesteps: tensor([1000.0000,  909.7072,  717.3174,   24.4141], device='cuda:0')
+[32m[INFO][0m Using timesteps: tensor([1000.0000,  909.7072,  717.3174,   24.4141], device='cuda:0')
+[32m[INFO][0m Using sigmas: tensor([1.0000, 0.9097, 0.7173, 0.0244, 0.0000], device='cuda:0')
+[32m[INFO][0m ------------------------------
+[32m[INFO][0m Rope function: comfy
+[32m[INFO][0m ---------- Sampling start ----------
+[32m[INFO][0m 49 frames at 384x672 (Input sequence length: 13104) with 4 steps
+
+  0%|          | 0/4 [00:00<?, ?it/s]
+                                     
+
+  0%|          | 0/4 [00:00<?, ?it/s]
+ 25%|██▌       | 1/4 [00:44<02:13, 44.66s/it]
