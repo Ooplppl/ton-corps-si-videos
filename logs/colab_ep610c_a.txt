@@ -21,9 +21,7 @@ G8_vieux_3 voix 3.44 s -> fenêtre 81
 ok G8_vieux_3 831 s
 G10_toni_1 voix 2.42 s -> fenêtre 65
 ===== comfy.txt
-1<00:00,  8.02it/s][A
-
-WanVAE encoding frames:  88%|████████▊ | 15/17 [00:01<00:00,  7.87it/s][A
+01<00:00,  7.87it/s][A
 
 WanVAE encoding frames:  94%|█████████▍| 16/17 [00:01<00:00,  7.72it/s][A
 
@@ -179,3 +177,4 @@ Sampling audio indices 0-65:   0%|          | 0/4 [00:00<?, ?it/s]
                                                                   
 
 Sampling audio indices 0-65:   0%|          | 0/4 [00:00<?, ?it/s]
+Sampling audio indices 0-65:  25%|██▌       | 1/4 [00:59<02:57, 59.05s/it]
