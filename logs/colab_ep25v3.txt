@@ -17,36 +17,7 @@ E5_ilyes3 voix 1.32 s -> fenêtre 37
 ok E5_ilyes3 220 s
 E4_yemma8 voix 0.96 s -> fenêtre 25
 ===== comfy.txt
-██████▌ | 1407/1633 [00:00<00:00, 14058.15it/s]
-Loading transformer parameters to cuda:0: 100%|██████████| 1633/1633 [00:00<00:00, 13813.92it/s]
-[32m[INFO][0m -------------------------
-[32m[INFO][0m Transformer weights loaded:
-[32m[INFO][0m Device: cuda:0   | Memory: 6,359,551.09 MB
-[32m[INFO][0m Device: cpu      | Memory: 1,786,965.90 MB
-[32m[INFO][0m ------- Scheduler info -------
-[32m[INFO][0m Total timesteps: tensor([1000.0000,  957.1979,  850.3371,  108.0357], device='cuda:0')
-[32m[INFO][0m Using timesteps: tensor([1000.0000,  957.1979,  850.3371,  108.0357], device='cuda:0')
-[32m[INFO][0m Using sigmas: tensor([1.0000, 0.9572, 0.8503, 0.1080, 0.0000], device='cuda:0')
-[32m[INFO][0m ------------------------------
-[32m[INFO][0m Multitalk audio features shapes (per speaker): [(24, 12, 768)]
-[32m[INFO][0m Rope function: comfy
-[32m[INFO][0m Multitalk mode: infinitetalk
-[32m[INFO][0m Sampling 24 frames in 1 windows, at 384x672 with 4 steps
-
-VAE encoding:   0%|          | 0/9 [00:00<?, ?it/s]
-
-WanVAE encoding frames:   0%|          | 0/7 [00:00<?, ?it/s][A
-
-WanVAE encoding frames:  57%|█████▋    | 4/7 [00:00<00:00, 18.98it/s][A
-
-WanVAE encoding frames:  86%|████████▌ | 6/7 [00:00<00:00, 11.19it/s][A
-WanVAE encoding frames: 100%|██████████| 7/7 [00:00<00:00, 11.06it/s]
-
-VAE encoding:  11%|█         | 1/9 [00:00<00:07,  1.08it/s]
-
-WanVAE encoding frames:   0%|          | 0/7 [00:00<?, ?it/s][A
-
-WanVAE encoding frames:  57%|█████▋    | 4/7 [00:00<00:00, 22.43it/s][A
+7 [00:00<00:00, 22.43it/s][A
 
 WanVAE encoding frames: 100%|██████████| 7/7 [00:00<00:00, 10.42it/s][A
 WanVAE encoding frames: 100%|██████████| 7/7 [00:00<00:00, 11.47it/s]
@@ -164,3 +135,51 @@ Sampling audio indices 0-25:   0%|          | 0/4 [00:00<?, ?it/s]
 
 Sampling audio indices 0-25:   0%|          | 0/4 [00:00<?, ?it/s]
 Sampling audio indices 0-25:  25%|██▌       | 1/4 [00:22<01:08, 22.73s/it]
+Sampling audio indices 0-25:  50%|█████     | 2/4 [00:44<00:43, 21.96s/it]
+Sampling audio indices 0-25:  75%|███████▌  | 3/4 [01:04<00:21, 21.10s/it]
+Sampling audio indices 0-25: 100%|██████████| 4/4 [01:24<00:00, 20.76s/it]Generated new RoPE frequencies
+
+
+VAE decoding:   0%|          | 0/8 [00:00<?, ?it/s][A
+
+
+WanVAE decoding frames:   0%|          | 0/7 [00:00<?, ?it/s][A[A
+
+
+WanVAE decoding frames:  43%|████▎     | 3/7 [00:00<00:00, 27.85it/s][A[A
+
+
+WanVAE decoding frames:  86%|████████▌ | 6/7 [00:00<00:00,  5.37it/s][A[A
+WanVAE decoding frames: 100%|██████████| 7/7 [00:01<00:00,  5.44it/s]
+
+
+VAE decoding:  12%|█▎        | 1/8 [00:01<00:13,  1.92s/it][A
+
+
+WanVAE decoding frames:   0%|          | 0/7 [00:00<?, ?it/s][A[A
+
+
+WanVAE decoding frames:  57%|█████▋    | 4/7 [00:00<00:00, 11.46it/s][A[A
+
+
+WanVAE decoding frames:  86%|████████▌ | 6/7 [00:00<00:00,  5.87it/s][A[A
+
+
+WanVAE decoding frames: 100%|██████████| 7/7 [00:01<00:00,  5.09it/s][A[A
+WanVAE decoding frames: 100%|██████████| 7/7 [00:01<00:00,  5.80it/s]
+
+
+VAE decoding:  25%|██▌       | 2/8 [00:03<00:11,  1.84s/it][A
+
+
+WanVAE decoding frames:   0%|          | 0/7 [00:00<?, ?it/s][A[A
+
+
+WanVAE decoding frames:  57%|█████▋    | 4/7 [00:00<00:00, 10.45it/s][A[A
+
+
+WanVAE decoding frames:  86%|████████▌ | 6/7 [00:00<00:00,  5.45it/s][A[A
+
+
+WanVAE decoding frames: 100%|██████████| 7/7 [00:01<00:00,  4.72it/s][A[A
+WanVAE decoding frames: 100%|██████████| 7/7 [00:01<00:00,  5.37it/s]
