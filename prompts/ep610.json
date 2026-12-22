@@ -128,8 +128,10 @@
    "prompt": "OUTDOOR SCENE at the foot of a grey 1970s French housing-estate tower block (HLM) in the 93 suburbs: concrete, small lawn, ground-floor windows with old curtains, a bench, evening light, absolutely no grey studio backdrop. MEDIUM CLOSE-UP from the chest up, head and shoulders filling the upper half of the frame, Nassim (thin moustache, slicked black hair, leather jacket) alone, sly smile, finger raised like a wise man."
   },
   "e8_vieux": {
-   "refs": [],
-   "prompt": "INSIDE the dark doorway of a ground-floor HLM apartment, old wallpaper, dim yellow light, absolutely no grey studio backdrop. TIGHT MEDIUM CLOSE-UP from the chest up (NOT full body), face large and clearly visible, head and shoulders filling the upper half of the frame, a grumpy very old man of 80 (bald on top with white tufts, big white eyebrows, thick glasses, brown cardigan, slippers) alone, half-opened door, suspicious frown."
+   "refs": [
+    "@style_c"
+   ],
+   "prompt": "STYLE ONLY from the referenced image (same mid-2000s PS2 low-poly 3D game look: visible polygon edges, angular face, low-resolution textures, slightly glossy skin) but a completely DIFFERENT person. INSIDE the dark doorway of a ground-floor HLM apartment, old patterned wallpaper, dim yellow light, absolutely no grey studio backdrop. TIGHT MEDIUM CLOSE-UP from the chest up, NOT full body, the face large in the upper half of the frame: a grumpy very old man of 80, bald on top with white tufts above the ears, big bushy white eyebrows, thick square glasses, deep wrinkles, brown cardigan over a beige shirt, half-opened door, suspicious frown."
   },
   "e8_kylian_porte": {
    "refs": [
@@ -198,9 +200,10 @@
   },
   "e10_rayan": {
    "refs": [
-    "@decor_terrain"
+    "@decor_terrain",
+    "@style_c"
    ],
-   "prompt": "OUTDOOR SCENE on the football pitch from the referenced environment image at sunset (grass, goal, fence and tower blocks behind), absolutely no grey studio backdrop. TIGHT MEDIUM CLOSE-UP from the chest up (NOT full body), face large and clearly visible, head and shoulders filling the upper half of the frame, Rayan (a 16-year-old cocky boy, short black hair with a sharp fade and a lightning bolt shaved on the side, thin chain necklace, white football shirt of a fake club with no logo, black shorts, flashy gold football boots) alone, very confident, chin up, smug smile."
+   "prompt": "STYLE ONLY from the referenced character image (same mid-2000s PS2 low-poly 3D game look: visible polygon edges, angular face, low-resolution textures) but a completely DIFFERENT person. OUTDOOR SCENE on the football pitch from the referenced environment image at sunset, absolutely no grey studio backdrop. TIGHT MEDIUM CLOSE-UP from the chest up, NOT full body, the face large in the upper half of the frame: Rayan, a cocky 16-year-old boy, short black hair with a sharp fade and a lightning bolt shaved on the side, thin chain necklace, plain white football shirt with no logo, chin up, smug smile."
   },
   "e10_rayan_chute": {
    "refs": [
