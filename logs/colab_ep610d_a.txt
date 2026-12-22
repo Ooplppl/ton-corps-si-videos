@@ -15,9 +15,7 @@ G7_arbitre_2 voix 11.86 s -> fenêtre 81
 ok G7_arbitre_2 1581 s
 G7_yemma_2 voix 8.06 s -> fenêtre 81
 ===== comfy.txt
-:  67%|██████▋   | 6/9 [00:16<00:08,  2.76s/it]
-
-WanVAE encoding frames:   0%|          | 0/21 [00:00<?, ?it/s][A
+|          | 0/21 [00:00<?, ?it/s][A
 
 WanVAE encoding frames:  19%|█▉        | 4/21 [00:00<00:00, 23.69it/s][A
 
@@ -168,3 +166,4 @@ VAE encoding: 100%|██████████| 9/9 [00:02<00:00,  3.14it/s]
 Sampling audio indices 72-153:   0%|          | 0/4 [00:00<?, ?it/s]
 Sampling audio indices 72-153:  25%|██▌       | 1/4 [01:15<03:47, 75.89s/it]
 Sampling audio indices 72-153:  50%|█████     | 2/4 [02:32<02:32, 76.07s/it]
+Sampling audio indices 72-153:  75%|███████▌  | 3/4 [03:47<01:15, 75.94s/it]
