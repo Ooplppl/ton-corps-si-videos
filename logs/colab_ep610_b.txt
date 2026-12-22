@@ -10,88 +10,80 @@ models ok 310
 $ df -h /content/tmp | tail -1
 server up 350
 textes encodés 500
+server up 545
+G6_said_1 voix 11.78 s -> fenêtre 81
 ===== comfy.txt
-c8a4299b29e.pt
-prompt token count: tensor([38], device='cuda:0')
+}
+[32m[INFO][0m Checkpoint files will always be loaded safely.
+[32m[INFO][0m Total VRAM 14913 MB, total RAM 12976 MB
+[32m[INFO][0m pytorch version: 2.14.1+cu130
+[32m[INFO][0m Set vram state to: NORMAL_VRAM
+[32m[INFO][0m Disabling smart memory management
+[32m[INFO][0m Device: cuda:0 Tesla T4 : cudaMallocAsync
+[32m[INFO][0m Using async weight offloading with 2 streams
+[32m[INFO][0m Enabled pinned memory 5190.0
+[32m[INFO][0m Using pytorch attention
+[32m[INFO][0m aimdo: /project/src/control.c:283:INFO:comfy-aimdo inited for GPU: Tesla T4 (VRAM: 14912 MB)
+[32m[INFO][0m DynamicVRAM support detected and enabled
+[32m[INFO][0m Python version: 3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]
+[32m[INFO][0m ComfyUI version: 0.49.0
+[32m[INFO][0m comfy-aimdo version: 0.6.2
+[32m[INFO][0m comfy-kitchen version: 0.2.44
+[32m[INFO][0m comfyui-frontend-package version: 1.62.3
+[32m[INFO][0m comfyui-workflow-templates version: 0.11.142
+[32m[INFO][0m comfyui-embedded-docs version: 0.5.20
+[32m[INFO][0m comfy-aimdo version: 0.6.2
+[32m[INFO][0m comfy-kitchen version: 0.2.44
+[32m[INFO][0m [Prompt Server] web root: /usr/local/lib/python3.13/dist-packages/comfyui_frontend_package/static
+[32m[INFO][0m Asset seeder disabled
+[32m[INFO][0m No OpenGL_accelerate module loaded: No module named 'OpenGL_accelerate'
+[1m[33m[WARNING][0m Warning: Could not load sageattention: No module named 'sageattention'
+[1m[33m[WARNING][0m sageattention package is not installed, sageattention will not be available
+[32m[INFO][0m NumExpr defaulting to 2 threads.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797916335.125120    6347 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+[1m[33m[WARNING][0m WanVideoWrapper WARNING: FantasyPortrait nodes not available: No module named 'onnx'
+[32m[INFO][0m 
+Import times for custom nodes:
+[32m[INFO][0m    0.0 seconds: /content/tmp/ComfyUI/custom_nodes/websocket_image_save.py
+[32m[INFO][0m    0.8 seconds: /content/tmp/ComfyUI/custom_nodes/ComfyUI-VideoHelperSuite
+[32m[INFO][0m   21.9 seconds: /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper
+[32m[INFO][0m 
+[32m[INFO][0m Disabling intermediate node cache.
+[32m[INFO][0m ComfyUI is developed by Comfy Org. We also offer commercial products to deploy ComfyUI as scalable cloud endpoints. Visit platform.comfy.org/ascii for more information.
+[32m[INFO][0m Starting server
 
-Loading T5 parameters:   0%|          | 0/242 [00:00<?, ?it/s]
-Loading T5 parameters:   0%|          | 1/242 [00:00<02:23,  1.68it/s]
-Loading T5 parameters:   8%|▊         | 20/242 [00:00<00:05, 37.39it/s]
-Loading T5 parameters:  17%|█▋        | 40/242 [00:00<00:02, 70.70it/s]
-Loading T5 parameters:  25%|██▍       | 60/242 [00:00<00:01, 97.98it/s]
-Loading T5 parameters:  33%|███▎      | 80/242 [00:01<00:01, 119.82it/s]
-Loading T5 parameters:  41%|████▏     | 100/242 [00:01<00:01, 136.83it/s]
-Loading T5 parameters:  50%|████▉     | 120/242 [00:01<00:00, 149.04it/s]
-Loading T5 parameters:  58%|█████▊    | 140/242 [00:01<00:00, 159.34it/s]
-Loading T5 parameters:  66%|██████▌   | 160/242 [00:01<00:00, 165.85it/s]
-Loading T5 parameters:  74%|███████▍  | 179/242 [00:01<00:00, 170.15it/s]
-Loading T5 parameters:  82%|████████▏ | 198/242 [00:01<00:00, 175.15it/s]
-Loading T5 parameters:  90%|█████████ | 218/242 [00:01<00:00, 178.40it/s]
-Loading T5 parameters:  98%|█████████▊| 238/242 [00:01<00:00, 179.87it/s]
-Loading T5 parameters: 100%|██████████| 242/242 [00:01<00:00, 126.03it/s]
-
-T5Encoder:   0%|          | 0/24 [00:00<?, ?it/s]
-T5Encoder:  62%|██████▎   | 15/24 [00:00<00:00, 113.32it/s]
-T5Encoder: 100%|██████████| 24/24 [00:00<00:00, 25.32it/s] 
-[32m[INFO][0m Saved prompt embeds to cache: /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper/text_embed_cache/166113aef49c27feb3b73a0522d697d679ad9947f3ca5ed951635387f7f23fc5.pt
-[32m[INFO][0m [32mPrompt executed in 6.95 seconds[0m
+[32m[INFO][0m To see the GUI go to: http://127.0.0.1:8188
+[1m[33m[WARNING][0m [DEPRECATION WARNING] GET /system_stats was called without the /api prefix. Unprefixed API routes are deprecated and will be removed; use /api/system_stats instead.
+[1m[33m[WARNING][0m [DEPRECATION WARNING] POST /prompt was called without the /api prefix. Unprefixed API routes are deprecated and will be removed; use /api/prompt instead.
 [32m[INFO][0m got prompt
-[32m[INFO][0m Loading prompt embeds from cache: /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper/text_embed_cache/0d70e39723cbc8b9268dba6a5f3265afe5623a9f7348dc87e93a7c8a4299b29e.pt
-[32m[INFO][0m Loading prompt embeds from cache: /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper/text_embed_cache/0d70e39723cbc8b9268dba6a5f3265afe5623a9f7348dc87e93a7c8a4299b29e.pt
-prompt token count: tensor([37], device='cuda:0')
+[32m[INFO][0m Downloading Qwen model to: /content/tmp/ComfyUI/models/transformers/TencentGameMate/chinese-wav2vec2-base
+/usr/local/lib/python3.13/dist-packages/huggingface_hub/file_download.py:986: UserWarning: `local_dir_use_symlinks` parameter is deprecated and will be ignored. The process to download files to a local folder has been updated and do not rely on symlinks anymore. You only need to pass a destination folder as`local_dir`.
+For more details, check out https://huggingface.co/docs/huggingface_hub/main/en/guides/download#download-files-to-local-folder.
+  warnings.warn(
 
-Loading T5 parameters:   0%|          | 0/242 [00:00<?, ?it/s]
-Loading T5 parameters:   0%|          | 1/242 [00:00<02:29,  1.61it/s]
-Loading T5 parameters:   8%|▊         | 19/242 [00:00<00:06, 34.36it/s]
-Loading T5 parameters:  16%|█▌        | 38/242 [00:00<00:03, 65.67it/s]
-Loading T5 parameters:  23%|██▎       | 55/242 [00:00<00:02, 88.30it/s]
-Loading T5 parameters:  29%|██▉       | 70/242 [00:01<00:01, 101.77it/s]
-Loading T5 parameters:  37%|███▋      | 89/242 [00:01<00:01, 121.53it/s]
-Loading T5 parameters:  45%|████▍     | 108/242 [00:01<00:00, 136.51it/s]
-Loading T5 parameters:  52%|█████▏    | 126/242 [00:01<00:00, 147.65it/s]
-Loading T5 parameters:  59%|█████▉    | 143/242 [00:01<00:00, 153.54it/s]
-Loading T5 parameters:  66%|██████▌   | 160/242 [00:01<00:00, 151.04it/s]
-Loading T5 parameters:  74%|███████▍  | 179/242 [00:01<00:00, 159.98it/s]
-Loading T5 parameters:  82%|████████▏ | 198/242 [00:01<00:00, 167.85it/s]
-Loading T5 parameters:  89%|████████▉ | 216/242 [00:01<00:00, 170.73it/s]
-Loading T5 parameters:  97%|█████████▋| 234/242 [00:01<00:00, 170.40it/s]
-Loading T5 parameters: 100%|██████████| 242/242 [00:02<00:00, 118.36it/s]
-
-T5Encoder:   0%|          | 0/24 [00:00<?, ?it/s]
-T5Encoder:  62%|██████▎   | 15/24 [00:00<00:00, 107.79it/s]
-T5Encoder: 100%|██████████| 24/24 [00:00<00:00, 24.76it/s] 
-[32m[INFO][0m Saved prompt embeds to cache: /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper/text_embed_cache/2efe8cc0ba8651abd8e2be30593d023e7aaede2aeb6b84c6a4b846eb6cf8050a.pt
-[32m[INFO][0m [32mPrompt executed in 7.00 seconds[0m
-[32m[INFO][0m got prompt
+Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]
+Fetching 5 files:  20%|██        | 1/5 [00:00<00:01,  3.47it/s]
+Fetching 5 files: 100%|██████████| 5/5 [00:03<00:00,  1.40it/s]
+Fetching 5 files: 100%|██████████| 5/5 [00:03<00:00,  1.46it/s]
+[32m[INFO][0m [MultiTalk] --- Raw speaker lengths (samples) ---
+[32m[INFO][0m   speaker 1: 188480 samples (shape: torch.Size([1, 1, 188480]))
+[32m[INFO][0m [MultiTalk] Audio duration (294 frames) is shorter than requested (400 frames). Using 294 frames.
+[32m[INFO][0m [MultiTalk] total raw duration = 11.780s
+[32m[INFO][0m [MultiTalk] multi_audio_type=para | final waveform shape=torch.Size([1, 1, 188480]) | length=188480 samples | seconds=11.780s (expected max of raw)
+[32m[INFO][0m Loading prompt embeds from cache: /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper/text_embed_cache/2efe8cc0ba8651abd8e2be30593d023e7aaede2aeb6b84c6a4b846eb6cf8050a.pt
 [32m[INFO][0m Loading prompt embeds from cache: /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper/text_embed_cache/0d70e39723cbc8b9268dba6a5f3265afe5623a9f7348dc87e93a7c8a4299b29e.pt
-[32m[INFO][0m Loading prompt embeds from cache: /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper/text_embed_cache/0d70e39723cbc8b9268dba6a5f3265afe5623a9f7348dc87e93a7c8a4299b29e.pt
-prompt token count: tensor([38], device='cuda:0')
-
-Loading T5 parameters:   0%|          | 0/242 [00:00<?, ?it/s]
-Loading T5 parameters:   0%|          | 1/242 [00:00<02:20,  1.72it/s]
-Loading T5 parameters:   8%|▊         | 20/242 [00:00<00:05, 38.24it/s]
-Loading T5 parameters:  17%|█▋        | 40/242 [00:00<00:02, 71.41it/s]
-Loading T5 parameters:  25%|██▍       | 60/242 [00:00<00:01, 98.93it/s]
-Loading T5 parameters:  33%|███▎      | 80/242 [00:01<00:01, 120.73it/s]
-Loading T5 parameters:  41%|████▏     | 100/242 [00:01<00:01, 138.15it/s]
-Loading T5 parameters:  50%|████▉     | 120/242 [00:01<00:00, 151.64it/s]
-Loading T5 parameters:  58%|█████▊    | 140/242 [00:01<00:00, 161.38it/s]
-Loading T5 parameters:  66%|██████▌   | 160/242 [00:01<00:00, 167.86it/s]
-Loading T5 parameters:  74%|███████▍  | 180/242 [00:01<00:00, 170.87it/s]
-Loading T5 parameters:  83%|████████▎ | 200/242 [00:01<00:00, 173.58it/s]
-Loading T5 parameters:  91%|█████████ | 220/242 [00:01<00:00, 175.42it/s]
-Loading T5 parameters:  99%|█████████▉| 240/242 [00:01<00:00, 177.82it/s]
-Loading T5 parameters: 100%|██████████| 242/242 [00:01<00:00, 127.54it/s]
-
-T5Encoder:   0%|          | 0/24 [00:00<?, ?it/s]
-T5Encoder:  62%|██████▎   | 15/24 [00:00<00:00, 124.39it/s]
-T5Encoder: 100%|██████████| 24/24 [00:00<00:00, 25.21it/s] 
-[32m[INFO][0m Saved prompt embeds to cache: /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper/text_embed_cache/b94f82e62ce1dd241ef6fc55e4d67b6fb8cc528b9b347efe500dad5659671fce.pt
-[32m[INFO][0m [32mPrompt executed in 7.10 seconds[0m
-[32m[INFO][0m setup plugin alembic.autogenerate.schemas
-[32m[INFO][0m setup plugin alembic.autogenerate.tables
-[32m[INFO][0m setup plugin alembic.autogenerate.types
-[32m[INFO][0m setup plugin alembic.autogenerate.constraints
-[32m[INFO][0m setup plugin alembic.autogenerate.defaults
-[32m[INFO][0m setup plugin alembic.autogenerate.comments
-[32m[INFO][0m setup plugin alembic.ext.checkconstraint_byname
+[32m[INFO][0m Model storage policy: fast_disk=False paths=['/content/tmp/hf/split_files/clip_vision/clip_vision_h.safetensors']
+[1m[33m[WARNING][0m [DEPRECATION WARNING] GET /history/{prompt_id} was called without the /api prefix. Unprefixed API routes are deprecated and will be removed; use /api/history/{prompt_id} instead.
+[32m[INFO][0m Requested to load CLIPVisionModelProjection
+[32m[INFO][0m Model CLIPVisionModelProjection prepared for dynamic VRAM loading. 1205MB Staged. 0 patches attached. Force pre-loaded 132 weights: 330 KB.
+[32m[INFO][0m Clip embeds shape: torch.Size([1, 257, 1280]), dtype: torch.float32
+[32m[INFO][0m Combined clip embeds shape: torch.Size([1, 257, 1280])
+[32m[INFO][0m CUDA Compute Capability: 7.5
+[32m[INFO][0m Detected model in_channels: 36
+[32m[INFO][0m Model cross attention type: i2v, num_heads: 40, num_layers: 40
+[32m[INFO][0m Model variant detected: i2v_480
+[32m[INFO][0m InfiniteTalk detected, patching model...
+[32m[INFO][0m Loading LoRA: lightx2v_I2V_14B_480p_cfg_step_distill_rank64_bf16 with strength: 1.0
+[32m[INFO][0m Using GGUF to load and assign model weights to device...
