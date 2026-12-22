@@ -15,10 +15,6 @@ E5_coach2 voix 1.44 s -> fenêtre 37
 ok E5_coach2 230 s
 E5_ilyes3 voix 1.32 s -> fenêtre 37
 ===== comfy.txt
-WanVAE encoding frames:  60%|██████    | 6/10 [00:00<00:00, 10.68it/s][A
-
-WanVAE encoding frames:  80%|████████  | 8/10 [00:00<00:00,  8.98it/s][A
-
 WanVAE encoding frames:  90%|█████████ | 9/10 [00:00<00:00,  8.52it/s][A
 
 WanVAE encoding frames: 100%|██████████| 10/10 [00:01<00:00,  8.14it/s][A
@@ -170,3 +166,5 @@ Sampling audio indices 0-37:   0%|          | 0/4 [00:00<?, ?it/s]
 
 Sampling audio indices 0-37:   0%|          | 0/4 [00:00<?, ?it/s]
 Sampling audio indices 0-37:  25%|██▌       | 1/4 [00:32<01:37, 32.63s/it]
+Sampling audio indices 0-37:  50%|█████     | 2/4 [01:02<01:01, 30.88s/it]
+Sampling audio indices 0-37:  75%|███████▌  | 3/4 [01:32<00:30, 30.66s/it]
