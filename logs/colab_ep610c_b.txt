@@ -19,11 +19,7 @@ G6_coach_1 voix 4.46 s -> fenêtre 81
 ok G6_coach_1 771 s
 G6_ibou_1 voix 2.48 s -> fenêtre 65
 ===== comfy.txt
-01<00:00,  8.46it/s][A
-
-WanVAE encoding frames:  88%|████████▊ | 15/17 [00:01<00:00,  8.28it/s][A
-
-WanVAE encoding frames:  94%|█████████▍| 16/17 [00:01<00:00,  8.16it/s][A
+0:01<00:00,  8.16it/s][A
 
 WanVAE encoding frames: 100%|██████████| 17/17 [00:01<00:00,  8.04it/s][A
 WanVAE encoding frames: 100%|██████████| 17/17 [00:01<00:00,  9.22it/s]
@@ -176,3 +172,5 @@ Sampling audio indices 0-65:   0%|          | 0/4 [00:00<?, ?it/s]
 
 Sampling audio indices 0-65:   0%|          | 0/4 [00:00<?, ?it/s]
 Sampling audio indices 0-65:  25%|██▌       | 1/4 [00:52<02:38, 52.87s/it]
+Sampling audio indices 0-65:  50%|█████     | 2/4 [01:45<01:44, 52.48s/it]
+Sampling audio indices 0-65:  75%|███████▌  | 3/4 [02:37<00:52, 52.34s/it]
