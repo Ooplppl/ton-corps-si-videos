@@ -13,9 +13,7 @@ textes encodés 406
 server up 445
 G6_toni_1 voix 5.58 s -> fenêtre 81
 ===== comfy.txt
-encoding frames:  95%|█████████▌| 20/21 [00:02<00:00,  7.40it/s][A
-
-WanVAE encoding frames: 100%|██████████| 21/21 [00:02<00:00,  7.42it/s][A
+encoding frames: 100%|██████████| 21/21 [00:02<00:00,  7.42it/s][A
 WanVAE encoding frames: 100%|██████████| 21/21 [00:02<00:00,  8.48it/s]
 
 VAE encoding:  67%|██████▋   | 6/9 [00:16<00:08,  2.75s/it]
@@ -168,3 +166,4 @@ Sampling audio indices 0-81:   0%|          | 0/4 [00:00<?, ?it/s]
 Sampling audio indices 0-81:   0%|          | 0/4 [00:00<?, ?it/s]
 Sampling audio indices 0-81:  25%|██▌       | 1/4 [01:41<05:05, 101.74s/it]
 Sampling audio indices 0-81:  50%|█████     | 2/4 [03:21<03:20, 100.31s/it]
+Sampling audio indices 0-81:  75%|███████▌  | 3/4 [04:59<01:39, 99.28s/it] 
