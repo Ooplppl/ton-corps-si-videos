@@ -10,83 +10,85 @@ models ok 307
 $ df -h /content/tmp | tail -1
 server up 349
 ===== comfy.txt
--frontend-package version: 1.62.3
-[32m[INFO][0m comfyui-workflow-templates version: 0.11.145
-[32m[INFO][0m comfyui-embedded-docs version: 0.5.21
-[32m[INFO][0m comfy-aimdo version: 0.6.2
-[32m[INFO][0m comfy-kitchen version: 0.2.45
-[32m[INFO][0m [Prompt Server] web root: /usr/local/lib/python3.13/dist-packages/comfyui_frontend_package/static
-[32m[INFO][0m Asset seeder disabled
-[32m[INFO][0m No OpenGL_accelerate module loaded: No module named 'OpenGL_accelerate'
-[1m[33m[WARNING][0m Warning: Could not load sageattention: No module named 'sageattention'
-[1m[33m[WARNING][0m sageattention package is not installed, sageattention will not be available
-[32m[INFO][0m NumExpr defaulting to 2 threads.
-WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
-I0000 00:00:1797974966.850614    3634 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
-To enable the following instructions: AVX2 AVX512F FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
-[1m[33m[WARNING][0m WanVideoWrapper WARNING: FantasyPortrait nodes not available: No module named 'onnx'
-[32m[INFO][0m 
-Import times for custom nodes:
-[32m[INFO][0m    0.0 seconds: /content/tmp/ComfyUI/custom_nodes/websocket_image_save.py
-[32m[INFO][0m    0.9 seconds: /content/tmp/ComfyUI/custom_nodes/ComfyUI-VideoHelperSuite
-[32m[INFO][0m   18.9 seconds: /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper
-[32m[INFO][0m 
-[32m[INFO][0m Disabling intermediate node cache.
-[32m[INFO][0m ComfyUI is developed by Comfy Org. We also offer commercial products to deploy ComfyUI as scalable cloud endpoints. Visit platform.comfy.org/ascii for more information.
-[32m[INFO][0m Starting server
+  | 80/242 [00:13<00:15, 10.25it/s]
+Loading T5 parameters:  35%|███▍      | 84/242 [00:13<00:11, 14.30it/s]
+Loading T5 parameters:  36%|███▌      | 86/242 [00:13<00:10, 14.47it/s]
+Loading T5 parameters:  36%|███▋      | 88/242 [00:13<00:11, 13.75it/s]
+Loading T5 parameters:  37%|███▋      | 90/242 [00:13<00:14, 10.25it/s]
+Loading T5 parameters:  39%|███▉      | 94/242 [00:13<00:10, 14.30it/s]
+Loading T5 parameters:  40%|███▉      | 96/242 [00:14<00:10, 14.47it/s]
+Loading T5 parameters:  40%|████      | 98/242 [00:14<00:10, 13.74it/s]
+Loading T5 parameters:  41%|████▏     | 100/242 [00:14<00:13, 10.28it/s]
+Loading T5 parameters:  43%|████▎     | 104/242 [00:14<00:09, 14.32it/s]
+Loading T5 parameters:  44%|████▍     | 106/242 [00:14<00:09, 14.48it/s]
+Loading T5 parameters:  45%|████▍     | 108/242 [00:15<00:09, 13.76it/s]
+Loading T5 parameters:  45%|████▌     | 110/242 [00:15<00:12, 10.21it/s]
+Loading T5 parameters:  47%|████▋     | 114/242 [00:15<00:08, 14.31it/s]
+Loading T5 parameters:  48%|████▊     | 116/242 [00:15<00:08, 14.50it/s]
+Loading T5 parameters:  49%|████▉     | 118/242 [00:15<00:09, 13.76it/s]
+Loading T5 parameters:  50%|████▉     | 120/242 [00:16<00:11, 10.27it/s]
+Loading T5 parameters:  51%|█████     | 124/242 [00:16<00:08, 14.28it/s]
+Loading T5 parameters:  52%|█████▏    | 126/242 [00:16<00:08, 14.40it/s]
+Loading T5 parameters:  53%|█████▎    | 128/242 [00:16<00:08, 13.79it/s]
+Loading T5 parameters:  54%|█████▎    | 130/242 [00:16<00:10, 10.28it/s]
+Loading T5 parameters:  55%|█████▌    | 134/242 [00:17<00:07, 14.31it/s]
+Loading T5 parameters:  56%|█████▌    | 136/242 [00:17<00:07, 14.47it/s]
+Loading T5 parameters:  57%|█████▋    | 138/242 [00:17<00:07, 13.72it/s]
+Loading T5 parameters:  58%|█████▊    | 140/242 [00:17<00:09, 10.25it/s]
+Loading T5 parameters:  60%|█████▉    | 144/242 [00:17<00:06, 14.27it/s]
+Loading T5 parameters:  60%|██████    | 146/242 [00:17<00:06, 14.33it/s]
+Loading T5 parameters:  61%|██████    | 148/242 [00:18<00:06, 13.72it/s]
+Loading T5 parameters:  62%|██████▏   | 150/242 [00:18<00:08, 10.26it/s]
+Loading T5 parameters:  64%|██████▎   | 154/242 [00:18<00:06, 14.27it/s]
+Loading T5 parameters:  64%|██████▍   | 156/242 [00:18<00:05, 14.46it/s]
+Loading T5 parameters:  65%|██████▌   | 158/242 [00:18<00:06, 13.75it/s]
+Loading T5 parameters:  66%|██████▌   | 160/242 [00:19<00:07, 10.25it/s]
+Loading T5 parameters:  68%|██████▊   | 164/242 [00:19<00:05, 14.30it/s]
+Loading T5 parameters:  69%|██████▊   | 166/242 [00:19<00:05, 14.48it/s]
+Loading T5 parameters:  69%|██████▉   | 168/242 [00:19<00:05, 13.74it/s]
+Loading T5 parameters:  70%|███████   | 170/242 [00:19<00:07, 10.25it/s]
+Loading T5 parameters:  72%|███████▏  | 174/242 [00:20<00:04, 14.30it/s]
+Loading T5 parameters:  73%|███████▎  | 176/242 [00:20<00:04, 14.48it/s]
+Loading T5 parameters:  74%|███████▎  | 178/242 [00:20<00:04, 13.74it/s]
+Loading T5 parameters:  74%|███████▍  | 180/242 [00:20<00:06, 10.27it/s]
+Loading T5 parameters:  76%|███████▌  | 184/242 [00:20<00:04, 14.28it/s]
+Loading T5 parameters:  77%|███████▋  | 186/242 [00:20<00:03, 14.46it/s]
+Loading T5 parameters:  78%|███████▊  | 188/242 [00:21<00:03, 13.74it/s]
+Loading T5 parameters:  79%|███████▊  | 190/242 [00:21<00:05, 10.25it/s]
+Loading T5 parameters:  80%|████████  | 194/242 [00:21<00:03, 14.29it/s]
+Loading T5 parameters:  81%|████████  | 196/242 [00:21<00:03, 14.46it/s]
+Loading T5 parameters:  82%|████████▏ | 198/242 [00:21<00:03, 13.68it/s]
+Loading T5 parameters:  83%|████████▎ | 200/242 [00:22<00:04, 10.27it/s]
+Loading T5 parameters:  84%|████████▍ | 204/242 [00:22<00:02, 14.32it/s]
+Loading T5 parameters:  85%|████████▌ | 206/242 [00:22<00:02, 14.50it/s]
+Loading T5 parameters:  86%|████████▌ | 208/242 [00:22<00:02, 13.75it/s]
+Loading T5 parameters:  87%|████████▋ | 210/242 [00:23<00:03, 10.26it/s]
+Loading T5 parameters:  88%|████████▊ | 214/242 [00:23<00:01, 14.29it/s]
+Loading T5 parameters:  89%|████████▉ | 216/242 [00:23<00:01, 14.45it/s]
+Loading T5 parameters:  90%|█████████ | 218/242 [00:23<00:01, 13.74it/s]
+Loading T5 parameters:  91%|█████████ | 220/242 [00:23<00:02, 10.25it/s]
+Loading T5 parameters:  93%|█████████▎| 224/242 [00:23<00:01, 14.30it/s]
+Loading T5 parameters:  93%|█████████▎| 226/242 [00:24<00:01, 14.46it/s]
+Loading T5 parameters:  94%|█████████▍| 228/242 [00:24<00:01, 13.76it/s]
+Loading T5 parameters:  95%|█████████▌| 230/242 [00:24<00:01, 10.25it/s]
+Loading T5 parameters:  97%|█████████▋| 234/242 [00:24<00:00, 14.29it/s]
+Loading T5 parameters:  98%|█████████▊| 236/242 [00:24<00:00, 14.46it/s]
+Loading T5 parameters:  98%|█████████▊| 238/242 [00:24<00:00, 13.73it/s]
+Loading T5 parameters:  99%|█████████▉| 240/242 [00:25<00:00, 10.27it/s]
+Loading T5 parameters: 100%|██████████| 242/242 [00:25<00:00,  9.55it/s]
 
-[32m[INFO][0m To see the GUI go to: http://127.0.0.1:8188
-[1m[33m[WARNING][0m [DEPRECATION WARNING] GET /system_stats was called without the /api prefix. Unprefixed API routes are deprecated and will be removed; use /api/system_stats instead.
-[1m[33m[WARNING][0m [DEPRECATION WARNING] POST /prompt was called without the /api prefix. Unprefixed API routes are deprecated and will be removed; use /api/prompt instead.
+T5Encoder:   0%|          | 0/24 [00:00<?, ?it/s]
+T5Encoder:  62%|██████▎   | 15/24 [00:00<00:00, 94.91it/s]
+T5Encoder: 100%|██████████| 24/24 [00:00<00:00, 26.93it/s]
+[32m[INFO][0m Saved prompt embeds to cache: /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper/text_embed_cache/46c8fdeef4e283abfc126d9d77454ba627dd568bc708dbfacedb9272881d5008.pt
+[32m[INFO][0m [32mPrompt executed in 30.45 seconds[0m
 [32m[INFO][0m got prompt
+[32m[INFO][0m Loading prompt embeds from cache: /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper/text_embed_cache/0d70e39723cbc8b9268dba6a5f3265afe5623a9f7348dc87e93a7c8a4299b29e.pt
+[32m[INFO][0m Loading prompt embeds from cache: /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper/text_embed_cache/0d70e39723cbc8b9268dba6a5f3265afe5623a9f7348dc87e93a7c8a4299b29e.pt
+prompt token count: tensor([29], device='cuda:0')
 
-Loading T5 parameters:   0%|          | 0/242 [00:00<?, ?it/s][1m[33m[WARNING][0m [DEPRECATION WARNING] GET /history/{prompt_id} was called without the /api prefix. Unprefixed API routes are deprecated and will be removed; use /api/history/{prompt_id} instead.
-
-Loading T5 parameters:   0%|          | 1/242 [00:05<23:42,  5.90s/it]
-Loading T5 parameters:   2%|▏         | 4/242 [00:06<04:33,  1.15s/it]
-Loading T5 parameters:   2%|▏         | 6/242 [00:06<02:40,  1.47it/s]
-Loading T5 parameters:   3%|▎         | 8/242 [00:06<01:45,  2.22it/s]
-Loading T5 parameters:   4%|▍         | 10/242 [00:06<01:21,  2.86it/s]
-Loading T5 parameters:   6%|▌         | 14/242 [00:06<00:43,  5.24it/s]
-Loading T5 parameters:   7%|▋         | 16/242 [00:06<00:35,  6.34it/s]
-Loading T5 parameters:   7%|▋         | 18/242 [00:07<00:30,  7.27it/s]
-Loading T5 parameters:   8%|▊         | 20/242 [00:07<00:32,  6.86it/s]
-Loading T5 parameters:  10%|▉         | 24/242 [00:07<00:20, 10.41it/s]
-Loading T5 parameters:  11%|█         | 26/242 [00:07<00:19, 11.25it/s]
-Loading T5 parameters:  12%|█▏        | 28/242 [00:07<00:18, 11.43it/s]
-Loading T5 parameters:  12%|█▏        | 30/242 [00:08<00:23,  9.20it/s]
-Loading T5 parameters:  14%|█▍        | 34/242 [00:08<00:15, 13.10it/s]
-Loading T5 parameters:  15%|█▍        | 36/242 [00:08<00:15, 13.51it/s]
-Loading T5 parameters:  16%|█▌        | 38/242 [00:08<00:15, 13.07it/s]
-Loading T5 parameters:  17%|█▋        | 40/242 [00:08<00:20,  9.97it/s]
-Loading T5 parameters:  18%|█▊        | 44/242 [00:09<00:14, 13.96it/s]
-Loading T5 parameters:  19%|█▉        | 46/242 [00:09<00:13, 14.22it/s]
-Loading T5 parameters:  20%|█▉        | 48/242 [00:09<00:14, 13.56it/s]
-Loading T5 parameters:  21%|██        | 50/242 [00:09<00:18, 10.16it/s]
-Loading T5 parameters:  22%|██▏       | 54/242 [00:09<00:13, 14.20it/s]
-Loading T5 parameters:  23%|██▎       | 56/242 [00:10<00:12, 14.39it/s]
-Loading T5 parameters:  24%|██▍       | 58/242 [00:10<00:13, 13.71it/s]
-Loading T5 parameters:  25%|██▍       | 60/242 [00:10<00:17, 10.24it/s]
-Loading T5 parameters:  26%|██▋       | 64/242 [00:10<00:12, 14.26it/s]
-Loading T5 parameters:  27%|██▋       | 66/242 [00:10<00:12, 14.44it/s]
-Loading T5 parameters:  28%|██▊       | 68/242 [00:10<00:12, 13.74it/s]
-Loading T5 parameters:  29%|██▉       | 70/242 [00:11<00:16, 10.21it/s]
-Loading T5 parameters:  31%|███       | 74/242 [00:11<00:11, 14.29it/s]
-Loading T5 parameters:  31%|███▏      | 76/242 [00:11<00:11, 14.46it/s]
-Loading T5 parameters:  32%|███▏      | 78/242 [00:11<00:11, 13.72it/s]
-Loading T5 parameters:  33%|███▎      | 80/242 [00:12<00:15, 10.23it/s]
-Loading T5 parameters:  35%|███▍      | 84/242 [00:12<00:11, 14.27it/s]
-Loading T5 parameters:  36%|███▌      | 86/242 [00:12<00:10, 14.49it/s]
-Loading T5 parameters:  36%|███▋      | 88/242 [00:12<00:11, 13.67it/s]
-Loading T5 parameters:  37%|███▋      | 90/242 [00:12<00:14, 10.28it/s]
-Loading T5 parameters:  39%|███▉      | 94/242 [00:12<00:10, 14.30it/s]
-Loading T5 parameters:  40%|███▉      | 96/242 [00:13<00:10, 14.34it/s]
-Loading T5 parameters:  40%|████      | 98/242 [00:13<00:10, 13.79it/s]
-Loading T5 parameters:  41%|████▏     | 100/242 [00:13<00:13, 10.22it/s]
-Loading T5 parameters:  43%|████▎     | 104/242 [00:13<00:09, 14.32it/s]
-Loading T5 parameters:  44%|████▍     | 106/242 [00:13<00:09, 14.54it/s]
-Loading T5 parameters:  45%|████▍     | 108/242 [00:14<00:09, 13.79it/s]
-Loading T5 parameters:  45%|████▌     | 110/242 [00:14<00:12, 10.28it/s]
-Loading T5 parameters:  47%|████▋     | 114/242 [00:14<00:08, 14.32it/s]
-Loading T5 parameters:  48%|████▊     | 116/242 [00:14<00:08, 14.46it/s]
-Loading T5 parameters:  49%|████▉     | 118/242 [00:14<00:09, 13.74it/s]
+Loading T5 parameters:   0%|          | 0/242 [00:00<?, ?it/s]
+Loading T5 parameters:   0%|          | 1/242 [00:06<27:35,  6.87s/it]
+Loading T5 parameters:   2%|▏         | 4/242 [00:07<05:17,  1.34s/it]
+Loading T5 parameters:   2%|▏         | 6/242 [00:07<03:04,  1.28it/s]
+Loading T5 parameters:   3%|▎         | 8/242 [00:07<02:00,  1.94it/s]
