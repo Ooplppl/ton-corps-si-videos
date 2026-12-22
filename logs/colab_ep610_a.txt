@@ -19,9 +19,7 @@ G8_kylian_porte_1 voix 9.23 s -> fenêtre 81
 ok G8_kylian_porte_1 1631 s
 G9_said_1 voix 8.42 s -> fenêtre 81
 ===== comfy.txt
-E encoding frames:  95%|█████████▌| 20/21 [00:02<00:00,  7.34it/s][A
-
-WanVAE encoding frames: 100%|██████████| 21/21 [00:02<00:00,  7.31it/s][A
+AE encoding frames: 100%|██████████| 21/21 [00:02<00:00,  7.31it/s][A
 WanVAE encoding frames: 100%|██████████| 21/21 [00:02<00:00,  8.36it/s]
 
 VAE encoding:  67%|██████▋   | 6/9 [00:16<00:08,  2.78s/it]
@@ -174,3 +172,4 @@ Sampling audio indices 0-81:   0%|          | 0/4 [00:00<?, ?it/s]
 Sampling audio indices 0-81:   0%|          | 0/4 [00:00<?, ?it/s]
 Sampling audio indices 0-81:  25%|██▌       | 1/4 [01:20<04:01, 80.39s/it]
 Sampling audio indices 0-81:  50%|█████     | 2/4 [02:40<02:39, 79.97s/it]
+Sampling audio indices 0-81:  75%|███████▌  | 3/4 [03:59<01:19, 79.57s/it]
