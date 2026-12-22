@@ -13,9 +13,7 @@ textes encodés 457
 server up 498
 G9_said_2 voix 13.16 s -> fenêtre 81
 ===== comfy.txt
-E encoding frames:  86%|████████▌ | 18/21 [00:01<00:00,  7.99it/s][A
-
-WanVAE encoding frames:  90%|█████████ | 19/21 [00:02<00:00,  7.91it/s][A
+AE encoding frames:  90%|█████████ | 19/21 [00:02<00:00,  7.91it/s][A
 
 WanVAE encoding frames:  95%|█████████▌| 20/21 [00:02<00:00,  7.86it/s][A
 
@@ -168,3 +166,4 @@ Sampling audio indices 0-81:   0%|          | 0/4 [00:00<?, ?it/s]
 Sampling audio indices 0-81:   0%|          | 0/4 [00:00<?, ?it/s]
 Sampling audio indices 0-81:  25%|██▌       | 1/4 [01:20<04:02, 80.92s/it]
 Sampling audio indices 0-81:  50%|█████     | 2/4 [02:40<02:39, 79.85s/it]
+Sampling audio indices 0-81:  75%|███████▌  | 3/4 [03:58<01:19, 79.32s/it]
