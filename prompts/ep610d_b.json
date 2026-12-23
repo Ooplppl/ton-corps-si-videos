@@ -1,0 +1,32 @@
+{
+ "videos": {
+  "G7_yemma_2": {
+   "image": "images/ep610/e7_yemma.jpg",
+   "prompt": "foot/groupes/G7_yemma_2.wav",
+   "steps": 4,
+   "also": [
+    "ep610_a",
+    "ep610_b",
+    "ep610c_a",
+    "ep610c_b",
+    "ep610d_a",
+    "ep610d_b"
+   ],
+   "desc": "An Algerian mother with a green headscarf and glasses talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "G10_ilyes_2": {
+   "image": "images/ep610/e10_ilyes.jpg",
+   "prompt": "foot/groupes/G10_ilyes_2.wav",
+   "steps": 4,
+   "also": [
+    "ep610_a",
+    "ep610_b",
+    "ep610c_a",
+    "ep610c_b",
+    "ep610d_a",
+    "ep610d_b"
+   ],
+   "desc": "A cocky young football player with spiky ice-blue hair talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  }
+ }
+}
