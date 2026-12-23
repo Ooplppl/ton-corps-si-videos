@@ -1,0 +1,760 @@
+{
+"engine": "agnes",
+"size": [
+768,
+1344
+],
+"style": "",
+"images": {
+"p_arbitre_bus": {
+"refs": [
+"@bus_int",
+"@arbitre"
+],
+"prompt": "Scene in the place of the first referenced image. MEDIUM CLOSE-UP from the chest up, the face large in the upper half of the frame, mouth visible, facing the camera: the character of the second referenced image, exactly the same face, hair and clothes, alone, empty hands, expressive. The background is the place of the first image, never a plain grey background. One single picture, no text."
+},
+"p_arbitre_rue": {
+"refs": [
+"@rue",
+"@arbitre"
+],
+"prompt": "Scene in the place of the first referenced image. MEDIUM CLOSE-UP from the chest up, the face large in the upper half of the frame, mouth visible, facing the camera: the character of the second referenced image, exactly the same face, hair and clothes, alone, empty hands, expressive. The background is the place of the first image, never a plain grey background. One single picture, no text."
+},
+"p_arbitre_salon": {
+"refs": [
+"@sheet_salon_yemma",
+"@arbitre"
+],
+"prompt": "Scene in the place of the first referenced image. MEDIUM CLOSE-UP from the chest up, the face large in the upper half of the frame, mouth visible, facing the camera: the character of the second referenced image, exactly the same face, hair and clothes, alone, empty hands, expressive. The background is the place of the first image, never a plain grey background. One single picture, no text."
+},
+"p_arbitre_terrain": {
+"refs": [
+"@terrain_vide",
+"@arbitre"
+],
+"prompt": "Scene in the place of the first referenced image. MEDIUM CLOSE-UP from the chest up, the face large in the upper half of the frame, mouth visible, facing the camera: the character of the second referenced image, exactly the same face, hair and clothes, alone, empty hands, expressive. The background is the place of the first image, never a plain grey background. One single picture, no text."
+},
+"p_arbitre_vestiaire": {
+"refs": [
+"@vestiaire_vide",
+"@arbitre"
+],
+"prompt": "Scene in the place of the first referenced image. MEDIUM CLOSE-UP from the chest up, the face large in the upper half of the frame, mouth visible, facing the camera: the character of the second referenced image, exactly the same face, hair and clothes, alone, empty hands, expressive. The background is the place of the first image, never a plain grey background. One single picture, no text."
+},
+"p_coach_rue": {
+"refs": [
+"@rue",
+"@coach_v2"
+],
+"prompt": "Scene in the place of the first referenced image. MEDIUM CLOSE-UP from the chest up, the face large in the upper half of the frame, mouth visible, facing the camera: the character of the second referenced image, exactly the same face, hair and clothes, alone, empty hands, expressive. The background is the place of the first image, never a plain grey background. One single picture, no text."
+},
+"p_coach_salon": {
+"refs": [
+"@sheet_salon_yemma",
+"@coach_v2"
+],
+"prompt": "Scene in the place of the first referenced image. MEDIUM CLOSE-UP from the chest up, the face large in the upper half of the frame, mouth visible, facing the camera: the character of the second referenced image, exactly the same face, hair and clothes, alone, empty hands, expressive. The background is the place of the first image, never a plain grey background. One single picture, no text."
+},
+"p_coach_vestiaire": {
+"refs": [
+"@vestiaire_vide",
+"@coach_v2"
+],
+"prompt": "Scene in the place of the first referenced image. MEDIUM CLOSE-UP from the chest up, the face large in the upper half of the frame, mouth visible, facing the camera: the character of the second referenced image, exactly the same face, hair and clothes, alone, empty hands, expressive. The background is the place of the first image, never a plain grey background. One single picture, no text."
+},
+"p_ibou_rue": {
+"refs": [
+"@rue",
+"@ibou_rue"
+],
+"prompt": "Scene in the place of the first referenced image. MEDIUM CLOSE-UP from the chest up, the face large in the upper half of the frame, mouth visible, facing the camera: the character of the second referenced image, exactly the same face, hair and clothes, alone, empty hands, expressive. The background is the place of the first image, never a plain grey background. One single picture, no text."
+},
+"p_ilyes_rue": {
+"refs": [
+"@rue",
+"@ilyes_rue"
+],
+"prompt": "Scene in the place of the first referenced image. MEDIUM CLOSE-UP from the chest up, the face large in the upper half of the frame, mouth visible, facing the camera: the character of the second referenced image, exactly the same face, hair and clothes, alone, empty hands, expressive. The background is the place of the first image, never a plain grey background. One single picture, no text."
+},
+"p_kylian_boucherie": {
+"refs": [
+"@boucherie",
+"@kylian_rue"
+],
+"prompt": "Scene in the place of the first referenced image. MEDIUM CLOSE-UP from the chest up, the face large in the upper half of the frame, mouth visible, facing the camera: the character of the second referenced image, exactly the same face, hair and clothes, alone, empty hands, expressive. The background is the place of the first image, never a plain grey background. One single picture, no text."
+},
+"p_kylian_rue": {
+"refs": [
+"@rue",
+"@kylian_rue"
+],
+"prompt": "Scene in the place of the first referenced image. MEDIUM CLOSE-UP from the chest up, the face large in the upper half of the frame, mouth visible, facing the camera: the character of the second referenced image, exactly the same face, hair and clothes, alone, empty hands, expressive. The background is the place of the first image, never a plain grey background. One single picture, no text."
+},
+"p_moussa_rue": {
+"refs": [
+"@rue",
+"@moussa_rue"
+],
+"prompt": "Scene in the place of the first referenced image. MEDIUM CLOSE-UP from the chest up, the face large in the upper half of the frame, mouth visible, facing the camera: the character of the second referenced image, exactly the same face, hair and clothes, alone, empty hands, expressive. The background is the place of the first image, never a plain grey background. One single picture, no text."
+},
+"p_moussa_salon": {
+"refs": [
+"@sheet_salon_yemma",
+"@moussa_rue"
+],
+"prompt": "Scene in the place of the first referenced image. MEDIUM CLOSE-UP from the chest up, the face large in the upper half of the frame, mouth visible, facing the camera: the character of the second referenced image, exactly the same face, hair and clothes, alone, empty hands, expressive. The background is the place of the first image, never a plain grey background. One single picture, no text."
+},
+"p_moussa_vestiaire": {
+"refs": [
+"@vestiaire_vide",
+"@moussa_v2"
+],
+"prompt": "Scene in the place of the first referenced image. MEDIUM CLOSE-UP from the chest up, the face large in the upper half of the frame, mouth visible, facing the camera: the character of the second referenced image, exactly the same face, hair and clothes, alone, empty hands, expressive. The background is the place of the first image, never a plain grey background. One single picture, no text."
+},
+"p_nassim_rue": {
+"refs": [
+"@rue",
+"@nassim_rue"
+],
+"prompt": "Scene in the place of the first referenced image. MEDIUM CLOSE-UP from the chest up, the face large in the upper half of the frame, mouth visible, facing the camera: the character of the second referenced image, exactly the same face, hair and clothes, alone, empty hands, expressive. The background is the place of the first image, never a plain grey background. One single picture, no text."
+},
+"p_rayan_bus": {
+"refs": [
+"@bus_int",
+"@rayan"
+],
+"prompt": "Scene in the place of the first referenced image. MEDIUM CLOSE-UP from the chest up, the face large in the upper half of the frame, mouth visible, facing the camera: the character of the second referenced image, exactly the same face, hair and clothes, alone, empty hands, expressive. The background is the place of the first image, never a plain grey background. One single picture, no text."
+},
+"p_rayan_rue": {
+"refs": [
+"@rue",
+"@rayan"
+],
+"prompt": "Scene in the place of the first referenced image. MEDIUM CLOSE-UP from the chest up, the face large in the upper half of the frame, mouth visible, facing the camera: the character of the second referenced image, exactly the same face, hair and clothes, alone, empty hands, expressive. The background is the place of the first image, never a plain grey background. One single picture, no text."
+},
+"p_rayan_salon": {
+"refs": [
+"@sheet_salon_yemma",
+"@rayan"
+],
+"prompt": "Scene in the place of the first referenced image. MEDIUM CLOSE-UP from the chest up, the face large in the upper half of the frame, mouth visible, facing the camera: the character of the second referenced image, exactly the same face, hair and clothes, alone, empty hands, expressive. The background is the place of the first image, never a plain grey background. One single picture, no text."
+},
+"p_said_rue": {
+"refs": [
+"@rue",
+"@said"
+],
+"prompt": "Scene in the place of the first referenced image. MEDIUM CLOSE-UP from the chest up, the face large in the upper half of the frame, mouth visible, facing the camera: the character of the second referenced image, exactly the same face, hair and clothes, alone, empty hands, expressive. The background is the place of the first image, never a plain grey background. One single picture, no text."
+},
+"p_said_salon": {
+"refs": [
+"@sheet_salon_yemma",
+"@said"
+],
+"prompt": "Scene in the place of the first referenced image. MEDIUM CLOSE-UP from the chest up, the face large in the upper half of the frame, mouth visible, facing the camera: the character of the second referenced image, exactly the same face, hair and clothes, alone, empty hands, expressive. The background is the place of the first image, never a plain grey background. One single picture, no text."
+},
+"p_toni_boucherie": {
+"refs": [
+"@boucherie",
+"@toni_rue"
+],
+"prompt": "Scene in the place of the first referenced image. MEDIUM CLOSE-UP from the chest up, the face large in the upper half of the frame, mouth visible, facing the camera: the character of the second referenced image, exactly the same face, hair and clothes, alone, empty hands, expressive. The background is the place of the first image, never a plain grey background. One single picture, no text."
+},
+"p_toni_rue": {
+"refs": [
+"@rue",
+"@toni_rue"
+],
+"prompt": "Scene in the place of the first referenced image. MEDIUM CLOSE-UP from the chest up, the face large in the upper half of the frame, mouth visible, facing the camera: the character of the second referenced image, exactly the same face, hair and clothes, alone, empty hands, expressive. The background is the place of the first image, never a plain grey background. One single picture, no text."
+},
+"p_vieux_salon": {
+"refs": [
+"@sheet_salon_yemma",
+"@vieux"
+],
+"prompt": "Scene in the place of the first referenced image. MEDIUM CLOSE-UP from the chest up, the face large in the upper half of the frame, mouth visible, facing the camera: the character of the second referenced image, exactly the same face, hair and clothes, alone, empty hands, expressive. The background is the place of the first image, never a plain grey background. One single picture, no text."
+},
+"p_vieux_terrain": {
+"refs": [
+"@terrain_vide",
+"@vieux"
+],
+"prompt": "Scene in the place of the first referenced image. MEDIUM CLOSE-UP from the chest up, the face large in the upper half of the frame, mouth visible, facing the camera: the character of the second referenced image, exactly the same face, hair and clothes, alone, empty hands, expressive. The background is the place of the first image, never a plain grey background. One single picture, no text."
+},
+"p_yemma_boucherie": {
+"refs": [
+"@boucherie",
+"@yemma"
+],
+"prompt": "Scene in the place of the first referenced image. MEDIUM CLOSE-UP from the chest up, the face large in the upper half of the frame, mouth visible, facing the camera: the character of the second referenced image, exactly the same face, hair and clothes, alone, empty hands, expressive. The background is the place of the first image, never a plain grey background. One single picture, no text."
+},
+"p_yemma_bus": {
+"refs": [
+"@bus_int",
+"@yemma"
+],
+"prompt": "Scene in the place of the first referenced image. MEDIUM CLOSE-UP from the chest up, the face large in the upper half of the frame, mouth visible, facing the camera: the character of the second referenced image, exactly the same face, hair and clothes, alone, empty hands, expressive. The background is the place of the first image, never a plain grey background. One single picture, no text."
+},
+"p_yemma_rue": {
+"refs": [
+"@rue",
+"@yemma"
+],
+"prompt": "Scene in the place of the first referenced image. MEDIUM CLOSE-UP from the chest up, the face large in the upper half of the frame, mouth visible, facing the camera: the character of the second referenced image, exactly the same face, hair and clothes, alone, empty hands, expressive. The background is the place of the first image, never a plain grey background. One single picture, no text."
+},
+"p_yemma_terrain": {
+"refs": [
+"@terrain_vide",
+"@yemma"
+],
+"prompt": "Scene in the place of the first referenced image. MEDIUM CLOSE-UP from the chest up, the face large in the upper half of the frame, mouth visible, facing the camera: the character of the second referenced image, exactly the same face, hair and clothes, alone, empty hands, expressive. The background is the place of the first image, never a plain grey background. One single picture, no text."
+},
+"p_yemma_vestiaire": {
+"refs": [
+"@vestiaire_vide",
+"@yemma"
+],
+"prompt": "Scene in the place of the first referenced image. MEDIUM CLOSE-UP from the chest up, the face large in the upper half of the frame, mouth visible, facing the camera: the character of the second referenced image, exactly the same face, hair and clothes, alone, empty hands, expressive. The background is the place of the first image, never a plain grey background. One single picture, no text."
+},
+"i16": {
+"refs": [],
+"prompt": "A huge pile of full black garbage bags in a stairwell. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i17": {
+"refs": [],
+"prompt": "A captain armband lying on a wooden bench. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i18": {
+"refs": [],
+"prompt": "A shattered rear window of an old white minibus. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i19": {
+"refs": [],
+"prompt": "Football jerseys hanging on hooks, each with a cartoon sheep drawn on the chest. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i20": {
+"refs": [],
+"prompt": "An old notebook with a drawing of a fat orange cat. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i21": {
+"refs": [],
+"prompt": "Muddy football boots on a red living room carpet. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i22": {
+"refs": [],
+"prompt": "A small plastic box with raw carrot sticks on grass. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i23": {
+"refs": [],
+"prompt": "A balcony completely filled with old footballs of all ages. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i24": {
+"refs": [],
+"prompt": "A long white football sock stuffed with french fries. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i25": {
+"refs": [],
+"prompt": "A birthday cake with only one slice left on a bench. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i26": {
+"refs": [],
+"prompt": "A half eaten sandwich with a coin sticking out. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i27": {
+"refs": [],
+"prompt": "A gigantic puffy winter coat on the pitch in the rain. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i28": {
+"refs": [],
+"prompt": "An alarm clock with the hands on nine, lying on a bench in the street. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i29": {
+"refs": [],
+"prompt": "A banana peel on the grass in front of a goal. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i30": {
+"refs": [],
+"prompt": "A tiny notebook page with tally marks and crumpled banknote. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i31": {
+"refs": [],
+"prompt": "A crumpled paper speech on a changing room floor. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i32": {
+"refs": [],
+"prompt": "An empty oversized perfume bottle on a bench. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i33": {
+"refs": [],
+"prompt": "A kebab receipt on a round wooden table. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i34": {
+"refs": [],
+"prompt": "A printed team photo where one head fills almost the whole picture. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i35": {
+"refs": [],
+"prompt": "An old grey wool sock on a silk cushion. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i36": {
+"refs": [],
+"prompt": "A huge stack of dirty dishes next to football boots. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i37": {
+"refs": [],
+"prompt": "A small brown dog holding a football with its paws near a goal. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i38": {
+"refs": [],
+"prompt": "A kitchen bowl and big scissors on a street bench. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i39": {
+"refs": [],
+"prompt": "A league table on a whiteboard with one arrow going up one place. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i40": {
+"refs": [],
+"prompt": "An old bathroom scale with the needle spinning. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i41": {
+"refs": [],
+"prompt": "A brand new mattress wrapped in plastic with a bow next to the pitch. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i42": {
+"refs": [],
+"prompt": "A wifi router hidden inside a closed cooking pot. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i43": {
+"refs": [],
+"prompt": "A lonely bicycle wheel chained to a lamp post. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i44": {
+"refs": [],
+"prompt": "An empty substitute bench with a spider web. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i45": {
+"refs": [],
+"prompt": "A single potato chip on a fingertip, dramatic close-up. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i46": {
+"refs": [],
+"prompt": "Two hands doing confused gestures over a football. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i47": {
+"refs": [],
+"prompt": "A jar full of folded raffle tickets and a long invoice. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i48": {
+"refs": [],
+"prompt": "A glass of warm milk with a cute straw on a bench. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i49": {
+"refs": [],
+"prompt": "A single plastic flip-flop stuck in a goal net. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i50": {
+"refs": [],
+"prompt": "A bright orange safety vest hanging on a fence with a price sign. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i51": {
+"refs": [],
+"prompt": "A dream cloud drawing with three zero written on a chalkboard. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i52": {
+"refs": [],
+"prompt": "A homework notebook surrounded by pizza boxes. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i53": {
+"refs": [],
+"prompt": "An old bicycle horn taped to a minibus steering wheel. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i54": {
+"refs": [],
+"prompt": "A comb and a hair gel pot on the penalty spot. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i55": {
+"refs": [],
+"prompt": "An open cash box with three coins and a sauce fingerprint. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i56": {
+"refs": [],
+"prompt": "A broken table lamp with a football inside the lampshade. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i57": {
+"refs": [],
+"prompt": "A plastic bottle used as a fake microphone. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i58": {
+"refs": [],
+"prompt": "A butcher apron and a toy stethoscope on a bench. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i59": {
+"refs": [],
+"prompt": "A cracked phone screen showing a long voice message bubble. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i60": {
+"refs": [],
+"prompt": "A yellow chicken costume head on the grass. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i61": {
+"refs": [],
+"prompt": "Broken referee glasses taped together. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i62": {
+"refs": [],
+"prompt": "A small grocery counter with water bottles with huge price tags. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i63": {
+"refs": [],
+"prompt": "A stopwatch showing a very long time under a street lamp. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i64": {
+"refs": [],
+"prompt": "An old suitcase with football boots and flip-flops. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i65": {
+"refs": [],
+"prompt": "An old key half visible inside a sandwich. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i66": {
+"refs": [],
+"prompt": "A phone on a tripod with many heart icons floating. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i67": {
+"refs": [],
+"prompt": "An ice cream cone lying next to the ball. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i68": {
+"refs": [],
+"prompt": "A yellow card being used as a bookmark. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i69": {
+"refs": [],
+"prompt": "A shiny trophy cup filled with salad. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i70": {
+"refs": [],
+"prompt": "A very round snowman wearing three sweaters on a street. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i71": {
+"refs": [],
+"prompt": "A handwritten note with a heart over a letter on a bench. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i72": {
+"refs": [],
+"prompt": "A phone held with rubber bands on a minibus dashboard. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i73": {
+"refs": [],
+"prompt": "Footprints forming a crazy dance pattern on the pitch. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i74": {
+"refs": [],
+"prompt": "A single cupcake with a small red chili on top. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i75": {
+"refs": [],
+"prompt": "A floral bedsheet painted as a football banner. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i76": {
+"refs": [],
+"prompt": "A paper bracket with a big crossed out team. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i77": {
+"refs": [],
+"prompt": "A pile of football jerseys that turned pink. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i78": {
+"refs": [],
+"prompt": "A hand drawn tactics sheet with stick figures. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i79": {
+"refs": [],
+"prompt": "A dim cellar doorway with a frying pan on a small stove. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i80": {
+"refs": [],
+"prompt": "A folding chair inside a football goal. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i81": {
+"refs": [],
+"prompt": "A child drawing of a chubby football player holding fries. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i82": {
+"refs": [],
+"prompt": "A beautiful table of pastries with a do not touch paper sign. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i83": {
+"refs": [],
+"prompt": "A completely flat brand new football with tire marks. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i84": {
+"refs": [],
+"prompt": "A fallen goal post wrapped in brown tape. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i85": {
+"refs": [],
+"prompt": "A smartphone with a low battery icon on the grass. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i86": {
+"refs": [],
+"prompt": "Cardboard protest signs leaning on lockers. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i87": {
+"refs": [],
+"prompt": "A very long official letter unrolled on the pavement. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i88": {
+"refs": [],
+"prompt": "A sleeping mask with painted open eyes on a bus seat. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i89": {
+"refs": [],
+"prompt": "A soup packet hidden behind a big cooking pot. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i90": {
+"refs": [],
+"prompt": "Yellow dish gloves lying on the penalty spot. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i91": {
+"refs": [],
+"prompt": "A tiny pair of football boots next to very big ones. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i92": {
+"refs": [],
+"prompt": "A single sausage hanging from a fishing rod in front of a minibus. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i93": {
+"refs": [],
+"prompt": "A steaming cup of herbal tea with a football beside it. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i94": {
+"refs": [],
+"prompt": "One clean white sock with a price tag. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i95": {
+"refs": [],
+"prompt": "A row of improvised microphones made of vegetables. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i96": {
+"refs": [],
+"prompt": "A small hole in a football pitch with a hand waving out. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i97": {
+"refs": [],
+"prompt": "A small camel figurine on a football. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i98": {
+"refs": [],
+"prompt": "A candle next to a dead television. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i99": {
+"refs": [],
+"prompt": "A yellow chicken costume hanging on a lamp post. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i100": {
+"refs": [],
+"prompt": "A tower of golden bricks pastries with candles. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i101": {
+"refs": [],
+"prompt": "A golden plastic water jug on a pedestal. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i102": {
+"refs": [],
+"prompt": "Butcher shears next to a small mirror. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i103": {
+"refs": [],
+"prompt": "An old black and white photo of a woman kicking a ball. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i104": {
+"refs": [],
+"prompt": "A plate of orange peels, completely empty of fruit. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i105": {
+"refs": [],
+"prompt": "A whistle hanging on a dog collar. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i106": {
+"refs": [],
+"prompt": "A shopping list and a single bread crumb. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i107": {
+"refs": [],
+"prompt": "A pillow resting on a steering wheel of a parked minibus. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i108": {
+"refs": [],
+"prompt": "A very formal shirt with football shorts on a hanger. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i109": {
+"refs": [],
+"prompt": "A row of small toy figures with one very big one. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i110": {
+"refs": [],
+"prompt": "A very muddy jersey held with a clothes peg. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i111": {
+"refs": [],
+"prompt": "A cake box with a red ribbon on a high shelf. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i112": {
+"refs": [],
+"prompt": "A tv remote held tightly inside an apron pocket. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i113": {
+"refs": [],
+"prompt": "An untouched pair of dumbbells covered in dust. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i114": {
+"refs": [],
+"prompt": "An out of order sign on an old elevator door. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i115": {
+"refs": [],
+"prompt": "A small handheld fan taped to an old phone with cardboard wings. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i116": {
+"refs": [],
+"prompt": "A signed document with a big list of repairs. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i117": {
+"refs": [],
+"prompt": "Several people shaped lumps under colorful blankets on a sofa. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i118": {
+"refs": [],
+"prompt": "Butcher netting string tied over a hole in a goal net. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i119": {
+"refs": [],
+"prompt": "A thick notebook with many colorful bookmarks. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i120": {
+"refs": [],
+"prompt": "An old rusty metal box half buried with faded jerseys. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i121": {
+"refs": [],
+"prompt": "A shattered glass cabinet with a ball inside among tea glasses. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i122": {
+"refs": [],
+"prompt": "A cracked window with a fork lying on the sill. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i123": {
+"refs": [],
+"prompt": "A referee shirt with coins falling out of the pocket. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i124": {
+"refs": [],
+"prompt": "A watering can pouring water from a balcony. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i125": {
+"refs": [],
+"prompt": "An open gift box with only crumbs inside. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i126": {
+"refs": [],
+"prompt": "An old faded photo of a young man with a football. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i127": {
+"refs": [],
+"prompt": "A rusty wheelbarrow with a red cross painted on it. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i128": {
+"refs": [],
+"prompt": "A sheet of lyrics with many words crossed out. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i129": {
+"refs": [],
+"prompt": "Two identical orange jerseys side by side. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i130": {
+"refs": [],
+"prompt": "A small crooked tent in the middle of a football pitch at night. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i131": {
+"refs": [],
+"prompt": "A match sheet full of scribbles and a sauce stain. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i132": {
+"refs": [],
+"prompt": "A football resting motionless with a number two chalked on the ground. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i133": {
+"refs": [],
+"prompt": "Water bottle packs tied on a broom as a barbell. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i134": {
+"refs": [],
+"prompt": "A paper airplane resting on a sleeping pillow. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i135": {
+"refs": [],
+"prompt": "A long baguette caught in a goal net. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i136": {
+"refs": [],
+"prompt": "A white sheet lump on a changing room bench with two socks sticking out. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i137": {
+"refs": [],
+"prompt": "Cracked eggs on a red carpet with a spoon. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i138": {
+"refs": [],
+"prompt": "A soup bowl next to an old bench with a scarf. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i139": {
+"refs": [],
+"prompt": "A watermelon painted with football patches. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i140": {
+"refs": [],
+"prompt": "White ribbons tied on an old rusty minibus mirror. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i141": {
+"refs": [],
+"prompt": "A walking cane leaning against a football goal. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i142": {
+"refs": [],
+"prompt": "An old brown leather wallet on the pavement. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i143": {
+"refs": [],
+"prompt": "A leaning stack of football cones about to fall. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i144": {
+"refs": [],
+"prompt": "A book wedged under a table leg. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i145": {
+"refs": [],
+"prompt": "A golden football on a pillow. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i146": {
+"refs": [],
+"prompt": "A club sign with several names crossed out. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i147": {
+"refs": [],
+"prompt": "A small donkey figurine on a minibus seat. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i148": {
+"refs": [],
+"prompt": "A wooden kitchen spoon lying next to a trophy. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i149": {
+"refs": [],
+"prompt": "An empty changing room with one forgotten sock and a long receipt. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"i150": {
+"refs": [],
+"prompt": "A smoking barbecue grill in front of a butcher shop. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+}
+}
+}

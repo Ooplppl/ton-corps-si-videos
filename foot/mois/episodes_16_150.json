@@ -1,0 +1,6907 @@
+{
+"16": {
+"titre": "Yemma est câline",
+"decor": "salon",
+"lignes": [
+[
+"yemma",
+"Mon petit cœur, tu veux un jus ?"
+],
+[
+"ilyes",
+"Qu'est-ce que j'ai fait ?"
+],
+[
+"yemma",
+"Rien, mon trésor. Assieds-toi."
+],
+[
+"ilyes",
+"C'est mon bulletin ? C'est le prof ?"
+],
+[
+"kylian",
+"Ilyes, en vrai de vrai… fuis."
+],
+[
+"yemma",
+"Tu es si grand maintenant. Si fort."
+],
+[
+"ilyes",
+"Dis-le, Yemma. Je suis prêt."
+],
+[
+"yemma",
+"Sors les poubelles."
+],
+[
+"ilyes",
+"C'est tout ?"
+],
+[
+"yemma",
+"De tout l'immeuble."
+]
+],
+"insert": "a huge pile of full black garbage bags in a stairwell"
+},
+"17": {
+"titre": "Le brassard",
+"decor": "vestiaire",
+"lignes": [
+[
+"coach",
+"Cette semaine, le capitaine, c'est Toni."
+],
+[
+"ilyes",
+"Toni ?! Il dort pendant les matchs."
+],
+[
+"toni",
+"Avec autorité."
+],
+[
+"coach",
+"C'est le seul qui ne conteste pas."
+],
+[
+"kylian",
+"Coach, en vrai de vrai… ça paye combien ?"
+],
+[
+"coach",
+"Zéro."
+],
+[
+"toni",
+"Je démissionne."
+],
+[
+"nassim",
+"Au bled, le capitaine paye le repas."
+],
+[
+"ilyes",
+"Je veux plus être capitaine."
+],
+[
+"coach",
+"Personne ? Alors Yemma."
+],
+[
+"yemma",
+"Tout le monde debout. Dix tours."
+]
+],
+"insert": "a captain armband lying on a wooden bench"
+},
+"18": {
+"titre": "Le penalty de Kylian",
+"decor": "terrain",
+"lignes": [
+[
+"kylian",
+"Laissez. En vrai de vrai, les pénos, c'est moi."
+],
+[
+"coach",
+"T'en as marqué combien ?"
+],
+[
+"kylian",
+"Dans ma tête, tous."
+],
+[
+"ilyes",
+"Et en vrai ?"
+],
+[
+"kylian",
+"En vrai de vrai… la tête compte."
+],
+[
+"arbitre",
+"Tire."
+],
+[
+"kylian",
+"Attendez. La célébration d'abord."
+],
+[
+"arbitre",
+"T'as pas encore marqué."
+],
+[
+"kylian",
+"Au cas où j'oublie."
+],
+[
+"coach",
+"Il a tiré ?"
+],
+[
+"moussa",
+"Oui. Sur le minibus."
+]
+],
+"insert": "a shattered rear window of an old white minibus"
+},
+"19": {
+"titre": "Les nouveaux maillots",
+"decor": "vestiaire",
+"lignes": [
+[
+"coach",
+"Nouveaux maillots. Offerts par un sponsor."
+],
+[
+"ilyes",
+"Enfin !"
+],
+[
+"toni",
+"C'est écrit quoi, là ?"
+],
+[
+"said",
+"Boucherie Saïd. Viande fraîche."
+],
+[
+"ibou",
+"Sur le mien il y a un mouton."
+],
+[
+"said",
+"C'est mon meilleur modèle."
+],
+[
+"kylian",
+"Coach, en vrai de vrai… je joue pas en côtelette."
+],
+[
+"said",
+"Le maillot est gratuit. Le lavage, cinq euros."
+],
+[
+"coach",
+"On les enlève."
+],
+[
+"said",
+"Les enlever, sept euros."
+]
+],
+"insert": "football jerseys hanging on hooks, each with a cartoon sheep drawn on the chest"
+},
+"20": {
+"titre": "Le recruteur",
+"decor": "terrain",
+"lignes": [
+[
+"rayan",
+"Il y a un recruteur dans les gradins !"
+],
+[
+"ilyes",
+"Où ça ?"
+],
+[
+"rayan",
+"Le monsieur avec le carnet."
+],
+[
+"kylian",
+"En vrai de vrai, regardez mon crochet."
+],
+[
+"ibou",
+"Moi je joue bien, d'un coup. Regardez."
+],
+[
+"toni",
+"Je cours. Filmez, je cours."
+],
+[
+"ilyes",
+"Monsieur ! Vous cherchez un attaquant ?"
+],
+[
+"vieux",
+"Je cherche mon chat."
+],
+[
+"ilyes",
+"Et le carnet ?"
+],
+[
+"vieux",
+"Son signalement."
+],
+[
+"toni",
+"Donc je peux m'arrêter."
+]
+],
+"insert": "an old notebook with a drawing of a fat orange cat"
+},
+"21": {
+"titre": "La vidéo d'analyse",
+"decor": "salon",
+"lignes": [
+[
+"coach",
+"On va analyser le dernier match."
+],
+[
+"ilyes",
+"Sur la télé de ma mère ?"
+],
+[
+"coach",
+"Regardez bien notre défense."
+],
+[
+"moussa",
+"Elle est où ?"
+],
+[
+"coach",
+"Voilà. Bonne question."
+],
+[
+"ibou",
+"Coach, on voit un monsieur qui mange."
+],
+[
+"toni",
+"C'est moi. Belle image."
+],
+[
+"yemma",
+"Qui a mis ses chaussures sur mon tapis ?"
+],
+[
+"coach",
+"Madame, on travaille."
+],
+[
+"yemma",
+"Sur le carrelage."
+],
+[
+"kylian",
+"Coach, en vrai de vrai… le carrelage c'est froid."
+]
+],
+"insert": "muddy football boots on a red living room carpet"
+},
+"22": {
+"titre": "La blessure de Ibou",
+"decor": "terrain",
+"lignes": [
+[
+"ibou",
+"Aïe ! C'est fini pour moi."
+],
+[
+"coach",
+"Personne t'a touché."
+],
+[
+"ibou",
+"C'est une blessure à distance."
+],
+[
+"nassim",
+"Au bled, on met de l'oignon."
+],
+[
+"ibou",
+"Sur quoi ?"
+],
+[
+"nassim",
+"Sur tout."
+],
+[
+"coach",
+"Dommage. Le remplaçant aura le goûter."
+],
+[
+"ibou",
+"Je suis guéri."
+],
+[
+"coach",
+"C'est un goûter de légumes."
+],
+[
+"ibou",
+"Aïe."
+]
+],
+"insert": "a small plastic box with raw carrot sticks on grass"
+},
+"23": {
+"titre": "Le ballon perdu",
+"decor": "rue",
+"lignes": [
+[
+"ilyes",
+"Le ballon est chez le voisin."
+],
+[
+"kylian",
+"En vrai de vrai, va sonner."
+],
+[
+"ilyes",
+"C'est toi qui as tiré."
+],
+[
+"kylian",
+"Avec ton talent."
+],
+[
+"vieux",
+"Vous cherchez ça ?"
+],
+[
+"ilyes",
+"Oui monsieur, merci !"
+],
+[
+"vieux",
+"J'en ai quarante. Lequel ?"
+],
+[
+"toni",
+"Depuis quand vous les gardez ?"
+],
+[
+"vieux",
+"Depuis mille neuf cent quatre-vingt."
+],
+[
+"coach",
+"Celui-là… c'est le mien. J'avais douze ans."
+],
+[
+"vieux",
+"Tu sonnes toujours pas."
+]
+],
+"insert": "a balcony completely filled with old footballs of all ages"
+},
+"24": {
+"titre": "Le régime",
+"decor": "vestiaire",
+"lignes": [
+[
+"coach",
+"Nouveau régime. Plus de kebab."
+],
+[
+"toni",
+"Plus de quoi ?"
+],
+[
+"coach",
+"Kebab."
+],
+[
+"toni",
+"Répétez pas, ça fait mal."
+],
+[
+"coach",
+"Des brocolis."
+],
+[
+"toni",
+"C'est une punition pour la défense ?"
+],
+[
+"ilyes",
+"Toni, t'as quoi dans la chaussette ?"
+],
+[
+"toni",
+"Des frites de secours."
+],
+[
+"coach",
+"Donne."
+],
+[
+"toni",
+"Prenez la jambe, pas les frites."
+]
+],
+"insert": "a long white football sock stuffed with french fries"
+},
+"25": {
+"titre": "L'anniversaire du coach",
+"decor": "vestiaire",
+"lignes": [
+[
+"ilyes",
+"Chut, il arrive."
+],
+[
+"coach",
+"Pourquoi c'est tout noir ?"
+],
+[
+"kylian",
+"Surprise !"
+],
+[
+"coach",
+"C'est pas mon anniversaire."
+],
+[
+"ibou",
+"C'est quand ?"
+],
+[
+"coach",
+"Il y a six mois."
+],
+[
+"toni",
+"Le gâteau, lui, est d'aujourd'hui."
+],
+[
+"coach",
+"Il manque une part."
+],
+[
+"toni",
+"Contrôle qualité."
+],
+[
+"coach",
+"Il en manque sept."
+],
+[
+"toni",
+"Je suis très contrôle."
+]
+],
+"insert": "a birthday cake with only one slice left on a bench"
+},
+"26": {
+"titre": "Le numéro dix",
+"decor": "vestiaire",
+"lignes": [
+[
+"rayan",
+"Le dix, il est à moi."
+],
+[
+"kylian",
+"En vrai de vrai, je l'ai réservé."
+],
+[
+"ilyes",
+"Je suis né le dix."
+],
+[
+"rayan",
+"T'es né le trois."
+],
+[
+"ilyes",
+"Le trois en avance de dix."
+],
+[
+"coach",
+"On fait comment les champions. Pile ou face."
+],
+[
+"said",
+"La pièce, je la loue un euro."
+],
+[
+"kylian",
+"Face !"
+],
+[
+"toni",
+"Elle est tombée dans mon sandwich."
+],
+[
+"coach",
+"Et ?"
+],
+[
+"toni",
+"J'ai le dix. Et mal au ventre."
+]
+],
+"insert": "a half eaten sandwich with a coin sticking out"
+},
+"27": {
+"titre": "La pluie",
+"decor": "terrain",
+"lignes": [
+[
+"ibou",
+"Coach, il pleut. On annule."
+],
+[
+"coach",
+"C'est trois gouttes."
+],
+[
+"ibou",
+"La quatrième est pour moi."
+],
+[
+"kylian",
+"En vrai de vrai, mes cheveux."
+],
+[
+"coach",
+"Les grands jouent sous la pluie."
+],
+[
+"moussa",
+"Les grands ont un bonnet."
+],
+[
+"yemma",
+"Ilyes ! Ton manteau !"
+],
+[
+"ilyes",
+"Yemma, je joue."
+],
+[
+"yemma",
+"Alors tu joues avec."
+],
+[
+"ilyes",
+"Je peux pas courir !"
+],
+[
+"arbitre",
+"Faute. C'est un manteau, pas un joueur."
+]
+],
+"insert": "a gigantic puffy winter coat on the pitch in the rain"
+},
+"28": {
+"titre": "Le réveil",
+"decor": "rue",
+"lignes": [
+[
+"coach",
+"Rendez-vous sept heures. Il est neuf heures."
+],
+[
+"ilyes",
+"J'ai eu une panne de réveil."
+],
+[
+"kylian",
+"En vrai de vrai, mon réveil s'est pas réveillé."
+],
+[
+"ibou",
+"J'ai rêvé que j'étais déjà là."
+],
+[
+"coach",
+"Moussa, à l'heure, bravo."
+],
+[
+"moussa",
+"J'ai pas bougé depuis hier."
+],
+[
+"toni",
+"Moi le boulanger m'a retenu."
+],
+[
+"coach",
+"Il t'a retenu comment ?"
+],
+[
+"toni",
+"Avec des croissants."
+],
+[
+"coach",
+"Et le match ?"
+],
+[
+"arbitre",
+"Hier."
+]
+],
+"insert": "an alarm clock with the hands on nine, lying on a bench in the street"
+},
+"29": {
+"titre": "Le gardien",
+"decor": "terrain",
+"lignes": [
+[
+"coach",
+"Le gardien est absent. Qui va dans les buts ?"
+],
+[
+"ibou",
+"J'ai peur des ballons."
+],
+[
+"coach",
+"Tu fais du foot."
+],
+[
+"ibou",
+"De loin."
+],
+[
+"coach",
+"Toni, tu couvres le plus de surface."
+],
+[
+"toni",
+"Je prends ça comme un compliment."
+],
+[
+"arbitre",
+"Coup franc."
+],
+[
+"toni",
+"Minute, je finis ma banane."
+],
+[
+"ilyes",
+"Toni, arrête-le !"
+],
+[
+"toni",
+"Arrêté."
+],
+[
+"coach",
+"Avec quoi ?"
+],
+[
+"toni",
+"La peau. L'attaquant a glissé."
+]
+],
+"insert": "a banana peel on the grass in front of a goal"
+},
+"30": {
+"titre": "Le prêt",
+"decor": "rue",
+"lignes": [
+[
+"ilyes",
+"Kylian, mes dix euros."
+],
+[
+"kylian",
+"En vrai de vrai, quels dix euros ?"
+],
+[
+"ilyes",
+"Ceux de la semaine dernière."
+],
+[
+"kylian",
+"La semaine dernière j'étais un autre homme."
+],
+[
+"ilyes",
+"Alors il me doit dix euros."
+],
+[
+"kylian",
+"Transmets-lui."
+],
+[
+"said",
+"Je rachète la dette. Cinq euros."
+],
+[
+"ilyes",
+"D'accord."
+],
+[
+"said",
+"Kylian, tu me dois quarante."
+],
+[
+"kylian",
+"Ilyes ! Reprends ma dette !"
+],
+[
+"ilyes",
+"J'étais un autre homme."
+]
+],
+"insert": "a tiny notebook page with tally marks and crumpled banknote"
+},
+"31": {
+"titre": "Le discours",
+"decor": "vestiaire",
+"lignes": [
+[
+"coach",
+"Les gars. Aujourd'hui on écrit l'histoire."
+],
+[
+"nassim",
+"J'ai pas de stylo."
+],
+[
+"coach",
+"C'est une image. On est des lions."
+],
+[
+"ibou",
+"Les lions dorment vingt heures."
+],
+[
+"moussa",
+"Présent."
+],
+[
+"coach",
+"On mord le terrain !"
+],
+[
+"toni",
+"C'est synthétique, coach."
+],
+[
+"coach",
+"On donne tout !"
+],
+[
+"said",
+"Donnez-moi les cinq euros d'abord."
+],
+[
+"coach",
+"Saïd, t'as cassé mon discours."
+],
+[
+"said",
+"La réparation, trois euros."
+]
+],
+"insert": "a crumpled paper speech on a changing room floor"
+},
+"32": {
+"titre": "Le parfum",
+"decor": "vestiaire",
+"lignes": [
+[
+"ilyes",
+"Ça sent quoi ?"
+],
+[
+"kylian",
+"Mon parfum. En vrai de vrai, de luxe."
+],
+[
+"ibou",
+"J'ai les yeux qui piquent."
+],
+[
+"kylian",
+"C'est la qualité."
+],
+[
+"nassim",
+"Au bled, on met ça sur les moustiques."
+],
+[
+"coach",
+"Ouvrez la fenêtre."
+],
+[
+"moussa",
+"Zzz… je me réveille. Qui brûle ?"
+],
+[
+"coach",
+"Il a réveillé Moussa. Combien de parfum ?"
+],
+[
+"kylian",
+"Toute la bouteille."
+],
+[
+"coach",
+"Parfait. Tu marques leur meilleur joueur."
+],
+[
+"arbitre",
+"Carton rouge. Arme chimique."
+]
+],
+"insert": "an empty oversized perfume bottle on a bench"
+},
+"33": {
+"titre": "L'interrogatoire de Yemma",
+"decor": "salon",
+"lignes": [
+[
+"yemma",
+"T'étais où hier ?"
+],
+[
+"ilyes",
+"À l'entraînement."
+],
+[
+"yemma",
+"Kylian ?"
+],
+[
+"kylian",
+"En vrai de vrai… à l'entraînement."
+],
+[
+"yemma",
+"Coach ?"
+],
+[
+"coach",
+"À l'entraînement, madame."
+],
+[
+"yemma",
+"Il y avait pas d'entraînement."
+],
+[
+"ilyes",
+"Qui vous a dit ?"
+],
+[
+"yemma",
+"Le vieux de la fenêtre."
+],
+[
+"coach",
+"Madame, on était au kebab."
+],
+[
+"yemma",
+"Sans rien me rapporter ?"
+]
+],
+"insert": "a kebab receipt on a round wooden table"
+},
+"34": {
+"titre": "La photo d'équipe",
+"decor": "terrain",
+"lignes": [
+[
+"coach",
+"Photo officielle. Tout le monde sourit."
+],
+[
+"ilyes",
+"Kylian, t'es devant tout le monde."
+],
+[
+"kylian",
+"En vrai de vrai, c'est la star devant."
+],
+[
+"toni",
+"Je rentre pas dans le cadre."
+],
+[
+"coach",
+"Recule."
+],
+[
+"toni",
+"Je suis au mur."
+],
+[
+"rayan",
+"Trois, deux…"
+],
+[
+"moussa",
+"Zzz."
+],
+[
+"rayan",
+"Moussa a fermé les yeux."
+],
+[
+"coach",
+"On recommence demain."
+],
+[
+"said",
+"La photo est déjà en vente. Deux euros."
+]
+],
+"insert": "a printed team photo where one head fills almost the whole picture"
+},
+"35": {
+"titre": "Le porte-bonheur",
+"decor": "vestiaire",
+"lignes": [
+[
+"nassim",
+"J'ai un porte-bonheur du bled."
+],
+[
+"ilyes",
+"C'est une vieille chaussette."
+],
+[
+"nassim",
+"De mon grand-père."
+],
+[
+"coach",
+"Elle marche ?"
+],
+[
+"nassim",
+"Il a jamais perdu."
+],
+[
+"ibou",
+"Il jouait à quoi ?"
+],
+[
+"nassim",
+"Il jouait pas."
+],
+[
+"kylian",
+"En vrai de vrai, ça sent la défaite."
+],
+[
+"nassim",
+"Touchez, avant le match."
+],
+[
+"arbitre",
+"Forfait. Toute votre équipe s'est évanouie."
+],
+[
+"nassim",
+"Eux non plus, ils ont pas gagné."
+]
+],
+"insert": "an old grey wool sock on a silk cushion"
+},
+"36": {
+"titre": "La réunion des parents",
+"decor": "salon",
+"lignes": [
+[
+"coach",
+"Madame, Ilyes a du talent."
+],
+[
+"yemma",
+"Il a surtout du linge sale."
+],
+[
+"coach",
+"Il peut devenir professionnel."
+],
+[
+"yemma",
+"Professionnel de quoi ? Il trouve pas ses chaussettes."
+],
+[
+"ilyes",
+"Yemma…"
+],
+[
+"coach",
+"Il lui faut trois entraînements par semaine."
+],
+[
+"yemma",
+"Il me faut trois vaisselles."
+],
+[
+"coach",
+"On peut négocier ?"
+],
+[
+"yemma",
+"Un entraînement, une vaisselle."
+],
+[
+"coach",
+"Et le match ?"
+],
+[
+"yemma",
+"Il fait les vitres."
+]
+],
+"insert": "a huge stack of dirty dishes next to football boots"
+},
+"37": {
+"titre": "Le chien",
+"decor": "terrain",
+"lignes": [
+[
+"ilyes",
+"Il y a un chien sur le terrain !"
+],
+[
+"arbitre",
+"Arrêtez le jeu."
+],
+[
+"ibou",
+"Je suis déjà rentré chez moi."
+],
+[
+"kylian",
+"En vrai de vrai, il dribble mieux que nous."
+],
+[
+"coach",
+"Il a passé trois joueurs."
+],
+[
+"rayan",
+"Il a marqué !"
+],
+[
+"arbitre",
+"But accordé."
+],
+[
+"ilyes",
+"Pour qui ?"
+],
+[
+"arbitre",
+"Pour lui."
+],
+[
+"coach",
+"On le recrute."
+],
+[
+"said",
+"C'est mon chien. Transfert, cinquante euros."
+]
+],
+"insert": "a small brown dog holding a football with its paws near a goal"
+},
+"38": {
+"titre": "La coupe de cheveux",
+"decor": "rue",
+"lignes": [
+[
+"kylian",
+"Mon cousin m'a coupé les cheveux."
+],
+[
+"ilyes",
+"Avec quoi, une fourchette ?"
+],
+[
+"kylian",
+"En vrai de vrai, c'est la mode."
+],
+[
+"nassim",
+"Au bled, on fait ça aux moutons."
+],
+[
+"ibou",
+"Enlève pas le bonnet."
+],
+[
+"yemma",
+"C'est qui le pauvre enfant ?"
+],
+[
+"kylian",
+"C'est moi, madame."
+],
+[
+"yemma",
+"Assieds-toi, je répare."
+],
+[
+"kylian",
+"Vous savez couper ?"
+],
+[
+"yemma",
+"J'ai un bol."
+],
+[
+"ilyes",
+"Bienvenue au club du bol."
+]
+],
+"insert": "a kitchen bowl and big scissors on a street bench"
+},
+"39": {
+"titre": "Le classement",
+"decor": "vestiaire",
+"lignes": [
+[
+"coach",
+"Bonne nouvelle. On n'est plus derniers."
+],
+[
+"ilyes",
+"Sérieux ?"
+],
+[
+"coach",
+"On est avant-derniers."
+],
+[
+"toni",
+"On fête ça."
+],
+[
+"ibou",
+"Qui est dernier ?"
+],
+[
+"coach",
+"Une équipe qui n'existe plus."
+],
+[
+"kylian",
+"En vrai de vrai, on les a battus ?"
+],
+[
+"coach",
+"Ils ont déménagé."
+],
+[
+"rayan",
+"Je l'annonce à mes neuf abonnés."
+],
+[
+"arbitre",
+"Erreur. Ils reviennent samedi."
+],
+[
+"moussa",
+"Réveillez-moi dimanche."
+]
+],
+"insert": "a league table on a whiteboard with one arrow going up one place"
+},
+"40": {
+"titre": "La balance",
+"decor": "vestiaire",
+"lignes": [
+[
+"coach",
+"Pesée obligatoire."
+],
+[
+"toni",
+"Je garde mes chaussures ?"
+],
+[
+"coach",
+"Enlève."
+],
+[
+"toni",
+"Et mon sac à dos ?"
+],
+[
+"coach",
+"Pourquoi tu montes avec ?"
+],
+[
+"toni",
+"Il a faim aussi."
+],
+[
+"coach",
+"Quatre-vingt-dix."
+],
+[
+"toni",
+"Elle compte le déjeuner d'hier."
+],
+[
+"yemma",
+"Pousse-toi. Saïd, tu triches sur ta balance ?"
+],
+[
+"said",
+"Comment vous savez ?"
+],
+[
+"yemma",
+"Ton kilo pèse huit cents grammes."
+]
+],
+"insert": "an old bathroom scale with the needle spinning"
+},
+"41": {
+"titre": "La sieste du match",
+"decor": "terrain",
+"lignes": [
+[
+"arbitre",
+"Coup d'envoi."
+],
+[
+"coach",
+"Moussa, debout !"
+],
+[
+"moussa",
+"Cinq minutes."
+],
+[
+"coach",
+"C'est la finale."
+],
+[
+"moussa",
+"La finale de quoi ?"
+],
+[
+"coach",
+"Du tournoi de l'épicier."
+],
+[
+"moussa",
+"Il y a quoi à gagner ?"
+],
+[
+"ilyes",
+"Un matelas."
+],
+[
+"moussa",
+"Poussez-vous."
+],
+[
+"rayan",
+"Il a mis trois buts !"
+],
+[
+"coach",
+"Demain je ramène un oreiller."
+]
+],
+"insert": "a brand new mattress wrapped in plastic with a bow next to the pitch"
+},
+"42": {
+"titre": "Le code wifi",
+"decor": "salon",
+"lignes": [
+[
+"kylian",
+"Yemma Fatiha, c'est quoi le wifi ?"
+],
+[
+"yemma",
+"Qui a débarrassé la table ?"
+],
+[
+"kylian",
+"Personne."
+],
+[
+"yemma",
+"Alors personne a le wifi."
+],
+[
+"toni",
+"J'ai tout débarrassé. En mangeant."
+],
+[
+"ilyes",
+"Yemma, juste le code."
+],
+[
+"yemma",
+"C'est la date de ton dernier rangement."
+],
+[
+"ilyes",
+"Il est à huit chiffres ?"
+],
+[
+"yemma",
+"Il est à huit ans."
+],
+[
+"coach",
+"Bon, on range sa chambre. Équipe, position."
+],
+[
+"ibou",
+"J'ai une allergie."
+]
+],
+"insert": "a wifi router hidden inside a closed cooking pot"
+},
+"43": {
+"titre": "Le vélo",
+"decor": "rue",
+"lignes": [
+[
+"ilyes",
+"Regarde mon vélo neuf."
+],
+[
+"kylian",
+"En vrai de vrai, prête."
+],
+[
+"ilyes",
+"Un tour."
+],
+[
+"said",
+"Parking, deux euros."
+],
+[
+"ilyes",
+"C'est la rue !"
+],
+[
+"said",
+"C'est ma rue, côté boucherie."
+],
+[
+"kylian",
+"J'y vais."
+],
+[
+"ilyes",
+"Il est où mon vélo ?"
+],
+[
+"kylian",
+"Je l'ai prêté à Toni."
+],
+[
+"toni",
+"Prêté à un monsieur contre un tacos."
+],
+[
+"ilyes",
+"Contre un quoi ?!"
+]
+],
+"insert": "a lonely bicycle wheel chained to a lamp post"
+},
+"44": {
+"titre": "Le remplaçant",
+"decor": "terrain",
+"lignes": [
+[
+"rayan",
+"Coach, ça fait six mois que je suis remplaçant."
+],
+[
+"coach",
+"Tu es mon arme secrète."
+],
+[
+"rayan",
+"Secrète comment ?"
+],
+[
+"coach",
+"Même moi j'oublie."
+],
+[
+"rayan",
+"Faites-moi entrer."
+],
+[
+"coach",
+"Échauffe-toi."
+],
+[
+"rayan",
+"Je suis chaud depuis octobre."
+],
+[
+"coach",
+"Vas-y !"
+],
+[
+"arbitre",
+"Fin du match."
+],
+[
+"rayan",
+"J'ai fait une touche."
+],
+[
+"coach",
+"De la ligne. Bravo."
+]
+],
+"insert": "an empty substitute bench with a spider web"
+},
+"45": {
+"titre": "Le silence",
+"decor": "salon",
+"lignes": [
+[
+"yemma",
+"Silence. Je regarde mon feuilleton."
+],
+[
+"ilyes",
+"On chuchote."
+],
+[
+"coach",
+"Schéma tactique, sans bruit."
+],
+[
+"ibou",
+"J'ai une crampe."
+],
+[
+"coach",
+"Chut."
+],
+[
+"toni",
+"Je peux croquer une chips ?"
+],
+[
+"yemma",
+"J'entends tout."
+],
+[
+"toni",
+"Je la suce alors."
+],
+[
+"rayan",
+"But ! J'ai vu sur mon téléphone !"
+],
+[
+"yemma",
+"Dehors. Tous."
+],
+[
+"said",
+"Canapé sur le trottoir, deux euros la place."
+]
+],
+"insert": "a single potato chip on a fingertip, dramatic close-up"
+},
+"46": {
+"titre": "Le traducteur",
+"decor": "terrain",
+"lignes": [
+[
+"arbitre",
+"Aujourd'hui, amical contre une équipe étrangère."
+],
+[
+"nassim",
+"Je parle toutes les langues."
+],
+[
+"coach",
+"Demande-leur qui est capitaine."
+],
+[
+"nassim",
+"Capitaino ? Capitainé ?"
+],
+[
+"ilyes",
+"C'est pas une langue."
+],
+[
+"nassim",
+"C'est toutes en même temps."
+],
+[
+"coach",
+"Qu'est-ce qu'ils disent ?"
+],
+[
+"nassim",
+"Qu'ils abandonnent."
+],
+[
+"arbitre",
+"Ils viennent de Créteil."
+],
+[
+"nassim",
+"Ils ont un fort accent."
+],
+[
+"kylian",
+"En vrai de vrai, ils gagnent déjà quatre zéro."
+]
+],
+"insert": "two hands doing confused gestures over a football"
+},
+"47": {
+"titre": "La tombola",
+"decor": "vestiaire",
+"lignes": [
+[
+"said",
+"Grande tombola. Deux euros le ticket."
+],
+[
+"ilyes",
+"On gagne quoi ?"
+],
+[
+"said",
+"Un lot exceptionnel."
+],
+[
+"toni",
+"Ça se mange ?"
+],
+[
+"said",
+"Très bien."
+],
+[
+"toni",
+"Vingt tickets."
+],
+[
+"said",
+"Le gagnant est… Moussa."
+],
+[
+"moussa",
+"J'ai pas de ticket."
+],
+[
+"said",
+"Tu l'as acheté en dormant."
+],
+[
+"moussa",
+"J'ai gagné quoi ?"
+],
+[
+"said",
+"La facture de la tombola."
+]
+],
+"insert": "a jar full of folded raffle tickets and a long invoice"
+},
+"48": {
+"titre": "Le surnom",
+"decor": "vestiaire",
+"lignes": [
+[
+"rayan",
+"Appelez-moi La Panthère."
+],
+[
+"ilyes",
+"Pourquoi ?"
+],
+[
+"rayan",
+"Vitesse, discrétion."
+],
+[
+"kylian",
+"En vrai de vrai, moi c'est L'Aigle."
+],
+[
+"ibou",
+"Moi Le Courageux."
+],
+[
+"ilyes",
+"Personne va y croire."
+],
+[
+"toni",
+"Moi Toni."
+],
+[
+"coach",
+"C'est pas un surnom."
+],
+[
+"toni",
+"Si. Je m'appelle Antoine."
+],
+[
+"yemma",
+"La Panthère ! Ta mère dit que ton lait est prêt."
+],
+[
+"rayan",
+"La Panthère rentre."
+]
+],
+"insert": "a glass of warm milk with a cute straw on a bench"
+},
+"49": {
+"titre": "La chaussure",
+"decor": "terrain",
+"lignes": [
+[
+"ilyes",
+"J'ai perdu une chaussure."
+],
+[
+"coach",
+"Joue avec une."
+],
+[
+"ilyes",
+"Et l'autre pied ?"
+],
+[
+"nassim",
+"Je te prête ma claquette."
+],
+[
+"ilyes",
+"Une claquette ?"
+],
+[
+"nassim",
+"Au bled, c'est la chaussure de finale."
+],
+[
+"arbitre",
+"Interdit."
+],
+[
+"coach",
+"Règle numéro combien ?"
+],
+[
+"arbitre",
+"Celle du bon sens."
+],
+[
+"ilyes",
+"Tant pis, je tire."
+],
+[
+"rayan",
+"La claquette est rentrée. Pas le ballon."
+],
+[
+"arbitre",
+"Ça compte pas, mais chapeau."
+]
+],
+"insert": "a single plastic flip-flop stuck in a goal net"
+},
+"50": {
+"titre": "Le loyer du terrain",
+"decor": "terrain",
+"lignes": [
+[
+"said",
+"Ce terrain, maintenant, c'est moi qui gère."
+],
+[
+"coach",
+"Depuis quand ?"
+],
+[
+"said",
+"Depuis que j'ai un gilet orange."
+],
+[
+"ilyes",
+"C'est pas un titre."
+],
+[
+"said",
+"Une heure, vingt euros."
+],
+[
+"kylian",
+"En vrai de vrai, et l'herbe ?"
+],
+[
+"said",
+"L'herbe en supplément."
+],
+[
+"yemma",
+"Saïd. C'est mon gilet."
+],
+[
+"said",
+"Je le nettoyais."
+],
+[
+"yemma",
+"Sur ton dos ?"
+],
+[
+"coach",
+"Elle a repris le terrain. Gratuit."
+]
+],
+"insert": "a bright orange safety vest hanging on a fence with a price sign"
+},
+"51": {
+"titre": "La prédiction",
+"decor": "vestiaire",
+"lignes": [
+[
+"moussa",
+"J'ai rêvé du match."
+],
+[
+"coach",
+"Et ?"
+],
+[
+"moussa",
+"On gagne trois à zéro."
+],
+[
+"ilyes",
+"Ses rêves se réalisent ?"
+],
+[
+"moussa",
+"Toujours."
+],
+[
+"ibou",
+"Dans le rêve, je suis blessé ?"
+],
+[
+"moussa",
+"Non."
+],
+[
+"ibou",
+"Je viens pas alors, c'est pas réaliste."
+],
+[
+"arbitre",
+"Les autres sont pas venus. Forfait."
+],
+[
+"coach",
+"Trois à zéro !"
+],
+[
+"toni",
+"Il a rêvé du déjeuner aussi ?"
+]
+],
+"insert": "a dream cloud drawing with three zero written on a chalkboard"
+},
+"52": {
+"titre": "Les devoirs",
+"decor": "salon",
+"lignes": [
+[
+"yemma",
+"Pas de foot sans les devoirs."
+],
+[
+"ilyes",
+"C'est des maths."
+],
+[
+"yemma",
+"Demande à tes amis."
+],
+[
+"kylian",
+"En vrai de vrai, sept fois huit, c'est beaucoup."
+],
+[
+"toni",
+"Sept pizzas à huit parts, cinquante-six."
+],
+[
+"ilyes",
+"Toni, t'es un génie !"
+],
+[
+"toni",
+"Divise par moi."
+],
+[
+"coach",
+"C'est ?"
+],
+[
+"toni",
+"Zéro pour vous."
+],
+[
+"yemma",
+"Toni, tu reviens demain à dix-huit heures."
+],
+[
+"toni",
+"Pour les maths ?"
+],
+[
+"yemma",
+"Pour le gratin. Et les maths."
+]
+],
+"insert": "a homework notebook surrounded by pizza boxes"
+},
+"53": {
+"titre": "Le klaxon",
+"decor": "bus",
+"lignes": [
+[
+"said",
+"Mon klaxon est neuf."
+],
+[
+"ilyes",
+"Il fait quoi ?"
+],
+[
+"said",
+"La chèvre."
+],
+[
+"ibou",
+"J'ai eu peur."
+],
+[
+"coach",
+"Saïd, pas devant le stade."
+],
+[
+"said",
+"Silence, c'est cinq euros."
+],
+[
+"coach",
+"Et le bruit ?"
+],
+[
+"said",
+"Offert."
+],
+[
+"nassim",
+"Au bled, la chèvre répondrait."
+],
+[
+"yemma",
+"Saïd !"
+],
+[
+"said",
+"Ce n'est pas moi, c'est la chèvre."
+]
+],
+"insert": "an old bicycle horn taped to a minibus steering wheel"
+},
+"54": {
+"titre": "L'échauffement de Kylian",
+"decor": "terrain",
+"lignes": [
+[
+"kylian",
+"En vrai de vrai, mon échauffement est spécial."
+],
+[
+"coach",
+"Montre."
+],
+[
+"kylian",
+"D'abord, les cheveux."
+],
+[
+"ilyes",
+"Et les jambes ?"
+],
+[
+"kylian",
+"Les jambes suivent les cheveux."
+],
+[
+"coach",
+"Ça dure combien ?"
+],
+[
+"kylian",
+"Quarante-cinq minutes."
+],
+[
+"arbitre",
+"C'est la mi-temps."
+],
+[
+"kylian",
+"Parfait, je suis prêt."
+],
+[
+"coach",
+"Il pleut."
+],
+[
+"kylian",
+"Je recommence."
+]
+],
+"insert": "a comb and a hair gel pot on the penalty spot"
+},
+"55": {
+"titre": "La cagnotte",
+"decor": "vestiaire",
+"lignes": [
+[
+"coach",
+"La cagnotte du voyage : trois euros."
+],
+[
+"ilyes",
+"On va où avec trois euros ?"
+],
+[
+"said",
+"Au bout de la rue."
+],
+[
+"nassim",
+"Au bled, avec ça, on fait un mariage."
+],
+[
+"coach",
+"Il y avait cent euros hier."
+],
+[
+"toni",
+"Pas moi."
+],
+[
+"coach",
+"T'as une moustache de sauce."
+],
+[
+"toni",
+"Une partie de moi."
+],
+[
+"coach",
+"Tu rembourses comment ?"
+],
+[
+"toni",
+"En nature. Je surveille le goûter."
+],
+[
+"coach",
+"Jamais."
+]
+],
+"insert": "an open cash box with three coins and a sauce fingerprint"
+},
+"56": {
+"titre": "Le voisin du dessous",
+"decor": "salon",
+"lignes": [
+[
+"vieux",
+"Vous jouez au foot dans le salon ?"
+],
+[
+"ilyes",
+"Jamais."
+],
+[
+"vieux",
+"Mon plafond dit le contraire."
+],
+[
+"kylian",
+"En vrai de vrai, c'est la musique."
+],
+[
+"vieux",
+"Quelle musique ?"
+],
+[
+"ibou",
+"La musique du ballon."
+],
+[
+"yemma",
+"Qui a cassé ma lampe ?"
+],
+[
+"ilyes",
+"Lui."
+],
+[
+"kylian",
+"Lui."
+],
+[
+"vieux",
+"Moi ? Je viens d'arriver !"
+],
+[
+"yemma",
+"Vous étiez là. Asseyez-vous."
+]
+],
+"insert": "a broken table lamp with a football inside the lampshade"
+},
+"57": {
+"titre": "La voix off",
+"decor": "terrain",
+"lignes": [
+[
+"rayan",
+"Ilyes reçoit le ballon, quelle élégance !"
+],
+[
+"ilyes",
+"Arrête de commenter."
+],
+[
+"rayan",
+"Il est agacé, le public retient son souffle."
+],
+[
+"ilyes",
+"Y a pas de public."
+],
+[
+"vieux",
+"Si."
+],
+[
+"rayan",
+"Le public est là, il a quatre-vingts ans."
+],
+[
+"ilyes",
+"Je tire."
+],
+[
+"rayan",
+"Il tire… chez le voisin."
+],
+[
+"vieux",
+"Quarante et un."
+],
+[
+"rayan",
+"Incroyable, un record !"
+],
+[
+"ilyes",
+"Commente ça : au revoir."
+]
+],
+"insert": "a plastic bottle used as a fake microphone"
+},
+"58": {
+"titre": "Le médecin",
+"decor": "vestiaire",
+"lignes": [
+[
+"coach",
+"Visite médicale."
+],
+[
+"ibou",
+"J'ai tout."
+],
+[
+"said",
+"Docteur Saïd, à votre service."
+],
+[
+"ilyes",
+"T'es boucher."
+],
+[
+"said",
+"L'anatomie, je connais."
+],
+[
+"toni",
+"J'ai mal au ventre."
+],
+[
+"said",
+"Trop vide ou trop plein ?"
+],
+[
+"toni",
+"Les deux, par étages."
+],
+[
+"said",
+"Prescription : une merguez. Six euros."
+],
+[
+"yemma",
+"Saïd, retire cette blouse."
+],
+[
+"said",
+"C'est mon tablier."
+]
+],
+"insert": "a butcher apron and a toy stethoscope on a bench"
+},
+"59": {
+"titre": "Le message vocal",
+"decor": "rue",
+"lignes": [
+[
+"kylian",
+"J'ai envoyé un vocal au coach."
+],
+[
+"ilyes",
+"Disant quoi ?"
+],
+[
+"kylian",
+"En vrai de vrai, qu'il est nul."
+],
+[
+"ilyes",
+"Efface !"
+],
+[
+"kylian",
+"Il a écouté."
+],
+[
+"ibou",
+"Fuis le pays."
+],
+[
+"coach",
+"Kylian."
+],
+[
+"kylian",
+"C'était mon frère."
+],
+[
+"coach",
+"Il commence par « en vrai de vrai »."
+],
+[
+"kylian",
+"Il m'imite très bien."
+],
+[
+"coach",
+"Alors il fera tes vingt tours."
+]
+],
+"insert": "a cracked phone screen showing a long voice message bubble"
+},
+"60": {
+"titre": "La mascotte",
+"decor": "terrain",
+"lignes": [
+[
+"coach",
+"Il nous faut une mascotte."
+],
+[
+"rayan",
+"Un lion !"
+],
+[
+"said",
+"J'ai un costume de poulet."
+],
+[
+"ilyes",
+"Personne va mettre ça."
+],
+[
+"toni",
+"C'est chaud dedans ?"
+],
+[
+"said",
+"Comme un four."
+],
+[
+"toni",
+"Ça me rappelle des choses."
+],
+[
+"arbitre",
+"Le poulet ne peut pas jouer."
+],
+[
+"coach",
+"C'est la mascotte."
+],
+[
+"arbitre",
+"La mascotte vient de tacler."
+],
+[
+"toni",
+"On m'a traité de nuggets."
+]
+],
+"insert": "a yellow chicken costume head on the grass"
+},
+"61": {
+"titre": "Les lunettes",
+"decor": "terrain",
+"lignes": [
+[
+"arbitre",
+"Penalty ! Non. Corner ! Non."
+],
+[
+"coach",
+"Monsieur l'arbitre, vos lunettes ?"
+],
+[
+"arbitre",
+"Cassées."
+],
+[
+"ilyes",
+"Vous sifflez comment ?"
+],
+[
+"arbitre",
+"Au son."
+],
+[
+"kylian",
+"En vrai de vrai, but pour nous."
+],
+[
+"arbitre",
+"J'ai rien entendu."
+],
+[
+"rayan",
+"BUUUT !"
+],
+[
+"arbitre",
+"Accordé."
+],
+[
+"ibou",
+"Aïe, on m'a touché."
+],
+[
+"arbitre",
+"Rouge pour le banc."
+],
+[
+"coach",
+"On a gagné quoi ? Il a sifflé contre un arbre."
+]
+],
+"insert": "broken referee glasses taped together"
+},
+"62": {
+"titre": "L'épicier",
+"decor": "rue",
+"lignes": [
+[
+"coach",
+"Sponsor possible : l'épicier. Soyez polis."
+],
+[
+"kylian",
+"En vrai de vrai, je gère."
+],
+[
+"coach",
+"Surtout pas toi."
+],
+[
+"ilyes",
+"Monsieur, on peut avoir un sponsor ?"
+],
+[
+"said",
+"Bien sûr. Je suis le nouvel épicier."
+],
+[
+"ilyes",
+"Depuis quand ?"
+],
+[
+"said",
+"Ce matin. Je garde le magasin."
+],
+[
+"coach",
+"On peut avoir de l'eau ?"
+],
+[
+"said",
+"Trois euros."
+],
+[
+"yemma",
+"Saïd, rends les clés à l'épicier."
+],
+[
+"said",
+"Il voulait juste prier tranquille."
+],
+[
+"yemma",
+"Cinq minutes. Pas trois euros."
+]
+],
+"insert": "a small grocery counter with water bottles with huge price tags"
+},
+"63": {
+"titre": "Le temps additionnel",
+"decor": "terrain",
+"lignes": [
+[
+"arbitre",
+"Cinq minutes de plus."
+],
+[
+"ilyes",
+"On mène un à zéro."
+],
+[
+"coach",
+"Gagnez du temps !"
+],
+[
+"ibou",
+"Aïe, ma vie."
+],
+[
+"nassim",
+"Je refais mon lacet."
+],
+[
+"moussa",
+"Je m'allonge sur le ballon."
+],
+[
+"arbitre",
+"Vingt minutes de plus."
+],
+[
+"coach",
+"Arrêtez de gagner du temps !"
+],
+[
+"arbitre",
+"Il fait nuit, on finit demain."
+],
+[
+"toni",
+"J'ai commandé à manger ici."
+],
+[
+"arbitre",
+"Alors encore cinq minutes."
+]
+],
+"insert": "a stopwatch showing a very long time under a street lamp"
+},
+"64": {
+"titre": "Le cousin du bled",
+"decor": "rue",
+"lignes": [
+[
+"nassim",
+"Mon cousin arrive. Ancien professionnel."
+],
+[
+"coach",
+"De quel club ?"
+],
+[
+"nassim",
+"Un grand."
+],
+[
+"ilyes",
+"Lequel ?"
+],
+[
+"nassim",
+"Très grand. Avec des murs."
+],
+[
+"coach",
+"Il joue à quel poste ?"
+],
+[
+"nassim",
+"Tous."
+],
+[
+"kylian",
+"En vrai de vrai, il a des tongs."
+],
+[
+"nassim",
+"C'est sa tenue de repos."
+],
+[
+"coach",
+"Il a marqué contre qui ?"
+],
+[
+"nassim",
+"Une porte de garage."
+],
+[
+"coach",
+"On le prend quand même."
+]
+],
+"insert": "an old suitcase with football boots and flip-flops"
+},
+"65": {
+"titre": "La clé du vestiaire",
+"decor": "vestiaire",
+"lignes": [
+[
+"coach",
+"La clé. Qui a la clé ?"
+],
+[
+"ilyes",
+"Toni."
+],
+[
+"toni",
+"Je l'ai mise en sécurité."
+],
+[
+"coach",
+"Où ?"
+],
+[
+"toni",
+"Dans le sandwich."
+],
+[
+"coach",
+"Et le sandwich ?"
+],
+[
+"toni",
+"En sécurité aussi."
+],
+[
+"ibou",
+"On est enfermés pour toujours."
+],
+[
+"moussa",
+"Bonne nuit."
+],
+[
+"yemma",
+"Ouvrez ! J'apporte le dîner."
+],
+[
+"toni",
+"Poussez-vous, je casse la porte."
+]
+],
+"insert": "an old key half visible inside a sandwich"
+},
+"66": {
+"titre": "Les abonnés",
+"decor": "rue",
+"lignes": [
+[
+"rayan",
+"J'ai mille abonnés !"
+],
+[
+"ilyes",
+"Comment ?"
+],
+[
+"rayan",
+"J'ai filmé Yemma qui te gronde."
+],
+[
+"ilyes",
+"Quoi ?!"
+],
+[
+"rayan",
+"Ils veulent la suite."
+],
+[
+"yemma",
+"Quelle suite ?"
+],
+[
+"rayan",
+"Bonjour, madame."
+],
+[
+"yemma",
+"Tu filmes mon bon profil ?"
+],
+[
+"rayan",
+"Bien sûr."
+],
+[
+"yemma",
+"Alors reprends depuis le début. Ilyes, baisse la tête."
+],
+[
+"ilyes",
+"Yemma !"
+]
+],
+"insert": "a phone on a tripod with many heart icons floating"
+},
+"67": {
+"titre": "La contre-attaque",
+"decor": "terrain",
+"lignes": [
+[
+"coach",
+"Tactique : la tortue."
+],
+[
+"ibou",
+"J'adore."
+],
+[
+"coach",
+"On avance lentement, groupés."
+],
+[
+"moussa",
+"Trop rapide."
+],
+[
+"ilyes",
+"Et pour marquer ?"
+],
+[
+"coach",
+"On attend qu'ils se fatiguent."
+],
+[
+"rayan",
+"Ils mangent des glaces."
+],
+[
+"toni",
+"Changement de tactique, je vais chez eux."
+],
+[
+"coach",
+"Toni, traître !"
+],
+[
+"arbitre",
+"But contre son camp."
+],
+[
+"toni",
+"Il était à la vanille."
+]
+],
+"insert": "an ice cream cone lying next to the ball"
+},
+"68": {
+"titre": "Le carton",
+"decor": "terrain",
+"lignes": [
+[
+"arbitre",
+"Carton jaune."
+],
+[
+"ilyes",
+"Pourquoi ?"
+],
+[
+"arbitre",
+"Tu as soupiré."
+],
+[
+"ilyes",
+"J'ai le droit de respirer."
+],
+[
+"arbitre",
+"Carton jaune."
+],
+[
+"kylian",
+"En vrai de vrai, c'est abusé."
+],
+[
+"arbitre",
+"Toi, rouge."
+],
+[
+"yemma",
+"Monsieur, mon fils n'a rien fait."
+],
+[
+"arbitre",
+"Madame, carton."
+],
+[
+"yemma",
+"Répète."
+],
+[
+"arbitre",
+"C'est un marque-page, madame."
+]
+],
+"insert": "a yellow card being used as a bookmark"
+},
+"69": {
+"titre": "Le trophée",
+"decor": "salon",
+"lignes": [
+[
+"coach",
+"Notre premier trophée !"
+],
+[
+"ilyes",
+"On a gagné quoi ?"
+],
+[
+"coach",
+"Le prix du fair-play."
+],
+[
+"kylian",
+"En vrai de vrai, c'est le prix des perdants."
+],
+[
+"yemma",
+"Posez ça là."
+],
+[
+"coach",
+"Sur la télé ?"
+],
+[
+"yemma",
+"Non, dans la cuisine."
+],
+[
+"toni",
+"C'est un saladier maintenant ?"
+],
+[
+"yemma",
+"Il est très pratique."
+],
+[
+"coach",
+"C'est notre histoire."
+],
+[
+"yemma",
+"C'est ta soupe. Mange."
+]
+],
+"insert": "a shiny trophy cup filled with salad"
+},
+"70": {
+"titre": "La neige",
+"decor": "rue",
+"lignes": [
+[
+"ilyes",
+"Il neige ! Match annulé."
+],
+[
+"coach",
+"Ballon orange. On joue."
+],
+[
+"ibou",
+"Je sens plus mes excuses."
+],
+[
+"nassim",
+"Au bled, la neige, on la voit à la télé."
+],
+[
+"toni",
+"Ça se mange ?"
+],
+[
+"coach",
+"Non."
+],
+[
+"kylian",
+"En vrai de vrai, je glisse avec style."
+],
+[
+"yemma",
+"Ilyes, trois pulls."
+],
+[
+"ilyes",
+"Je roule, Yemma."
+],
+[
+"arbitre",
+"But ! Le ballon c'était Ilyes."
+],
+[
+"coach",
+"Garde les pulls toute la saison."
+]
+],
+"insert": "a very round snowman wearing three sweaters on a street"
+},
+"71": {
+"titre": "Le mot d'excuse",
+"decor": "vestiaire",
+"lignes": [
+[
+"ibou",
+"J'ai un mot de ma mère."
+],
+[
+"coach",
+"« Mon fils ne peut pas courir. Signé, Maman. »"
+],
+[
+"coach",
+"Elle écrit comme toi."
+],
+[
+"ibou",
+"On est très proches."
+],
+[
+"coach",
+"Et le cœur sur le i ?"
+],
+[
+"ibou",
+"Elle m'aime beaucoup."
+],
+[
+"yemma",
+"Sa mère est ma voisine. Je l'appelle ?"
+],
+[
+"ibou",
+"Coach, je veux courir."
+],
+[
+"coach",
+"Vingt tours."
+],
+[
+"ibou",
+"Appelez-la plutôt."
+]
+],
+"insert": "a handwritten note with a heart over a letter on a bench"
+},
+"72": {
+"titre": "Le GPS",
+"decor": "bus",
+"lignes": [
+[
+"said",
+"J'ai un GPS maintenant."
+],
+[
+"ilyes",
+"Il est où ?"
+],
+[
+"said",
+"Ma tante, au téléphone."
+],
+[
+"coach",
+"Elle connaît la route ?"
+],
+[
+"said",
+"Elle connaît le bled."
+],
+[
+"nassim",
+"Tourne à l'olivier."
+],
+[
+"coach",
+"Il y a pas d'olivier."
+],
+[
+"said",
+"Alors on est perdus."
+],
+[
+"moussa",
+"Rond-point de la pharmacie. À droite."
+],
+[
+"said",
+"Moussa, t'es embauché."
+],
+[
+"moussa",
+"Deux euros."
+]
+],
+"insert": "a phone held with rubber bands on a minibus dashboard"
+},
+"73": {
+"titre": "La danse du but",
+"decor": "terrain",
+"lignes": [
+[
+"kylian",
+"J'ai créé une célébration."
+],
+[
+"ilyes",
+"Fais voir après le but."
+],
+[
+"kylian",
+"Non, c'est long."
+],
+[
+"coach",
+"Combien ?"
+],
+[
+"kylian",
+"En vrai de vrai, trois minutes."
+],
+[
+"rayan",
+"Kylian a marqué !"
+],
+[
+"arbitre",
+"Reprenez le jeu."
+],
+[
+"kylian",
+"J'ai pas fini !"
+],
+[
+"rayan",
+"Les autres en ont mis deux pendant ce temps."
+],
+[
+"coach",
+"Célèbre ça aussi."
+],
+[
+"kylian",
+"Version courte disponible."
+]
+],
+"insert": "footprints forming a crazy dance pattern on the pitch"
+},
+"74": {
+"titre": "Le goûter",
+"decor": "vestiaire",
+"lignes": [
+[
+"coach",
+"Douze joueurs, douze gâteaux."
+],
+[
+"ilyes",
+"Il en reste un."
+],
+[
+"toni",
+"Partageons."
+],
+[
+"ilyes",
+"T'en as mangé onze."
+],
+[
+"toni",
+"J'ai partagé avec moi."
+],
+[
+"yemma",
+"Toni, approche."
+],
+[
+"toni",
+"Oui, madame."
+],
+[
+"yemma",
+"J'avais mis du piment dans un."
+],
+[
+"toni",
+"Lequel ?"
+],
+[
+"yemma",
+"Le onzième."
+],
+[
+"toni",
+"De l'eau !"
+],
+[
+"said",
+"Trois euros."
+]
+],
+"insert": "a single cupcake with a small red chili on top"
+},
+"75": {
+"titre": "La banderole",
+"decor": "rue",
+"lignes": [
+[
+"rayan",
+"Banderole pour le match !"
+],
+[
+"ilyes",
+"« Allez les Bras Cassés »."
+],
+[
+"coach",
+"Pourquoi « cassés » ?"
+],
+[
+"rayan",
+"C'est le nom."
+],
+[
+"kylian",
+"En vrai de vrai, mon visage est plus grand que le texte."
+],
+[
+"rayan",
+"Tu as payé."
+],
+[
+"coach",
+"Et les autres ?"
+],
+[
+"rayan",
+"En bas, en petit."
+],
+[
+"toni",
+"Moi je suis sur le pli."
+],
+[
+"yemma",
+"C'est mon drap à fleurs ça ?"
+],
+[
+"rayan",
+"C'était."
+]
+],
+"insert": "a floral bedsheet painted as a football banner"
+},
+"76": {
+"titre": "Le tirage au sort",
+"decor": "vestiaire",
+"lignes": [
+[
+"coach",
+"On tombe contre le premier du championnat."
+],
+[
+"ibou",
+"J'ai un mariage."
+],
+[
+"ilyes",
+"Quel mariage ?"
+],
+[
+"ibou",
+"Le premier qui se présente."
+],
+[
+"nassim",
+"Au bled, on abandonne avec dignité."
+],
+[
+"coach",
+"On va jouer."
+],
+[
+"moussa",
+"On peut perdre assis ?"
+],
+[
+"coach",
+"On va au moins toucher le ballon."
+],
+[
+"toni",
+"Moi je peux le garder."
+],
+[
+"arbitre",
+"Ils déclarent forfait. Ils ont la grippe."
+],
+[
+"coach",
+"On est imbattables !"
+]
+],
+"insert": "a paper bracket with a big crossed out team"
+},
+"77": {
+"titre": "Le lavage",
+"decor": "salon",
+"lignes": [
+[
+"coach",
+"Qui lave les maillots cette semaine ?"
+],
+[
+"ilyes",
+"Pas moi, j'ai les mains fragiles."
+],
+[
+"yemma",
+"Donnez."
+],
+[
+"coach",
+"Merci madame."
+],
+[
+"yemma",
+"J'ai tout lavé avec mon foulard rouge."
+],
+[
+"ilyes",
+"Et ?"
+],
+[
+"kylian",
+"En vrai de vrai, je refuse le rose."
+],
+[
+"arbitre",
+"Jolie équipe."
+],
+[
+"toni",
+"Ça me va au teint."
+],
+[
+"coach",
+"On joue en rose."
+],
+[
+"rayan",
+"Mille vues en une minute."
+]
+],
+"insert": "a pile of football jerseys that turned pink"
+},
+"78": {
+"titre": "La fiche",
+"decor": "terrain",
+"lignes": [
+[
+"coach",
+"Voilà vos postes, sur la fiche."
+],
+[
+"ilyes",
+"Je suis « attaquant »."
+],
+[
+"ibou",
+"Je suis « loin »."
+],
+[
+"moussa",
+"Je suis « poteau »."
+],
+[
+"toni",
+"Je suis « ravitaillement »."
+],
+[
+"kylian",
+"En vrai de vrai, y a pas mon nom."
+],
+[
+"coach",
+"Tourne la page."
+],
+[
+"kylian",
+"« Ramasseur de ballons »."
+],
+[
+"coach",
+"Promotion possible."
+],
+[
+"kylian",
+"À quoi ?"
+],
+[
+"coach",
+"Ramasseur chef."
+]
+],
+"insert": "a hand drawn tactics sheet with stick figures"
+},
+"79": {
+"titre": "Le bruit",
+"decor": "rue",
+"lignes": [
+[
+"ibou",
+"Il y a un bruit dans la cave."
+],
+[
+"kylian",
+"En vrai de vrai, j'ai pas peur."
+],
+[
+"ilyes",
+"Descends."
+],
+[
+"kylian",
+"Après toi."
+],
+[
+"rayan",
+"Je filme, avancez."
+],
+[
+"toni",
+"Ça sent bon."
+],
+[
+"ibou",
+"Un monstre qui cuisine ?"
+],
+[
+"said",
+"Fermez la porte !"
+],
+[
+"ilyes",
+"Tonton, tu fais quoi ?"
+],
+[
+"said",
+"Restaurant clandestin de crêpes."
+],
+[
+"yemma",
+"Avec mes œufs."
+]
+],
+"insert": "a dim cellar doorway with a frying pan on a small stove"
+},
+"80": {
+"titre": "Le minimum syndical",
+"decor": "terrain",
+"lignes": [
+[
+"moussa",
+"Coach, je veux jouer assis."
+],
+[
+"coach",
+"Impossible."
+],
+[
+"moussa",
+"Le gardien reste sur place."
+],
+[
+"coach",
+"Il plonge."
+],
+[
+"moussa",
+"Il se couche, donc."
+],
+[
+"coach",
+"Il arrête des ballons."
+],
+[
+"moussa",
+"S'ils viennent à moi."
+],
+[
+"coach",
+"Essaie."
+],
+[
+"rayan",
+"Trois arrêts sans bouger !"
+],
+[
+"coach",
+"Comment ?"
+],
+[
+"moussa",
+"Ils visent mal. Comme nous."
+]
+],
+"insert": "a folding chair inside a football goal"
+},
+"81": {
+"titre": "La dédicace",
+"decor": "rue",
+"lignes": [
+[
+"rayan",
+"Un enfant veut un autographe !"
+],
+[
+"kylian",
+"En vrai de vrai, ça devait arriver."
+],
+[
+"ilyes",
+"Il veut qui ?"
+],
+[
+"rayan",
+"Le plus grand joueur."
+],
+[
+"kylian",
+"Donne le stylo."
+],
+[
+"rayan",
+"Il montre Toni."
+],
+[
+"toni",
+"En largeur, oui."
+],
+[
+"coach",
+"Pourquoi lui ?"
+],
+[
+"vieux",
+"Il lui a donné une frite."
+],
+[
+"kylian",
+"J'ai pas de frite."
+],
+[
+"vieux",
+"Alors tu n'es personne."
+]
+],
+"insert": "a child drawing of a chubby football player holding fries"
+},
+"82": {
+"titre": "L'invité",
+"decor": "salon",
+"lignes": [
+[
+"yemma",
+"Ce soir, on a des invités. Personne ne touche."
+],
+[
+"toni",
+"À rien ?"
+],
+[
+"yemma",
+"À rien."
+],
+[
+"toni",
+"Je peux regarder ?"
+],
+[
+"yemma",
+"De loin."
+],
+[
+"ilyes",
+"C'est qui l'invité ?"
+],
+[
+"yemma",
+"La mère de Kylian."
+],
+[
+"kylian",
+"Je suis malade."
+],
+[
+"yemma",
+"Elle dit que tu as eu quatre en maths."
+],
+[
+"kylian",
+"Je suis très malade."
+],
+[
+"toni",
+"Donc sa part est libre."
+]
+],
+"insert": "a beautiful table of pastries with a do not touch paper sign"
+},
+"83": {
+"titre": "Le ballon neuf",
+"decor": "terrain",
+"lignes": [
+[
+"coach",
+"Ballon neuf. Quatre-vingts euros. Doucement."
+],
+[
+"ilyes",
+"On peut taper ?"
+],
+[
+"coach",
+"Doucement."
+],
+[
+"rayan",
+"Je peux le filmer ?"
+],
+[
+"coach",
+"De loin."
+],
+[
+"kylian",
+"Une frappe, en vrai de vrai."
+],
+[
+"coach",
+"Non !"
+],
+[
+"moussa",
+"Le camion l'a eu."
+],
+[
+"coach",
+"Il a vécu combien ?"
+],
+[
+"rayan",
+"Neuf secondes."
+],
+[
+"said",
+"J'ai un ballon d'occasion. Quatre-vingt-un euros."
+]
+],
+"insert": "a completely flat brand new football with tire marks"
+},
+"84": {
+"titre": "La menuiserie",
+"decor": "terrain",
+"lignes": [
+[
+"coach",
+"Le poteau est cassé."
+],
+[
+"said",
+"Je répare."
+],
+[
+"ilyes",
+"Avec du scotch ?"
+],
+[
+"said",
+"Du bon."
+],
+[
+"arbitre",
+"Ça tient ?"
+],
+[
+"said",
+"Garanti."
+],
+[
+"ibou",
+"Jusqu'à quand ?"
+],
+[
+"said",
+"Jusqu'au premier ballon."
+],
+[
+"ilyes",
+"Je tire."
+],
+[
+"arbitre",
+"But. Le poteau aussi est rentré."
+],
+[
+"said",
+"La garantie s'arrête aux buts."
+]
+],
+"insert": "a fallen goal post wrapped in brown tape"
+},
+"85": {
+"titre": "Le selfie",
+"decor": "terrain",
+"lignes": [
+[
+"kylian",
+"Un selfie avant le match."
+],
+[
+"ilyes",
+"On est attendus."
+],
+[
+"kylian",
+"En vrai de vrai, la lumière est là."
+],
+[
+"coach",
+"Kylian !"
+],
+[
+"kylian",
+"Encore une."
+],
+[
+"arbitre",
+"Coup d'envoi."
+],
+[
+"kylian",
+"Le ballon dans le cadre, parfait."
+],
+[
+"rayan",
+"Il a marqué en posant."
+],
+[
+"kylian",
+"Vous avez vu ?"
+],
+[
+"coach",
+"Refais-le."
+],
+[
+"kylian",
+"J'ai plus de batterie, donc plus de talent."
+]
+],
+"insert": "a smartphone with a low battery icon on the grass"
+},
+"86": {
+"titre": "La grève",
+"decor": "vestiaire",
+"lignes": [
+[
+"ilyes",
+"On fait grève."
+],
+[
+"coach",
+"De quoi ?"
+],
+[
+"ilyes",
+"De tours de terrain."
+],
+[
+"coach",
+"Vos revendications ?"
+],
+[
+"toni",
+"Un goûter."
+],
+[
+"ibou",
+"Zéro effort."
+],
+[
+"moussa",
+"Des lits."
+],
+[
+"yemma",
+"C'est quoi ces pancartes ?"
+],
+[
+"ilyes",
+"On est en grève, Yemma."
+],
+[
+"yemma",
+"Moi aussi. De repas."
+],
+[
+"toni",
+"Grève terminée ! Coach, combien de tours ?"
+]
+],
+"insert": "cardboard protest signs leaning on lockers"
+},
+"87": {
+"titre": "Le correspondant",
+"decor": "rue",
+"lignes": [
+[
+"arbitre",
+"J'ai une lettre du district."
+],
+[
+"coach",
+"On est champions ?"
+],
+[
+"arbitre",
+"Vous devez une amende."
+],
+[
+"coach",
+"Pour quoi ?"
+],
+[
+"arbitre",
+"Un chien sur le terrain."
+],
+[
+"ilyes",
+"C'était pas le nôtre."
+],
+[
+"arbitre",
+"Un poulet géant."
+],
+[
+"toni",
+"C'était moi."
+],
+[
+"arbitre",
+"Et une claquette dans les filets."
+],
+[
+"nassim",
+"Patrimoine familial."
+],
+[
+"said",
+"Je paie l'amende. Intérêts dix pour cent par heure."
+]
+],
+"insert": "a very long official letter unrolled on the pavement"
+},
+"88": {
+"titre": "Le sommeil de Moussa",
+"decor": "bus",
+"lignes": [
+[
+"coach",
+"Moussa dort depuis trois arrêts."
+],
+[
+"kylian",
+"On lui dessine une moustache."
+],
+[
+"moussa",
+"Gauche à la mairie."
+],
+[
+"ilyes",
+"Il parle !"
+],
+[
+"ibou",
+"Moussa, je vais mourir quand ?"
+],
+[
+"moussa",
+"Jeudi, au deuxième tour."
+],
+[
+"ibou",
+"De quoi ?"
+],
+[
+"moussa",
+"De fatigue."
+],
+[
+"coach",
+"Il y a entraînement jeudi."
+],
+[
+"ibou",
+"Je viendrai vendredi."
+],
+[
+"moussa",
+"Vendredi aussi."
+]
+],
+"insert": "a sleeping mask with painted open eyes on a bus seat"
+},
+"89": {
+"titre": "La recette",
+"decor": "salon",
+"lignes": [
+[
+"coach",
+"Madame, votre secret pour l'énergie ?"
+],
+[
+"yemma",
+"La soupe."
+],
+[
+"coach",
+"Il y a quoi dedans ?"
+],
+[
+"yemma",
+"Secret de famille."
+],
+[
+"said",
+"Je l'achète dix euros."
+],
+[
+"yemma",
+"Non."
+],
+[
+"said",
+"Vingt."
+],
+[
+"yemma",
+"Cinq cents."
+],
+[
+"said",
+"Vous êtes dure en affaires."
+],
+[
+"ilyes",
+"Yemma, c'est une soupe en sachet."
+],
+[
+"yemma",
+"Toi, tu n'as plus de famille."
+]
+],
+"insert": "a soup packet hidden behind a big cooking pot"
+},
+"90": {
+"titre": "Le penalty décisif",
+"decor": "terrain",
+"lignes": [
+[
+"arbitre",
+"Dernier penalty. Qui tire ?"
+],
+[
+"ilyes",
+"Moi."
+],
+[
+"coach",
+"T'as peur ?"
+],
+[
+"ilyes",
+"Non."
+],
+[
+"yemma",
+"Si tu rates, c'est pas grave."
+],
+[
+"ilyes",
+"Merci Yemma."
+],
+[
+"yemma",
+"Tu feras juste la vaisselle."
+],
+[
+"rayan",
+"Il tremble."
+],
+[
+"ilyes",
+"Je tire… But !"
+],
+[
+"yemma",
+"Bravo. Tu fais quand même la vaisselle."
+],
+[
+"coach",
+"Meilleure motivation du monde."
+]
+],
+"insert": "yellow dish gloves lying on the penalty spot"
+},
+"91": {
+"titre": "La rentrée",
+"decor": "rue",
+"lignes": [
+[
+"coach",
+"Nouveau joueur. Il a dix ans d'expérience."
+],
+[
+"ilyes",
+"Il a douze ans."
+],
+[
+"coach",
+"Il a commencé tôt."
+],
+[
+"rayan",
+"Il me double !"
+],
+[
+"kylian",
+"En vrai de vrai, c'est qu'un petit."
+],
+[
+"ibou",
+"Il m'a mis un petit pont."
+],
+[
+"toni",
+"Il m'a pris mon gâteau."
+],
+[
+"coach",
+"Tu t'appelles comment ?"
+],
+[
+"vieux",
+"C'est mon petit-fils."
+],
+[
+"coach",
+"Il joue chez nous ?"
+],
+[
+"vieux",
+"Il cherchait des adversaires faciles."
+]
+],
+"insert": "a tiny pair of football boots next to very big ones"
+},
+"92": {
+"titre": "La panne",
+"decor": "bus",
+"lignes": [
+[
+"said",
+"Panne. Tout le monde pousse."
+],
+[
+"ilyes",
+"Le stade est à deux cents mètres."
+],
+[
+"said",
+"Poussez quand même."
+],
+[
+"ibou",
+"J'ai un dos."
+],
+[
+"toni",
+"Je pousse si ça sent le grill."
+],
+[
+"said",
+"Il y a une merguez au bout."
+],
+[
+"rayan",
+"Il pousse tout seul !"
+],
+[
+"coach",
+"On est passés devant le stade."
+],
+[
+"toni",
+"Elle est où la merguez ?"
+],
+[
+"said",
+"Chez moi."
+],
+[
+"coach",
+"Donc on va chez toi."
+]
+],
+"insert": "a single sausage hanging from a fishing rod in front of a minibus"
+},
+"93": {
+"titre": "L'insomnie",
+"decor": "vestiaire",
+"lignes": [
+[
+"moussa",
+"J'ai pas dormi."
+],
+[
+"coach",
+"Toi ?"
+],
+[
+"moussa",
+"Que dix heures."
+],
+[
+"ilyes",
+"C'est grave."
+],
+[
+"moussa",
+"Je vais courir, je suis perdu."
+],
+[
+"rayan",
+"Il dribble tout le monde !"
+],
+[
+"kylian",
+"En vrai de vrai, on est remplaçables."
+],
+[
+"coach",
+"Qu'on lui coupe la sieste tous les jours."
+],
+[
+"arbitre",
+"Triplé."
+],
+[
+"moussa",
+"Je me sens mal. Je suis réveillé."
+],
+[
+"yemma",
+"Tiens, une tisane."
+],
+[
+"coach",
+"Non, pas la tisane !"
+]
+],
+"insert": "a steaming cup of herbal tea with a football beside it"
+},
+"94": {
+"titre": "Les chaussettes",
+"decor": "vestiaire",
+"lignes": [
+[
+"ilyes",
+"Qui a pris mes chaussettes ?"
+],
+[
+"ibou",
+"Elles sont comment ?"
+],
+[
+"ilyes",
+"Propres."
+],
+[
+"kylian",
+"En vrai de vrai, ça réduit les suspects."
+],
+[
+"toni",
+"J'en ai une."
+],
+[
+"ilyes",
+"Pourquoi ?"
+],
+[
+"toni",
+"Filtre à café."
+],
+[
+"nassim",
+"Au bled, on fait pareil."
+],
+[
+"coach",
+"Et l'autre ?"
+],
+[
+"said",
+"En vente. Trois euros."
+],
+[
+"ilyes",
+"Tonton, c'est la mienne !"
+]
+],
+"insert": "one clean white sock with a price tag"
+},
+"95": {
+"titre": "Le porte-parole",
+"decor": "rue",
+"lignes": [
+[
+"rayan",
+"Interview de l'équipe. Coach ?"
+],
+[
+"coach",
+"Pas de commentaire."
+],
+[
+"rayan",
+"Toni ?"
+],
+[
+"toni",
+"Sauce blanche."
+],
+[
+"rayan",
+"Kylian ?"
+],
+[
+"kylian",
+"En vrai de vrai, sans moi y a rien."
+],
+[
+"rayan",
+"Saïd ?"
+],
+[
+"said",
+"Deux euros la réponse."
+],
+[
+"rayan",
+"Yemma ?"
+],
+[
+"yemma",
+"Ils rentrent à dix-neuf heures."
+],
+[
+"rayan",
+"Voilà. Seule info fiable."
+]
+],
+"insert": "a row of improvised microphones made of vegetables"
+},
+"96": {
+"titre": "Le trou",
+"decor": "terrain",
+"lignes": [
+[
+"ilyes",
+"Il y a un trou sur le terrain."
+],
+[
+"coach",
+"Évitez-le."
+],
+[
+"ibou",
+"Trop tard."
+],
+[
+"coach",
+"Tu es où ?"
+],
+[
+"ibou",
+"En bas. C'est calme."
+],
+[
+"kylian",
+"En vrai de vrai, il a trouvé sa planque."
+],
+[
+"coach",
+"Remonte."
+],
+[
+"ibou",
+"Après le match."
+],
+[
+"moussa",
+"Il y a de la place pour deux ?"
+],
+[
+"arbitre",
+"Vous êtes neuf."
+],
+[
+"coach",
+"Le trou a plus de joueurs que nous."
+]
+],
+"insert": "a small hole in a football pitch with a hand waving out"
+},
+"97": {
+"titre": "Le proverbe",
+"decor": "vestiaire",
+"lignes": [
+[
+"nassim",
+"Au bled, on dit : le chameau qui court…"
+],
+[
+"coach",
+"Oui ?"
+],
+[
+"nassim",
+"…arrive."
+],
+[
+"ilyes",
+"C'est tout ?"
+],
+[
+"nassim",
+"C'est profond."
+],
+[
+"ibou",
+"Et le chameau assis ?"
+],
+[
+"nassim",
+"Il réfléchit."
+],
+[
+"moussa",
+"J'aime ce chameau."
+],
+[
+"coach",
+"Donne un proverbe pour gagner."
+],
+[
+"nassim",
+"Celui qui marque gagne."
+],
+[
+"toni",
+"Il a étudié."
+]
+],
+"insert": "a small camel figurine on a football"
+},
+"98": {
+"titre": "La coupure",
+"decor": "salon",
+"lignes": [
+[
+"coach",
+"Ce soir, grand match à la télé."
+],
+[
+"ilyes",
+"Coupure de courant."
+],
+[
+"kylian",
+"En vrai de vrai, qui a la batterie ?"
+],
+[
+"rayan",
+"Trois pour cent."
+],
+[
+"toni",
+"Je commente, j'invente."
+],
+[
+"coach",
+"Vas-y."
+],
+[
+"toni",
+"L'attaquant arrive, il a faim."
+],
+[
+"ibou",
+"Et ?"
+],
+[
+"toni",
+"Il quitte le terrain."
+],
+[
+"yemma",
+"Le courant, c'est moi. Rangez, je remets."
+],
+[
+"coach",
+"Aspirateur, vite."
+]
+],
+"insert": "a candle next to a dead television"
+},
+"99": {
+"titre": "Le pari",
+"decor": "rue",
+"lignes": [
+[
+"ilyes",
+"Si je marque, tu portes le poulet."
+],
+[
+"kylian",
+"En vrai de vrai, tu marqueras jamais."
+],
+[
+"ilyes",
+"Marché conclu."
+],
+[
+"said",
+"Je prends les paris."
+],
+[
+"coach",
+"Qui parie sur Ilyes ?"
+],
+[
+"yemma",
+"Moi. Cent euros."
+],
+[
+"said",
+"Madame, les paris c'est interdit."
+],
+[
+"yemma",
+"Alors pourquoi tu les prends ?"
+],
+[
+"said",
+"C'était une blague."
+],
+[
+"ilyes",
+"J'ai marqué !"
+],
+[
+"kylian",
+"Il est à quelle taille, le poulet ?"
+]
+],
+"insert": "a yellow chicken costume hanging on a lamp post"
+},
+"100": {
+"titre": "Cent épisodes",
+"decor": "terrain",
+"lignes": [
+[
+"coach",
+"Centième réunion. Combien de victoires ?"
+],
+[
+"moussa",
+"Deux."
+],
+[
+"rayan",
+"Dont un chien."
+],
+[
+"ilyes",
+"Et un forfait."
+],
+[
+"coach",
+"On arrête ?"
+],
+[
+"ibou",
+"Enfin."
+],
+[
+"yemma",
+"Vous arrêtez ? J'ai fait cent bricks."
+],
+[
+"toni",
+"On continue."
+],
+[
+"coach",
+"Pour le foot ?"
+],
+[
+"toni",
+"Il y a du foot ?"
+],
+[
+"coach",
+"Cent de plus."
+]
+],
+"insert": "a tower of golden bricks pastries with candles"
+},
+"101": {
+"titre": "Le porteur d'eau",
+"decor": "terrain",
+"lignes": [
+[
+"coach",
+"Rayan, tu portes l'eau."
+],
+[
+"rayan",
+"Je suis joueur."
+],
+[
+"coach",
+"Joueur d'eau."
+],
+[
+"ilyes",
+"J'ai soif !"
+],
+[
+"rayan",
+"Qui est la star maintenant ?"
+],
+[
+"kylian",
+"En vrai de vrai, donne."
+],
+[
+"rayan",
+"Dis « s'il te plaît monsieur »."
+],
+[
+"kylian",
+"S'il te plaît, monsieur l'eau."
+],
+[
+"coach",
+"Il a pris le pouvoir."
+],
+[
+"said",
+"Je lui ai vendu la franchise."
+],
+[
+"rayan",
+"Le verre est à deux euros."
+]
+],
+"insert": "a golden plastic water jug on a pedestal"
+},
+"102": {
+"titre": "Le coiffeur",
+"decor": "rue",
+"lignes": [
+[
+"coach",
+"Équipe présentable pour la photo."
+],
+[
+"said",
+"Coiffeur Saïd."
+],
+[
+"ilyes",
+"Depuis quand ?"
+],
+[
+"said",
+"J'ai des ciseaux."
+],
+[
+"ibou",
+"C'est des ciseaux à viande."
+],
+[
+"said",
+"La coupe est nette."
+],
+[
+"nassim",
+"Comme au bled."
+],
+[
+"kylian",
+"En vrai de vrai, touche pas."
+],
+[
+"said",
+"Ne pas couper, quatre euros."
+],
+[
+"coach",
+"Et les bonnets ?"
+],
+[
+"said",
+"J'en vends. Surprise."
+]
+],
+"insert": "butcher shears next to a small mirror"
+},
+"103": {
+"titre": "La mamie",
+"decor": "salon",
+"lignes": [
+[
+"ilyes",
+"Ma grand-mère arrive du bled."
+],
+[
+"coach",
+"Elle aime le foot ?"
+],
+[
+"ilyes",
+"Elle a joué avant tout le monde."
+],
+[
+"vieux",
+"Bonjour, petite joueuse d'en face."
+],
+[
+"yemma",
+"Ma mère vous a mis trois buts."
+],
+[
+"vieux",
+"En soixante-douze."
+],
+[
+"coach",
+"Elle peut nous entraîner ?"
+],
+[
+"yemma",
+"Elle a dit : trop mous."
+],
+[
+"coach",
+"Elle nous a vus ?"
+],
+[
+"yemma",
+"Sur la photo."
+],
+[
+"toni",
+"C'est suffisant, elle a raison."
+]
+],
+"insert": "an old black and white photo of a woman kicking a ball"
+},
+"104": {
+"titre": "La mi-temps",
+"decor": "vestiaire",
+"lignes": [
+[
+"coach",
+"Mi-temps. Zéro six."
+],
+[
+"ilyes",
+"On change quoi ?"
+],
+[
+"coach",
+"De ville."
+],
+[
+"ibou",
+"Je fais les valises."
+],
+[
+"kylian",
+"En vrai de vrai, moi j'ai bien joué."
+],
+[
+"coach",
+"Tu as marqué deux fois."
+],
+[
+"kylian",
+"Voilà."
+],
+[
+"coach",
+"Contre nous."
+],
+[
+"toni",
+"J'apporte les oranges."
+],
+[
+"coach",
+"Où sont les oranges ?"
+],
+[
+"toni",
+"En jus. Dans moi."
+]
+],
+"insert": "a plate of orange peels, completely empty of fruit"
+},
+"105": {
+"titre": "Le sifflet",
+"decor": "terrain",
+"lignes": [
+[
+"arbitre",
+"Qui a mon sifflet ?"
+],
+[
+"rayan",
+"J'ai rien vu."
+],
+[
+"ilyes",
+"Jouons sans."
+],
+[
+"arbitre",
+"Je crie alors. PRIIIT."
+],
+[
+"kylian",
+"En vrai de vrai, c'est ridicule."
+],
+[
+"arbitre",
+"PRIIIT, carton."
+],
+[
+"moussa",
+"Moins fort."
+],
+[
+"arbitre",
+"PRIIIT !"
+],
+[
+"vieux",
+"J'appelle la police du bruit."
+],
+[
+"arbitre",
+"Voici mon sifflet, sur le chien."
+],
+[
+"said",
+"Location de chien, deux euros."
+]
+],
+"insert": "a whistle hanging on a dog collar"
+},
+"106": {
+"titre": "La liste de courses",
+"decor": "rue",
+"lignes": [
+[
+"yemma",
+"Courses : pain, lait, œufs."
+],
+[
+"ilyes",
+"J'ai entraînement."
+],
+[
+"yemma",
+"En courant alors."
+],
+[
+"coach",
+"Bon exercice. Toute l'équipe."
+],
+[
+"ibou",
+"Je prends le pain."
+],
+[
+"toni",
+"Je prends le pain aussi."
+],
+[
+"kylian",
+"En vrai de vrai, je prends le reçu."
+],
+[
+"yemma",
+"Il reste quoi ?"
+],
+[
+"ilyes",
+"Une miette."
+],
+[
+"yemma",
+"Retour. Et plus vite."
+],
+[
+"coach",
+"Meilleur préparateur physique du 93."
+]
+],
+"insert": "a shopping list and a single bread crumb"
+},
+"107": {
+"titre": "Le somnambule",
+"decor": "bus",
+"lignes": [
+[
+"ibou",
+"Moussa conduit !"
+],
+[
+"ilyes",
+"Il dort."
+],
+[
+"coach",
+"Freine !"
+],
+[
+"moussa",
+"Nid-de-poule."
+],
+[
+"said",
+"Il évite tout. Embauché."
+],
+[
+"coach",
+"Tu es le chauffeur."
+],
+[
+"said",
+"Je suis le propriétaire."
+],
+[
+"nassim",
+"Il se gare mieux que toi."
+],
+[
+"said",
+"Deux euros la remarque."
+],
+[
+"kylian",
+"En vrai de vrai, on est arrivés en avance."
+],
+[
+"arbitre",
+"En avance ? Vous ? Je sors un carton."
+]
+],
+"insert": "a pillow resting on a steering wheel of a parked minibus"
+},
+"108": {
+"titre": "La chemise",
+"decor": "salon",
+"lignes": [
+[
+"yemma",
+"Chemise neuve pour ton cousin."
+],
+[
+"ilyes",
+"Yemma, je peux pas jouer avec."
+],
+[
+"yemma",
+"Tu ne joues pas aujourd'hui."
+],
+[
+"coach",
+"C'est la finale."
+],
+[
+"yemma",
+"C'est les fiançailles."
+],
+[
+"coach",
+"De qui ?"
+],
+[
+"yemma",
+"Peu importe, il y a à manger."
+],
+[
+"toni",
+"J'ai une chemise."
+],
+[
+"coach",
+"Toni, tu lâches la finale ?"
+],
+[
+"toni",
+"Je suis témoin."
+],
+[
+"coach",
+"De quoi ?"
+],
+[
+"toni",
+"Du buffet."
+]
+],
+"insert": "a very formal shirt with football shorts on a hanger"
+},
+"109": {
+"titre": "Le mur",
+"decor": "terrain",
+"lignes": [
+[
+"arbitre",
+"Coup franc. Faites le mur."
+],
+[
+"ibou",
+"Derrière qui ?"
+],
+[
+"coach",
+"C'est toi le mur."
+],
+[
+"ibou",
+"Je suis un rideau."
+],
+[
+"toni",
+"Je fais le mur seul."
+],
+[
+"ilyes",
+"Ça couvre tout."
+],
+[
+"kylian",
+"En vrai de vrai, je protège mon visage."
+],
+[
+"arbitre",
+"Tirez."
+],
+[
+"rayan",
+"Le mur s'est assis !"
+],
+[
+"toni",
+"Pause goûter."
+],
+[
+"arbitre",
+"Le ballon est passé dessus. But."
+]
+],
+"insert": "a row of small toy figures with one very big one"
+},
+"110": {
+"titre": "L'emprunt",
+"decor": "rue",
+"lignes": [
+[
+"kylian",
+"Prête ton maillot."
+],
+[
+"ilyes",
+"Pourquoi ?"
+],
+[
+"kylian",
+"En vrai de vrai, le mien est sale."
+],
+[
+"ilyes",
+"Et moi ?"
+],
+[
+"kylian",
+"Toi, tu prends le mien."
+],
+[
+"yemma",
+"Qui porte le maillot sale de mon fils ?"
+],
+[
+"ilyes",
+"C'est à Kylian."
+],
+[
+"yemma",
+"Kylian, tu as une mère ?"
+],
+[
+"kylian",
+"Oui."
+],
+[
+"yemma",
+"Je l'appelle."
+],
+[
+"kylian",
+"Il est très propre, ce maillot sale."
+]
+],
+"insert": "a very muddy jersey held with a clothes peg"
+},
+"111": {
+"titre": "Le gâteau du vainqueur",
+"decor": "vestiaire",
+"lignes": [
+[
+"yemma",
+"Le gâteau, c'est seulement si vous gagnez."
+],
+[
+"coach",
+"Vous avez entendu ?"
+],
+[
+"rayan",
+"Jamais vu une équipe courir comme ça."
+],
+[
+"ilyes",
+"Un à zéro !"
+],
+[
+"arbitre",
+"Fin du match."
+],
+[
+"toni",
+"Le gâteau !"
+],
+[
+"yemma",
+"Contre qui ?"
+],
+[
+"coach",
+"Contre les petits."
+],
+[
+"yemma",
+"Ils ont quel âge ?"
+],
+[
+"moussa",
+"Six ans."
+],
+[
+"yemma",
+"Le gâteau va chez eux."
+]
+],
+"insert": "a cake box with a red ribbon on a high shelf"
+},
+"112": {
+"titre": "La télécommande",
+"decor": "salon",
+"lignes": [
+[
+"coach",
+"Silence, la finale commence."
+],
+[
+"yemma",
+"C'est l'heure de mon feuilleton."
+],
+[
+"coach",
+"Madame, c'est historique."
+],
+[
+"yemma",
+"Lui aussi, il revient du coma."
+],
+[
+"ilyes",
+"Qui ?"
+],
+[
+"yemma",
+"Ahmed."
+],
+[
+"kylian",
+"En vrai de vrai, il était pas mort ?"
+],
+[
+"yemma",
+"Chut."
+],
+[
+"toni",
+"Attendez, Ahmed est vivant ?"
+],
+[
+"coach",
+"Zappez pas !"
+],
+[
+"ibou",
+"Restez sur Ahmed."
+]
+],
+"insert": "a TV remote held tightly inside an apron pocket"
+},
+"113": {
+"titre": "Le code d'honneur",
+"decor": "vestiaire",
+"lignes": [
+[
+"coach",
+"Règle : on ne ment jamais à l'équipe."
+],
+[
+"ilyes",
+"Promis."
+],
+[
+"coach",
+"Qui a fait l'entraînement chez soi ?"
+],
+[
+"kylian",
+"Moi."
+],
+[
+"ibou",
+"Moi."
+],
+[
+"coach",
+"La règle."
+],
+[
+"kylian",
+"J'ai regardé des pompes."
+],
+[
+"ibou",
+"J'ai pensé à courir."
+],
+[
+"toni",
+"J'ai porté des courses."
+],
+[
+"coach",
+"Bien."
+],
+[
+"toni",
+"Dans mon ventre."
+]
+],
+"insert": "an untouched pair of dumbbells covered in dust"
+},
+"114": {
+"titre": "L'ascenseur",
+"decor": "rue",
+"lignes": [
+[
+"ilyes",
+"L'ascenseur est en panne."
+],
+[
+"coach",
+"Parfait, dix étages en courant."
+],
+[
+"ibou",
+"J'habite au rez-de-chaussée."
+],
+[
+"coach",
+"Tu montes quand même."
+],
+[
+"moussa",
+"Je reste en bas pour compter."
+],
+[
+"rayan",
+"Toni est déjà en haut !"
+],
+[
+"coach",
+"Comment ?"
+],
+[
+"toni",
+"Quelqu'un fait des beignets au dixième."
+],
+[
+"coach",
+"Et demain ?"
+],
+[
+"toni",
+"Demandez à la dame."
+],
+[
+"yemma",
+"Demain, cave."
+]
+],
+"insert": "an out of order sign on an old elevator door"
+},
+"115": {
+"titre": "Le drone",
+"decor": "terrain",
+"lignes": [
+[
+"rayan",
+"J'ai un drone pour filmer !"
+],
+[
+"ilyes",
+"C'est un ventilateur avec un téléphone."
+],
+[
+"rayan",
+"Il vole."
+],
+[
+"coach",
+"Il vole comment ?"
+],
+[
+"rayan",
+"Une fois."
+],
+[
+"kylian",
+"En vrai de vrai, filme ma frappe."
+],
+[
+"rayan",
+"Lancement !"
+],
+[
+"ibou",
+"Il me poursuit !"
+],
+[
+"arbitre",
+"Objet non autorisé."
+],
+[
+"rayan",
+"Il avait de belles images."
+],
+[
+"vieux",
+"Il est sur mon balcon. Quarante-deux."
+]
+],
+"insert": "a small handheld fan taped to an old phone with cardboard wings"
+},
+"116": {
+"titre": "La visite du maire",
+"decor": "vestiaire",
+"lignes": [
+[
+"coach",
+"Le maire vient. Personne parle."
+],
+[
+"kylian",
+"En vrai de vrai…"
+],
+[
+"coach",
+"Surtout toi."
+],
+[
+"said",
+"Je présente les installations."
+],
+[
+"coach",
+"Tu vas les vendre."
+],
+[
+"said",
+"Une partie."
+],
+[
+"yemma",
+"Monsieur le maire, l'eau est froide."
+],
+[
+"ilyes",
+"Yemma fait la réunion."
+],
+[
+"yemma",
+"La lumière, le filet, les bancs."
+],
+[
+"coach",
+"Il a tout signé."
+],
+[
+"said",
+"Elle aurait pu demander une commission."
+]
+],
+"insert": "a signed document with a big list of repairs"
+},
+"117": {
+"titre": "La grippe",
+"decor": "salon",
+"lignes": [
+[
+"ilyes",
+"J'ai quarante de fièvre."
+],
+[
+"yemma",
+"Pas de match."
+],
+[
+"ilyes",
+"C'est la finale !"
+],
+[
+"yemma",
+"Soupe et couverture."
+],
+[
+"coach",
+"Madame, on a besoin de lui."
+],
+[
+"yemma",
+"Vous avez l'air pâle aussi."
+],
+[
+"coach",
+"Moi ?"
+],
+[
+"yemma",
+"Couverture."
+],
+[
+"toni",
+"Je tousse."
+],
+[
+"yemma",
+"Tu as juste faim."
+],
+[
+"rayan",
+"Score final : forfait. Équipe au lit."
+]
+],
+"insert": "several people shaped lumps under colorful blankets on a sofa"
+},
+"118": {
+"titre": "Le filet",
+"decor": "terrain",
+"lignes": [
+[
+"arbitre",
+"Il y a un trou dans le filet."
+],
+[
+"coach",
+"Et alors ?"
+],
+[
+"arbitre",
+"Tous vos buts sont ressortis."
+],
+[
+"ilyes",
+"On a gagné des matchs ?"
+],
+[
+"arbitre",
+"Peut-être trois."
+],
+[
+"coach",
+"Saïd répare."
+],
+[
+"said",
+"Avec un filet à gigot."
+],
+[
+"kylian",
+"En vrai de vrai, ça sent l'agneau."
+],
+[
+"said",
+"Ça attire les attaquants."
+],
+[
+"toni",
+"Ça marche."
+],
+[
+"arbitre",
+"Toni est coincé dedans."
+]
+],
+"insert": "butcher netting string tied over a hole in a goal net"
+},
+"119": {
+"titre": "Le capitaine des excuses",
+"decor": "vestiaire",
+"lignes": [
+[
+"ibou",
+"J'ai préparé un catalogue d'excuses."
+],
+[
+"ilyes",
+"Fais voir."
+],
+[
+"ibou",
+"Numéro un, la tante."
+],
+[
+"kylian",
+"Numéro sept ?"
+],
+[
+"ibou",
+"La météo intérieure."
+],
+[
+"said",
+"Je les loue un euro."
+],
+[
+"coach",
+"Saïd, c'est pas à toi."
+],
+[
+"said",
+"Maintenant si."
+],
+[
+"coach",
+"Et pour l'entraînement de demain ?"
+],
+[
+"ibou",
+"Numéro douze : le catalogue est parti."
+],
+[
+"coach",
+"Numéro treize : vingt tours."
+]
+],
+"insert": "a thick notebook with many colorful bookmarks"
+},
+"120": {
+"titre": "La chasse au trésor",
+"decor": "rue",
+"lignes": [
+[
+"rayan",
+"Trouvé une vieille carte du quartier !"
+],
+[
+"ilyes",
+"Il y a une croix."
+],
+[
+"said",
+"Creuser, c'est cinq euros."
+],
+[
+"toni",
+"C'est un trésor qui se mange ?"
+],
+[
+"coach",
+"Creusez, c'est de la musculation."
+],
+[
+"kylian",
+"En vrai de vrai, une boîte !"
+],
+[
+"ilyes",
+"Des vieux maillots."
+],
+[
+"vieux",
+"Ceux de mil neuf cent quatre-vingt-deux."
+],
+[
+"coach",
+"Le mien !"
+],
+[
+"vieux",
+"Jamais lavé."
+],
+[
+"ibou",
+"On referme. Vite."
+]
+],
+"insert": "an old rusty metal box half buried with faded jerseys"
+},
+"121": {
+"titre": "Le remplaçant de Yemma",
+"decor": "salon",
+"lignes": [
+[
+"yemma",
+"Je vais chez ma sœur. Coach, surveille."
+],
+[
+"coach",
+"Comptez sur moi."
+],
+[
+"toni",
+"Elle est partie ?"
+],
+[
+"ilyes",
+"Foot dans le salon !"
+],
+[
+"coach",
+"Non."
+],
+[
+"kylian",
+"En vrai de vrai, juste une passe."
+],
+[
+"rayan",
+"La vitrine !"
+],
+[
+"coach",
+"Personne bouge."
+],
+[
+"yemma",
+"J'ai oublié mon sac."
+],
+[
+"coach",
+"Madame, c'est Toni."
+],
+[
+"toni",
+"J'étais dans la cuisine."
+],
+[
+"yemma",
+"C'est encore pire."
+]
+],
+"insert": "a shattered glass cabinet with a ball inside among tea glasses"
+},
+"122": {
+"titre": "Le classement des mamans",
+"decor": "rue",
+"lignes": [
+[
+"ilyes",
+"Ma mère crie le plus fort."
+],
+[
+"kylian",
+"La mienne, deux rues."
+],
+[
+"nassim",
+"La mienne, depuis le bled."
+],
+[
+"ibou",
+"La mienne a un mégaphone."
+],
+[
+"rayan",
+"On teste !"
+],
+[
+"yemma",
+"ILYES !"
+],
+[
+"rayan",
+"Trois vitres. Record."
+],
+[
+"coach",
+"Rentrez tous, elle a appelé."
+],
+[
+"toni",
+"Elle m'a pas appelé."
+],
+[
+"yemma",
+"Toni, à table."
+],
+[
+"toni",
+"Meilleure voix du monde."
+]
+],
+"insert": "a cracked window with a fork lying on the sill"
+},
+"123": {
+"titre": "L'arbitre remplaçant",
+"decor": "terrain",
+"lignes": [
+[
+"coach",
+"L'arbitre est absent."
+],
+[
+"said",
+"J'arbitre."
+],
+[
+"ilyes",
+"Tu es pour qui ?"
+],
+[
+"said",
+"Pour le plus généreux."
+],
+[
+"coach",
+"C'est illégal."
+],
+[
+"said",
+"But à cinq euros."
+],
+[
+"arbitre",
+"Je suis là. Qui a ma tenue ?"
+],
+[
+"said",
+"Je la gardais au chaud."
+],
+[
+"arbitre",
+"Et la recette ?"
+],
+[
+"said",
+"Quelle recette ?"
+],
+[
+"arbitre",
+"Carton rouge. Au boucher."
+]
+],
+"insert": "a referee shirt with coins falling out of the pocket"
+},
+"124": {
+"titre": "La météo",
+"decor": "vestiaire",
+"lignes": [
+[
+"moussa",
+"Il va pleuvoir à quinze heures."
+],
+[
+"ilyes",
+"Comment tu sais ?"
+],
+[
+"moussa",
+"Mon genou."
+],
+[
+"ibou",
+"Ton genou de sieste ?"
+],
+[
+"rayan",
+"Il est quinze heures."
+],
+[
+"kylian",
+"En vrai de vrai, grand soleil."
+],
+[
+"yemma",
+"J'arrose au balcon."
+],
+[
+"rayan",
+"Il pleut !"
+],
+[
+"coach",
+"Ton genou avait raison."
+],
+[
+"moussa",
+"Il dit aussi que Toni a des gâteaux."
+],
+[
+"toni",
+"Ce genou est dangereux."
+]
+],
+"insert": "a watering can pouring water from a balcony"
+},
+"125": {
+"titre": "Le cadeau du coach",
+"decor": "vestiaire",
+"lignes": [
+[
+"ilyes",
+"On s'est cotisés pour vous."
+],
+[
+"coach",
+"Je suis touché."
+],
+[
+"kylian",
+"En vrai de vrai, ouvrez."
+],
+[
+"coach",
+"Un sifflet !"
+],
+[
+"arbitre",
+"C'est le mien."
+],
+[
+"coach",
+"Une casquette !"
+],
+[
+"said",
+"La mienne. Location."
+],
+[
+"coach",
+"Qu'est-ce qui est à moi ?"
+],
+[
+"toni",
+"La boîte."
+],
+[
+"coach",
+"Et le gâteau dans la boîte ?"
+],
+[
+"toni",
+"C'était."
+]
+],
+"insert": "an open gift box with only crumbs inside"
+},
+"126": {
+"titre": "L'entretien",
+"decor": "salon",
+"lignes": [
+[
+"rayan",
+"Coach, pourquoi le foot ?"
+],
+[
+"coach",
+"J'ai failli être pro."
+],
+[
+"ilyes",
+"Failli comment ?"
+],
+[
+"coach",
+"Un recruteur est venu."
+],
+[
+"rayan",
+"Et ?"
+],
+[
+"coach",
+"Il cherchait son chat."
+],
+[
+"vieux",
+"Je l'ai retrouvé, merci."
+],
+[
+"coach",
+"Quarante ans que j'attends un autre."
+],
+[
+"kylian",
+"En vrai de vrai, c'est triste."
+],
+[
+"yemma",
+"Mange, au moins tu as une équipe."
+],
+[
+"coach",
+"Vous appelez ça une équipe ?"
+]
+],
+"insert": "an old faded photo of a young man with a football"
+},
+"127": {
+"titre": "Le faux blessé",
+"decor": "terrain",
+"lignes": [
+[
+"arbitre",
+"Civière !"
+],
+[
+"rayan",
+"On a pas de civière."
+],
+[
+"said",
+"J'ai une brouette."
+],
+[
+"ibou",
+"Je vais mieux."
+],
+[
+"said",
+"Trop tard, monte."
+],
+[
+"ilyes",
+"Ça secoue."
+],
+[
+"said",
+"Transport, huit euros."
+],
+[
+"ibou",
+"Je marche !"
+],
+[
+"said",
+"Marcher, c'est dix."
+],
+[
+"coach",
+"Première fois qu'il court."
+],
+[
+"arbitre",
+"Guérison enregistrée."
+]
+],
+"insert": "a rusty wheelbarrow with a red cross painted on it"
+},
+"128": {
+"titre": "La poésie du coach",
+"decor": "vestiaire",
+"lignes": [
+[
+"coach",
+"J'ai écrit l'hymne."
+],
+[
+"kylian",
+"Chantez."
+],
+[
+"coach",
+"Sans musique, à la voix."
+],
+[
+"ilyes",
+"On écoute."
+],
+[
+"coach",
+"« Bras cassés, debout »…"
+],
+[
+"ibou",
+"Je préfère assis."
+],
+[
+"coach",
+"« Courez »…"
+],
+[
+"moussa",
+"Refusé."
+],
+[
+"yemma",
+"« Et rangez vos affaires »."
+],
+[
+"toni",
+"Ça rime avec rien."
+],
+[
+"coach",
+"Ça marche, ils rangent."
+]
+],
+"insert": "a sheet of lyrics with many words crossed out"
+},
+"129": {
+"titre": "Le double",
+"decor": "rue",
+"lignes": [
+[
+"kylian",
+"Mon cousin me ressemble."
+],
+[
+"ilyes",
+"Trop."
+],
+[
+"kylian",
+"En vrai de vrai, il joue à ma place."
+],
+[
+"coach",
+"Et toi ?"
+],
+[
+"kylian",
+"Je regarde."
+],
+[
+"rayan",
+"Le cousin met un triplé !"
+],
+[
+"coach",
+"Je garde le cousin."
+],
+[
+"kylian",
+"C'est moi, en fait."
+],
+[
+"coach",
+"Prouve."
+],
+[
+"kylian",
+"Passez le ballon… raté."
+],
+[
+"coach",
+"C'est bien Kylian."
+]
+],
+"insert": "two identical orange jerseys side by side"
+},
+"130": {
+"titre": "La tente",
+"decor": "terrain",
+"lignes": [
+[
+"coach",
+"Stage de préparation. On campe."
+],
+[
+"ilyes",
+"Sur le terrain ?"
+],
+[
+"coach",
+"Budget."
+],
+[
+"said",
+"Tente, cinq euros."
+],
+[
+"toni",
+"Et la cuisine ?"
+],
+[
+"coach",
+"Feu interdit."
+],
+[
+"toni",
+"Je rentre."
+],
+[
+"ibou",
+"Il y a un bruit."
+],
+[
+"kylian",
+"En vrai de vrai, un loup."
+],
+[
+"yemma",
+"Couvrez-vous, j'apporte le thé."
+],
+[
+"coach",
+"C'est pas un stage, c'est chez vous."
+]
+],
+"insert": "a small crooked tent in the middle of a football pitch at night"
+},
+"131": {
+"titre": "La feuille de match",
+"decor": "vestiaire",
+"lignes": [
+[
+"arbitre",
+"Vos noms sur la feuille."
+],
+[
+"ilyes",
+"Ilyes."
+],
+[
+"kylian",
+"Kylian, le Magnifique."
+],
+[
+"arbitre",
+"Sans le titre."
+],
+[
+"ibou",
+"Absent."
+],
+[
+"arbitre",
+"Tu es devant moi."
+],
+[
+"ibou",
+"En pensée non."
+],
+[
+"toni",
+"Toni, avec un i comme pizza."
+],
+[
+"moussa",
+"Écrivez « en pause »."
+],
+[
+"arbitre",
+"Équipe illisible."
+],
+[
+"coach",
+"C'est notre tactique."
+]
+],
+"insert": "a match sheet full of scribbles and a sauce stain"
+},
+"132": {
+"titre": "La balle au pied",
+"decor": "rue",
+"lignes": [
+[
+"ilyes",
+"J'ai fait cent jongles."
+],
+[
+"kylian",
+"En vrai de vrai, moi mille."
+],
+[
+"ilyes",
+"Montre."
+],
+[
+"kylian",
+"Pas devant témoins."
+],
+[
+"rayan",
+"Je ferme les yeux."
+],
+[
+"kylian",
+"Neuf cent quatre-vingt-dix-neuf, mille."
+],
+[
+"rayan",
+"J'ai entendu aucun ballon."
+],
+[
+"kylian",
+"Ballon silencieux."
+],
+[
+"vieux",
+"J'ai compté. Deux."
+],
+[
+"kylian",
+"Deux mille, merci."
+],
+[
+"vieux",
+"Deux."
+]
+],
+"insert": "a football resting motionless with a number two chalked on the ground"
+},
+"133": {
+"titre": "La salle de sport",
+"decor": "vestiaire",
+"lignes": [
+[
+"coach",
+"J'ai une salle de musculation."
+],
+[
+"ilyes",
+"C'est des packs d'eau."
+],
+[
+"coach",
+"Lève."
+],
+[
+"ibou",
+"C'est lourd."
+],
+[
+"said",
+"L'eau se loue, un euro."
+],
+[
+"nassim",
+"Au bled, on lève des moutons."
+],
+[
+"ilyes",
+"Toujours les moutons."
+],
+[
+"toni",
+"Je lève la marmite."
+],
+[
+"yemma",
+"Vide ?"
+],
+[
+"toni",
+"Maintenant oui."
+],
+[
+"coach",
+"Repos. Pour la marmite."
+]
+],
+"insert": "water bottle packs tied on a broom as a barbell"
+},
+"134": {
+"titre": "L'avion",
+"decor": "terrain",
+"lignes": [
+[
+"moussa",
+"Je veux être recruté à l'étranger."
+],
+[
+"ilyes",
+"Toi ?"
+],
+[
+"moussa",
+"Dans l'avion, on dort."
+],
+[
+"coach",
+"Faut jouer d'abord."
+],
+[
+"moussa",
+"Combien ?"
+],
+[
+"coach",
+"Dix ans."
+],
+[
+"moussa",
+"En bus alors."
+],
+[
+"said",
+"Bus pour l'étranger, deux euros."
+],
+[
+"moussa",
+"Il va où ?"
+],
+[
+"said",
+"À la boucherie."
+],
+[
+"moussa",
+"Siège près de la fenêtre."
+]
+],
+"insert": "a paper airplane resting on a sleeping pillow"
+},
+"135": {
+"titre": "Le pain",
+"decor": "rue",
+"lignes": [
+[
+"yemma",
+"Achète le pain avant le match."
+],
+[
+"ilyes",
+"J'y vais."
+],
+[
+"rayan",
+"Trois heures plus tard."
+],
+[
+"coach",
+"Il est où ?"
+],
+[
+"toni",
+"À la boulangerie, il y a la queue."
+],
+[
+"kylian",
+"En vrai de vrai, il joue avec des baguettes."
+],
+[
+"ilyes",
+"J'ai marqué contre l'autre quartier."
+],
+[
+"coach",
+"Avec quoi ?"
+],
+[
+"ilyes",
+"Une baguette."
+],
+[
+"yemma",
+"Et mon pain ?"
+],
+[
+"ilyes",
+"Il est dans les filets."
+]
+],
+"insert": "a long baguette caught in a goal net"
+},
+"136": {
+"titre": "Le vestiaire hanté",
+"decor": "vestiaire",
+"lignes": [
+[
+"ibou",
+"J'ai entendu « oooh »."
+],
+[
+"kylian",
+"En vrai de vrai, les fantômes existent pas."
+],
+[
+"moussa",
+"Oooh."
+],
+[
+"ibou",
+"Encore !"
+],
+[
+"rayan",
+"Je filme la preuve."
+],
+[
+"toni",
+"Éteignez, ça fait peur."
+],
+[
+"coach",
+"Qui est sous le drap ?"
+],
+[
+"moussa",
+"Moi. J'avais froid."
+],
+[
+"yemma",
+"C'est mon dernier drap."
+],
+[
+"rayan",
+"Le vrai fantôme, c'est la banderole."
+],
+[
+"ibou",
+"Oooh, ma tante m'appelle."
+]
+],
+"insert": "a white sheet lump on a changing room bench with two socks sticking out"
+},
+"137": {
+"titre": "Les œufs",
+"decor": "salon",
+"lignes": [
+[
+"yemma",
+"Douze œufs. Ne touchez pas."
+],
+[
+"coach",
+"On fait un exercice d'équilibre."
+],
+[
+"ilyes",
+"Avec les œufs ?"
+],
+[
+"coach",
+"Sur une cuillère."
+],
+[
+"rayan",
+"Un."
+],
+[
+"rayan",
+"Deux."
+],
+[
+"kylian",
+"En vrai de vrai, facile. Trois."
+],
+[
+"toni",
+"J'ai réussi, ils sont en omelette."
+],
+[
+"coach",
+"Il en reste combien ?"
+],
+[
+"ilyes",
+"Elle arrive."
+],
+[
+"coach",
+"L'exercice suivant : la fuite."
+]
+],
+"insert": "cracked eggs on a red carpet with a spoon"
+},
+"138": {
+"titre": "Le supporter",
+"decor": "terrain",
+"lignes": [
+[
+"vieux",
+"Allez les Bras Cassés !"
+],
+[
+"ilyes",
+"Un supporter !"
+],
+[
+"coach",
+"Le premier en trois ans."
+],
+[
+"rayan",
+"Interview !"
+],
+[
+"vieux",
+"Je viens pour le banc."
+],
+[
+"kylian",
+"En vrai de vrai, pas pour nous ?"
+],
+[
+"vieux",
+"C'est le mien. Poussez-vous."
+],
+[
+"ilyes",
+"Vous criez pourquoi ?"
+],
+[
+"vieux",
+"Votre mère me paye en soupe."
+],
+[
+"yemma",
+"Plus fort."
+],
+[
+"vieux",
+"ALLEZ !"
+]
+],
+"insert": "a soup bowl next to an old bench with a scarf"
+},
+"139": {
+"titre": "La panne de ballon",
+"decor": "rue",
+"lignes": [
+[
+"coach",
+"Plus de ballon."
+],
+[
+"said",
+"J'ai une pastèque."
+],
+[
+"ilyes",
+"Sérieux ?"
+],
+[
+"said",
+"Ronde, verte, solide."
+],
+[
+"toni",
+"Et bonne."
+],
+[
+"coach",
+"Juste des passes."
+],
+[
+"kylian",
+"En vrai de vrai, frappe de la tête."
+],
+[
+"coach",
+"Surtout pas !"
+],
+[
+"ibou",
+"Aïe."
+],
+[
+"toni",
+"Ballon crevé. Je nettoie."
+],
+[
+"said",
+"Ballon mangé, six euros."
+]
+],
+"insert": "a watermelon painted with football patches"
+},
+"140": {
+"titre": "Le mariage",
+"decor": "bus",
+"lignes": [
+[
+"said",
+"Aujourd'hui le bus fait mariage."
+],
+[
+"coach",
+"On a un match."
+],
+[
+"said",
+"Vous êtes les invités."
+],
+[
+"ilyes",
+"On connaît les mariés ?"
+],
+[
+"said",
+"Non."
+],
+[
+"toni",
+"Ils le savent pas non plus ?"
+],
+[
+"said",
+"Détail."
+],
+[
+"kylian",
+"En vrai de vrai, la mariée nous regarde."
+],
+[
+"yemma",
+"Saïd, ramène mes enfants."
+],
+[
+"toni",
+"Après le méchoui."
+],
+[
+"yemma",
+"Ramène-moi une part aussi."
+]
+],
+"insert": "white ribbons tied on an old rusty minibus mirror"
+},
+"141": {
+"titre": "La leçon de dribble",
+"decor": "terrain",
+"lignes": [
+[
+"vieux",
+"Je vais vous montrer un geste."
+],
+[
+"ilyes",
+"Vous ?"
+],
+[
+"vieux",
+"Regarde bien."
+],
+[
+"kylian",
+"Il a disparu."
+],
+[
+"ibou",
+"Il m'a passé entre les jambes."
+],
+[
+"coach",
+"Refaites."
+],
+[
+"vieux",
+"J'ai mal partout."
+],
+[
+"coach",
+"Juste une fois ?"
+],
+[
+"vieux",
+"Une tous les vingt ans."
+],
+[
+"rayan",
+"J'ai pas filmé."
+],
+[
+"vieux",
+"Reviens en deux mille quarante-six."
+]
+],
+"insert": "a walking cane leaning against a football goal"
+},
+"142": {
+"titre": "Le porte-monnaie",
+"decor": "rue",
+"lignes": [
+[
+"toni",
+"J'ai trouvé un porte-monnaie."
+],
+[
+"said",
+"C'est à moi."
+],
+[
+"ilyes",
+"Couleur ?"
+],
+[
+"said",
+"Couleur argent."
+],
+[
+"coach",
+"Il est marron."
+],
+[
+"said",
+"Argent dedans."
+],
+[
+"yemma",
+"On le rend à son propriétaire."
+],
+[
+"toni",
+"Même les tickets resto ?"
+],
+[
+"yemma",
+"Surtout."
+],
+[
+"vieux",
+"C'est à moi, merci. Tiens, deux euros."
+],
+[
+"said",
+"Deux euros, c'est mon tarif, ça."
+]
+],
+"insert": "an old brown leather wallet on the pavement"
+},
+"143": {
+"titre": "La pyramide",
+"decor": "vestiaire",
+"lignes": [
+[
+"coach",
+"Esprit d'équipe : pyramide humaine."
+],
+[
+"ibou",
+"Je suis en haut."
+],
+[
+"coach",
+"T'as peur de tout."
+],
+[
+"ibou",
+"En bas il y a Toni."
+],
+[
+"toni",
+"Je suis la base."
+],
+[
+"ilyes",
+"Il a sorti un sandwich !"
+],
+[
+"toni",
+"Une main suffit."
+],
+[
+"rayan",
+"Ça penche."
+],
+[
+"moussa",
+"Je me mets en dessous, couché."
+],
+[
+"arbitre",
+"Entraînement de cirque interdit."
+],
+[
+"coach",
+"Trop tard, ils tombent."
+]
+],
+"insert": "a leaning stack of football cones about to fall"
+},
+"144": {
+"titre": "Le livre",
+"decor": "salon",
+"lignes": [
+[
+"coach",
+"J'ai un livre : « Gagner en dix leçons »."
+],
+[
+"ilyes",
+"Leçon un ?"
+],
+[
+"coach",
+"Avoir de bons joueurs."
+],
+[
+"kylian",
+"En vrai de vrai, c'est fait."
+],
+[
+"coach",
+"Leçon deux : pas Kylian."
+],
+[
+"ibou",
+"Leçon trois ?"
+],
+[
+"coach",
+"Changer de métier."
+],
+[
+"yemma",
+"Donne, il cale la table."
+],
+[
+"coach",
+"Madame, c'est ma méthode."
+],
+[
+"yemma",
+"La table boite plus."
+],
+[
+"coach",
+"Première victoire."
+]
+],
+"insert": "a book wedged under a table leg"
+},
+"145": {
+"titre": "Le rêve d'Ilyes",
+"decor": "terrain",
+"lignes": [
+[
+"ilyes",
+"J'ai marqué en finale !"
+],
+[
+"rayan",
+"Le stade crie ton nom !"
+],
+[
+"yemma",
+"Ilyes."
+],
+[
+"ilyes",
+"Le monde entier."
+],
+[
+"yemma",
+"Ilyes !"
+],
+[
+"coach",
+"Ballon d'or pour toi."
+],
+[
+"yemma",
+"ILYES. Il est midi."
+],
+[
+"ilyes",
+"C'était un rêve ?"
+],
+[
+"yemma",
+"Le match était à neuf heures."
+],
+[
+"ilyes",
+"On a gagné ?"
+],
+[
+"yemma",
+"Oui. Sans toi."
+]
+],
+"insert": "a golden football on a pillow"
+},
+"146": {
+"titre": "Le changement de nom",
+"decor": "vestiaire",
+"lignes": [
+[
+"coach",
+"Nouveau nom pour le club."
+],
+[
+"kylian",
+"FC Kylian."
+],
+[
+"coach",
+"Non."
+],
+[
+"toni",
+"FC Tacos."
+],
+[
+"coach",
+"Non."
+],
+[
+"said",
+"FC Boucherie Saïd, cent euros."
+],
+[
+"coach",
+"Vendu ?"
+],
+[
+"yemma",
+"FC Rangez Votre Chambre."
+],
+[
+"ibou",
+"J'ai peur de ce club."
+],
+[
+"coach",
+"On reste comme on est."
+],
+[
+"ilyes",
+"Bras cassés, mais à nous."
+]
+],
+"insert": "a club sign with several names crossed out"
+},
+"147": {
+"titre": "La blague",
+"decor": "bus",
+"lignes": [
+[
+"nassim",
+"J'ai une blague du bled."
+],
+[
+"coach",
+"Vas-y."
+],
+[
+"nassim",
+"C'est un âne…"
+],
+[
+"moussa",
+"Zzz."
+],
+[
+"nassim",
+"Qui rencontre un autre âne…"
+],
+[
+"said",
+"Arrêt, tout le monde descend."
+],
+[
+"ilyes",
+"Et la fin ?"
+],
+[
+"nassim",
+"Demain."
+],
+[
+"kylian",
+"En vrai de vrai, ça fait trois mois."
+],
+[
+"nassim",
+"C'est un très long âne."
+],
+[
+"coach",
+"Je préfère courir."
+]
+],
+"insert": "a small donkey figurine on a minibus seat"
+},
+"148": {
+"titre": "Le jour des parents",
+"decor": "terrain",
+"lignes": [
+[
+"yemma",
+"Les mamans contre les joueurs."
+],
+[
+"coach",
+"On va y aller doucement."
+],
+[
+"yemma",
+"Pas nous."
+],
+[
+"rayan",
+"Trois à zéro pour les mamans !"
+],
+[
+"ilyes",
+"Yemma, c'est une faute !"
+],
+[
+"arbitre",
+"J'ai rien vu."
+],
+[
+"coach",
+"Vous avez tout vu."
+],
+[
+"arbitre",
+"J'ai aussi une mère."
+],
+[
+"kylian",
+"En vrai de vrai, six zéro."
+],
+[
+"yemma",
+"Coach, vaisselle."
+],
+[
+"coach",
+"Toute l'équipe."
+]
+],
+"insert": "a wooden kitchen spoon lying next to a trophy"
+},
+"149": {
+"titre": "La saison est finie",
+"decor": "vestiaire",
+"lignes": [
+[
+"coach",
+"Dernier match. Merci les gars."
+],
+[
+"ilyes",
+"On a fini combien ?"
+],
+[
+"coach",
+"Avant-derniers."
+],
+[
+"rayan",
+"Comme au début."
+],
+[
+"toni",
+"Stabilité."
+],
+[
+"ibou",
+"J'ai couru une fois."
+],
+[
+"moussa",
+"J'ai ouvert les yeux deux fois."
+],
+[
+"said",
+"J'ai gagné mille euros."
+],
+[
+"coach",
+"Sur qui ?"
+],
+[
+"said",
+"Sur vous."
+],
+[
+"coach",
+"Alors le barbecue, c'est toi."
+]
+],
+"insert": "an empty changing room with one forgotten sock and a long receipt"
+},
+"150": {
+"titre": "Le barbecue",
+"decor": "boucherie",
+"lignes": [
+[
+"said",
+"Barbecue gratuit."
+],
+[
+"ilyes",
+"Vraiment ?"
+],
+[
+"said",
+"La viande est gratuite."
+],
+[
+"kylian",
+"En vrai de vrai, et l'assiette ?"
+],
+[
+"said",
+"Cinq euros."
+],
+[
+"toni",
+"Je mange dans mes mains."
+],
+[
+"said",
+"Location des mains, deux."
+],
+[
+"yemma",
+"Saïd. Tout est offert."
+],
+[
+"said",
+"Tout est offert."
+],
+[
+"coach",
+"L'an prochain, on gagne ?"
+],
+[
+"toni",
+"L'an prochain, on mange."
+]
+],
+"insert": "a smoking barbecue grill in front of a butcher shop"
+}
+}
