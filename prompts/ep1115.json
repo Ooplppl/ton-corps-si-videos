@@ -524,6 +524,14 @@
     "@kylian_v2"
    ],
    "prompt": "WIDE SHOT on an empty street: exactly three boys running toward the camera, panicked: one in a plain white shirt with black hair, one with ice-blue spiky hair in a burgundy number 10 jersey, one with ginger spiky hair and black glasses. Single in-game cutscene shot from a mid-2000s PS2/early-PS3 Japanese action-adventure video game, vertical 9:16 frame, same 3D style as the referenced character images: low-poly models with visible polygon edges, hair in sharp angular polygon chunks, low-resolution textures, slightly glossy skin, realistic adult proportions, angular faces, soft game lighting with warm late-afternoon sun. Characters must look exactly like their referenced character images (same face, hair, skin, clothes) but appear once each inside the scene. Places match the referenced environment image. Feet on the ground, natural real-world scale. Association football only. No text, no letters, no subtitles, no logos, no watermark, no HUD, no collage, no multiple panels, one single full-frame vertical picture. Only the characters named in the shot appear, each once, nobody else. Never a plain grey studio background."
+  },
+  "terrain_vide": {
+   "refs": [],
+   "prompt": "A neighbourhood synthetic football pitch at sunset, one goal, wire fence, French tower blocks behind. Mid-2000s PS2 video game 3D background, low-poly, low-resolution textures, vertical 9:16, seen from standing height. ABSOLUTELY NO PEOPLE, completely empty. No text, no letters, no labels, no panels, one single picture."
+  },
+  "vestiaire_vide": {
+   "refs": [],
+   "prompt": "A shabby football changing room: metal lockers, wooden benches, peeling burgundy paint, neon light. Mid-2000s PS2 video game 3D background, low-poly, low-resolution textures, vertical 9:16, seen from standing height. ABSOLUTELY NO PEOPLE, completely empty. No text, no letters, no labels, no panels, one single picture."
   }
  }
 }
