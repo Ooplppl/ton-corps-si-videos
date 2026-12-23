@@ -9,86 +9,33 @@ deps ok 125
 models ok 271
 $ df -h /content/tmp | tail -1
 server up 313
+textes encodés 474
 ===== comfy.txt
-Loading T5 parameters:   8%|▊         | 20/242 [00:00<00:05, 37.03it/s]
-Loading T5 parameters:  13%|█▎        | 31/242 [00:00<00:05, 40.30it/s]
-Loading T5 parameters:  21%|██        | 50/242 [00:01<00:02, 67.23it/s]
-Loading T5 parameters:  29%|██▉       | 70/242 [00:01<00:01, 92.84it/s]
-Loading T5 parameters:  37%|███▋      | 89/242 [00:01<00:01, 114.06it/s]
-Loading T5 parameters:  43%|████▎     | 105/242 [00:01<00:01, 83.97it/s]
-Loading T5 parameters:  49%|████▉     | 118/242 [00:01<00:01, 68.77it/s]
-Loading T5 parameters:  55%|█████▍    | 133/242 [00:01<00:01, 82.23it/s]
-Loading T5 parameters:  62%|██████▏   | 149/242 [00:02<00:00, 97.05it/s]
-Loading T5 parameters:  69%|██████▉   | 168/242 [00:02<00:00, 114.60it/s]
-Loading T5 parameters:  76%|███████▋  | 185/242 [00:02<00:00, 126.10it/s]
-Loading T5 parameters:  83%|████████▎ | 200/242 [00:02<00:00, 130.49it/s]
-Loading T5 parameters:  90%|█████████ | 219/242 [00:02<00:00, 142.66it/s]
-Loading T5 parameters:  98%|█████████▊| 238/242 [00:02<00:00, 152.97it/s]
-Loading T5 parameters: 100%|██████████| 242/242 [00:02<00:00, 92.16it/s] 
-
-T5Encoder:   0%|          | 0/24 [00:00<?, ?it/s]
-T5Encoder:  62%|██████▎   | 15/24 [00:00<00:00, 99.65it/s]
-T5Encoder: 100%|██████████| 24/24 [00:00<00:00, 24.04it/s]
-[32m[INFO][0m Saved prompt embeds to cache: /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper/text_embed_cache/0a02c577443c600dd5f29021439dfc4d99f5183458776421aaa750061cd34fb9.pt
-[32m[INFO][0m [32mPrompt executed in 7.68 seconds[0m
-[32m[INFO][0m got prompt
-[32m[INFO][0m Loading prompt embeds from cache: /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper/text_embed_cache/0d70e39723cbc8b9268dba6a5f3265afe5623a9f7348dc87e93a7c8a4299b29e.pt
-[32m[INFO][0m Loading prompt embeds from cache: /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper/text_embed_cache/0d70e39723cbc8b9268dba6a5f3265afe5623a9f7348dc87e93a7c8a4299b29e.pt
-prompt token count: tensor([37], device='cuda:0')
-
-Loading T5 parameters:   0%|          | 0/242 [00:00<?, ?it/s]
-Loading T5 parameters:   0%|          | 1/242 [00:00<02:23,  1.67it/s]
-Loading T5 parameters:   8%|▊         | 20/242 [00:00<00:05, 37.37it/s]
-Loading T5 parameters:  17%|█▋        | 40/242 [00:00<00:02, 70.55it/s]
-Loading T5 parameters:  25%|██▍       | 60/242 [00:00<00:01, 98.50it/s]
-Loading T5 parameters:  33%|███▎      | 80/242 [00:01<00:01, 120.78it/s]
-Loading T5 parameters:  40%|████      | 97/242 [00:01<00:02, 49.41it/s] 
-Loading T5 parameters:  45%|████▌     | 109/242 [00:02<00:04, 32.34it/s]
-Loading T5 parameters:  49%|████▉     | 118/242 [00:03<00:04, 25.62it/s]
-Loading T5 parameters:  52%|█████▏    | 125/242 [00:03<00:05, 21.59it/s]
-Loading T5 parameters:  54%|█████▎    | 130/242 [00:04<00:05, 20.70it/s]
-Loading T5 parameters:  62%|██████▏   | 149/242 [00:04<00:02, 35.20it/s]
-Loading T5 parameters:  68%|██████▊   | 165/242 [00:04<00:01, 48.68it/s]
-Loading T5 parameters:  74%|███████▍  | 180/242 [00:04<00:01, 61.15it/s]
-Loading T5 parameters:  82%|████████▏ | 199/242 [00:04<00:00, 81.48it/s]
-Loading T5 parameters:  90%|█████████ | 219/242 [00:04<00:00, 101.42it/s]
-Loading T5 parameters:  98%|█████████▊| 238/242 [00:04<00:00, 119.52it/s]
-Loading T5 parameters: 100%|██████████| 242/242 [00:04<00:00, 51.59it/s] 
-
-T5Encoder:   0%|          | 0/24 [00:00<?, ?it/s]
-T5Encoder:  62%|██████▎   | 15/24 [00:00<00:00, 96.38it/s]
-T5Encoder: 100%|██████████| 24/24 [00:00<00:00, 24.11it/s]
-[32m[INFO][0m Saved prompt embeds to cache: /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper/text_embed_cache/56aaf7e8b674020539a49315a43da0c0045ede9a3925ae80ede2a7618fa366a4.pt
-[32m[INFO][0m [32mPrompt executed in 9.81 seconds[0m
-[32m[INFO][0m got prompt
-[32m[INFO][0m Loading prompt embeds from cache: /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper/text_embed_cache/0d70e39723cbc8b9268dba6a5f3265afe5623a9f7348dc87e93a7c8a4299b29e.pt
-[32m[INFO][0m Loading prompt embeds from cache: /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper/text_embed_cache/0d70e39723cbc8b9268dba6a5f3265afe5623a9f7348dc87e93a7c8a4299b29e.pt
-prompt token count: tensor([37], device='cuda:0')
-
-Loading T5 parameters:   0%|          | 0/242 [00:00<?, ?it/s]
-Loading T5 parameters:   0%|          | 1/242 [00:01<05:49,  1.45s/it]
-Loading T5 parameters:   2%|▏         | 4/242 [00:01<01:11,  3.31it/s]
-Loading T5 parameters:   2%|▏         | 6/242 [00:01<00:46,  5.11it/s]
-Loading T5 parameters:   3%|▎         | 8/242 [00:01<00:36,  6.46it/s]
-Loading T5 parameters:   4%|▍         | 10/242 [00:02<00:36,  6.29it/s]
-Loading T5 parameters:   6%|▌         | 14/242 [00:02<00:21, 10.43it/s]
-Loading T5 parameters:   7%|▋         | 16/242 [00:02<00:19, 11.34it/s]
-Loading T5 parameters:   7%|▋         | 18/242 [00:02<00:19, 11.53it/s]
-Loading T5 parameters:   8%|▊         | 20/242 [00:02<00:24,  9.17it/s]
-Loading T5 parameters:  14%|█▎        | 33/242 [00:03<00:07, 27.54it/s]
-Loading T5 parameters:  16%|█▌        | 38/242 [00:03<00:07, 28.42it/s]
-Loading T5 parameters:  18%|█▊        | 43/242 [00:03<00:06, 29.68it/s]
-Loading T5 parameters:  25%|██▍       | 60/242 [00:03<00:03, 56.75it/s]
-Loading T5 parameters:  33%|███▎      | 80/242 [00:03<00:01, 86.32it/s]
-Loading T5 parameters:  41%|████▏     | 100/242 [00:03<00:01, 110.49it/s]
-Loading T5 parameters:  50%|████▉     | 120/242 [00:03<00:00, 129.82it/s]
-Loading T5 parameters:  58%|█████▊    | 140/242 [00:03<00:00, 143.61it/s]
-Loading T5 parameters:  66%|██████▌   | 160/242 [00:04<00:00, 155.44it/s]
-Loading T5 parameters:  74%|███████▍  | 180/242 [00:04<00:00, 163.98it/s]
-Loading T5 parameters:  83%|████████▎ | 200/242 [00:04<00:00, 170.54it/s]
-Loading T5 parameters:  91%|█████████ | 220/242 [00:04<00:00, 174.28it/s]
-Loading T5 parameters:  99%|█████████▉| 239/242 [00:04<00:00, 174.97it/s]
-Loading T5 parameters: 100%|██████████| 242/242 [00:04<00:00, 54.25it/s] 
-
-T5Encoder:   0%|          | 0/24 [00:00<?, ?it/s]
-T5Encoder:  62%|██████▎   | 15/24 [00:00<00:00, 103.27it/s]
+'apply_rope_split_half1_', 'apply_rope_split_half_', 'channel_scale', 'channel_scale_backward', 'dequantize_nvfp4', 'dequantize_per_tensor_fp8', 'int8_linear', 'loha_bypass', 'loha_bypass_backward', 'loha_merge', 'loha_merge_backward', 'lokr_bypass', 'lokr_bypass_backward', 'lokr_merge', 'lokr_merge_backward', 'lora_bypass', 'lora_bypass_backward', 'lora_merge', 'lora_merge_backward', 'na3d', 'oft_apply', 'oft_apply_backward', 'quantize_and_rotate_rowwise', 'quantize_int8_rowwise', 'quantize_mxfp8', 'quantize_nvfp4', 'quantize_per_tensor_fp8', 'rms_adaln', 'rms_rope', 'rms_rope1', 'rms_rope1_', 'rms_rope_', 'rms_rope_split_half', 'rms_rope_split_half1', 'rms_rope_split_half1_', 'rms_rope_split_half_', 'w4a8_int8_linear', 'weight_decompose', 'weight_decompose_backward']}
+[32m[INFO][0m Found comfy_kitchen backend cuda: {'available': True, 'disabled': False, 'unavailable_reason': None, 'capabilities': ['adaln', 'apply_rope', 'apply_rope1', 'apply_rope1_', 'apply_rope_', 'apply_rope_split_half', 'apply_rope_split_half1', 'apply_rope_split_half1_', 'apply_rope_split_half_', 'closest_hit_on_mesh', 'closest_point_on_mesh', 'connected_components', 'convrot_w4a4_linear', 'delaunay3d', 'dequantize_convrot_w4a4_weight', 'dequantize_int8_convrot_weight', 'dequantize_int8_convrot_weight_dtype', 'dequantize_int8_simple', 'dequantize_int8_simple_dtype', 'dequantize_nvfp4', 'dequantize_per_tensor_fp8', 'dequantize_w4a8_int8_weight', 'edge_collapse_checks', 'fp16_conv3d', 'fp16_conv3d_out', 'fp16_linear', 'gemv_awq_w4a16', 'group_norm_silu_pad3d', 'group_norm_silu_pad3d_out', 'group_norm_stats3d', 'int8_linear', 'mesh_bvh', 'min_cut', 'na3d', 'prepare_int4_weight_for_int8_linear', 'quantize_and_rotate_rowwise', 'quantize_convrot_w4a4_weight', 'quantize_int8_convrot_weight', 'quantize_int8_rowwise', 'quantize_int8_tensorwise', 'quantize_mxfp8', 'quantize_nvfp4', 'quantize_per_tensor_fp8', 'quantize_svdquant_w4a4', 'quantize_w4a8_int8_weight', 'rms_adaln', 'rms_rope', 'rms_rope1', 'rms_rope1_', 'rms_rope_', 'rms_rope_split_half', 'rms_rope_split_half1', 'rms_rope_split_half1_', 'rms_rope_split_half_', 'rotate_int8_convrot_weight', 'scaled_mm_nvfp4', 'scaled_mm_svdquant_w4a4', 'sol_attn', 'stochastic_rounding_fp8', 'vsa2_attn', 'w4a8_int8_linear', 'w4a8_packed_linear', 'window_attention']}
+[32m[INFO][0m Found comfy_kitchen backend hip: {'available': False, 'disabled': False, 'unavailable_reason': 'PyTorch ROCm/HIP runtime not available', 'capabilities': []}
+[32m[INFO][0m Found comfy_kitchen backend tilelang: {'available': False, 'disabled': False, 'unavailable_reason': 'TileLang is not installed', 'capabilities': []}
+[32m[INFO][0m Found comfy_kitchen backend ascend: {'available': False, 'disabled': False, 'unavailable_reason': "torch-npu is not installed: No module named 'torch_npu'", 'capabilities': []}
+[32m[INFO][0m Found comfy_kitchen backend eager: {'available': True, 'disabled': False, 'unavailable_reason': None, 'capabilities': ['adaln', 'apply_rope', 'apply_rope1', 'apply_rope1_', 'apply_rope_', 'apply_rope_split_half', 'apply_rope_split_half1', 'apply_rope_split_half1_', 'apply_rope_split_half_', 'channel_scale', 'channel_scale_backward', 'convrot_w4a4_linear', 'dequantize_convrot_w4a4_weight', 'dequantize_int8_convrot_weight', 'dequantize_int8_convrot_weight_dtype', 'dequantize_int8_embedding', 'dequantize_int8_simple', 'dequantize_int8_simple_dtype', 'dequantize_mxfp8', 'dequantize_nvfp4', 'dequantize_per_tensor_fp8', 'dequantize_w4a8_int8_weight', 'fp16_conv3d', 'fp16_conv3d_out', 'fp16_linear', 'gemv_awq_w4a16', 'group_norm_silu_pad3d', 'group_norm_silu_pad3d_out', 'group_norm_stats3d', 'int8_linear', 'int8_linear_modulated', 'int8_linear_rms_modulated', 'loha_bypass', 'loha_bypass_backward', 'loha_merge', 'loha_merge_backward', 'lokr_bypass', 'lokr_bypass_backward', 'lokr_merge', 'lokr_merge_backward', 'lora_bypass', 'lora_bypass_backward', 'lora_merge', 'lora_merge_backward', 'na3d', 'oft_apply', 'oft_apply_backward', 'prepare_int4_weight_for_int8_linear', 'quantize_and_rotate_rowwise', 'quantize_convrot_w4a4_weight', 'quantize_int8_convrot_weight', 'quantize_int8_rowwise', 'quantize_int8_tensorwise', 'quantize_mxfp8', 'quantize_nvfp4', 'quantize_per_tensor_fp8', 'quantize_svdquant_w4a4', 'quantize_w4a8_int8_weight', 'rms_adaln', 'rms_gated_residual', 'rms_rope', 'rms_rope1', 'rms_rope1_', 'rms_rope_', 'rms_rope_split_half', 'rms_rope_split_half1', 'rms_rope_split_half1_', 'rms_rope_split_half_', 'rotate_int8_convrot_weight', 'scaled_mm_mxfp8', 'scaled_mm_nvfp4', 'scaled_mm_svdquant_w4a4', 'sol_attn', 'stochastic_rounding_fp8', 'vsa2_attn', 'w4a8_int8_linear', 'w4a8_packed_linear', 'weight_decompose', 'weight_decompose_backward', 'window_attention']}
+[32m[INFO][0m Checkpoint files will always be loaded safely.
+[32m[INFO][0m Total VRAM 14913 MB, total RAM 12976 MB
+[32m[INFO][0m pytorch version: 2.14.1+cu130
+[32m[INFO][0m Set vram state to: NORMAL_VRAM
+[32m[INFO][0m Disabling smart memory management
+[32m[INFO][0m Device: cuda:0 Tesla T4 : cudaMallocAsync
+[32m[INFO][0m Using async weight offloading with 2 streams
+[32m[INFO][0m Enabled pinned memory 5190.0
+[32m[INFO][0m Using pytorch attention
+[32m[INFO][0m aimdo: /project/src/control.c:283:INFO:comfy-aimdo inited for GPU: Tesla T4 (VRAM: 14912 MB)
+[32m[INFO][0m DynamicVRAM support detected and enabled
+[32m[INFO][0m Python version: 3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]
+[32m[INFO][0m ComfyUI version: 0.50.0
+[32m[INFO][0m comfy-aimdo version: 0.6.2
+[32m[INFO][0m comfy-kitchen version: 0.2.45
+[32m[INFO][0m comfyui-frontend-package version: 1.62.3
+[32m[INFO][0m comfyui-workflow-templates version: 0.11.145
+[32m[INFO][0m comfyui-embedded-docs version: 0.5.21
+[32m[INFO][0m comfy-aimdo version: 0.6.2
+[32m[INFO][0m comfy-kitchen version: 0.2.45
+[32m[INFO][0m [Prompt Server] web root: /usr/local/lib/python3.13/dist-packages/comfyui_frontend_package/static
+[32m[INFO][0m Asset seeder disabled
