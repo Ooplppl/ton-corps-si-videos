@@ -9,84 +9,63 @@ deps ok 96
 models ok 313
 $ df -h /content/tmp | tail -1
 server up 349
+textes encodés 520
+server up 559
+TG4_ilyes_1 voix 9.02 s -> fenêtre 81
 ===== comfy.txt
-0:00, 119.77it/s]
-T5Encoder: 100%|██████████| 24/24 [00:00<00:00, 25.28it/s] 
-[32m[INFO][0m Saved prompt embeds to cache: /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper/text_embed_cache/c6647c18a9d136641d1cce6df282f303c92455bff6b586de7ea38a331913a66c.pt
-[32m[INFO][0m [32mPrompt executed in 6.89 seconds[0m
+fp8', 'scaled_mm_nvfp4', 'scaled_mm_svdquant_w4a4', 'sol_attn', 'stochastic_rounding_fp8', 'vsa2_attn', 'w4a8_int8_linear', 'w4a8_packed_linear', 'weight_decompose', 'weight_decompose_backward', 'window_attention']}
+[32m[INFO][0m Found comfy_kitchen backend cuda: {'available': True, 'disabled': False, 'unavailable_reason': None, 'capabilities': ['adaln', 'apply_rope', 'apply_rope1', 'apply_rope1_', 'apply_rope_', 'apply_rope_split_half', 'apply_rope_split_half1', 'apply_rope_split_half1_', 'apply_rope_split_half_', 'closest_hit_on_mesh', 'closest_point_on_mesh', 'connected_components', 'convrot_w4a4_linear', 'delaunay3d', 'dequantize_convrot_w4a4_weight', 'dequantize_int8_convrot_weight', 'dequantize_int8_convrot_weight_dtype', 'dequantize_int8_simple', 'dequantize_int8_simple_dtype', 'dequantize_nvfp4', 'dequantize_per_tensor_fp8', 'dequantize_w4a8_int8_weight', 'edge_collapse_checks', 'fp16_conv3d', 'fp16_conv3d_out', 'fp16_linear', 'gemv_awq_w4a16', 'group_norm_silu_pad3d', 'group_norm_silu_pad3d_out', 'group_norm_stats3d', 'int8_linear', 'mesh_bvh', 'min_cut', 'na3d', 'prepare_int4_weight_for_int8_linear', 'quantize_and_rotate_rowwise', 'quantize_convrot_w4a4_weight', 'quantize_int8_convrot_weight', 'quantize_int8_rowwise', 'quantize_int8_tensorwise', 'quantize_mxfp8', 'quantize_nvfp4', 'quantize_per_tensor_fp8', 'quantize_svdquant_w4a4', 'quantize_w4a8_int8_weight', 'rms_adaln', 'rms_rope', 'rms_rope1', 'rms_rope1_', 'rms_rope_', 'rms_rope_split_half', 'rms_rope_split_half1', 'rms_rope_split_half1_', 'rms_rope_split_half_', 'rotate_int8_convrot_weight', 'scaled_mm_nvfp4', 'scaled_mm_svdquant_w4a4', 'sol_attn', 'stochastic_rounding_fp8', 'vsa2_attn', 'w4a8_int8_linear', 'w4a8_packed_linear', 'window_attention']}
+[32m[INFO][0m Found comfy_kitchen backend tilelang: {'available': False, 'disabled': False, 'unavailable_reason': 'TileLang is not installed', 'capabilities': []}
+[32m[INFO][0m Found comfy_kitchen backend hip: {'available': False, 'disabled': False, 'unavailable_reason': 'PyTorch ROCm/HIP runtime not available', 'capabilities': []}
+[32m[INFO][0m Checkpoint files will always be loaded safely.
+[32m[INFO][0m Total VRAM 14913 MB, total RAM 12976 MB
+[32m[INFO][0m pytorch version: 2.14.1+cu130
+[32m[INFO][0m Set vram state to: NORMAL_VRAM
+[32m[INFO][0m Disabling smart memory management
+[32m[INFO][0m Device: cuda:0 Tesla T4 : cudaMallocAsync
+[32m[INFO][0m Using async weight offloading with 2 streams
+[32m[INFO][0m Enabled pinned memory 5190.0
+[32m[INFO][0m Using pytorch attention
+[32m[INFO][0m aimdo: /project/src/control.c:283:INFO:comfy-aimdo inited for GPU: Tesla T4 (VRAM: 14912 MB)
+[32m[INFO][0m DynamicVRAM support detected and enabled
+[32m[INFO][0m Python version: 3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]
+[32m[INFO][0m ComfyUI version: 0.50.0
+[32m[INFO][0m comfy-aimdo version: 0.6.2
+[32m[INFO][0m comfy-kitchen version: 0.2.45
+[32m[INFO][0m comfyui-frontend-package version: 1.62.3
+[32m[INFO][0m comfyui-workflow-templates version: 0.11.145
+[32m[INFO][0m comfyui-embedded-docs version: 0.5.21
+[32m[INFO][0m comfy-aimdo version: 0.6.2
+[32m[INFO][0m comfy-kitchen version: 0.2.45
+[32m[INFO][0m [Prompt Server] web root: /usr/local/lib/python3.13/dist-packages/comfyui_frontend_package/static
+[32m[INFO][0m Asset seeder disabled
+[32m[INFO][0m No OpenGL_accelerate module loaded: No module named 'OpenGL_accelerate'
+[1m[33m[WARNING][0m Warning: Could not load sageattention: No module named 'sageattention'
+[1m[33m[WARNING][0m sageattention package is not installed, sageattention will not be available
+[32m[INFO][0m NumExpr defaulting to 2 threads.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1798049105.221250    5327 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+[1m[33m[WARNING][0m WanVideoWrapper WARNING: FantasyPortrait nodes not available: No module named 'onnx'
+[32m[INFO][0m 
+Import times for custom nodes:
+[32m[INFO][0m    0.0 seconds: /content/tmp/ComfyUI/custom_nodes/websocket_image_save.py
+[32m[INFO][0m    0.5 seconds: /content/tmp/ComfyUI/custom_nodes/ComfyUI-VideoHelperSuite
+[32m[INFO][0m   19.2 seconds: /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper
+[32m[INFO][0m 
+[32m[INFO][0m Disabling intermediate node cache.
+[32m[INFO][0m ComfyUI is developed by Comfy Org. We also offer commercial products to deploy ComfyUI as scalable cloud endpoints. Visit platform.comfy.org/ascii for more information.
+[32m[INFO][0m Starting server
+
+[32m[INFO][0m To see the GUI go to: http://127.0.0.1:8188
+[1m[33m[WARNING][0m [DEPRECATION WARNING] GET /system_stats was called without the /api prefix. Unprefixed API routes are deprecated and will be removed; use /api/system_stats instead.
+[1m[33m[WARNING][0m [DEPRECATION WARNING] POST /prompt was called without the /api prefix. Unprefixed API routes are deprecated and will be removed; use /api/prompt instead.
 [32m[INFO][0m got prompt
-[32m[INFO][0m Loading prompt embeds from cache: /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper/text_embed_cache/0d70e39723cbc8b9268dba6a5f3265afe5623a9f7348dc87e93a7c8a4299b29e.pt
-[32m[INFO][0m Loading prompt embeds from cache: /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper/text_embed_cache/0d70e39723cbc8b9268dba6a5f3265afe5623a9f7348dc87e93a7c8a4299b29e.pt
-prompt token count: tensor([38], device='cuda:0')
+[32m[INFO][0m Downloading Qwen model to: /content/tmp/ComfyUI/models/transformers/TencentGameMate/chinese-wav2vec2-base
 
-Loading T5 parameters:   0%|          | 0/242 [00:00<?, ?it/s]
-Loading T5 parameters:   0%|          | 1/242 [00:00<02:21,  1.70it/s]
-Loading T5 parameters:   8%|▊         | 19/242 [00:00<00:06, 36.41it/s]
-Loading T5 parameters:  16%|█▌        | 39/242 [00:00<00:02, 71.23it/s]
-Loading T5 parameters:  24%|██▍       | 59/242 [00:00<00:01, 100.02it/s]
-Loading T5 parameters:  33%|███▎      | 79/242 [00:01<00:01, 122.91it/s]
-Loading T5 parameters:  41%|████      | 99/242 [00:01<00:01, 141.08it/s]
-Loading T5 parameters:  49%|████▉     | 119/242 [00:01<00:00, 153.83it/s]
-Loading T5 parameters:  57%|█████▋    | 139/242 [00:01<00:00, 164.22it/s]
-Loading T5 parameters:  66%|██████▌   | 159/242 [00:01<00:00, 170.76it/s]
-Loading T5 parameters:  74%|███████▍  | 179/242 [00:01<00:00, 174.06it/s]
-Loading T5 parameters:  82%|████████▏ | 198/242 [00:01<00:00, 177.74it/s]
-Loading T5 parameters:  90%|█████████ | 218/242 [00:01<00:00, 180.62it/s]
-Loading T5 parameters:  98%|█████████▊| 238/242 [00:01<00:00, 183.12it/s]
-Loading T5 parameters: 100%|██████████| 242/242 [00:01<00:00, 128.76it/s]
+Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]/usr/local/lib/python3.13/dist-packages/huggingface_hub/file_download.py:986: UserWarning: `local_dir_use_symlinks` parameter is deprecated and will be ignored. The process to download files to a local folder has been updated and do not rely on symlinks anymore. You only need to pass a destination folder as`local_dir`.
+For more details, check out https://huggingface.co/docs/huggingface_hub/main/en/guides/download#download-files-to-local-folder.
+  warnings.warn(
 
-T5Encoder:   0%|          | 0/24 [00:00<?, ?it/s]
-T5Encoder:  62%|██████▎   | 15/24 [00:00<00:00, 111.89it/s]
-T5Encoder: 100%|██████████| 24/24 [00:00<00:00, 24.41it/s] 
-[32m[INFO][0m Saved prompt embeds to cache: /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper/text_embed_cache/5ca043f158fa743d664a91c51691b926ead586977eb4399edafe31b24ca0657e.pt
-[32m[INFO][0m [32mPrompt executed in 6.75 seconds[0m
-[32m[INFO][0m got prompt
-[32m[INFO][0m Loading prompt embeds from cache: /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper/text_embed_cache/0d70e39723cbc8b9268dba6a5f3265afe5623a9f7348dc87e93a7c8a4299b29e.pt
-[32m[INFO][0m Loading prompt embeds from cache: /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper/text_embed_cache/0d70e39723cbc8b9268dba6a5f3265afe5623a9f7348dc87e93a7c8a4299b29e.pt
-prompt token count: tensor([37], device='cuda:0')
-
-Loading T5 parameters:   0%|          | 0/242 [00:00<?, ?it/s]
-Loading T5 parameters:   0%|          | 1/242 [00:00<02:19,  1.73it/s]
-Loading T5 parameters:   8%|▊         | 19/242 [00:00<00:06, 36.95it/s]
-Loading T5 parameters:  16%|█▌        | 39/242 [00:00<00:02, 71.72it/s]
-Loading T5 parameters:  24%|██▍       | 59/242 [00:00<00:01, 100.38it/s]
-Loading T5 parameters:  33%|███▎      | 79/242 [00:00<00:01, 123.48it/s]
-Loading T5 parameters:  41%|████      | 99/242 [00:01<00:01, 141.85it/s]
-Loading T5 parameters:  49%|████▉     | 119/242 [00:01<00:00, 154.36it/s]
-Loading T5 parameters:  57%|█████▋    | 139/242 [00:01<00:00, 163.87it/s]
-Loading T5 parameters:  66%|██████▌   | 159/242 [00:01<00:00, 170.86it/s]
-Loading T5 parameters:  74%|███████▍  | 179/242 [00:01<00:00, 176.05it/s]
-Loading T5 parameters:  82%|████████▏ | 199/242 [00:01<00:00, 179.88it/s]
-Loading T5 parameters:  90%|█████████ | 218/242 [00:01<00:00, 182.68it/s]
-Loading T5 parameters:  98%|█████████▊| 238/242 [00:01<00:00, 184.68it/s]
-Loading T5 parameters: 100%|██████████| 242/242 [00:01<00:00, 129.82it/s]
-
-T5Encoder:   0%|          | 0/24 [00:00<?, ?it/s]
-T5Encoder:  62%|██████▎   | 15/24 [00:00<00:00, 127.39it/s]
-T5Encoder: 100%|██████████| 24/24 [00:00<00:00, 25.06it/s] 
-[32m[INFO][0m Saved prompt embeds to cache: /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper/text_embed_cache/166113aef49c27feb3b73a0522d697d679ad9947f3ca5ed951635387f7f23fc5.pt
-[32m[INFO][0m [32mPrompt executed in 6.98 seconds[0m
-[32m[INFO][0m got prompt
-[32m[INFO][0m Loading prompt embeds from cache: /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper/text_embed_cache/0d70e39723cbc8b9268dba6a5f3265afe5623a9f7348dc87e93a7c8a4299b29e.pt
-[32m[INFO][0m Loading prompt embeds from cache: /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper/text_embed_cache/0d70e39723cbc8b9268dba6a5f3265afe5623a9f7348dc87e93a7c8a4299b29e.pt
-prompt token count: tensor([37], device='cuda:0')
-
-Loading T5 parameters:   0%|          | 0/242 [00:00<?, ?it/s]
-Loading T5 parameters:   0%|          | 1/242 [00:00<02:37,  1.53it/s]
-Loading T5 parameters:   8%|▊         | 19/242 [00:00<00:06, 33.12it/s]
-Loading T5 parameters:  16%|█▌        | 38/242 [00:00<00:03, 64.58it/s]
-Loading T5 parameters:  21%|██▏       | 52/242 [00:00<00:02, 81.02it/s]
-Loading T5 parameters:  29%|██▊       | 69/242 [00:01<00:01, 102.17it/s]
-Loading T5 parameters:  36%|███▋      | 88/242 [00:01<00:01, 123.05it/s]
-Loading T5 parameters:  43%|████▎     | 105/242 [00:01<00:01, 135.43it/s]
-Loading T5 parameters:  50%|█████     | 122/242 [00:01<00:00, 142.04it/s]
-Loading T5 parameters:  57%|█████▋    | 139/242 [00:01<00:00, 148.56it/s]
-Loading T5 parameters:  65%|██████▌   | 158/242 [00:01<00:00, 157.19it/s]
-Loading T5 parameters:  73%|███████▎  | 176/242 [00:01<00:00, 162.66it/s]
-Loading T5 parameters:  80%|████████  | 194/242 [00:01<00:00, 163.54it/s]
-Loading T5 parameters:  87%|████████▋ | 211/242 [00:01<00:00, 163.85it/s]
-Loading T5 parameters:  95%|█████████▍| 229/242 [00:02<00:00, 167.80it/s]
-Loading T5 parameters: 100%|██████████| 242/242 [00:02<00:00, 116.64it/s]
-
-T5Encoder:   0%|          | 0/24 [00:00<?, ?it/s]
-T5Encoder:  62%|██████▎   | 15/24 [00:00<00:00, 100.62it/s]
+Fetching 5 files:  20%|██        | 1/5 [00:00<00:00,  5.13it/s]
+Fetching 5 files:  40%|████      | 2/5 [00:00<00:00,  6.70it/s]
