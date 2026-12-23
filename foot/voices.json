@@ -1763,6 +1763,54 @@
     "Depuis ma fenêtre. J'ai que ça à faire.",
     "Ta chaîne, elle paye les carreaux ?"
    ]
+  },
+  {
+   "name": "s11r_coach_1",
+   "voice": "Orus",
+   "style": "Say it at a natural conversational pace, lively and human, in a deep and firm voice, deadpan and dry like a serious Algerian football coach with a North African Arabic accent. Not slow, not robotic. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "À quoi ?\nEn quelle année ?",
+   "lignes": [
+    "À quoi ?",
+    "En quelle année ?"
+   ]
+  },
+  {
+   "name": "s11r_coach_2",
+   "voice": "Orus",
+   "style": "Say it at a natural conversational pace, lively and human, in a deep and firm voice, deadpan and dry like a serious Algerian football coach with a North African Arabic accent. Not slow, not robotic. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Garde le kebab.",
+   "lignes": [
+    "Garde le kebab."
+   ]
+  },
+  {
+   "name": "s11r_ilyes_1",
+   "voice": "Alnilam",
+   "style": "Say it in a DEEP, low and confident voice, like a cocky 20-year-old French football star from the Paris suburbs, relaxed and slightly mocking. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Comment tu sais ça ?!\nMon fils ?!",
+   "lignes": [
+    "Comment tu sais ça ?!",
+    "Mon fils ?!"
+   ]
+  },
+  {
+   "name": "s11r_ilyes_2",
+   "voice": "Alnilam",
+   "style": "Say it in a DEEP, low and confident voice, like a cocky 20-year-old French football star from the Paris suburbs, relaxed and slightly mocking. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Il est où, ton cousin ?\nDix ?",
+   "lignes": [
+    "Il est où, ton cousin ?",
+    "Dix ?"
+   ]
+  },
+  {
+   "name": "s11r_moussa_1",
+   "voice": "Schedar",
+   "style": "Say it at a natural pace, relaxed and warm, in a deep soft voice, like a calm laid-back goalkeeper who never stresses. Not slow, not robotic. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Dos-d'âne du Lidl. Encore trois minutes.",
+   "lignes": [
+    "Dos-d'âne du Lidl. Encore trois minutes."
+   ]
   }
  ],
  "regle": "Pas de wallah ni de jurons à répétition dans les dialogues."
