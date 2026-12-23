@@ -1091,7 +1091,8 @@
    "text": "…Non.",
    "lignes": [
     "…Non."
-   ]
+   ],
+   "valide": true
   },
   {
    "name": "s8_arbitre_2",
@@ -1109,6 +1110,411 @@
    "text": "Euh… non, madame.",
    "lignes": [
     "Euh… non, madame."
+   ]
+  },
+  {
+   "name": "s11_coach_1",
+   "voice": "Orus",
+   "style": "Say it at a natural conversational pace, lively and human, in a deep and firm voice, deadpan and dry like a serious Algerian football coach with a North African Arabic accent. Not slow, not robotic. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Montez. Le match est dans dix minutes.\nOn est où, là ?\nLe match a commencé y'a une heure.",
+   "lignes": [
+    "Montez. Le match est dans dix minutes.",
+    "On est où, là ?",
+    "Le match a commencé y'a une heure."
+   ]
+  },
+  {
+   "name": "s11_coach_2",
+   "voice": "Orus",
+   "style": "Say it at a natural conversational pace, lively and human, in a deep and firm voice, deadpan and dry like a serious Algerian football coach with a North African Arabic accent. Not slow, not robotic. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Pareil.\nQuel match ?\nIl reste du couscous ?",
+   "lignes": [
+    "Pareil.",
+    "Quel match ?",
+    "Il reste du couscous ?"
+   ]
+  },
+  {
+   "name": "s11_coach_3",
+   "voice": "Orus",
+   "style": "Say it at a natural conversational pace, lively and human, in a deep and firm voice, deadpan and dry like a serious Algerian football coach with a North African Arabic accent. Not slow, not robotic. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Aujourd'hui : préparation physique.\nDix tours de terrain.\nÀ quoi ?",
+   "lignes": [
+    "Aujourd'hui : préparation physique.",
+    "Dix tours de terrain.",
+    "À quoi ?"
+   ]
+  },
+  {
+   "name": "s11_coach_4",
+   "voice": "Orus",
+   "style": "Say it at a natural conversational pace, lively and human, in a deep and firm voice, deadpan and dry like a serious Algerian football coach with a North African Arabic accent. Not slow, not robotic. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Moussa, pourquoi tu cours pas ?\nUn sandwich.\nToni, t'es mon attaquant.",
+   "lignes": [
+    "Moussa, pourquoi tu cours pas ?",
+    "Un sandwich.",
+    "Toni, t'es mon attaquant."
+   ]
+  },
+  {
+   "name": "s11_coach_5",
+   "voice": "Orus",
+   "style": "Say it at a natural conversational pace, lively and human, in a deep and firm voice, deadpan and dry like a serious Algerian football coach with a North African Arabic accent. Not slow, not robotic. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Cotisation. Dix euros chacun.\nEn quelle année ?\nGarde le kebab.",
+   "lignes": [
+    "Cotisation. Dix euros chacun.",
+    "En quelle année ?",
+    "Garde le kebab."
+   ]
+  },
+  {
+   "name": "s11_coach_6",
+   "voice": "Orus",
+   "style": "Say it at a natural conversational pace, lively and human, in a deep and firm voice, deadpan and dry like a serious Algerian football coach with a North African Arabic accent. Not slow, not robotic. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Ibou, tu vas où ?\nLe Real de Bondy ?\nMadame, vous payez pour lui ?",
+   "lignes": [
+    "Ibou, tu vas où ?",
+    "Le Real de Bondy ?",
+    "Madame, vous payez pour lui ?"
+   ]
+  },
+  {
+   "name": "s11_coach_7",
+   "voice": "Orus",
+   "style": "Say it at a natural conversational pace, lively and human, in a deep and firm voice, deadpan and dry like a serious Algerian football coach with a North African Arabic accent. Not slow, not robotic. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "On accepte.\nBallon à Ilyes.\nAprès, on espère.",
+   "lignes": [
+    "On accepte.",
+    "Ballon à Ilyes.",
+    "Après, on espère."
+   ]
+  },
+  {
+   "name": "s11_coach_8",
+   "voice": "Orus",
+   "style": "Say it at a natural conversational pace, lively and human, in a deep and firm voice, deadpan and dry like a serious Algerian football coach with a North African Arabic accent. Not slow, not robotic. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Demande au vieux.",
+   "lignes": [
+    "Demande au vieux."
+   ]
+  },
+  {
+   "name": "s11_kylian_1",
+   "voice": "Charon",
+   "style": "Say it in a lighter, younger and slightly higher voice than usual, like a cheerful 19-year-old French guy, still clearly masculine (medium pitch), naive and a bit unsure of the Arabic words. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Coach, en vrai de vrai… qui conduit ?\nCoach, en vrai de vrai… il a le permis ?\nCoach, en vrai de vrai… on passait par hasard aussi.",
+   "lignes": [
+    "Coach, en vrai de vrai… qui conduit ?",
+    "Coach, en vrai de vrai… il a le permis ?",
+    "Coach, en vrai de vrai… on passait par hasard aussi."
+   ]
+  },
+  {
+   "name": "s11_kylian_2",
+   "voice": "Charon",
+   "style": "Say it in a lighter, younger and slightly higher voice than usual, like a cheerful 19-year-old French guy, still clearly masculine (medium pitch), naive and a bit unsure of the Arabic words. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Coach, en vrai de vrai… le premier gagne quoi ?\nCoach, en vrai de vrai… je peux payer en cartes de foot ?\nCoach, en vrai de vrai… on a déjà gagné un match ?",
+   "lignes": [
+    "Coach, en vrai de vrai… le premier gagne quoi ?",
+    "Coach, en vrai de vrai… je peux payer en cartes de foot ?",
+    "Coach, en vrai de vrai… on a déjà gagné un match ?"
+   ]
+  },
+  {
+   "name": "s11_said_1",
+   "voice": "Algenib",
+   "style": "Say it slowly in a raspy old voice with a sly little laugh, like a 65-year-old Algerian man with an Arabic accent. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Montez, montez ! C'est deux euros.\nTarif équipe. Deux euros cinquante.\nDu bon scotch.",
+   "lignes": [
+    "Montez, montez ! C'est deux euros.",
+    "Tarif équipe. Deux euros cinquante.",
+    "Du bon scotch."
+   ]
+  },
+  {
+   "name": "s11_said_2",
+   "voice": "Algenib",
+   "style": "Say it slowly in a raspy old voice with a sly little laugh, like a 65-year-old Algerian man with an Arabic accent. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "J'ai mieux que le permis. J'ai l'habitude.\nTerminus ! Tout le monde descend.\nJ'avais une livraison.",
+   "lignes": [
+    "J'ai mieux que le permis. J'ai l'habitude.",
+    "Terminus ! Tout le monde descend.",
+    "J'avais une livraison."
+   ]
+  },
+  {
+   "name": "s11_said_3",
+   "voice": "Algenib",
+   "style": "Say it slowly in a raspy old voice with a sly little laugh, like a 65-year-old Algerian man with an Arabic accent. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Neuf secondes. Il a battu mon bus.\nIci. C'est trois euros.\nJe les revends deux euros pièce.",
+   "lignes": [
+    "Neuf secondes. Il a battu mon bus.",
+    "Ici. C'est trois euros.",
+    "Je les revends deux euros pièce."
+   ]
+  },
+  {
+   "name": "s11_said_4",
+   "voice": "Algenib",
+   "style": "Say it slowly in a raspy old voice with a sly little laugh, like a 65-year-old Algerian man with an Arabic accent. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Non non non. Pardon.",
+   "lignes": [
+    "Non non non. Pardon."
+   ]
+  },
+  {
+   "name": "s11_ilyes_1",
+   "voice": "Alnilam",
+   "style": "Say it in a DEEP, low and confident voice, like a cocky 20-year-old French football star from the Paris suburbs, relaxed and slightly mocking. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Deux euros ?! On est ton équipe !\nComment tu sais ça ?!\nTonton… c'est ta boucherie.",
+   "lignes": [
+    "Deux euros ?! On est ton équipe !",
+    "Comment tu sais ça ?!",
+    "Tonton… c'est ta boucherie."
+   ]
+  },
+  {
+   "name": "s11_ilyes_2",
+   "voice": "Alnilam",
+   "style": "Say it in a DEEP, low and confident voice, like a cocky 20-year-old French football star from the Paris suburbs, relaxed and slightly mocking. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Yemma, j'ai match dans une heure.\nÇa, c'est petit ?!\nT'habites à l'autre bout de la ville.",
+   "lignes": [
+    "Yemma, j'ai match dans une heure.",
+    "Ça, c'est petit ?!",
+    "T'habites à l'autre bout de la ville."
+   ]
+  },
+  {
+   "name": "s11_ilyes_3",
+   "voice": "Alnilam",
+   "style": "Say it in a DEEP, low and confident voice, like a cocky 20-year-old French football star from the Paris suburbs, relaxed and slightly mocking. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Mon fils ?!\nT'as déjà rattrapé un mouton ?\nDepuis quand tu cours comme ça ?!",
+   "lignes": [
+    "Mon fils ?!",
+    "T'as déjà rattrapé un mouton ?",
+    "Depuis quand tu cours comme ça ?!"
+   ]
+  },
+  {
+   "name": "s11_ilyes_4",
+   "voice": "Alnilam",
+   "style": "Say it in a DEEP, low and confident voice, like a cocky 20-year-old French football star from the Paris suburbs, relaxed and slightly mocking. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Moi j'ai déjà payé.\nUne très bonne année.\nIl est où, ton cousin ?",
+   "lignes": [
+    "Moi j'ai déjà payé.",
+    "Une très bonne année.",
+    "Il est où, ton cousin ?"
+   ]
+  },
+  {
+   "name": "s11_ilyes_5",
+   "voice": "Alnilam",
+   "style": "Say it in a DEEP, low and confident voice, like a cocky 20-year-old French football star from the Paris suburbs, relaxed and slightly mocking. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Dix ?\nVous connaissez tous nos matchs ?!",
+   "lignes": [
+    "Dix ?",
+    "Vous connaissez tous nos matchs ?!"
+   ]
+  },
+  {
+   "name": "s11_ibou_1",
+   "voice": "Sadachbia",
+   "style": "Say it loud, fast and full of energy, laughing a little, like an excited 22-year-old defender. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Tonton… le rétro tient avec du scotch.\nCoach… forfait. On a perdu trois à zéro.\nCoach, j'ai une allergie.",
+   "lignes": [
+    "Tonton… le rétro tient avec du scotch.",
+    "Coach… forfait. On a perdu trois à zéro.",
+    "Coach, j'ai une allergie."
+   ]
+  },
+  {
+   "name": "s11_ibou_2",
+   "voice": "Sadachbia",
+   "style": "Say it loud, fast and full of energy, laughing a little, like an excited 22-year-old defender. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Au deuxième tour.\nPrendre l'air. Jusqu'en septembre.\nS'il vous plaît, pas trop fort.",
+   "lignes": [
+    "Au deuxième tour.",
+    "Prendre l'air. Jusqu'en septembre.",
+    "S'il vous plaît, pas trop fort."
+   ]
+  },
+  {
+   "name": "s11_nassim_1",
+   "voice": "Algieba",
+   "style": "Say it calmly and confidently, a little arrogant, with a light Algerian Arabic accent, clear and easy to understand. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Au bled, un bus comme ça, c'est du luxe.\nAu bled, on court derrière les moutons.\nLe principe, il est là.",
+   "lignes": [
+    "Au bled, un bus comme ça, c'est du luxe.",
+    "Au bled, on court derrière les moutons.",
+    "Le principe, il est là."
+   ]
+  },
+  {
+   "name": "s11_nassim_2",
+   "voice": "Algieba",
+   "style": "Say it calmly and confidently, a little arrogant, with a light Algerian Arabic accent, clear and easy to understand. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Au bled, c'est le cousin qui paye.\nAu bled.",
+   "lignes": [
+    "Au bled, c'est le cousin qui paye.",
+    "Au bled."
+   ]
+  },
+  {
+   "name": "s11_moussa_1",
+   "voice": "Schedar",
+   "style": "Say it at a natural pace, relaxed and warm, in a deep soft voice, like a calm laid-back goalkeeper who never stresses. Not slow, not robotic. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Nid-de-poule de la boulangerie. Rue des Lilas.\nDos-d'âne du Lidl. Encore trois minutes.\nJe cours dans ma tête. Neuvième tour.",
+   "lignes": [
+    "Nid-de-poule de la boulangerie. Rue des Lilas.",
+    "Dos-d'âne du Lidl. Encore trois minutes.",
+    "Je cours dans ma tête. Neuvième tour."
+   ]
+  },
+  {
+   "name": "s11_moussa_2",
+   "voice": "Schedar",
+   "style": "Say it at a natural pace, relaxed and warm, in a deep soft voice, like a calm laid-back goalkeeper who never stresses. Not slow, not robotic. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Rue des Lilas…",
+   "lignes": [
+    "Rue des Lilas…"
+   ]
+  },
+  {
+   "name": "s11_toni_1",
+   "voice": "Umbriel",
+   "style": "Say it in a warm, jolly and slightly breathless voice, like a big cheerful football player who loves food, with a light Portuguese accent. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Il a raison… je sens le pain.\nSalam Yemma Fatiha. Je passais par hasard.\nLe hasard, il a pris le bus.",
+   "lignes": [
+    "Il a raison… je sens le pain.",
+    "Salam Yemma Fatiha. Je passais par hasard.",
+    "Le hasard, il a pris le bus."
+   ]
+  },
+  {
+   "name": "s11_toni_2",
+   "voice": "Umbriel",
+   "style": "Say it in a warm, jolly and slightly breathless voice, like a big cheerful football player who loves food, with a light Portuguese accent. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Semoule roulée à la main. Ce matin.\nPar une dame un peu énervée.\nPhysique… comment ?",
+   "lignes": [
+    "Semoule roulée à la main. Ce matin.",
+    "Par une dame un peu énervée.",
+    "Physique… comment ?"
+   ]
+  },
+  {
+   "name": "s11_toni_3",
+   "voice": "Umbriel",
+   "style": "Say it in a warm, jolly and slightly breathless voice, like a big cheerful football player who loves food, with a light Portuguese accent. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Depuis que coach a dit sandwich.\nIl est où, mon sandwich ?\nJ'ai cinq euros et un demi-kebab.",
+   "lignes": [
+    "Depuis que coach a dit sandwich.",
+    "Il est où, mon sandwich ?",
+    "J'ai cinq euros et un demi-kebab."
+   ]
+  },
+  {
+   "name": "s11_toni_4",
+   "voice": "Umbriel",
+   "style": "Say it in a warm, jolly and slightly breathless voice, like a big cheerful football player who loves food, with a light Portuguese accent. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Merci coach.\nLibéro. Libéro du buffet.",
+   "lignes": [
+    "Merci coach.",
+    "Libéro. Libéro du buffet."
+   ]
+  },
+  {
+   "name": "s11_arbitre_1",
+   "voice": "Rasalgethi",
+   "style": "Say it like a strict 40-year-old French football referee. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Vous allez au stade ? Je sais, deux euros.",
+   "lignes": [
+    "Vous allez au stade ? Je sais, deux euros."
+   ]
+  },
+  {
+   "name": "s11_yemma_1",
+   "voice": "Gacrux",
+   "style": "Say it loud, fast and bossy but warm, like a 50-year-old Algerian mother with a strong North African Arabic accent. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Ilyes, t'es trop maigre. Mange.\nJuste une petite assiette.\nAssieds-toi, mon fils.",
+   "lignes": [
+    "Ilyes, t'es trop maigre. Mange.",
+    "Juste une petite assiette.",
+    "Assieds-toi, mon fils."
+   ]
+  },
+  {
+   "name": "s11_yemma_2",
+   "voice": "Gacrux",
+   "style": "Say it loud, fast and bossy but warm, like a 50-year-old Algerian mother with a strong North African Arabic accent. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Comment tu sais ?\nC'est Ilyes qui m'a énervée.\nEt votre match ?",
+   "lignes": [
+    "Comment tu sais ?",
+    "C'est Ilyes qui m'a énervée.",
+    "Et votre match ?"
+   ]
+  },
+  {
+   "name": "s11_yemma_3",
+   "voice": "Gacrux",
+   "style": "Say it loud, fast and bossy but warm, like a 50-year-old Algerian mother with a strong North African Arabic accent. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Prends une boîte. Tu la ramènes propre.\nIlyes ! Ton argent. Et ton bonnet.\nPour tout le monde. En galettes.",
+   "lignes": [
+    "Prends une boîte. Tu la ramènes propre.",
+    "Ilyes ! Ton argent. Et ton bonnet.",
+    "Pour tout le monde. En galettes."
+   ]
+  },
+  {
+   "name": "s11_yemma_4",
+   "voice": "Gacrux",
+   "style": "Say it loud, fast and bossy but warm, like a 50-year-old Algerian mother with a strong North African Arabic accent. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Saïd. Touche une galette. Juste une.",
+   "lignes": [
+    "Saïd. Touche une galette. Juste une."
+   ]
+  },
+  {
+   "name": "s11_rayan_1",
+   "voice": "Fenrir",
+   "style": "Lis ces répliques en français, dans un sketch comique de cité : un ado frimeur de 16 ans du 93, très sûr de lui, rythme rapide, accent de banlieue naturel, chaque réplique séparée par une pause.",
+   "text": "Moi, c'est le Real qui paye.\nIls ont un peu de retard.\nBienvenue sur ma chaîne ! Dix abonnés.",
+   "lignes": [
+    "Moi, c'est le Real qui paye.",
+    "Ils ont un peu de retard.",
+    "Bienvenue sur ma chaîne ! Dix abonnés."
+   ]
+  },
+  {
+   "name": "s11_rayan_2",
+   "voice": "Fenrir",
+   "style": "Lis ces répliques en français, dans un sketch comique de cité : un ado frimeur de 16 ans du 93, très sûr de lui, rythme rapide, accent de banlieue naturel, chaque réplique séparée par une pause.",
+   "text": "Neuf. Ma mère s'est désabonnée.\nCoach, c'est quoi la tactique ?\nEt après ?",
+   "lignes": [
+    "Neuf. Ma mère s'est désabonnée.",
+    "Coach, c'est quoi la tactique ?",
+    "Et après ?"
+   ]
+  },
+  {
+   "name": "s11_rayan_3",
+   "voice": "Fenrir",
+   "style": "Lis ces répliques en français, dans un sketch comique de cité : un ado frimeur de 16 ans du 93, très sûr de lui, rythme rapide, accent de banlieue naturel, chaque réplique séparée par une pause.",
+   "text": "Toni, tu joues à quel poste ?\nIbou, un mot pour les adversaires ?\nAbonnez-vous ! …Courez !",
+   "lignes": [
+    "Toni, tu joues à quel poste ?",
+    "Ibou, un mot pour les adversaires ?",
+    "Abonnez-vous ! …Courez !"
+   ]
+  },
+  {
+   "name": "s11_vieux_1",
+   "voice": "Enceladus",
+   "style": "Lis ces répliques en français, dans un sketch comique de cité : un vieux voisin grincheux de 80 ans, voix grave, rauque et lente, méfiant, un peu effrayant, chaque réplique séparée par une pause.",
+   "text": "Dernière victoire : douze mars. Adversaire absent.\nDepuis ma fenêtre. J'ai que ça à faire.\nTa chaîne, elle paye les carreaux ?",
+   "lignes": [
+    "Dernière victoire : douze mars. Adversaire absent.",
+    "Depuis ma fenêtre. J'ai que ça à faire.",
+    "Ta chaîne, elle paye les carreaux ?"
    ]
   }
  ],
