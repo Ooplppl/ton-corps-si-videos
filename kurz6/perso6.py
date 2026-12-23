@@ -139,7 +139,7 @@ def tete(c,G,q,t,dev=None):
     def visage(): pl(c,[(-262,-120),(-268,-20),(-262,52),(-214,104),(-160,156+jo),(-60,172+jo),(6,170+jo),(82,168+jo),(134,116),(146,40),(154,-20),(160,-80),(166,-150),(150,-260),(-250,-260),(-262,-120)]); c.close_path()
     forme(c,visage,K['peau'],omb=.75)
     # joues
-    for x,y,r in((-128,62,30),(104,62,20)): ell(c,fx(x,.6),y+n_*.5,r,r*.60); sc(c,K['joue'],.42); c.fill()
+    for x,y,r in((-128,62,30),(104,62,20)): ell(c,fx(x,.6),y+n_*.5,r,r*.60); sc(c,K['joue'],.26); c.fill()
     # yeux
     M0=LU.mul; clair=tuple(v+(1-v)*.62 for v in M0)
     for i,(x,y,a,b,pa,pb) in enumerate(((-86,0,56,61,31,42),(88,0,42,54,23,38))):
@@ -148,7 +148,7 @@ def tete(c,G,q,t,dev=None):
             sg=1 if lb>.35 else -1; c.set_line_cap(C.LINE_CAP_ROUND); c.set_line_width(12); sc(c,K['nuit']); yy=y+(6 if sg>0 else 14); c.move_to(x-a*.86,yy+sg*15); c.curve_to(x-a*.42,yy-sg*21,x+a*.42,yy-sg*21,x+a*.86,yy+sg*15); c.stroke(); continue
         if lb>.02 or q['lid']<.75: ell(c,x,y+8,a+7,b+5); sc(c,K['joue'],.45*max(lb,cl((.8-q['lid'])*3))); c.fill()
         c.save(); ell(c,x,y,a,b); c.clip(); c.new_path(); LU.mul=clair; sc(c,K['blanc']); c.paint(); LU.mul=M0
-        X=x+q['lx']*(a-pa*.86); Y=y+q['ly']*(b-pb*.80)+4; ell(c,X,Y,pa*(1-.12*w_),pb*(1-.12*w_)); sc(c,K['nuit']); c.fill(); circ(c,X+3,Y-pb*.46,8.5 if i==0 else 7); sc(c,K['blanc']); c.fill()
+        X=x+q['lx']*(a-pa*.86); Y=y+q['ly']*(b-pb*.80)+4; ell(c,X,Y,pa*(1-.12*w_),pb*(1-.12*w_)); sc(c,K['nuit']); c.fill(); circ(c,X+4,max(Y-pb*.44,y-b+2*b*(1-l)*.80+15 if l<.97 else -999),10 if i==0 else 8.5); sc(c,K['blanc']); c.fill()
         if lb>0: 
             yb=y+b-b*.62*lb; c.move_to(x-a-5,yb+20); c.curve_to(x-a*.4,yb-16,x+a*.4,yb-16,x+a+5,yb+20); c.line_to(x+a+5,y+b+9); c.line_to(x-a-5,y+b+9); c.close_path(); p_=c.copy_path(); forme(c,lambda:c.append_path(p_),K['peau'],omb=.75,b=(-268,-260,166,182))
         if l<.99:
@@ -178,7 +178,7 @@ def tete(c,G,q,t,dev=None):
         c.save(); c.translate(-128,-342); c.rotate(m2*1.6-.55); c.move_to(-22,16); c.curve_to(-46,-16,-44,-54,-16,-64); c.curve_to(0,-66,2,-52,-6,-42); c.curve_to(-16,-22,-4,-2,16,14); c.close_path(); c.restore()
     forme(c,epi,K['cheveux'],omb=0,lum=.40)
     # sourcils : barres epaisses, arrondies
-    for i,(x,y,L,s) in enumerate(((-88,-84,40,-1),(96,-92,30,1))):
+    for i,(x,y,L,s) in enumerate(((-90,-84,34,-1),(96,-92,26,1))):
         x=fx(x,1 if i==0 else .75); y+=n_-q['by']*16-6*q['wide']; b=q['bL' if i==0 else 'bR']; c.save(); c.translate(x,y); c.rotate(s*b*.42+(-.06 if i==0 else .16)); c.set_line_width(20); c.set_line_cap(C.LINE_CAP_ROUND); sc(c,K['nuit']); c.move_to(-L,4); c.curve_to(-L*.4,-7,L*.4,-7,L,4); c.stroke(); c.restore()
     # oreille : grand disque uni
     forme(c,lambda:(c.new_sub_path(),c.arc(-282-y_*22,-26+n_*-.3,74,0,2*pi)),K['peau'],omb=.9)

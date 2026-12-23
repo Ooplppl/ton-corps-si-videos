@@ -25,7 +25,7 @@ def G(*ks): return sorted([(t+DEC.get(k,0),{k:v}) for t,d in ks for k,v in d.ite
 def acteur(i,ks,cl=(),**kw): return P6.Jeu(G(*ks),B[i]-.9,(B[i+1] if i<8 else END)+.5,cligne=cl,seed=i,**kw)
 def eclaire(x,y,r,col,a,mul=(1,1,1),omb='#3a1470',oa=.34,dx=-.6,dy=.8,plus=()): LU.x,LU.y,LU.r,LU.col,LU.a,LU.mul,LU.omb,LU.oa,LU.dx,LU.dy=x,y,r,col,a,mul,omb,oa,dx,dy; LU.plus=list(plus)
 def mel(a,b,p): return tuple(x+(y-x)*p for x,y in zip(a,b))
-NUIT=(.80,.64,.93); SOMBRE=(.52,.42,.78)
+NUIT=(.95,.79,.88); SOMBRE=(.66,.52,.74)
 def main_ecran(q,c_,x,y,k): S,E,M,h,s=geo(q)[c_]; d=P6.dr(h,s); return x+(M[0]+d[0]*50)*k,y+(M[1]+d[1]*50)*k
 def poussieres(c,t,col,h,n=26,a=.6):
     for i in range(n): R=random.Random(i+3); x=(R.uniform(0,1100)+20*sin(t*.7+i)); y=(R.uniform(100,1500)+16*t*(1+R.random()))%1600; r=2.2+R.random()*3; g_=a*(.35+.65*sin(t*1.4+i)**2); glow(c,x,y,r*4,h,.35*g_); circ(c,x,y,r); sc(c,col,g_); c.fill()
@@ -77,7 +77,7 @@ A0=acteur(0,[(-1,dict(NEU,mc=.5,mw=.6,lx=.3,uL=24,fL=-34,uR=20,fR=-20)),(.02,dic
 def s0(c,t,u):
     n=ease((t-cl0)/.10); z=ease((t-re0)/1.1); se=t>vo0-.16; cam=Cam(c,-6*u+18*z,-26*z,1.0+.012*u+.12*z,560,1050) if not se else Cam(c,-14,-40,1.33+.03*(t-vo0),545,1090); q=A0(t); app=ease((t-cl0+.09)/.09)*(1-ease((t-cl0-.10)/.2)); w=ease((t-.30)/.46)*(1-ease((t-cl0-.10)/.50))
     ik(q,'R',(898-QX)/QK,(1250+8*app-34*(1-ease((t-cl0+.2)/.18))-QY)/QK,w); q['gR']+=w*(78-(q['uR']+q['fR'])-q['gR'])
-    eclaire(*((1010,1090,900,'#ff9a4a',.62) if n<.5 else (180,420,1500,'#6f7bff',.40)),mul=mel((1,.93,.88),NUIT if t>cl0+.4 else mel(SOMBRE,NUIT,cl((t-cl0)/.4)),n),dx=-.7 if n<.5 else .6,dy=.75)
+    eclaire(*((1010,1090,900,'#ff9a4a',.62) if n<.5 else (120,420,1000,'#6f7bff',.34)),mul=mel((1,.93,.88),NUIT if t>cl0+.4 else mel(SOMBRE,NUIT,cl((t-cl0)/.4)),n),dx=-.7 if n<.5 else .6,dy=.75)
     chambre(c,cam,t,n,lambda: P6.perso(c,QX,QY,QK,q,t,avant='L'),app,lambda:(bouton(c,app) if n<.99 else 0,bras_seul(c,q)))
     poussieres(c,t,'#ffe9b0' if n<.5 else '#dfe6ff','#ffc75c' if n<.5 else '#8f9cff',24,.5)
     titre(c,t,1-ease((t-1.75)/.3),['Ton corps brille','dans le noir !'],215,112,'#fdff8a','#a600c3')
@@ -96,7 +96,7 @@ def s1(c,t,u):
     with cam(1):
         mL,mR=main_ecran(q,'L',X,Y,k),main_ecran(q,'R',X,Y,k); lueur(c,X,Y-500,1000*pu,'#ff9a50',.34*g); lueur(c,X,Y-150,760,'#ffd24a',.25*g)
         eclat(c,X-10,Y-470,P(t,br1-.02,br1+.6),470,900)
-        r_=(300+900*g)*z; dv=lambda p:((p[0]-540)*z+540,(p[1]-1000)*z+1000); a,b=dv(mL),dv(mR); eclaire(180,420,1500,'#6f7bff',.34*(1-g),mul=mel(SOMBRE,(1,1,1),g),oa=.34,omb='#4a1470',dx=0,dy=-1,plus=[(a[0],a[1],r_,'#ffe25c',.62*g),(b[0],b[1],r_,'#ffe25c',.62*g)])
+        r_=(260+430*g)*z; dv=lambda p:((p[0]-540)*z+540,(p[1]-1000)*z+1000); a,b=dv(mL),dv(mR); eclaire(180,420,1500,'#6f7bff',.34*(1-g),mul=mel(SOMBRE,(1,.93,.94),g),oa=.30,omb='#5a1a70',dx=0,dy=-1,plus=[(540,1660,900*z,'#ffd84a',.66*g),(a[0],a[1],r_,'#ffe25c',.78*g),(b[0],b[1],r_,'#ffe25c',.78*g)])
         P6.perso(c,X,Y,k,q,t,pieds=((-58,330),(52,330))); [ (lueur(c,*p,190*pu,'#ffe25c',.50*g),lueur(c,*p,90,'#fff8c0',.45*g)) for p in(mL,mR)]; lumieres(c,(mL,mR),t,t1+.1,54)
 # ------------------------------------------------------------ la main geante
 im2,vr2,so2=at(2,'image'),at(2,'vraie'),at(2,'sort')
@@ -114,7 +114,7 @@ def s3(c,t,u):
     cam=Cam(c,0,0,1.02+.02*u,540,1050); x,y=gr3(t); x,y=float(x),float(y)
     with cam(.35): angles(c,'#3a0f7a','#4a1696','#2a0a62'); lueur(c,540,1100,900,'#a02ac0',.30)
     with cam(1):
-        eclaire(x,y,950,'#f2ff8a',.42,mul=(.93,.84,.97),omb='#3a0f7a',oa=.40,dx=-(x-540)/440,dy=.9); q=A3(t); P6.perso(c,490,2040,1.72,q,t)
+        eclaire(x,y,950,'#f2ff8a',.42,mul=(.99,.88,.93),omb='#5a1470',oa=.36,dx=-(x-540)/440,dy=.9); q=A3(t); P6.perso(c,490,2040,1.72,q,t)
         k_=pop(t,B[3]+.02); al=.6+.4*sin(t*7)**2; lueur(c,x,y,150*max(.01,k_),'#e2ff6a',.75*al); circ(c,x,y,15*k_); sc(c,'#fdffe0'); c.fill()
         for j in range(1,7): X2,Y2=gr3(t-j*.05); circ(c,float(X2),float(Y2),(13-1.8*j)*k_); sc(c,'#f2ff8a',.30*(1-j/7)); c.fill()
         k=pop(t,mi3-.15)
@@ -157,7 +157,7 @@ def s4(c,t,u):
     if n>0: multi(c,'#2a1c70',.72*n)
     with cam(1):
         g=.55*ease((t-no4-.35)/.9); ell(c,X,1412,190,26); sc(c,'#08031f',.5); c.fill()
-        lueur(c,X,Y4-300,620,'#f2e05a',.30*g); eclaire(540,200,1500,'#d9a0ff',.30*(1-n)+.10*n,mul=mel((1,.95,1),mel(SOMBRE,(.86,.78,.86),g/.55),n),dx=0,dy=1,plus=[(X,Y4-250,700,'#ffe25c',.42*g)]); P6.perso(c,X,Y4,K4,q,t,pieds=pieds,rot_=0)
+        lueur(c,X,Y4-300,620,'#f2e05a',.30*g); eclaire(540,200,1500,'#d9a0ff',.30*(1-n)+.10*n,mul=mel((1,.95,1),mel(SOMBRE,(.93,.80,.87),g/.55),n),dx=0,dy=1,plus=[(X,Y4+40,640,'#ffdc50',.62*g)]); P6.perso(c,X,Y4,K4,q,t,pieds=pieds,rot_=0)
         cx=1560-560*ease((t-ca4+.55)/.8); c.save(); c.translate(cx,830); c.scale(-1,1); camera_(c,0,0,.98,t,fr); c.restore()
         if fr>0:
             for i in range(3): f_=(t*.5+i/3)%1; ell(c,X+170+130*f_,Y4-360-34*f_,(14+46*f_),(10+30*f_)); sc(c,'#d1f4ff',.40*(1-f_)*fr); c.fill()
@@ -232,7 +232,7 @@ def s8(c,t,u):
             lueur(c,QX,QY-480,860*pu,'#ffd24a',.34*g); lueur(c,QX,QY-120,620,'#ffe25c',.24*g)
             lumieres(c,[(QX-300,QY-300),(QX+300,QY-320),(QX-170,QY-740),(QX+190,QY-740)],t,cl8+.4,54,2.4,460,160)
         P6.perso(c,QX,QY,QK,q,t,avant='L')
-    eclaire(*((1010,1090,900,'#ff9a4a',.62) if n<.5 else (180,420,1500,'#6f7bff',.36*(1-g))),mul=mel(mel((1,.93,.88),SOMBRE,n),(1,.96,.92),g),dx=-.7 if n<.5 else .6,dy=.75,plus=[(QX,QY-420,900,'#ffe25c',.46*g)] if n>.5 else ())
+    eclaire(*((1010,1090,900,'#ff9a4a',.62) if n<.5 else (180,420,1500,'#6f7bff',.36*(1-g))),mul=mel(mel((1,.93,.88),SOMBRE,n),(1,.90,.92),g),dx=-.7 if n<.5 else 0,dy=.75 if n<.5 else -1,plus=[(QX,QY+30,820,'#ffdc50',.74*g)] if n>.5 else ())
     chambre(c,cam,t,n,el,app,lambda:(bouton(c,app) if n<.99 else 0,bras_seul(c,q),lueur(c,QX,QY-60,560,'#ffe25c',.22*g) if g>0 else 0))
     poussieres(c,t,'#ffe9b0' if n<.5 else '#dfe6ff','#ffc75c' if n<.5 else '#8f9cff',24,.5)
 B5.SC[:]=[s0,s1,s2,s3,s4,s5,s6,s7,s8]; B5.TR[:]=[None,'cut','iris','cut','volet','cut','zoom','volet2','iris']
