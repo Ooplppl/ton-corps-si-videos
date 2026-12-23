@@ -1,10 +1,9 @@
 modèles TTS : ['models/gemini-2.5-flash-preview-tts', 'models/gemini-2.5-pro-preview-tts', 'models/gemini-3.1-flash-tts-preview', 'models/gemini-3.8-flash-tts', 'models/gemini-3.8-flash-lite-tts']
-err Orus models/gemini-2.5-flash-preview-tts 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do'
-err Orus models/gemini-2.5-flash-preview-tts 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do'
-err Orus models/gemini-2.5-flash-preview-tts 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do'
--> modèle models/gemini-2.5-pro-preview-tts
-err Orus models/gemini-2.5-pro-preview-tts 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do'
--> clé suivante 2 / 3
-err Orus models/gemini-2.5-pro-preview-tts 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do'
--> modèle models/gemini-2.5-flash-preview-tts
-ok voices/foot/s11_coach_1.wav models/gemini-2.5-flash-preview-tts
+ok voices/brille/gemini_full.wav models/gemini-3.8-flash-tts
+Traceback (most recent call last):
+  File "/home/runner/work/ton-corps-si-videos/ton-corps-si-videos/scripts/gemini_tts.py", line 74, in <module>
+    split(vid, J['lines'], wav)
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/ton-corps-si-videos/ton-corps-si-videos/scripts/gemini_tts.py", line 44, in split
+    import subprocess, numpy as np, soundfile as sf
+ModuleNotFoundError: No module named 'numpy'
