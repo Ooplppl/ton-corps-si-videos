@@ -13,48 +13,7 @@ textes encodés 474
 server up 521
 TG1_kylian_1 voix 11.18 s -> fenêtre 81
 ===== comfy.txt
-[00:00<00:01,  8.44it/s][A
-
-WanVAE encoding frames:  48%|████▊     | 10/21 [00:01<00:01,  8.01it/s][A
-
-WanVAE encoding frames:  52%|█████▏    | 11/21 [00:01<00:01,  7.66it/s][A
-
-WanVAE encoding frames:  57%|█████▋    | 12/21 [00:01<00:01,  7.38it/s][A
-
-WanVAE encoding frames:  62%|██████▏   | 13/21 [00:01<00:01,  7.16it/s][A
-
-WanVAE encoding frames:  67%|██████▋   | 14/21 [00:01<00:01,  6.97it/s][A
-
-WanVAE encoding frames:  71%|███████▏  | 15/21 [00:01<00:00,  6.90it/s][A
-
-WanVAE encoding frames:  76%|███████▌  | 16/21 [00:02<00:00,  6.81it/s][A
-
-WanVAE encoding frames:  81%|████████  | 17/21 [00:02<00:00,  6.75it/s][A
-
-WanVAE encoding frames:  86%|████████▌ | 18/21 [00:02<00:00,  6.71it/s][A
-
-WanVAE encoding frames:  90%|█████████ | 19/21 [00:02<00:00,  6.68it/s][A
-
-WanVAE encoding frames:  95%|█████████▌| 20/21 [00:02<00:00,  6.67it/s][A
-
-WanVAE encoding frames: 100%|██████████| 21/21 [00:02<00:00,  6.62it/s][A
-WanVAE encoding frames: 100%|██████████| 21/21 [00:02<00:00,  7.58it/s]
-
-VAE encoding:  78%|███████▊  | 7/9 [00:21<00:06,  3.09s/it]
-
-WanVAE encoding frames:   0%|          | 0/21 [00:00<?, ?it/s][A
-
-WanVAE encoding frames:  19%|█▉        | 4/21 [00:00<00:00, 21.41it/s][A
-
-WanVAE encoding frames:  33%|███▎      | 7/21 [00:00<00:01,  9.78it/s][A
-
-WanVAE encoding frames:  43%|████▎     | 9/21 [00:00<00:01,  8.44it/s][A
-
-WanVAE encoding frames:  48%|████▊     | 10/21 [00:01<00:01,  8.01it/s][A
-
-WanVAE encoding frames:  52%|█████▏    | 11/21 [00:01<00:01,  7.67it/s][A
-
-WanVAE encoding frames:  57%|█████▋    | 12/21 [00:01<00:01,  7.39it/s][A
+  | 12/21 [00:01<00:01,  7.39it/s][A
 
 WanVAE encoding frames:  62%|██████▏   | 13/21 [00:01<00:01,  7.19it/s][A
 
@@ -165,3 +124,58 @@ Sampling audio indices 144-225:   0%|          | 0/4 [00:00<?, ?it/s]
 Sampling audio indices 144-225:  25%|██▌       | 1/4 [01:45<05:17, 105.84s/it]
 Sampling audio indices 144-225:  50%|█████     | 2/4 [03:32<03:32, 106.40s/it]
 Sampling audio indices 144-225:  75%|███████▌  | 3/4 [05:18<01:46, 106.31s/it]
+Sampling audio indices 144-225: 100%|██████████| 4/4 [07:07<00:00, 107.07s/it]
+
+VAE decoding:   0%|          | 0/8 [00:00<?, ?it/s][A
+
+
+WanVAE decoding frames:   0%|          | 0/21 [00:00<?, ?it/s][A[A
+
+
+WanVAE decoding frames:  14%|█▍        | 3/21 [00:00<00:00, 27.04it/s][A[A
+
+
+WanVAE decoding frames:  29%|██▊       | 6/21 [00:01<00:03,  4.91it/s][A[A
+
+
+WanVAE decoding frames:  38%|███▊      | 8/21 [00:01<00:03,  4.06it/s][A[A
+
+
+WanVAE decoding frames:  43%|████▎     | 9/21 [00:02<00:03,  3.82it/s][A[A
+
+
+WanVAE decoding frames:  48%|████▊     | 10/21 [00:02<00:03,  3.63it/s][A[A
+
+
+WanVAE decoding frames:  52%|█████▏    | 11/21 [00:02<00:02,  3.48it/s][A[A
+
+
+WanVAE decoding frames:  57%|█████▋    | 12/21 [00:03<00:02,  3.37it/s][A[A
+
+
+WanVAE decoding frames:  62%|██████▏   | 13/21 [00:03<00:02,  3.29it/s][A[A
+
+
+WanVAE decoding frames:  67%|██████▋   | 14/21 [00:03<00:02,  3.23it/s][A[A
+
+
+WanVAE decoding frames:  71%|███████▏  | 15/21 [00:03<00:01,  3.19it/s][A[A
+
+
+WanVAE decoding frames:  76%|███████▌  | 16/21 [00:04<00:01,  3.16it/s][A[A
+
+
+WanVAE decoding frames:  81%|████████  | 17/21 [00:04<00:01,  3.14it/s][A[A
+
+
+WanVAE decoding frames:  86%|████████▌ | 18/21 [00:04<00:00,  3.12it/s][A[A
+
+
+WanVAE decoding frames:  90%|█████████ | 19/21 [00:05<00:00,  3.11it/s][A[A
+
+
+WanVAE decoding frames:  95%|█████████▌| 20/21 [00:05<00:00,  3.09it/s][A[A
+
+
+WanVAE decoding frames: 100%|██████████| 21/21 [00:05<00:00,  3.08it/s][A[A
+WanVAE decoding frames: 100%|██████████| 21/21 [00:05<00:00,  3.54it/s]
