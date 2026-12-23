@@ -1,0 +1,56 @@
+{
+ "style": "",
+ "engine": "agnes",
+ "size": [
+  768,
+  1344
+ ],
+ "img_ver": "v1",
+ "pause": 2,
+ "images": {
+  "x1a": {
+   "refs": [
+    "@s2",
+    "@s3"
+   ],
+   "prompt": "Copy the exact ART STYLE and the exact HEAD CONSTRUCTION of the characters in the reference images, for a brand new character (never the same person). HEAD, most important: short and WIDE like a soft bun, clearly wider than tall, low flat skull, very full low cheeks, broad short jaw, the far side of the face is an almost straight vertical edge, never an egg, never pointed, never long. The two eyes, the squiggle nose and the small mouth are packed tightly together in the lower half of the face, mouth directly under the nose, very little chin under the mouth. One large plain disc-shaped ear at the back, half as tall as the face. Eyebrows short thick bars close to the fringe. No visible neck: the head is sunk into the shoulders. RENDERING: every part is one flat matte shape with a single broad grainy light gradient, no folds, no wrinkles, no seams, no volume, no gloss, no outlines; salmon-pink skin, navy eyes and brows, coloured light. NEW CHARACTER: ten-year-old boy, very dark plum hair as one single smooth flat silhouette with a big curved quiff over the forehead and one sharp notch, plain mustard yellow sweater with big round balloon shoulders, thick soft arms like sausages, small mitten hands with short fat fingers. Three-quarter view facing right, waist up, head slightly tilted, neutral violet night light from the right. The arm on the left side of the picture is raised, open hand beside the head and separated from it by a wide green gap, he glances at the hand, puzzled, tiny closed mouth. Behind him everything is one completely flat pure green colour #00FF00, no shadow, no glow. Vertical 9:16, large, cut by the bottom edge only, no text."
+  },
+  "x1b": {
+   "refs": [
+    "@s2",
+    "@s3"
+   ],
+   "prompt": "Copy the exact ART STYLE and the exact HEAD CONSTRUCTION of the characters in the reference images, for a brand new character (never the same person). HEAD, most important: short and WIDE like a soft bun, clearly wider than tall, low flat skull, very full low cheeks, broad short jaw, the far side of the face is an almost straight vertical edge, never an egg, never pointed, never long. The two eyes, the squiggle nose and the small mouth are packed tightly together in the lower half of the face, mouth directly under the nose, very little chin under the mouth. One large plain disc-shaped ear at the back, half as tall as the face. Eyebrows short thick bars close to the fringe. No visible neck: the head is sunk into the shoulders. RENDERING: every part is one flat matte shape with a single broad grainy light gradient, no folds, no wrinkles, no seams, no volume, no gloss, no outlines; salmon-pink skin, navy eyes and brows, coloured light. NEW CHARACTER: ten-year-old boy, very dark plum hair as one single smooth flat silhouette with a big curved quiff over the forehead and one sharp notch, plain mustard yellow sweater with big round balloon shoulders, thick soft arms like sausages, small mitten hands with short fat fingers. Three-quarter view facing right, waist up, amazed and happy, big open smiling mouth, both open hands raised at chest height spread to the left and to the right, hands glowing warm yellow, warm yellow light from below on the face and sweater, violet shadows on top. Behind him everything is one completely flat pure green colour #00FF00, no shadow, no glow. Vertical 9:16, large, cut by the bottom edge only, no text."
+  },
+  "x2a": {
+   "refs": [
+    "@s1",
+    "@s2"
+   ],
+   "prompt": "Copy the exact ART STYLE and the exact HEAD CONSTRUCTION of the characters in the reference images, for a brand new character (never the same person). HEAD, most important: short and WIDE like a soft bun, clearly wider than tall, low flat skull, very full low cheeks, broad short jaw, the far side of the face is an almost straight vertical edge, never an egg, never pointed, never long. The two eyes, the squiggle nose and the small mouth are packed tightly together in the lower half of the face, mouth directly under the nose, very little chin under the mouth. One large plain disc-shaped ear at the back, half as tall as the face. Eyebrows short thick bars close to the fringe. No visible neck: the head is sunk into the shoulders. RENDERING: every part is one flat matte shape with a single broad grainy light gradient, no folds, no wrinkles, no seams, no volume, no gloss, no outlines; salmon-pink skin, navy eyes and brows, coloured light. NEW CHARACTER: ten-year-old boy, very dark plum hair as one single smooth flat silhouette with a big curved quiff over the forehead and one sharp notch, plain mustard yellow sweater with big round balloon shoulders, thick soft arms like sausages, small mitten hands with short fat fingers. Three-quarter view facing right, waist up, head slightly tilted, neutral violet night light from the right. The arm on the left side of the picture is raised, open hand beside the head and separated from it by a wide green gap, he glances at the hand, puzzled, tiny closed mouth. Behind him everything is one completely flat pure green colour #00FF00, no shadow, no glow. Vertical 9:16, large, cut by the bottom edge only, no text."
+  },
+  "x2b": {
+   "refs": [
+    "@s1",
+    "@s2"
+   ],
+   "prompt": "Copy the exact ART STYLE and the exact HEAD CONSTRUCTION of the characters in the reference images, for a brand new character (never the same person). HEAD, most important: short and WIDE like a soft bun, clearly wider than tall, low flat skull, very full low cheeks, broad short jaw, the far side of the face is an almost straight vertical edge, never an egg, never pointed, never long. The two eyes, the squiggle nose and the small mouth are packed tightly together in the lower half of the face, mouth directly under the nose, very little chin under the mouth. One large plain disc-shaped ear at the back, half as tall as the face. Eyebrows short thick bars close to the fringe. No visible neck: the head is sunk into the shoulders. RENDERING: every part is one flat matte shape with a single broad grainy light gradient, no folds, no wrinkles, no seams, no volume, no gloss, no outlines; salmon-pink skin, navy eyes and brows, coloured light. NEW CHARACTER: ten-year-old boy, very dark plum hair as one single smooth flat silhouette with a big curved quiff over the forehead and one sharp notch, plain mustard yellow sweater with big round balloon shoulders, thick soft arms like sausages, small mitten hands with short fat fingers. Three-quarter view facing right, waist up, amazed and happy, big open smiling mouth, both open hands raised at chest height spread to the left and to the right, hands glowing warm yellow, warm yellow light from below on the face and sweater, violet shadows on top. Behind him everything is one completely flat pure green colour #00FF00, no shadow, no glow. Vertical 9:16, large, cut by the bottom edge only, no text."
+  },
+  "x3a": {
+   "refs": [
+    "@s2",
+    "@s4",
+    "@s3"
+   ],
+   "prompt": "Copy the exact ART STYLE and the exact HEAD CONSTRUCTION of the characters in the reference images, for a brand new character (never the same person). HEAD, most important: short and WIDE like a soft bun, clearly wider than tall, low flat skull, very full low cheeks, broad short jaw, the far side of the face is an almost straight vertical edge, never an egg, never pointed, never long. The two eyes, the squiggle nose and the small mouth are packed tightly together in the lower half of the face, mouth directly under the nose, very little chin under the mouth. One large plain disc-shaped ear at the back, half as tall as the face. Eyebrows short thick bars close to the fringe. No visible neck: the head is sunk into the shoulders. RENDERING: every part is one flat matte shape with a single broad grainy light gradient, no folds, no wrinkles, no seams, no volume, no gloss, no outlines; salmon-pink skin, navy eyes and brows, coloured light. NEW CHARACTER: ten-year-old boy, very dark plum hair as one single smooth flat silhouette with a big curved quiff over the forehead and one sharp notch, plain mustard yellow sweater with big round balloon shoulders, thick soft arms like sausages, small mitten hands with short fat fingers. Three-quarter view facing right, waist up, head slightly tilted, neutral violet night light from the right. The arm on the left side of the picture is raised, open hand beside the head and separated from it by a wide green gap, he glances at the hand, puzzled, tiny closed mouth. Behind him everything is one completely flat pure green colour #00FF00, no shadow, no glow. Vertical 9:16, large, cut by the bottom edge only, no text."
+  },
+  "x3b": {
+   "refs": [
+    "@s2",
+    "@s4",
+    "@s3"
+   ],
+   "prompt": "Copy the exact ART STYLE and the exact HEAD CONSTRUCTION of the characters in the reference images, for a brand new character (never the same person). HEAD, most important: short and WIDE like a soft bun, clearly wider than tall, low flat skull, very full low cheeks, broad short jaw, the far side of the face is an almost straight vertical edge, never an egg, never pointed, never long. The two eyes, the squiggle nose and the small mouth are packed tightly together in the lower half of the face, mouth directly under the nose, very little chin under the mouth. One large plain disc-shaped ear at the back, half as tall as the face. Eyebrows short thick bars close to the fringe. No visible neck: the head is sunk into the shoulders. RENDERING: every part is one flat matte shape with a single broad grainy light gradient, no folds, no wrinkles, no seams, no volume, no gloss, no outlines; salmon-pink skin, navy eyes and brows, coloured light. NEW CHARACTER: ten-year-old boy, very dark plum hair as one single smooth flat silhouette with a big curved quiff over the forehead and one sharp notch, plain mustard yellow sweater with big round balloon shoulders, thick soft arms like sausages, small mitten hands with short fat fingers. Three-quarter view facing right, waist up, amazed and happy, big open smiling mouth, both open hands raised at chest height spread to the left and to the right, hands glowing warm yellow, warm yellow light from below on the face and sweater, violet shadows on top. Behind him everything is one completely flat pure green colour #00FF00, no shadow, no glow. Vertical 9:16, large, cut by the bottom edge only, no text."
+  }
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "style": "",
+ "engine": "agnes",
+ "size": [
+  768,
+  1344
+ ],
+ "img_ver": "v1",
+ "pause": 5,
+ "images": {
+  "lac1": {
+   "refs": [
+    "@scene",
+    "@y1a"
+   ],
+   "prompt": "Edit the first image: keep exactly the same picture, same giant glowing hand, same lake, hills, clouds, pier, colours and framing. Only change the small child on the pier: he is now the boy of the second image, seen from behind, looking up: very dark plum rounded cap hair with a small tuft on top, round ears, mustard yellow short-sleeved t-shirt with round sleeves, bare salmon arms, dark navy trousers. Flat matte shapes. Slightly smaller child. No text."
+  },
+  "lac2": {
+   "refs": [
+    "@scene",
+    "@y1a"
+   ],
+   "prompt": "Edit the first image: keep exactly the same picture, same giant glowing hand, same lake, hills, clouds, pier, colours and framing. Only change the small child on the pier: he is now the boy of the second image, seen from behind, looking up: very dark plum rounded cap hair with a small tuft on top, round ears, mustard yellow short-sleeved t-shirt with round sleeves, bare salmon arms, dark navy trousers. Flat matte shapes. Slightly smaller child. No text."
+  }
+ }
+}

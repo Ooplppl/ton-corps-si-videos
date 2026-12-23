@@ -1,0 +1,52 @@
+{
+ "style": "",
+ "engine": "agnes",
+ "size": [
+  768,
+  1344
+ ],
+ "img_ver": "v1",
+ "pause": 15,
+ "images": {
+  "y1a": {
+   "refs": [
+    "@s2"
+   ],
+   "prompt": "Same illustrator, same film, same ART STYLE and same HEAD CONSTRUCTION as the girl in the reference images, but a brand new different character. HEAD: short and wide, wider than tall; the lower face is one smooth ROUND curve like the bottom of a wide bowl: from under the ear a soft bulging round cheek flows into a broad rounded chin and up to the far cheek. No corners, no square jaw, no straight chin line, no pointed chin, not long. Eyes are large and low on the face, tilted with the head; small squiggle nose between the eyes; tiny mouth directly under the nose; little chin. Large plain round ear. Short thick bar eyebrows. Head sunk into the shoulders, no visible neck. RENDERING: flat matte shapes, one broad grainy light gradient per shape, no folds, no seams, no gloss, no outlines, salmon-pink skin, navy pupils and brows. NEW CHARACTER: ten-year-old boy, short thick very dark plum hair as one single flat rounded cap silhouette with two big sharp notches in the fringe and a small tuft on top, mustard yellow t-shirt with big round ball sleeves, thick soft sausage arms, small round hands with short fat fingers. Three-quarter view facing right, waist up, head tilted, cool violet night light, a soft blue tint on the right cheek. The arm on the left side of the picture is raised, open hand beside the head and separated from it by a wide green gap, big round wide-open eyes glancing at the hand, puzzled, tiny mouth. Behind him everything is one completely flat pure green colour #00FF00, no shadow, no glow on the green. Vertical 9:16, large, cut by the bottom edge only, no text."
+  },
+  "y1b": {
+   "refs": [
+    "@s2"
+   ],
+   "prompt": "Same illustrator, same film, same ART STYLE and same HEAD CONSTRUCTION as the girl in the reference images, but a brand new different character. HEAD: short and wide, wider than tall; the lower face is one smooth ROUND curve like the bottom of a wide bowl: from under the ear a soft bulging round cheek flows into a broad rounded chin and up to the far cheek. No corners, no square jaw, no straight chin line, no pointed chin, not long. Eyes are large and low on the face, tilted with the head; small squiggle nose between the eyes; tiny mouth directly under the nose; little chin. Large plain round ear. Short thick bar eyebrows. Head sunk into the shoulders, no visible neck. RENDERING: flat matte shapes, one broad grainy light gradient per shape, no folds, no seams, no gloss, no outlines, salmon-pink skin, navy pupils and brows. NEW CHARACTER: ten-year-old boy, short thick very dark plum hair as one single flat rounded cap silhouette with two big sharp notches in the fringe and a small tuft on top, mustard yellow t-shirt with big round ball sleeves, thick soft sausage arms, small round hands with short fat fingers. Three-quarter view facing right, waist up, head tilted, amazed and happy, big round wide-open eyes, open smiling mouth, both open hands raised at chest height, spread to the left and to the right, hands glowing pale yellow, warm yellow light from below fading up the face, violet shadow on the hair. Behind him everything is one completely flat pure green colour #00FF00, no shadow, no glow on the green. Vertical 9:16, large, cut by the bottom edge only, no text."
+  },
+  "y2a": {
+   "refs": [
+    "@s2",
+    "@s3"
+   ],
+   "prompt": "Same illustrator, same film, same ART STYLE and same HEAD CONSTRUCTION as the girl in the reference images, but a brand new different character. HEAD: short and wide, wider than tall; the lower face is one smooth ROUND curve like the bottom of a wide bowl: from under the ear a soft bulging round cheek flows into a broad rounded chin and up to the far cheek. No corners, no square jaw, no straight chin line, no pointed chin, not long. Eyes are large and low on the face, tilted with the head; small squiggle nose between the eyes; tiny mouth directly under the nose; little chin. Large plain round ear. Short thick bar eyebrows. Head sunk into the shoulders, no visible neck. RENDERING: flat matte shapes, one broad grainy light gradient per shape, no folds, no seams, no gloss, no outlines, salmon-pink skin, navy pupils and brows. NEW CHARACTER: ten-year-old boy, short thick very dark plum hair as one single flat rounded cap silhouette with two big sharp notches in the fringe and a small tuft on top, mustard yellow t-shirt with big round ball sleeves, thick soft sausage arms, small round hands with short fat fingers. Three-quarter view facing right, waist up, head tilted, cool violet night light, a soft blue tint on the right cheek. The arm on the left side of the picture is raised, open hand beside the head and separated from it by a wide green gap, big round wide-open eyes glancing at the hand, puzzled, tiny mouth. Behind him everything is one completely flat pure green colour #00FF00, no shadow, no glow on the green. Vertical 9:16, large, cut by the bottom edge only, no text."
+  },
+  "y2b": {
+   "refs": [
+    "@s2",
+    "@s3"
+   ],
+   "prompt": "Same illustrator, same film, same ART STYLE and same HEAD CONSTRUCTION as the girl in the reference images, but a brand new different character. HEAD: short and wide, wider than tall; the lower face is one smooth ROUND curve like the bottom of a wide bowl: from under the ear a soft bulging round cheek flows into a broad rounded chin and up to the far cheek. No corners, no square jaw, no straight chin line, no pointed chin, not long. Eyes are large and low on the face, tilted with the head; small squiggle nose between the eyes; tiny mouth directly under the nose; little chin. Large plain round ear. Short thick bar eyebrows. Head sunk into the shoulders, no visible neck. RENDERING: flat matte shapes, one broad grainy light gradient per shape, no folds, no seams, no gloss, no outlines, salmon-pink skin, navy pupils and brows. NEW CHARACTER: ten-year-old boy, short thick very dark plum hair as one single flat rounded cap silhouette with two big sharp notches in the fringe and a small tuft on top, mustard yellow t-shirt with big round ball sleeves, thick soft sausage arms, small round hands with short fat fingers. Three-quarter view facing right, waist up, head tilted, amazed and happy, big round wide-open eyes, open smiling mouth, both open hands raised at chest height, spread to the left and to the right, hands glowing pale yellow, warm yellow light from below fading up the face, violet shadow on the hair. Behind him everything is one completely flat pure green colour #00FF00, no shadow, no glow on the green. Vertical 9:16, large, cut by the bottom edge only, no text."
+  },
+  "y3a": {
+   "refs": [
+    "@s3",
+    "@s2"
+   ],
+   "prompt": "Same illustrator, same film, same ART STYLE and same HEAD CONSTRUCTION as the girl in the reference images, but a brand new different character. HEAD: short and wide, wider than tall; the lower face is one smooth ROUND curve like the bottom of a wide bowl: from under the ear a soft bulging round cheek flows into a broad rounded chin and up to the far cheek. No corners, no square jaw, no straight chin line, no pointed chin, not long. Eyes are large and low on the face, tilted with the head; small squiggle nose between the eyes; tiny mouth directly under the nose; little chin. Large plain round ear. Short thick bar eyebrows. Head sunk into the shoulders, no visible neck. RENDERING: flat matte shapes, one broad grainy light gradient per shape, no folds, no seams, no gloss, no outlines, salmon-pink skin, navy pupils and brows. NEW CHARACTER: ten-year-old boy, short thick very dark plum hair as one single flat rounded cap silhouette with two big sharp notches in the fringe and a small tuft on top, mustard yellow t-shirt with big round ball sleeves, thick soft sausage arms, small round hands with short fat fingers. Three-quarter view facing right, waist up, head tilted, cool violet night light, a soft blue tint on the right cheek. The arm on the left side of the picture is raised, open hand beside the head and separated from it by a wide green gap, big round wide-open eyes glancing at the hand, puzzled, tiny mouth. Behind him everything is one completely flat pure green colour #00FF00, no shadow, no glow on the green. Vertical 9:16, large, cut by the bottom edge only, no text."
+  },
+  "y3b": {
+   "refs": [
+    "@s3",
+    "@s2"
+   ],
+   "prompt": "Same illustrator, same film, same ART STYLE and same HEAD CONSTRUCTION as the girl in the reference images, but a brand new different character. HEAD: short and wide, wider than tall; the lower face is one smooth ROUND curve like the bottom of a wide bowl: from under the ear a soft bulging round cheek flows into a broad rounded chin and up to the far cheek. No corners, no square jaw, no straight chin line, no pointed chin, not long. Eyes are large and low on the face, tilted with the head; small squiggle nose between the eyes; tiny mouth directly under the nose; little chin. Large plain round ear. Short thick bar eyebrows. Head sunk into the shoulders, no visible neck. RENDERING: flat matte shapes, one broad grainy light gradient per shape, no folds, no seams, no gloss, no outlines, salmon-pink skin, navy pupils and brows. NEW CHARACTER: ten-year-old boy, short thick very dark plum hair as one single flat rounded cap silhouette with two big sharp notches in the fringe and a small tuft on top, mustard yellow t-shirt with big round ball sleeves, thick soft sausage arms, small round hands with short fat fingers. Three-quarter view facing right, waist up, head tilted, amazed and happy, big round wide-open eyes, open smiling mouth, both open hands raised at chest height, spread to the left and to the right, hands glowing pale yellow, warm yellow light from below fading up the face, violet shadow on the hair. Behind him everything is one completely flat pure green colour #00FF00, no shadow, no glow on the green. Vertical 9:16, large, cut by the bottom edge only, no text."
+  }
+ }
+}
