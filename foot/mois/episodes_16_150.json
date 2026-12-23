@@ -519,19 +519,19 @@
 ],
 [
 "coach",
-"On fait comment les champions. Pile ou face."
+"On fait comme les champions. Plouf plouf."
 ],
 [
 "said",
-"La pièce, je la loue un euro."
+"La comptine, je la loue un euro."
 ],
 [
 "kylian",
-"Face !"
+"Commence par moi !"
 ],
 [
 "toni",
-"Elle est tombée dans mon sandwich."
+"Le maillot est tombé dans mon sandwich."
 ],
 [
 "coach",
@@ -542,7 +542,7 @@
 "J'ai le dix. Et mal au ventre."
 ]
 ],
-"insert": "a half eaten sandwich with a coin sticking out"
+"insert": "a half eaten sandwich with an orange jersey sleeve sticking out"
 },
 "27": {
 "titre": "La pluie",
@@ -1569,12 +1569,12 @@
 "insert": "two hands doing confused gestures over a football"
 },
 "47": {
-"titre": "La tombola",
+"titre": "Le quiz",
 "decor": "vestiaire",
 "lignes": [
 [
 "said",
-"Grande tombola. Deux euros le ticket."
+"Grand quiz. Deux euros pour participer."
 ],
 [
 "ilyes",
@@ -1594,30 +1594,26 @@
 ],
 [
 "toni",
-"Vingt tickets."
+"Je participe vingt fois."
 ],
 [
 "said",
-"Le gagnant est… Moussa."
+"Question : qui me doit quarante euros ?"
+],
+[
+"kylian",
+"Moussa !"
 ],
 [
 "moussa",
-"J'ai pas de ticket."
+"J'ai rien emprunté."
 ],
 [
 "said",
-"Tu l'as acheté en dormant."
-],
-[
-"moussa",
-"J'ai gagné quoi ?"
-],
-[
-"said",
-"La facture de la tombola."
+"Tu as dit oui en dormant."
 ]
 ],
-"insert": "a jar full of folded raffle tickets and a long invoice"
+"insert": "a small blackboard with a big question mark and a long invoice"
 },
 "48": {
 "titre": "Le surnom",
@@ -4245,7 +4241,7 @@
 "insert": "a candle next to a dead television"
 },
 "99": {
-"titre": "Le pari",
+"titre": "Le défi",
 "decor": "rue",
 "lignes": [
 [
@@ -4258,27 +4254,27 @@
 ],
 [
 "ilyes",
-"Marché conclu."
+"Défi accepté ?"
 ],
 [
 "said",
-"Je prends les paris."
+"Le costume, c'est moi qui le loue."
 ],
 [
 "coach",
-"Qui parie sur Ilyes ?"
+"Qui croit en Ilyes ?"
 ],
 [
 "yemma",
-"Moi. Cent euros."
+"Moi."
 ],
 [
 "said",
-"Madame, les paris c'est interdit."
+"Madame, combien ?"
 ],
 [
 "yemma",
-"Alors pourquoi tu les prends ?"
+"Saïd, rends ce costume."
 ],
 [
 "said",
