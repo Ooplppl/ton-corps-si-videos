@@ -1,7 +1,0 @@
-ok agnes-ref images/mois/p_arbitre_salon.jpg 1 2468327
-ok agnes-ref images/mois/p_coach_salon.jpg 1 2815437
-ok agnes-ref images/mois/p_moussa_salon.jpg 1 2315664
-ok agnes-ref images/mois/p_rayan_salon.jpg 1 2652032
-ok agnes-ref images/mois/p_said_salon.jpg 1 2879742
-ok agnes-ref images/mois/t1a.jpg 1 2750262
-ok agnes-ref images/mois/t3b.jpg 1 3006892
