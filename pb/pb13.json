@@ -1,0 +1,46 @@
+{
+ "style": "",
+ "engine": "agnes",
+ "size": [
+  768,
+  1344
+ ],
+ "img_ver": "v1",
+ "pause": 8,
+ "images": {
+  "u1": {
+   "refs": [
+    "style",
+    "pose"
+   ],
+   "prompt": "Tight close-up filling the frame: the boy lies slumped on his folded chubby arms on a table, head tilted, bored heavy eyelids, small sulky mouth clearly visible, light pink glow on the arm nearest the light, dark violet on the far sleeve. Beside him a very simple bowl with a few round flat popcorn shapes. Same boy as the references: same head, plum hair with sharp notches and curled tuft, one big round ear, freckles, short pill eyebrows, cream eyes with solid navy pupils and straight cut eyelids, mustard yellow t-shirt. One boy only. STYLE, very important: completely FLAT graphic illustration like cut paper or a silkscreen poster, NOT 3D, NOT clay, NOT plastic, no glossy highlights, no volume rendering, no realistic textures, no wood grain, no outlines. Every form is one flat matte colour plus a single soft grainy airbrushed fade at one edge only. Skin is flat salmon pink, shadow side fades to violet. Hair is one flat very dark plum shape. Every object is reduced to two or three flat simple shapes. Background is made of huge flat angular planes of colour with crisp hard edges: deep violet, magenta purple, dark indigo, and one crisp-edged diagonal beam of turquoise light. No brown, no grey, no blurry background. Fine paper grain. Limited palette of five colours. No text, no logo. Vertical 9:16."
+  },
+  "u2": {
+   "refs": [
+    "style",
+    "corps"
+   ],
+   "prompt": "The boy recoils in panic, body bent backwards, huge round eyes, eyebrows flying up, open mouth, chubby hands clutching his belly that glows flat acid green; behind him a very simple fridge as a flat glowing yellow rectangle with a few coloured blocks. Same boy as the references: same head, plum hair with sharp notches and curled tuft, one big round ear, freckles, short pill eyebrows, cream eyes with solid navy pupils and straight cut eyelids, mustard yellow t-shirt. One boy only. STYLE, very important: completely FLAT graphic illustration like cut paper or a silkscreen poster, NOT 3D, NOT clay, NOT plastic, no glossy highlights, no volume rendering, no realistic textures, no wood grain, no outlines. Every form is one flat matte colour plus a single soft grainy airbrushed fade at one edge only. Skin is flat salmon pink, shadow side fades to violet. Hair is one flat very dark plum shape. Every object is reduced to two or three flat simple shapes. Background is made of huge flat angular planes of colour with crisp hard edges: deep violet, magenta purple, dark indigo, and one crisp-edged diagonal beam of turquoise light. No brown, no grey, no blurry background. Fine paper grain. Limited palette of five colours. No text, no logo. Vertical 9:16."
+  },
+  "u3": {
+   "refs": [
+    "corps",
+    "style"
+   ],
+   "prompt": "Wide shot seen from low down: the boy small, striding along the top of a hill at sunset, giant flat orange sun disc behind him, simple flat clouds, hot pink to violet sky, long violet shadow, a few flat houses. Same boy as the references: same head, plum hair with sharp notches and curled tuft, one big round ear, freckles, short pill eyebrows, cream eyes with solid navy pupils and straight cut eyelids, mustard yellow t-shirt. One boy only. STYLE, very important: completely FLAT graphic illustration like cut paper or a silkscreen poster, NOT 3D, NOT clay, NOT plastic, no glossy highlights, no volume rendering, no realistic textures, no wood grain, no outlines. Every form is one flat matte colour plus a single soft grainy airbrushed fade at one edge only. Skin is flat salmon pink, shadow side fades to violet. Hair is one flat very dark plum shape. Every object is reduced to two or three flat simple shapes. Background is made of huge flat angular planes of colour with crisp hard edges: deep violet, magenta purple, dark indigo, and one crisp-edged diagonal beam of turquoise light. No brown, no grey, no blurry background. Fine paper grain. Limited palette of five colours. No text, no logo. Vertical 9:16."
+  },
+  "n1": {
+   "refs": [
+    "acide"
+   ],
+   "prompt": "The slime villain from the reference redesigned MATTE and DARK: body in deep flat bottle green fading into midnight violet, almost merging with the darkness, only its cream eyes and the rim near the light stand out; one curled drop on top of its head, no horns, no crown; heavy flat eyelids, sly wide grin with drooping teeth; it fills the entire frame, enormous flat hands spread toward the viewer over a sea of very simple flat glowing yellow-green bubbles; tiny flat pizza triangles and candies raining down. One character only. STYLE, very important: completely FLAT graphic illustration like cut paper or a silkscreen poster, NOT 3D, NOT clay, NOT plastic, no glossy highlights, no volume rendering, no realistic textures, no wood grain, no outlines. Every form is one flat matte colour plus a single soft grainy airbrushed fade at one edge only. Skin is flat salmon pink, shadow side fades to violet. Hair is one flat very dark plum shape. Every object is reduced to two or three flat simple shapes. Background is made of huge flat angular planes of colour with crisp hard edges: deep violet, magenta purple, dark indigo, and one crisp-edged diagonal beam of turquoise light. No brown, no grey, no blurry background. Fine paper grain. Limited palette of five colours. No text, no logo. Vertical 9:16."
+  },
+  "n2": {
+   "refs": [
+    "acide",
+    "corps"
+   ],
+   "prompt": "Extreme scale contrast: the slime villain from the first reference, matte dark bottle green fading into midnight violet, no horns, no crown, looms as a gigantic dark mountain in the upper part of the frame with half closed cream eyes and a sly grin; far below, very small, stands exactly ONE boy, the boy from the second reference, holding a simple wooden shield in a crisp cone of magenta light. STYLE, very important: completely FLAT graphic illustration like cut paper or a silkscreen poster, NOT 3D, NOT clay, NOT plastic, no glossy highlights, no volume rendering, no realistic textures, no wood grain, no outlines. Every form is one flat matte colour plus a single soft grainy airbrushed fade at one edge only. Skin is flat salmon pink, shadow side fades to violet. Hair is one flat very dark plum shape. Every object is reduced to two or three flat simple shapes. Background is made of huge flat angular planes of colour with crisp hard edges: deep violet, magenta purple, dark indigo, and one crisp-edged diagonal beam of turquoise light. No brown, no grey, no blurry background. Fine paper grain. Limited palette of five colours. No text, no logo. Vertical 9:16."
+  }
+ }
+}
