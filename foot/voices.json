@@ -1168,6 +1168,253 @@
    ]
   },
   {
+   "name": "s11t_1_kylian_1",
+   "voice": "Charon",
+   "style": "Say it in a lighter, younger and slightly higher voice than usual, like a cheerful 19-year-old French guy, still clearly masculine (medium pitch), naive and a bit unsure of the Arabic words. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Je suis à deux minutes !\nC'est le bus.\nJe mets mes chaussures.",
+   "lignes": [
+    "Je suis à deux minutes !",
+    "C'est le bus.",
+    "Je mets mes chaussures."
+   ]
+  },
+  {
+   "name": "s11t_1_kylian_2",
+   "voice": "Charon",
+   "style": "Say it in a lighter, younger and slightly higher voice than usual, like a cheerful 19-year-old French guy, still clearly masculine (medium pitch), naive and a bit unsure of the Arabic words. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "C'est des grandes chaussures.\nParfait. Je suis à deux minutes.",
+   "lignes": [
+    "C'est des grandes chaussures.",
+    "Parfait. Je suis à deux minutes."
+   ]
+  },
+  {
+   "name": "s11t_1_ilyes_1",
+   "voice": "Alnilam",
+   "style": "Say it in a DEEP, low and confident voice, like a cocky 20-year-old French football star from the Paris suburbs, relaxed and slightly mocking. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Ton oreiller, je l'entends.\nLe bus ronfle ?\nIl y a une heure, tu les mettais.",
+   "lignes": [
+    "Ton oreiller, je l'entends.",
+    "Le bus ronfle ?",
+    "Il y a une heure, tu les mettais."
+   ]
+  },
+  {
+   "name": "s11t_1_ilyes_2",
+   "voice": "Alnilam",
+   "style": "Say it in a DEEP, low and confident voice, like a cocky 20-year-old French football star from the Paris suburbs, relaxed and slightly mocking. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Le match est fini, Kylian.",
+   "lignes": [
+    "Le match est fini, Kylian."
+   ]
+  },
+  {
+   "name": "s11t_2_ilyes_1",
+   "voice": "Alnilam",
+   "style": "Say it in a DEEP, low and confident voice, like a cocky 20-year-old French football star from the Paris suburbs, relaxed and slightly mocking. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Tu veux des frites ?\nSûr ?\nToni, c'était la barquette.",
+   "lignes": [
+    "Tu veux des frites ?",
+    "Sûr ?",
+    "Toni, c'était la barquette."
+   ]
+  },
+  {
+   "name": "s11t_2_ilyes_2",
+   "voice": "Alnilam",
+   "style": "Say it in a DEEP, low and confident voice, like a cocky 20-year-old French football star from the Paris suburbs, relaxed and slightly mocking. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Et mon sandwich ?\nT'avais pas faim !",
+   "lignes": [
+    "Et mon sandwich ?",
+    "T'avais pas faim !"
+   ]
+  },
+  {
+   "name": "s11t_2_toni_1",
+   "voice": "Umbriel",
+   "style": "Say it in a warm, jolly and slightly breathless voice, like a big cheerful football player who loves food, with a light Portuguese accent. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Non non. Pas faim.\nJuste une.\nUne barquette.",
+   "lignes": [
+    "Non non. Pas faim.",
+    "Juste une.",
+    "Une barquette."
+   ]
+  },
+  {
+   "name": "s11t_2_toni_2",
+   "voice": "Umbriel",
+   "style": "Say it in a warm, jolly and slightly breathless voice, like a big cheerful football player who loves food, with a light Portuguese accent. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Il avait l'air seul.\nImagine si j'avais faim.",
+   "lignes": [
+    "Il avait l'air seul.",
+    "Imagine si j'avais faim."
+   ]
+  },
+  {
+   "name": "s11t_3_ilyes_1",
+   "voice": "Alnilam",
+   "style": "Say it in a DEEP, low and confident voice, like a cocky 20-year-old French football star from the Paris suburbs, relaxed and slightly mocking. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Je m'ennuie.\nPersonne.\nJ'ai un match !",
+   "lignes": [
+    "Je m'ennuie.",
+    "Personne.",
+    "J'ai un match !"
+   ]
+  },
+  {
+   "name": "s11t_3_ilyes_2",
+   "voice": "Alnilam",
+   "style": "Say it in a DEEP, low and confident voice, like a cocky 20-year-old French football star from the Paris suburbs, relaxed and slightly mocking. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Yemma, je m'amuse beaucoup.",
+   "lignes": [
+    "Yemma, je m'amuse beaucoup."
+   ]
+  },
+  {
+   "name": "s11t_3_yemma_1",
+   "voice": "Gacrux",
+   "style": "Say it loud, fast and bossy but warm, like a 50-year-old Algerian mother with a strong North African Arabic accent. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Qui a dit ça ?\nLa vitre. Le tapis. Le balcon.\nTu t'ennuyais.",
+   "lignes": [
+    "Qui a dit ça ?",
+    "La vitre. Le tapis. Le balcon.",
+    "Tu t'ennuyais."
+   ]
+  },
+  {
+   "name": "s11t_3_yemma_2",
+   "voice": "Gacrux",
+   "style": "Say it loud, fast and bossy but warm, like a 50-year-old Algerian mother with a strong North African Arabic accent. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Bien. Amuse-toi avec le four.",
+   "lignes": [
+    "Bien. Amuse-toi avec le four."
+   ]
+  },
+  {
+   "name": "s11t_4_ilyes_1",
+   "voice": "Alnilam",
+   "style": "Say it in a DEEP, low and confident voice, like a cocky 20-year-old French football star from the Paris suburbs, relaxed and slightly mocking. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Mes cinq euros.\nComment ça ?\nPrêtés !",
+   "lignes": [
+    "Mes cinq euros.",
+    "Comment ça ?",
+    "Prêtés !"
+   ]
+  },
+  {
+   "name": "s11t_4_ilyes_2",
+   "voice": "Alnilam",
+   "style": "Say it in a DEEP, low and confident voice, like a cocky 20-year-old French football star from the Paris suburbs, relaxed and slightly mocking. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "T'as un billet dans la main.\nQui ?",
+   "lignes": [
+    "T'as un billet dans la main.",
+    "Qui ?"
+   ]
+  },
+  {
+   "name": "s11t_4_kylian_1",
+   "voice": "Charon",
+   "style": "Say it in a lighter, younger and slightly higher voice than usual, like a cheerful 19-year-old French guy, still clearly masculine (medium pitch), naive and a bit unsure of the Arabic words. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Techniquement, c'est les miens.\nTu me les as donnés.\nJ'ai pas entendu la différence.",
+   "lignes": [
+    "Techniquement, c'est les miens.",
+    "Tu me les as donnés.",
+    "J'ai pas entendu la différence."
+   ]
+  },
+  {
+   "name": "s11t_4_kylian_2",
+   "voice": "Charon",
+   "style": "Say it in a lighter, younger and slightly higher voice than usual, like a cheerful 19-year-old French guy, still clearly masculine (medium pitch), naive and a bit unsure of the Arabic words. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "C'est pour quelqu'un.\nMoi. Il me doit rien.",
+   "lignes": [
+    "C'est pour quelqu'un.",
+    "Moi. Il me doit rien."
+   ]
+  },
+  {
+   "name": "s11t_5_ibou_1",
+   "voice": "Sadachbia",
+   "style": "Say it loud, fast and full of energy, laughing a little, like an excited 22-year-old defender. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Je veux pas être gardien !\nLe ballon va vite.\nIl me regarde.",
+   "lignes": [
+    "Je veux pas être gardien !",
+    "Le ballon va vite.",
+    "Il me regarde."
+   ]
+  },
+  {
+   "name": "s11t_5_ibou_2",
+   "voice": "Sadachbia",
+   "style": "Say it loud, fast and full of energy, laughing a little, like an excited 22-year-old defender. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "J'ai pas fait exprès.\nJe veux pas être gardien !",
+   "lignes": [
+    "J'ai pas fait exprès.",
+    "Je veux pas être gardien !"
+   ]
+  },
+  {
+   "name": "s11t_5_coach_1",
+   "voice": "Orus",
+   "style": "Say it at a natural conversational pace, lively and human, in a deep and firm voice, deadpan and dry like a serious Algerian football coach with a North African Arabic accent. Not slow, not robotic. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Juste cinq minutes.\nC'est un ballon.\nParfait. Tu restes toute la saison.",
+   "lignes": [
+    "Juste cinq minutes.",
+    "C'est un ballon.",
+    "Parfait. Tu restes toute la saison."
+   ]
+  },
+  {
+   "name": "s11t_5_ilyes_1",
+   "voice": "Alnilam",
+   "style": "Say it in a DEEP, low and confident voice, like a cocky 20-year-old French football star from the Paris suburbs, relaxed and slightly mocking. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Ibou, t'as arrêté le tir !",
+   "lignes": [
+    "Ibou, t'as arrêté le tir !"
+   ]
+  },
+  {
+   "name": "s11t_6_kylian_1",
+   "voice": "Charon",
+   "style": "Say it in a lighter, younger and slightly higher voice than usual, like a cheerful 19-year-old French guy, still clearly masculine (medium pitch), naive and a bit unsure of the Arabic words. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Regarde la technique.\nÉtirement de champion.\nJe peux plus.",
+   "lignes": [
+    "Regarde la technique.",
+    "Étirement de champion.",
+    "Je peux plus."
+   ]
+  },
+  {
+   "name": "s11t_6_kylian_2",
+   "voice": "Charon",
+   "style": "Say it in a lighter, younger and slightly higher voice than usual, like a cheerful 19-year-old French guy, still clearly masculine (medium pitch), naive and a bit unsure of the Arabic words. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "La technique est coincée.\nUne caméra d'abord.",
+   "lignes": [
+    "La technique est coincée.",
+    "Une caméra d'abord."
+   ]
+  },
+  {
+   "name": "s11t_6_coach_1",
+   "voice": "Orus",
+   "style": "Say it at a natural conversational pace, lively and human, in a deep and firm voice, deadpan and dry like a serious Algerian football coach with a North African Arabic accent. Not slow, not robotic. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "On a pas commencé.\nLève-toi.\nT'as quoi ?",
+   "lignes": [
+    "On a pas commencé.",
+    "Lève-toi.",
+    "T'as quoi ?"
+   ]
+  },
+  {
+   "name": "s11t_6_coach_2",
+   "voice": "Orus",
+   "style": "Say it at a natural conversational pace, lively and human, in a deep and firm voice, deadpan and dry like a serious Algerian football coach with a North African Arabic accent. Not slow, not robotic. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Une ambulance ?",
+   "lignes": [
+    "Une ambulance ?"
+   ]
+  },
+  {
    "name": "s11_coach_6",
    "voice": "Orus",
    "style": "Say it at a natural conversational pace, lively and human, in a deep and firm voice, deadpan and dry like a serious Algerian football coach with a North African Arabic accent. Not slow, not robotic. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",

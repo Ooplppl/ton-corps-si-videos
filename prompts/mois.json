@@ -755,6 +755,86 @@
 "i150": {
 "refs": [],
 "prompt": "A smoking barbecue grill in front of a butcher shop. Close insert shot, mid-2000s PS2 video game 3D style, low-poly, vertical 9:16, one single picture. No real people, no human faces. No readable text."
+},
+"t1a": {
+"refs": [
+"@rue",
+"@kylian_rue"
+],
+"prompt": "Scene in the place of the first referenced image. Characters exactly as in their referenced images. Kylian lying in bed under a blanket, the bed placed right in the middle of the street, eyes half closed, holding a phone to his ear. Funny and dynamic. One single picture, no text."
+},
+"t1b": {
+"refs": [
+"@rue",
+"@ilyes_rue"
+],
+"prompt": "Scene in the place of the first referenced image. Characters exactly as in their referenced images. Ilyes alone sitting on the curb at night, exhausted, holding a football, looking at his phone. Funny and dynamic. One single picture, no text."
+},
+"t2a": {
+"refs": [
+"@vestiaire_vide",
+"@toni_v2"
+],
+"prompt": "Scene in the place of the first referenced image. Characters exactly as in their referenced images. Extreme close-up of Toni staring with huge eyes at a box of french fries held in front of him. Funny and dynamic. One single picture, no text."
+},
+"t2b": {
+"refs": [
+"@vestiaire_vide",
+"@toni_v2"
+],
+"prompt": "Scene in the place of the first referenced image. Characters exactly as in their referenced images. Toni with puffed cheeks holding a completely empty fries box upside down. Funny and dynamic. One single picture, no text."
+},
+"t3a": {
+"refs": [
+"@sheet_salon_yemma",
+"@ilyes_rue",
+"@yemma"
+],
+"prompt": "Scene in the place of the first referenced image. Characters exactly as in their referenced images. Ilyes slumped on the sofa while Yemma appears right behind him holding a mop, menacing and close to the camera. Funny and dynamic. One single picture, no text."
+},
+"t3b": {
+"refs": [
+"@sheet_salon_yemma",
+"@ilyes_rue"
+],
+"prompt": "Scene in the place of the first referenced image. Characters exactly as in their referenced images. Ilyes wearing yellow rubber gloves and an apron, scrubbing, with a forced smile. Funny and dynamic. One single picture, no text."
+},
+"t4a": {
+"refs": [
+"@rue",
+"@ilyes_rue",
+"@kylian_rue"
+],
+"prompt": "Scene in the place of the first referenced image. Characters exactly as in their referenced images. Ilyes holding out his open palm close to the camera while Kylian hides a banknote behind his back. Funny and dynamic. One single picture, no text."
+},
+"t5a": {
+"refs": [
+"@terrain_vide",
+"@ibou_v2"
+],
+"prompt": "Scene in the place of the first referenced image. Characters exactly as in their referenced images. Ibou wearing oversized goalkeeper gloves clinging to the goal post with both arms, terrified, a football flying toward him. Funny and dynamic. One single picture, no text."
+},
+"t5b": {
+"refs": [
+"@terrain_vide",
+"@ibou_v2"
+],
+"prompt": "Scene in the place of the first referenced image. Characters exactly as in their referenced images. A football smashing into the face of Ibou in goal, comic impact, his head thrown back. Funny and dynamic. One single picture, no text."
+},
+"t6a": {
+"refs": [
+"@terrain_vide",
+"@kylian_v2"
+],
+"prompt": "Scene in the place of the first referenced image. Characters exactly as in their referenced images. Kylian doing a ridiculous exaggerated full split stretch on the pitch, proud face. Funny and dynamic. One single picture, no text."
+},
+"t6b": {
+"refs": [
+"@terrain_vide",
+"@kylian_v2",
+"@coach_v2"
+],
+"prompt": "Scene in the place of the first referenced image. Characters exactly as in their referenced images. Kylian stuck flat in a split on the grass, grimacing, while the coach looks down at him with arms crossed. Funny and dynamic. One single picture, no text."
 }
 }
 }

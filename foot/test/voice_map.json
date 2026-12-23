@@ -1,0 +1,105 @@
+{
+ "s11t_1_kylian_1": [
+  "T1_kylian1",
+  "T1_kylian2",
+  "T1_kylian3"
+ ],
+ "s11t_1_kylian_2": [
+  "T1_kylian4",
+  "T1_kylian5"
+ ],
+ "s11t_1_ilyes_1": [
+  "T1_ilyes1",
+  "T1_ilyes2",
+  "T1_ilyes3"
+ ],
+ "s11t_1_ilyes_2": [
+  "T1_ilyes4"
+ ],
+ "s11t_2_ilyes_1": [
+  "T2_ilyes1",
+  "T2_ilyes2",
+  "T2_ilyes3"
+ ],
+ "s11t_2_ilyes_2": [
+  "T2_ilyes4",
+  "T2_ilyes5"
+ ],
+ "s11t_2_toni_1": [
+  "T2_toni1",
+  "T2_toni2",
+  "T2_toni3"
+ ],
+ "s11t_2_toni_2": [
+  "T2_toni4",
+  "T2_toni5"
+ ],
+ "s11t_3_ilyes_1": [
+  "T3_ilyes1",
+  "T3_ilyes2",
+  "T3_ilyes3"
+ ],
+ "s11t_3_ilyes_2": [
+  "T3_ilyes4"
+ ],
+ "s11t_3_yemma_1": [
+  "T3_yemma1",
+  "T3_yemma2",
+  "T3_yemma3"
+ ],
+ "s11t_3_yemma_2": [
+  "T3_yemma4"
+ ],
+ "s11t_4_ilyes_1": [
+  "T4_ilyes1",
+  "T4_ilyes2",
+  "T4_ilyes3"
+ ],
+ "s11t_4_ilyes_2": [
+  "T4_ilyes4",
+  "T4_ilyes5"
+ ],
+ "s11t_4_kylian_1": [
+  "T4_kylian1",
+  "T4_kylian2",
+  "T4_kylian3"
+ ],
+ "s11t_4_kylian_2": [
+  "T4_kylian4",
+  "T4_kylian5"
+ ],
+ "s11t_5_ibou_1": [
+  "T5_ibou1",
+  "T5_ibou2",
+  "T5_ibou3"
+ ],
+ "s11t_5_ibou_2": [
+  "T5_ibou4",
+  "T5_ibou5"
+ ],
+ "s11t_5_coach_1": [
+  "T5_coach1",
+  "T5_coach2",
+  "T5_coach3"
+ ],
+ "s11t_5_ilyes_1": [
+  "T5_ilyes1"
+ ],
+ "s11t_6_kylian_1": [
+  "T6_kylian1",
+  "T6_kylian2",
+  "T6_kylian3"
+ ],
+ "s11t_6_kylian_2": [
+  "T6_kylian4",
+  "T6_kylian5"
+ ],
+ "s11t_6_coach_1": [
+  "T6_coach1",
+  "T6_coach2",
+  "T6_coach3"
+ ],
+ "s11t_6_coach_2": [
+  "T6_coach4"
+ ]
+}
