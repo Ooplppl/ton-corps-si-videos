@@ -13,17 +13,7 @@ textes encodés 520
 server up 559
 TG4_ilyes_1 voix 9.02 s -> fenêtre 81
 ===== comfy.txt
-|          | 0/21 [00:00<?, ?it/s][A
-
-WanVAE encoding frames:  19%|█▉        | 4/21 [00:00<00:00, 22.28it/s][A
-
-WanVAE encoding frames:  33%|███▎      | 7/21 [00:00<00:01, 10.42it/s][A
-
-WanVAE encoding frames:  43%|████▎     | 9/21 [00:00<00:01,  9.02it/s][A
-
-WanVAE encoding frames:  52%|█████▏    | 11/21 [00:01<00:01,  8.29it/s][A
-
-WanVAE encoding frames:  57%|█████▋    | 12/21 [00:01<00:01,  8.03it/s][A
+:  57%|█████▋    | 12/21 [00:01<00:01,  8.03it/s][A
 
 WanVAE encoding frames:  62%|██████▏   | 13/21 [00:01<00:01,  7.81it/s][A
 
@@ -165,3 +155,15 @@ Sampling audio indices 72-153:   0%|          | 0/4 [00:00<?, ?it/s]
 Sampling audio indices 72-153:  25%|██▌       | 1/4 [01:35<04:47, 95.92s/it]
 Sampling audio indices 72-153:  50%|█████     | 2/4 [03:11<03:10, 95.47s/it]
 Sampling audio indices 72-153:  75%|███████▌  | 3/4 [04:47<01:35, 95.80s/it]
+Sampling audio indices 72-153: 100%|██████████| 4/4 [06:22<00:00, 95.55s/it]
+
+VAE decoding:   0%|          | 0/8 [00:00<?, ?it/s][A
+
+
+WanVAE decoding frames:   0%|          | 0/21 [00:00<?, ?it/s][A[A
+
+
+WanVAE decoding frames:  14%|█▍        | 3/21 [00:00<00:00, 24.79it/s][A[A
+
+
+WanVAE decoding frames:  29%|██▊       | 6/21 [00:01<00:02,  5.19it/s][A[A
