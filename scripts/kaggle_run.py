@@ -27,18 +27,20 @@ if user:
             L('toujours en file, on garde sa place', st.strip()[:150]); raise SystemExit(0)
         if 'RUNNING' in st or 'QUEUED' in st:
             if i % 15 == 0: L('previous run still going', st.strip()[:150])
+            if os.environ.get('NO_WAIT'): raise SystemExit(0)   # mode auto : on repassera au prochain tour
             time.sleep(60); continue
         if 'COMPLETE' in st or 'ERROR' in st:
             L('previous run', st.strip()[:150]); collect()
         L('status raw:', st.strip()[:400]); break
 jobs = []
-for pf in [f'prompts/{b}.json' for b in os.environ.get('KAGGLE_ONLY', '').split(',') if b] or sorted(glob.glob('prompts/*.json')):
+ONLY = [f'prompts/{b}.json' for b in os.environ.get('KAGGLE_ONLY', '').split(',') if b]
+for pf in [f for f in ONLY if os.path.exists(f)] if ONLY else sorted(glob.glob('prompts/*.json')):
     b = os.path.splitext(os.path.basename(pf))[0]
     J = json.load(open(pf))
     for name, v in J.get('videos', {}).items():
         c = f'claims/{b}_{name}'
         claimed = os.path.exists(c) and time.time() - float(open(c).read().strip() or 0) < 7 * 3600
-        if os.path.exists(f'videos/{b}/{name}.mp4') or not os.path.exists(v['image']) or claimed:
+        if os.path.exists(f'videos/{b}/{name}.mp4') or not os.path.exists(v['image']) or claimed or (v.get('prompt', '').endswith('.wav') and not os.path.exists(v['prompt'])):
             continue
         jobs.append({'url': f'https://raw.githubusercontent.com/{repo}/main/' + v['image'], 'prompt': v['prompt'], 'out': f'{b}__{name}', **{k: v[k] for k in ('w', 'h', 'steps', 'cfg', 'frames', 'desc', 'swap', 'last', 'frames14', 'steps14', 'mode') if k in v}})
 P = os.environ.get('KAGGLE_PART', '')   # « 0/2 », « 1/2 » : 2 sessions Kaggle en parallèle se partagent la file
