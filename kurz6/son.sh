@@ -1,0 +1,3 @@
+O=$1; ffmpeg -v error -y -i mix.wav -af "acompressor=threshold=-20dB:ratio=2.6:attack=8:release=140:makeup=3dB" m2.wav; G=$(ffmpeg -hide_banner -i m2.wav -af ebur128 -f null - 2>&1 | grep "I:" | tail -1 | grep -o "\-[0-9.]*"); G=$(python3 -c "print(round(-13.6-($G),2))")
+ffmpeg -v error -y -f concat -i l.txt -i m2.wav -map 0:v -map 1:a -c:v copy -af "volume=${G}dB,alimiter=limit=0.70:level=0:attack=2:release=60" -c:a aac -b:a 192k -shortest -movflags +faststart $O
+ffprobe -v error -show_entries stream=nb_frames:format=duration,size -of csv=p=0 $O; ffmpeg -hide_banner -i $O -af ebur128=peak=true -vn -f null - 2>&1 | grep -E "I:|Peak:" | tail -2
