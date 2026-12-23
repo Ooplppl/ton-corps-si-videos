@@ -1,0 +1,53 @@
+{
+ "style": "",
+ "engine": "agnes",
+ "size": [
+  768,
+  1344
+ ],
+ "img_ver": "v1",
+ "pause": 12,
+ "images": {
+  "chambre": {
+   "refs": [
+    "@st1",
+    "@lac"
+   ],
+   "prompt": "Same art style as the reference images: flat matte vector motion-design illustration, big simple rounded and angular cut-out shapes, no outlines, soft broad grainy airbrush light gradients, coloured cinematic light, deep indigo and violet darks with teal, magenta and warm orange accents, clear depth in 3 or 4 planes, very clean, every object simplified to a few shapes. BACKGROUND PLATE ONLY: no people, no animals, no hands, no faces. No text, no letters, no logo. Vertical 9:16. Child's bedroom at night seen from the front, wide clear space in the centre. Left wall: a shelf with a few books, a small rocket and a potted plant. Centre: large dark angular light shapes on the violet wall, a poster of a ringed planet. Upper right: a tall window with a big full moon and stars, a pale blue diagonal moonbeam falling into the room. A string of small unlit paper stars across the top. Lower part: a dark rounded bed headboard and two big pillows, floor hidden in shadow."
+  },
+  "labo": {
+   "refs": [
+    "@st1",
+    "@lac"
+   ],
+   "prompt": "Same art style as the reference images: flat matte vector motion-design illustration, big simple rounded and angular cut-out shapes, no outlines, soft broad grainy airbrush light gradients, coloured cinematic light, deep indigo and violet darks with teal, magenta and warm orange accents, clear depth in 3 or 4 planes, very clean, every object simplified to a few shapes. BACKGROUND PLATE ONLY: no people, no animals, no hands, no faces. No text, no letters, no logo. Vertical 9:16. Big dark secret laboratory chamber at night, tall curved metal wall panels with rivets, a huge round sealed door in the centre with a glowing teal ring, thick cables hanging from the top, small blinking orange control lights on the sides, a round spotlight platform on the floor in the lower centre, empty clear space in the middle."
+  },
+  "cellule": {
+   "refs": [
+    "@st1",
+    "@lac"
+   ],
+   "prompt": "Same art style as the reference images: flat matte vector motion-design illustration, big simple rounded and angular cut-out shapes, no outlines, soft broad grainy airbrush light gradients, coloured cinematic light, deep indigo and violet darks with teal, magenta and warm orange accents, clear depth in 3 or 4 planes, very clean, every object simplified to a few shapes. BACKGROUND PLATE ONLY: no people, no animals, no hands, no faces. No text, no letters, no logo. Vertical 9:16. Inside a living cell like a huge underwater cave: layered magenta and violet flat membranes framing the picture on all sides like curtains, deep teal glowing space in the centre left empty, a few large simple orange bean-shaped organelles with folded stripes far away in the lower left and the upper right, floating soft round bubbles in several sizes."
+  },
+  "soir": {
+   "refs": [
+    "@st1",
+    "@lac"
+   ],
+   "prompt": "Same art style as the reference images: flat matte vector motion-design illustration, big simple rounded and angular cut-out shapes, no outlines, soft broad grainy airbrush light gradients, coloured cinematic light, deep indigo and violet darks with teal, magenta and warm orange accents, clear depth in 3 or 4 planes, very clean, every object simplified to a few shapes. BACKGROUND PLATE ONLY: no people, no animals, no hands, no faces. No text, no letters, no logo. Vertical 9:16. Late afternoon landscape: layered flat round hills going from orange to magenta to violet, a big low golden sun behind them, long flat clouds, a few simple round trees on the left and right edges, a flat dark violet grassy ground in the lower third with a clear empty centre, warm glowing light."
+  },
+  "jour": {
+   "refs": [
+    "@st1",
+    "@lac"
+   ],
+   "prompt": "Same art style as the reference images: flat matte vector motion-design illustration, big simple rounded and angular cut-out shapes, no outlines, soft broad grainy airbrush light gradients, coloured cinematic light, deep indigo and violet darks with teal, magenta and warm orange accents, clear depth in 3 or 4 planes, very clean, every object simplified to a few shapes. BACKGROUND PLATE ONLY: no people, no animals, no hands, no faces. No text, no letters, no logo. Vertical 9:16. The same kind of landscape in the bright morning: layered flat round hills in turquoise and green, pale yellow sun high on the left, flat white clouds, blue sky, a few simple round trees on the left and right edges, a flat green meadow in the lower third with a clear empty centre."
+  },
+  "lac_vide": {
+   "refs": [
+    "@lac"
+   ],
+   "prompt": "Exactly the same picture, same framing, same colours, same giant glowing hand, lake, hills, clouds and pier, but the small boy is removed: the pier is empty. Nothing else changes."
+  }
+ }
+}
