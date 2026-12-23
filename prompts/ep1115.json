@@ -5,19 +5,17 @@
   768,
   1344
  ],
- "style": "Single in-game cutscene shot from a mid-2000s PS2/early-PS3 Japanese action-adventure video game, vertical 9:16 frame, same 3D style as the referenced character images: low-poly models with visible polygon edges, hair in sharp angular polygon chunks, low-resolution textures, slightly glossy skin, realistic adult proportions, angular faces, soft game lighting with warm late-afternoon sun. Characters must look exactly like their referenced character images (same face, hair, skin, clothes) but appear once each inside the scene. Places match the referenced environment image. Feet on the ground, natural real-world scale. Association football only. No text, no letters, no subtitles, no logos, no watermark, no HUD, no collage, no multiple panels, one single full-frame vertical picture. Only the characters named in the shot appear, each once, nobody else. Never a plain grey studio background.",
+ "style": "",
  "images": {
   "salon": {
    "refs": [
     "@sheet_salon_yemma"
    ],
-   "prompt": "One single view of the family living room of the referenced sheet (red velvet sofas with lace, round wooden table with tea set, patterned red rug, framed photos, old TV), seen from standing height, empty, no people."
+   "prompt": "Empty family living room with red velvet sofas with lace covers, round wooden table with a tea set, patterned red rug, framed photos, old TV. Mid-2000s PS2 video game 3D background, low-poly, low-resolution textures, vertical 9:16, warm light. ABSOLUTELY NO PEOPLE, no humans, no characters, no hands, completely empty of any person. No text, no letters, one single picture."
   },
   "bus_int": {
-   "refs": [
-    "@sheet_minibus"
-   ],
-   "prompt": "One single view from the front looking back inside the old club minibus of the referenced sheet (torn grey seats, sports bags, windows, a ball on the floor), empty, no people."
+   "refs": [],
+   "prompt": "INTERIOR of an old minibus seen from inside, from the front looking to the back: rows of torn grey fabric seats, side windows showing tower blocks, sports bags and a football on the floor, camera inside the cabin. Mid-2000s PS2 video game 3D background, low-poly, low-resolution textures, vertical 9:16, warm light. ABSOLUTELY NO PEOPLE, no humans, no characters, no hands, completely empty of any person. No text, no letters, one single picture."
   },
   "bus_ext": {
    "refs": [
@@ -27,13 +25,11 @@
   },
   "rue": {
    "refs": [],
-   "prompt": "A lively French suburb street with HLM tower blocks, a bakery with a plain awning, parked cars, warm afternoon sun, no people."
+   "prompt": "Empty French suburb street with tall apartment tower blocks, a bakery with a plain awning, parked cars, trees. Mid-2000s PS2 video game 3D background, low-poly, low-resolution textures, vertical 9:16, warm light. ABSOLUTELY NO PEOPLE, no humans, no characters, no hands, completely empty of any person. No text, no letters, one single picture."
   },
   "boucherie": {
-   "refs": [
-    "@rue"
-   ],
-   "prompt": "The front of a small neighbourhood butcher shop with a red awning and a meat counter in the window, on the street of the referenced image, no people, no sign lettering."
+   "refs": [],
+   "prompt": "Front of a small empty neighbourhood butcher shop with a red awning and meat counter in the window, apartment blocks around. Mid-2000s PS2 video game 3D background, low-poly, low-resolution textures, vertical 9:16, warm light. ABSOLUTELY NO PEOPLE, no humans, no characters, no hands, completely empty of any person. No text, no letters, one single picture."
   },
   "e11_bus_rue": {
    "refs": [
@@ -70,10 +66,8 @@
    "prompt": "Scene in the place of the first referenced image. MEDIUM CLOSE-UP from the chest up, the face large in the upper half of the frame, mouth visible, facing the camera: Ilyes in street clothes exactly as in his referenced image (ice-blue spiky hair, white plaster on the nose), alone, sitting, arms raised, outraged."
   },
   "e11_scotch": {
-   "refs": [
-    "@bus_ext"
-   ],
-   "prompt": "CLOSE insert shot of the side mirror of the minibus, held by many layers of grey duct tape, dangling."
+   "refs": [],
+   "prompt": "Extreme close-up of the broken side mirror of an old white van, wrapped in many crumpled layers of grey duct tape, hanging loosely. Mid-2000s PS2 video game 3D object close-up, low-poly, vertical 9:16. The object fills the frame. ABSOLUTELY NO PEOPLE, no human, no face, no body. No text, one single picture."
   },
   "e11_ibou": {
    "refs": [
@@ -126,7 +120,7 @@
     "@boucherie",
     "@bus_ext"
    ],
-   "prompt": "The old white minibus stopping in front of the butcher shop, wide shot, no people visible."
+   "prompt": "An old rusty white minibus with burgundy and gold stripes parked right in front of the butcher shop with the red awning. Mid-2000s PS2 video game 3D background, low-poly, low-resolution textures, vertical 9:16, warm light. ABSOLUTELY NO PEOPLE, no humans, no characters, no hands, completely empty of any person. No text, no letters, one single picture."
   },
   "e11_ilyes_ext": {
    "refs": [
@@ -181,11 +175,11 @@
    "refs": [
     "@salon"
    ],
-   "prompt": "CLOSE insert shot of an absurdly gigantic mountain of couscous with vegetables and chicken on a huge plate on the round wooden table, steaming."
+   "prompt": "A gigantic mountain of couscous with carrots, chickpeas and chicken on a huge round platter on a wooden table, steaming, living room behind. Mid-2000s PS2 video game 3D background, low-poly, low-resolution textures, vertical 9:16, warm light. ABSOLUTELY NO PEOPLE, no humans, no characters, no hands, completely empty of any person. No text, no letters, one single picture."
   },
   "e12_sonnette": {
    "refs": [],
-   "prompt": "CLOSE insert shot of a finger pressing a doorbell next to an apartment door in an HLM corridor."
+   "prompt": "Extreme close-up of a doorbell button with one single index finger pressing it, beside a wooden apartment door. Only the fingertip is visible. Mid-2000s PS2 video game 3D object close-up, low-poly, vertical 9:16. The object fills the frame. ABSOLUTELY NO PEOPLE, no face, no body. No text, one single picture."
   },
   "e12_toni_porte": {
    "refs": [
@@ -221,7 +215,7 @@
     "@salon",
     "@coach_v2"
    ],
-   "prompt": "Scene in the place of the first referenced image. MEDIUM CLOSE-UP from the chest up, the face large in the upper half of the frame, mouth visible, facing the camera: Coach Mourad (grey moustache, burgundy tracksuit, gold whistle), alone, sitting on the sofa with a napkin tucked in his collar, full plate, very serious."
+   "prompt": "MEDIUM CLOSE-UP of exactly the man from the second referenced image: an old coach with SHORT slicked-back GREY hair, thick grey moustache, burgundy tracksuit, gold whistle, sitting on a red sofa with a white napkin in his collar and a full plate of couscous, very serious. Single in-game cutscene shot from a mid-2000s PS2/early-PS3 Japanese action-adventure video game, vertical 9:16 frame, same 3D style as the referenced character images: low-poly models with visible polygon edges, hair in sharp angular polygon chunks, low-resolution textures, slightly glossy skin, realistic adult proportions, angular faces, soft game lighting with warm late-afternoon sun. Characters must look exactly like their referenced character images (same face, hair, skin, clothes) but appear once each inside the scene. Places match the referenced environment image. Feet on the ground, natural real-world scale. Association football only. No text, no letters, no subtitles, no logos, no watermark, no HUD, no collage, no multiple panels, one single full-frame vertical picture. Only the characters named in the shot appear, each once, nobody else. Never a plain grey studio background."
   },
   "e12_table": {
    "refs": [
@@ -331,14 +325,14 @@
   },
   "e13_chrono": {
    "refs": [],
-   "prompt": "CLOSE insert shot of a hand holding a round analog stopwatch on a football pitch, no numbers readable."
+   "prompt": "A round silver analog stopwatch lying on the grass of a football pitch. Mid-2000s PS2 video game 3D object close-up, low-poly, vertical 9:16. The object fills the frame. ABSOLUTELY NO PEOPLE, no human, no face, no body. No text, one single picture."
   },
   "e13_said": {
    "refs": [
     "@terrain",
     "@said"
    ],
-   "prompt": "Scene in the place of the first referenced image. MEDIUM CLOSE-UP from the chest up, the face large in the upper half of the frame, mouth visible, facing the camera: Tonton Said (old, white beard, white chechia, beige vest), alone, holding a wrapped sandwich and a stopwatch, amazed."
+   "prompt": "MEDIUM CLOSE-UP of the old man from the second referenced image (white chechia, white beard, beige vest) standing on the football pitch of the first image, holding a sandwich wrapped in paper, amazed. 3D game render, not a drawing. Single in-game cutscene shot from a mid-2000s PS2/early-PS3 Japanese action-adventure video game, vertical 9:16 frame, same 3D style as the referenced character images: low-poly models with visible polygon edges, hair in sharp angular polygon chunks, low-resolution textures, slightly glossy skin, realistic adult proportions, angular faces, soft game lighting with warm late-afternoon sun. Characters must look exactly like their referenced character images (same face, hair, skin, clothes) but appear once each inside the scene. Places match the referenced environment image. Feet on the ground, natural real-world scale. Association football only. No text, no letters, no subtitles, no logos, no watermark, no HUD, no collage, no multiple panels, one single full-frame vertical picture. Only the characters named in the shot appear, each once, nobody else. Never a plain grey studio background."
   },
   "e13_toni_dead": {
    "refs": [
@@ -417,10 +411,8 @@
    "prompt": "Scene in the changing room of the first referenced image. MEDIUM CLOSE-UP from the chest up, facing the camera: Yemma Fatiha (emerald green headscarf, gold-rimmed glasses, beige djellaba), alone, holding a knitted beanie and a big basket of galettes."
   },
   "e14_galettes": {
-   "refs": [
-    "@vestiaire"
-   ],
-   "prompt": "CLOSE insert shot of a big wicker basket overflowing with golden round Algerian galettes on a bench."
+   "refs": [],
+   "prompt": "A big wicker basket overflowing with golden round flatbread galettes on a wooden changing room bench. Mid-2000s PS2 video game 3D object close-up, low-poly, vertical 9:16. The object fills the frame. ABSOLUTELY NO PEOPLE, no human, no face, no body. No text, one single picture."
   },
   "e14_said": {
    "refs": [
@@ -452,7 +444,7 @@
   },
   "e15_telephone": {
    "refs": [],
-   "prompt": "CLOSE insert shot of an old smartphone with a cracked screen on a cheap selfie stick, held over a football pitch, screen dark."
+   "prompt": "An old smartphone with a cracked dark screen mounted on a cheap selfie stick planted in the grass of a football pitch. Mid-2000s PS2 video game 3D object close-up, low-poly, vertical 9:16. The object fills the frame. ABSOLUTELY NO PEOPLE, no human, no face, no body. No text, one single picture."
   },
   "e15_coach": {
    "refs": [
@@ -502,7 +494,7 @@
     "@rayan",
     "@ilyes_v2"
    ],
-   "prompt": "On the street of the first referenced image. WIDE SHOT from behind: two boys, one in a white shirt and one with ice-blue spiky hair in a burgundy jersey, walking toward the ground-floor window of a tower block."
+   "prompt": "WIDE SHOT from behind on an empty street: exactly two boys, one in a white shirt and one with ice-blue spiky hair in a burgundy jersey, walking toward a ground-floor window of an apartment block. Single in-game cutscene shot from a mid-2000s PS2/early-PS3 Japanese action-adventure video game, vertical 9:16 frame, same 3D style as the referenced character images: low-poly models with visible polygon edges, hair in sharp angular polygon chunks, low-resolution textures, slightly glossy skin, realistic adult proportions, angular faces, soft game lighting with warm late-afternoon sun. Characters must look exactly like their referenced character images (same face, hair, skin, clothes) but appear once each inside the scene. Places match the referenced environment image. Feet on the ground, natural real-world scale. Association football only. No text, no letters, no subtitles, no logos, no watermark, no HUD, no collage, no multiple panels, one single full-frame vertical picture. Only the characters named in the shot appear, each once, nobody else. Never a plain grey studio background."
   },
   "e15_vieux": {
    "refs": [
@@ -531,7 +523,7 @@
     "@ilyes_v2",
     "@kylian_v2"
    ],
-   "prompt": "On the street of the first referenced image. WIDE SHOT: the three boys from the referenced images running away toward the camera at full speed, panicked."
+   "prompt": "WIDE SHOT on an empty street: exactly three boys running toward the camera, panicked: one in a plain white shirt with black hair, one with ice-blue spiky hair in a burgundy number 10 jersey, one with ginger spiky hair and black glasses. Single in-game cutscene shot from a mid-2000s PS2/early-PS3 Japanese action-adventure video game, vertical 9:16 frame, same 3D style as the referenced character images: low-poly models with visible polygon edges, hair in sharp angular polygon chunks, low-resolution textures, slightly glossy skin, realistic adult proportions, angular faces, soft game lighting with warm late-afternoon sun. Characters must look exactly like their referenced character images (same face, hair, skin, clothes) but appear once each inside the scene. Places match the referenced environment image. Feet on the ground, natural real-world scale. Association football only. No text, no letters, no subtitles, no logos, no watermark, no HUD, no collage, no multiple panels, one single full-frame vertical picture. Only the characters named in the shot appear, each once, nobody else. Never a plain grey studio background."
   }
  }
 }
