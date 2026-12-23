@@ -24,6 +24,7 @@ jobs:
             images/pb4
             images/pb5
             images/pb6
+            images/pb11
       - name: generate
         env:
           AGNES_API_KEY: ${{ secrets.AGNES_API_KEY }}

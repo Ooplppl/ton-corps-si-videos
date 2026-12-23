@@ -1,0 +1,51 @@
+{
+ "style": "",
+ "engine": "agnes",
+ "size": [
+  768,
+  1344
+ ],
+ "img_ver": "v1",
+ "pause": 12,
+ "images": {
+  "fiche": {
+   "refs": [
+    "garcon",
+    "corps",
+    "fatigue"
+   ],
+   "prompt": "Character sheet of the boy from the reference images, plain violet background: on the left a big three-quarter bust, on the right the same boy standing full body, both looking to the right. Keep EXACTLY the same boy as in the reference images: same face, same head shape, same flat plum hair silhouette with sharp notches and small curled tuft, same single big round ear, same freckles, same mustard yellow t-shirt. Same drawing style as the references: flat matte cut-out shapes, no outlines, hair is ONE flat colour with no strands and no shine, eyes are cream ovals with a solid dark navy pupil and a straight cut heavy eyelid, eyebrows are short thick pills, tiny squiggle nose, soft grainy airbrush light rolling across round limbs from dark violet to warm pink. Richly detailed painted background with clear depth, saturated violet, teal and orange cinematic light, blurred dark shapes in the foreground. No text, no letters, no logo. Vertical 9:16."
+  },
+  "s1": {
+   "refs": [
+    "garcon",
+    "fatigue",
+    "@fiche"
+   ],
+   "prompt": "The boy slumped at a wooden kitchen table at night, cheek squashed in his fist, bored tired half-closed eyes, a bowl of popcorn, one big teal beam of light falling diagonally from the upper right. Only one character. Keep EXACTLY the same boy as in the reference images: same face, same head shape, same flat plum hair silhouette with sharp notches and small curled tuft, same single big round ear, same freckles, same mustard yellow t-shirt. Same drawing style as the references: flat matte cut-out shapes, no outlines, hair is ONE flat colour with no strands and no shine, eyes are cream ovals with a solid dark navy pupil and a straight cut heavy eyelid, eyebrows are short thick pills, tiny squiggle nose, soft grainy airbrush light rolling across round limbs from dark violet to warm pink. Richly detailed painted background with clear depth, saturated violet, teal and orange cinematic light, blurred dark shapes in the foreground. No text, no letters, no logo. Vertical 9:16."
+  },
+  "s2": {
+   "refs": [
+    "garcon",
+    "corps",
+    "@fiche"
+   ],
+   "prompt": "The boy standing in front of an open glowing fridge at night, shocked wide round eyes, both hands on his belly that glows acid green through the t-shirt. Only one character. Keep EXACTLY the same boy as in the reference images: same face, same head shape, same flat plum hair silhouette with sharp notches and small curled tuft, same single big round ear, same freckles, same mustard yellow t-shirt. Same drawing style as the references: flat matte cut-out shapes, no outlines, hair is ONE flat colour with no strands and no shine, eyes are cream ovals with a solid dark navy pupil and a straight cut heavy eyelid, eyebrows are short thick pills, tiny squiggle nose, soft grainy airbrush light rolling across round limbs from dark violet to warm pink. Richly detailed painted background with clear depth, saturated violet, teal and orange cinematic light, blurred dark shapes in the foreground. No text, no letters, no logo. Vertical 9:16."
+  },
+  "s3": {
+   "refs": [
+    "corps",
+    "garcon",
+    "@fiche"
+   ],
+   "prompt": "The boy full body walking happily to the right in a street at sunset, big sun, simple houses, long shadow. Only one character. Keep EXACTLY the same boy as in the reference images: same face, same head shape, same flat plum hair silhouette with sharp notches and small curled tuft, same single big round ear, same freckles, same mustard yellow t-shirt. Same drawing style as the references: flat matte cut-out shapes, no outlines, hair is ONE flat colour with no strands and no shine, eyes are cream ovals with a solid dark navy pupil and a straight cut heavy eyelid, eyebrows are short thick pills, tiny squiggle nose, soft grainy airbrush light rolling across round limbs from dark violet to warm pink. Richly detailed painted background with clear depth, saturated violet, teal and orange cinematic light, blurred dark shapes in the foreground. No text, no letters, no logo. Vertical 9:16."
+  },
+  "s4": {
+   "refs": [
+    "garcon",
+    "@fiche"
+   ],
+   "prompt": "Extreme close-up of the boy's face, mischievous smile, looking at a tiny glowing green drop floating in front of his nose, dark violet background with a magenta beam. Only one character. Keep EXACTLY the same boy as in the reference images: same face, same head shape, same flat plum hair silhouette with sharp notches and small curled tuft, same single big round ear, same freckles, same mustard yellow t-shirt. Same drawing style as the references: flat matte cut-out shapes, no outlines, hair is ONE flat colour with no strands and no shine, eyes are cream ovals with a solid dark navy pupil and a straight cut heavy eyelid, eyebrows are short thick pills, tiny squiggle nose, soft grainy airbrush light rolling across round limbs from dark violet to warm pink. Richly detailed painted background with clear depth, saturated violet, teal and orange cinematic light, blurred dark shapes in the foreground. No text, no letters, no logo. Vertical 9:16."
+  }
+ }
+}
