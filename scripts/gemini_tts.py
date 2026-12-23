@@ -63,7 +63,7 @@ def split(vid, lines, wav):
 if sys.argv[1] == 'make':
     import glob
     MODEL = next((m for m in ms if m.endswith('gemini-3.8-flash-tts')), MODEL)
-    for f in sorted(glob.glob('voice_jobs/*.json')):
+    for f in sorted(glob.glob('pb/voix/*.json')):
         vid = os.path.basename(f)[:-5]; J = json.load(open(f))
         if J.get('engine') != 'gemini': continue
         os.makedirs(f'voices/{vid}', exist_ok=True); wav = f'voices/{vid}/gemini_full.wav'
