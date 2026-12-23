@@ -13,9 +13,7 @@ textes encodés 547
 server up 596
 TG4_ilyes_1 voix 9.02 s -> fenêtre 81
 ===== comfy.txt
-E encoding frames:  95%|█████████▌| 20/21 [00:02<00:00,  7.51it/s][A
-
-WanVAE encoding frames: 100%|██████████| 21/21 [00:02<00:00,  7.49it/s][A
+AE encoding frames: 100%|██████████| 21/21 [00:02<00:00,  7.49it/s][A
 WanVAE encoding frames: 100%|██████████| 21/21 [00:02<00:00,  8.60it/s]
 
 VAE encoding:  67%|██████▋   | 6/9 [00:16<00:08,  2.73s/it]
@@ -168,3 +166,4 @@ Sampling audio indices 0-81:   0%|          | 0/4 [00:00<?, ?it/s]
 Sampling audio indices 0-81:   0%|          | 0/4 [00:00<?, ?it/s]
 Sampling audio indices 0-81:  25%|██▌       | 1/4 [01:19<03:57, 79.18s/it]
 Sampling audio indices 0-81:  50%|█████     | 2/4 [02:37<02:37, 78.59s/it]
+Sampling audio indices 0-81:  75%|███████▌  | 3/4 [03:55<01:18, 78.26s/it]
