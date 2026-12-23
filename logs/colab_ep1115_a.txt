@@ -13,9 +13,7 @@ textes encodés 474
 server up 521
 TG1_kylian_1 voix 11.18 s -> fenêtre 81
 ===== comfy.txt
-ncoding frames: 100%|██████████| 21/21 [00:02<00:00,  7.60it/s]
-
-VAE encoding:  67%|██████▋   | 6/9 [00:17<00:09,  3.03s/it]
+g:  67%|██████▋   | 6/9 [00:17<00:09,  3.03s/it]
 
 WanVAE encoding frames:   0%|          | 0/21 [00:00<?, ?it/s][A
 
@@ -170,3 +168,4 @@ Sampling audio indices 0-81:   0%|          | 0/4 [00:00<?, ?it/s]
 
 Sampling audio indices 0-81:   0%|          | 0/4 [00:00<?, ?it/s]
 Sampling audio indices 0-81:  25%|██▌       | 1/4 [01:53<05:41, 113.73s/it]
+Sampling audio indices 0-81:  50%|█████     | 2/4 [03:42<03:42, 111.05s/it]
