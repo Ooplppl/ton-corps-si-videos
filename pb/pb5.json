@@ -1,0 +1,76 @@
+{
+ "style": "",
+ "engine": "agnes",
+ "size": [
+  768,
+  1344
+ ],
+ "img_ver": "v1",
+ "pause": 2,
+ "images": {
+  "a_perso1": {
+   "refs": [
+    "@r_g1",
+    "@r_g2",
+    "@s_tel"
+   ],
+   "prompt": "The reference images define the exact ART STYLE and must be matched perfectly: flat matte cut-out shapes, salmon-pink skin, cream eyes with navy pupils, navy darks, broad soft grainy airbrush gradients only at the light side, coloured glow, indigo violet orange teal palette, no outlines, not 3D, no plastic volume, very few folds and details. Character: exactly the boy with dark plum hair and mustard yellow hoodie of the reference images, same face, same hair, same clothes. Do not include the girl or any object of the other references. Seen from the waist up, three-quarter view facing right, head slightly tilted, cool blue-violet moonlight. The arm on the LEFT side of the picture is bent and its open hand is raised beside the head, clearly separated from the head and hair by a wide green gap. The other arm hangs down. Puzzled face, small closed mouth, both big eyes wide open. Everything outside the character is one completely flat pure green colour #00FF00: no scenery, no shadow, no glow on the green. The character is large, fully inside the frame at the left, right and top, cut only by the bottom edge. Vertical 9:16, no text."
+  },
+  "b_perso1": {
+   "refs": [
+    "@r_g1",
+    "@r_g2",
+    "@s_tel"
+   ],
+   "prompt": "The reference images define the exact ART STYLE and must be matched perfectly: flat matte cut-out shapes, salmon-pink skin, cream eyes with navy pupils, navy darks, broad soft grainy airbrush gradients only at the light side, coloured glow, indigo violet orange teal palette, no outlines, not 3D, no plastic volume, very few folds and details. Character: exactly the boy with dark plum hair and mustard yellow hoodie of the reference images, same face, same hair, same clothes. Do not include the girl or any object of the other references. Seen from the waist up, three-quarter view facing right, delighted and amazed, big wide open eyes, happy open mouth. Both forearms are raised and both open hands are held up at chest height, spread apart to the left and to the right, clear of the face. The hands glow warm yellow and light the face and hoodie from below in warm yellow-orange, the hair and outer edges stay deep plum and violet. Everything outside the character is one completely flat pure green colour #00FF00: no scenery, no shadow, no glow on the green. The character is large, fully inside the frame at the left, right and top, cut only by the bottom edge. Vertical 9:16, no text."
+  },
+  "decor1": {
+   "refs": [
+    "@r_g1",
+    "@s_dessin",
+    "@s_tel"
+   ],
+   "prompt": "The reference images define the exact ART STYLE and must be matched perfectly: flat matte cut-out shapes, salmon-pink skin, cream eyes with navy pupils, navy darks, broad soft grainy airbrush gradients only at the light side, coloured glow, indigo violet orange teal palette, no outlines, not 3D, no plastic volume, very few folds and details. Empty bedroom at night, nobody. Big flat shapes only. At the bottom a wide bed with a big smooth teal quilt filling the whole lower third, a cream pillow and a dark rounded headboard behind it, on the right a small bedside table with a simple switched-off lamp with a round shade, on the upper right a window with a round moon, a diagonal pale moonbeam crossing the dark violet wall made of a few large angular tone shapes. Vertical 9:16, no text."
+  },
+  "c_scene1": {
+   "refs": [
+    "@r_g1",
+    "@s_dessin",
+    "@s_tel"
+   ],
+   "prompt": "The reference images define the exact ART STYLE and must be matched perfectly: flat matte cut-out shapes, salmon-pink skin, cream eyes with navy pupils, navy darks, broad soft grainy airbrush gradients only at the light side, coloured glow, indigo violet orange teal palette, no outlines, not 3D, no plastic volume, very few folds and details. Character: exactly the boy with dark plum hair and mustard yellow hoodie of the reference images, same face, same hair, same clothes. Do not include the girl or any object of the other references. Night landscape, vast scale, vertical 9:16. A gigantic open cartoon hand with thick soft rounded fingers, simple like the hands in the references, rises from a dark indigo lake in the centre; the hand is pale yellow-green and glows, soft light rays, big flat violet hills and a few flat clouds, flat ribbons of yellow reflection on the water. At the bottom, tiny, the boy seen from behind stands on a small wooden pier looking up at the hand. No text."
+  },
+  "a_perso2": {
+   "refs": [
+    "@r_g1",
+    "@r_g2",
+    "@s_tel"
+   ],
+   "prompt": "The reference images define the exact ART STYLE and must be matched perfectly: flat matte cut-out shapes, salmon-pink skin, cream eyes with navy pupils, navy darks, broad soft grainy airbrush gradients only at the light side, coloured glow, indigo violet orange teal palette, no outlines, not 3D, no plastic volume, very few folds and details. Character: exactly the boy with dark plum hair and mustard yellow hoodie of the reference images, same face, same hair, same clothes. Do not include the girl or any object of the other references. Seen from the waist up, three-quarter view facing right, head slightly tilted, cool blue-violet moonlight. The arm on the LEFT side of the picture is bent and its open hand is raised beside the head, clearly separated from the head and hair by a wide green gap. The other arm hangs down. Puzzled face, small closed mouth, both big eyes wide open. Everything outside the character is one completely flat pure green colour #00FF00: no scenery, no shadow, no glow on the green. The character is large, fully inside the frame at the left, right and top, cut only by the bottom edge. Vertical 9:16, no text."
+  },
+  "b_perso2": {
+   "refs": [
+    "@r_g1",
+    "@r_g2",
+    "@s_tel"
+   ],
+   "prompt": "The reference images define the exact ART STYLE and must be matched perfectly: flat matte cut-out shapes, salmon-pink skin, cream eyes with navy pupils, navy darks, broad soft grainy airbrush gradients only at the light side, coloured glow, indigo violet orange teal palette, no outlines, not 3D, no plastic volume, very few folds and details. Character: exactly the boy with dark plum hair and mustard yellow hoodie of the reference images, same face, same hair, same clothes. Do not include the girl or any object of the other references. Seen from the waist up, three-quarter view facing right, delighted and amazed, big wide open eyes, happy open mouth. Both forearms are raised and both open hands are held up at chest height, spread apart to the left and to the right, clear of the face. The hands glow warm yellow and light the face and hoodie from below in warm yellow-orange, the hair and outer edges stay deep plum and violet. Everything outside the character is one completely flat pure green colour #00FF00: no scenery, no shadow, no glow on the green. The character is large, fully inside the frame at the left, right and top, cut only by the bottom edge. Vertical 9:16, no text."
+  },
+  "decor2": {
+   "refs": [
+    "@r_g1",
+    "@s_dessin",
+    "@s_tel"
+   ],
+   "prompt": "The reference images define the exact ART STYLE and must be matched perfectly: flat matte cut-out shapes, salmon-pink skin, cream eyes with navy pupils, navy darks, broad soft grainy airbrush gradients only at the light side, coloured glow, indigo violet orange teal palette, no outlines, not 3D, no plastic volume, very few folds and details. Empty bedroom at night, nobody. Big flat shapes only. At the bottom a wide bed with a big smooth teal quilt filling the whole lower third, a cream pillow and a dark rounded headboard behind it, on the right a small bedside table with a simple switched-off lamp with a round shade, on the upper right a window with a round moon, a diagonal pale moonbeam crossing the dark violet wall made of a few large angular tone shapes. Vertical 9:16, no text."
+  },
+  "c_scene2": {
+   "refs": [
+    "@r_g1",
+    "@s_dessin",
+    "@s_tel"
+   ],
+   "prompt": "The reference images define the exact ART STYLE and must be matched perfectly: flat matte cut-out shapes, salmon-pink skin, cream eyes with navy pupils, navy darks, broad soft grainy airbrush gradients only at the light side, coloured glow, indigo violet orange teal palette, no outlines, not 3D, no plastic volume, very few folds and details. Character: exactly the boy with dark plum hair and mustard yellow hoodie of the reference images, same face, same hair, same clothes. Do not include the girl or any object of the other references. Night landscape, vast scale, vertical 9:16. A gigantic open cartoon hand with thick soft rounded fingers, simple like the hands in the references, rises from a dark indigo lake in the centre; the hand is pale yellow-green and glows, soft light rays, big flat violet hills and a few flat clouds, flat ribbons of yellow reflection on the water. At the bottom, tiny, the boy seen from behind stands on a small wooden pier looking up at the hand. No text."
+  }
+ }
+}

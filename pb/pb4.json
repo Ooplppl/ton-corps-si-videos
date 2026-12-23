@@ -1,0 +1,48 @@
+{
+ "style": "",
+ "engine": "agnes",
+ "size": [
+  768,
+  1344
+ ],
+ "img_ver": "v1",
+ "pause": 3,
+ "images": {
+  "g1": {
+   "refs": [
+    "@s_ordi",
+    "@s_tel",
+    "@s_trois"
+   ],
+   "prompt": "The reference images define the exact ART STYLE. Paint a brand new picture in exactly that same art style, as if made by the same illustrator for the same film: identical shape language, identical way of drawing faces, eyes, ears, noses, mouths, eyebrows and hands, identical salmon skin tones, identical navy darks, identical soft grainy airbrush light and coloured glow, identical saturated palette of indigo, violet, orange and teal, identical softness of edges, no black outlines. But the CHARACTER and the scene are completely new: do not copy any person, object or composition from the references. New character: a ten-year-old boy with short messy dark plum hair with one big tuft falling to the side, round ear, wearing a mustard yellow hoodie with the hood lying behind the neck. Vertical 9:16 scene: at night in a dark bedroom, sitting in bed, hunched forward, the head tilted, three-quarter view, large in the frame, holding one hand up in front of the face and staring at it, puzzled; the hand gives off a soft yellow-green glow that lights the face from below. Big dark violet angular shapes behind, a window with moonlight. No text."
+  },
+  "g2": {
+   "refs": [
+    "@s_tel",
+    "@s_trois"
+   ],
+   "prompt": "The reference images define the exact ART STYLE. Paint a brand new picture in exactly that same art style, as if made by the same illustrator for the same film: identical shape language, identical way of drawing faces, eyes, ears, noses, mouths, eyebrows and hands, identical salmon skin tones, identical navy darks, identical soft grainy airbrush light and coloured glow, identical saturated palette of indigo, violet, orange and teal, identical softness of edges, no black outlines. But the CHARACTER and the scene are completely new: do not copy any person, object or composition from the references. New character: a ten-year-old boy with short messy dark plum hair with one big tuft falling to the side, round ear, wearing a mustard yellow hoodie with the hood lying behind the neck. Vertical 9:16 scene: at night, leaning on a round table with thick soft arms, delighted, mouth open laughing, looking up at small glowing yellow lights floating out of the hands; warm glow on the face, dark violet room behind. No text."
+  },
+  "g3": {
+   "refs": [
+    "@s_trois"
+   ],
+   "prompt": "The reference images define the exact ART STYLE. Paint a brand new picture in exactly that same art style, as if made by the same illustrator for the same film: identical shape language, identical way of drawing faces, eyes, ears, noses, mouths, eyebrows and hands, identical salmon skin tones, identical navy darks, identical soft grainy airbrush light and coloured glow, identical saturated palette of indigo, violet, orange and teal, identical softness of edges, no black outlines. But the CHARACTER and the scene are completely new: do not copy any person, object or composition from the references. New character: a ten-year-old boy with short messy dark plum hair with one big tuft falling to the side, round ear, wearing a mustard yellow hoodie with the hood lying behind the neck. Vertical 9:16 scene: at night in a dark bedroom, sitting in bed, hunched forward, the head tilted, three-quarter view, large in the frame, holding one hand up in front of the face and staring at it, puzzled; the hand gives off a soft yellow-green glow that lights the face from below. Big dark violet angular shapes behind, a window with moonlight. No text."
+  },
+  "f1": {
+   "refs": [
+    "@s_ordi",
+    "@s_tel",
+    "@s_trois"
+   ],
+   "prompt": "The reference images define the exact ART STYLE. Paint a brand new picture in exactly that same art style, as if made by the same illustrator for the same film: identical shape language, identical way of drawing faces, eyes, ears, noses, mouths, eyebrows and hands, identical salmon skin tones, identical navy darks, identical soft grainy airbrush light and coloured glow, identical saturated palette of indigo, violet, orange and teal, identical softness of edges, no black outlines. But the CHARACTER and the scene are completely new: do not copy any person, object or composition from the references. New character: a ten-year-old girl with dark bottle-green hair in two thick low braids and a straight fringe with a notch, round ear, wearing a pale yellow pyjama top with puffed sleeves. Vertical 9:16 scene: at night in a dark bedroom, sitting in bed, hunched forward, the head tilted, three-quarter view, large in the frame, holding one hand up in front of the face and staring at it, puzzled; the hand gives off a soft yellow-green glow that lights the face from below. Big dark violet angular shapes behind, a window with moonlight. No text."
+  },
+  "f2": {
+   "refs": [
+    "@s_trois",
+    "@s_dessin"
+   ],
+   "prompt": "The reference images define the exact ART STYLE. Paint a brand new picture in exactly that same art style, as if made by the same illustrator for the same film: identical shape language, identical way of drawing faces, eyes, ears, noses, mouths, eyebrows and hands, identical salmon skin tones, identical navy darks, identical soft grainy airbrush light and coloured glow, identical saturated palette of indigo, violet, orange and teal, identical softness of edges, no black outlines. But the CHARACTER and the scene are completely new: do not copy any person, object or composition from the references. New character: a ten-year-old girl with dark bottle-green hair in two thick low braids and a straight fringe with a notch, round ear, wearing a pale yellow pyjama top with puffed sleeves. Vertical 9:16 scene: at night, leaning on a round table with thick soft arms, delighted, mouth open laughing, looking up at small glowing yellow lights floating out of the hands; warm glow on the face, dark violet room behind. No text."
+  }
+ }
+}

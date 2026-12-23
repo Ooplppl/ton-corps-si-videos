@@ -1,0 +1,47 @@
+{
+ "style": "",
+ "engine": "agnes",
+ "size": [
+  768,
+  1344
+ ],
+ "img_ver": "v1",
+ "pause": 3,
+ "chars": {
+  "girl": "Character reference, waist-up, three-quarter view, of an original cartoon girl about ten years old: large round head, light peach skin, bubblegum pink hair tied in two round buns on top of the head with a side-swept fringe, big round white eyes with large dark navy pupils and a small white highlight, thick short magenta eyebrows, tiny nose, small friendly smile, round ear, plain sunny yellow t-shirt with big puffy orange sleeves, simple rounded hands with short fingers. The background is one completely flat pure green colour #00FF00, no shadow, no gradient, no glow on the background. Premium 2D vector illustration for an animated science film: big simple rounded shapes, no outlines, soft smooth gradients inside the shapes, dramatic cinematic coloured light with rim light, saturated deep purple, indigo, teal and warm yellow palette, very clean edges, subtle airbrushed grain, simple uncluttered composition. No text, no letters, no logo, no watermark, no border."
+ },
+ "images": {
+  "a_decor": {
+   "refs": [],
+   "prompt": "Empty cosy child's bedroom at night seen from the front, nobody in the room. Bottom third: a big bed with a thick teal quilt and a large white pillow. Right side: a blue bedside table with a small lamp that is switched off. Upper right: a window with a crescent moon and stars, a pale blue moonbeam falls diagonally across the dark purple room onto the bed. A few planets mobile hanging from the ceiling, shelves in deep shadow. Dark, mysterious, moonlit. Premium 2D vector illustration for an animated science film: big simple rounded shapes, no outlines, soft smooth gradients inside the shapes, dramatic cinematic coloured light with rim light, saturated deep purple, indigo, teal and warm yellow palette, very clean edges, subtle airbrushed grain, simple uncluttered composition. No text, no letters, no logo, no watermark, no border."
+  },
+  "a_girl": {
+   "refs": [
+    "girl"
+   ],
+   "prompt": "The same girl as in the reference image, identical face, hair and clothes, same illustration style. She sits upright facing us, seen from the waist up, three-quarter view, head turned slightly to the left. She raises her open left hand beside her face on the left side of the picture, palm towards her, clearly separated from her head with an empty gap between hand and face. She looks at her hand, puzzled, small closed mouth, both big eyes wide open. The other arm hangs down along her body. Cold moonlight from the upper right, bluish purple shadows on her skin and clothes. Large in the frame, everything inside the frame. The background is one completely flat pure green colour #00FF00, no shadow, no gradient, no glow on the background. Premium 2D vector illustration for an animated science film: big simple rounded shapes, no outlines, soft smooth gradients inside the shapes, dramatic cinematic coloured light with rim light, saturated deep purple, indigo, teal and warm yellow palette, very clean edges, subtle airbrushed grain, simple uncluttered composition. No text, no letters, no logo, no watermark, no border."
+  },
+  "b_girl": {
+   "refs": [
+    "girl"
+   ],
+   "prompt": "The same girl as in the reference image, identical face, hair and clothes, same illustration style. She stands facing us, seen from the waist up, both open hands raised in front of her chest at shoulder height, clearly separated from her face and from each other. Amazed and delighted, big wide open eyes, small open smiling mouth, eyebrows raised. Her own skin emits a magical soft yellow-green light: glowing hands, glowing arms and glowing face lighting up her hair and t-shirt from below, dark purple shadows on the outside edges. Large in the frame, everything inside the frame. The background is one completely flat pure green colour #00FF00, no shadow, no gradient, no glow on the background. Premium 2D vector illustration for an animated science film: big simple rounded shapes, no outlines, soft smooth gradients inside the shapes, dramatic cinematic coloured light with rim light, saturated deep purple, indigo, teal and warm yellow palette, very clean edges, subtle airbrushed grain, simple uncluttered composition. No text, no letters, no logo, no watermark, no border."
+  },
+  "c_scene": {
+   "refs": [
+    "girl"
+   ],
+   "prompt": "Vast night landscape, wide shot, strong sense of scale. A gigantic open human hand, palm up, rises from a dark violet lake in the centre, its smooth skin glows from within with warm yellow-green light, light rays spread into an indigo starry sky, golden reflections on the water. The same girl as in the reference image, very small, stands seen from behind on a little wooden pier at the bottom, looking up at the giant luminous hand, her silhouette edged with golden rim light. Premium 2D vector illustration for an animated science film: big simple rounded shapes, no outlines, soft smooth gradients inside the shapes, dramatic cinematic coloured light with rim light, saturated deep purple, indigo, teal and warm yellow palette, very clean edges, subtle airbrushed grain, simple uncluttered composition. No text, no letters, no logo, no watermark, no border."
+  },
+  "c_vide": {
+   "refs": [
+    "@c_scene"
+   ],
+   "prompt": "Exactly the same picture, same framing, same colours, same composition, but the small girl has been removed: the wooden pier is empty. Nothing else changes."
+  },
+  "d_cell": {
+   "refs": [],
+   "prompt": "Inside a living human cell, seen from within like a vast glowing underwater cave: big translucent magenta and violet membranes, a few large bean-shaped orange power-plant organelles with folded glowing interiors, soft teal spheres floating, one tiny intensely bright yellow spark of light in the centre lighting everything around it with warm rays. Deep depth, dark edges. Premium 2D vector illustration for an animated science film: big simple rounded shapes, no outlines, soft smooth gradients inside the shapes, dramatic cinematic coloured light with rim light, saturated deep purple, indigo, teal and warm yellow palette, very clean edges, subtle airbrushed grain, simple uncluttered composition. No text, no letters, no logo, no watermark, no border."
+  }
+ }
+}

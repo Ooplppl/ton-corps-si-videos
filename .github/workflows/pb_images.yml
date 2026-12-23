@@ -1,0 +1,36 @@
+name: pb-images
+on:
+  push:
+    branches: ['peintgen-*']
+    paths: ['pb/*.json']
+permissions:
+  contents: write
+concurrency:
+  group: pb-images
+  cancel-in-progress: false
+jobs:
+  gen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            scripts
+            pb
+            images/pb1
+            images/pb2
+            images/pb3
+            images/pb4
+            images/pb5
+            images/pb6
+      - name: generate
+        env:
+          AGNES_API_KEY: ${{ secrets.AGNES_API_KEY }}
+        run: |
+          mkdir -p prompts logs; for f in pb/*.json; do b=$(basename $f .json); cp $f prompts/; ONLY=$b python3 scripts/gen.py; cp logs/last.txt pb/$b.log; done
+      - name: commit
+        run: |
+          git config user.email "actions@github.com"; git config user.name "images-bot"
+          git add --sparse images/pb* pb; git commit -m "pb images" || exit 0; git checkout -- . || true
+          for i in 1 2 3; do git pull --rebase --autostash && git push && break; sleep 5; done

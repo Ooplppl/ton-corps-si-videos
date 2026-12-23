@@ -1,0 +1,42 @@
+{
+ "style": "",
+ "engine": "agnes",
+ "size": [
+  768,
+  1344
+ ],
+ "img_ver": "v1",
+ "pause": 3,
+ "images": {
+  "garcon_1main": {
+   "refs": [
+    "@r_b1b"
+   ],
+   "prompt": "Same character as in the reference image: keep exactly the same flat cut-out face, same cream oval eyes with tall navy pupils, same thick navy eyebrows, same squiggle nose, same hair silhouette, same proportions and clothes. In a dark bedroom, sitting in bed behind a big quilt, leaning forward, holding up one open hand in front of the face; the hand glows with warm yellow light which lights the amazed face from below; open round mouth, eyes looking at the hand. STYLE: flat 2D vector motion-graphics cartoon made of big simple matte colour shapes with crisp edges, no outlines, NOT 3D, no gloss, no shine, no plastic volume. Cinematic coloured lighting painted only as smooth grainy airbrush gradients over the flat shapes: the light source tints the nearest side of the face and clothes, the far side falls into deep blue-violet. Dark indigo, violet and teal palette with one strong warm or cyan accent. Background made of a few big dark angular flat shapes. Big close framing, almost no neck, head sunk into the shoulders, thick soft blob arms. No text, no logo, no border."
+  },
+  "rousse_1main": {
+   "refs": [
+    "@r_g2a"
+   ],
+   "prompt": "Same character as in the reference image: keep exactly the same flat cut-out face, same cream oval eyes with tall navy pupils, same thick navy eyebrows, same squiggle nose, same hair silhouette, same proportions and clothes. In a dark bedroom, sitting in bed behind a big quilt, leaning forward, holding up one open hand in front of the face; the hand glows with warm yellow light which lights the amazed face from below; open round mouth, eyes looking at the hand. STYLE: flat 2D vector motion-graphics cartoon made of big simple matte colour shapes with crisp edges, no outlines, NOT 3D, no gloss, no shine, no plastic volume. Cinematic coloured lighting painted only as smooth grainy airbrush gradients over the flat shapes: the light source tints the nearest side of the face and clothes, the far side falls into deep blue-violet. Dark indigo, violet and teal palette with one strong warm or cyan accent. Background made of a few big dark angular flat shapes. Big close framing, almost no neck, head sunk into the shoulders, thick soft blob arms. No text, no logo, no border."
+  },
+  "rose_1main": {
+   "refs": [
+    "@r_g1a"
+   ],
+   "prompt": "Same character as in the reference image: keep exactly the same flat cut-out face, same cream oval eyes with tall navy pupils, same thick navy eyebrows, same squiggle nose, same hair silhouette, same proportions and clothes. In a dark bedroom, sitting in bed behind a big quilt, leaning forward, holding up one open hand in front of the face; the hand glows with warm yellow light which lights the amazed face from below; open round mouth, eyes looking at the hand. STYLE: flat 2D vector motion-graphics cartoon made of big simple matte colour shapes with crisp edges, no outlines, NOT 3D, no gloss, no shine, no plastic volume. Cinematic coloured lighting painted only as smooth grainy airbrush gradients over the flat shapes: the light source tints the nearest side of the face and clothes, the far side falls into deep blue-violet. Dark indigo, violet and teal palette with one strong warm or cyan accent. Background made of a few big dark angular flat shapes. Big close framing, almost no neck, head sunk into the shoulders, thick soft blob arms. No text, no logo, no border."
+  },
+  "garcon_2rire": {
+   "refs": [
+    "@r_b1b"
+   ],
+   "prompt": "Same character as in the reference image: keep exactly the same flat cut-out face, same cream oval eyes with tall navy pupils, same thick navy eyebrows, same squiggle nose, same hair silhouette, same proportions and clothes. In a dark bedroom at night, sitting, leaning forward over a table, eyes happily closed as two simple navy arcs, big open laughing mouth, both hands glowing yellow-green, light sparkles around. STYLE: flat 2D vector motion-graphics cartoon made of big simple matte colour shapes with crisp edges, no outlines, NOT 3D, no gloss, no shine, no plastic volume. Cinematic coloured lighting painted only as smooth grainy airbrush gradients over the flat shapes: the light source tints the nearest side of the face and clothes, the far side falls into deep blue-violet. Dark indigo, violet and teal palette with one strong warm or cyan accent. Background made of a few big dark angular flat shapes. Big close framing, almost no neck, head sunk into the shoulders, thick soft blob arms. No text, no logo, no border."
+  },
+  "rousse_2rire": {
+   "refs": [
+    "@r_g2a"
+   ],
+   "prompt": "Same character as in the reference image: keep exactly the same flat cut-out face, same cream oval eyes with tall navy pupils, same thick navy eyebrows, same squiggle nose, same hair silhouette, same proportions and clothes. In a dark bedroom at night, sitting, leaning forward over a table, eyes happily closed as two simple navy arcs, big open laughing mouth, both hands glowing yellow-green, light sparkles around. STYLE: flat 2D vector motion-graphics cartoon made of big simple matte colour shapes with crisp edges, no outlines, NOT 3D, no gloss, no shine, no plastic volume. Cinematic coloured lighting painted only as smooth grainy airbrush gradients over the flat shapes: the light source tints the nearest side of the face and clothes, the far side falls into deep blue-violet. Dark indigo, violet and teal palette with one strong warm or cyan accent. Background made of a few big dark angular flat shapes. Big close framing, almost no neck, head sunk into the shoulders, thick soft blob arms. No text, no logo, no border."
+  }
+ }
+}
