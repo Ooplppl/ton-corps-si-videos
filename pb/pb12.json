@@ -1,0 +1,44 @@
+{
+ "style": "",
+ "engine": "agnes",
+ "size": [
+  768,
+  1344
+ ],
+ "img_ver": "v1",
+ "pause": 8,
+ "images": {
+  "t1": {
+   "refs": [
+    "fiche",
+    "pose"
+   ],
+   "prompt": "The boy lying slumped over a wooden kitchen table at night, head resting sideways on his folded arms, bored heavy straight eyelids, bowl of popcorn, cluttered kitchen shelves with jars and plants behind, big diagonal teal light beam. Same boy as in the references: same head, same flat plum hair with sharp notches and curled tuft, same big round ear, freckles, mustard yellow t-shirt, dark blue trousers, red shoes. One character only. Drawing style: flat matte cut-out shapes, no outlines, hair is one flat colour, cream eyes with solid navy pupils, short pill eyebrows, soft grainy airbrush light rolling across round limbs, richly detailed background full of simplified objects, saturated violet, teal and orange cinematic light. The whole image is sharp: NO blurred shapes, NO silhouettes and NO audience in the foreground. No text, no logo. Vertical 9:16."
+  },
+  "t2": {
+   "refs": [
+    "fiche"
+   ],
+   "prompt": "The boy jumps back in shock, body leaning, one leg in the air, huge wide eyes, open mouth, both hands grabbing his belly which glows acid green, messy violet kitchen with an open fridge full of colourful food throwing warm light. Same boy as in the references: same head, same flat plum hair with sharp notches and curled tuft, same big round ear, freckles, mustard yellow t-shirt, dark blue trousers, red shoes. One character only. Drawing style: flat matte cut-out shapes, no outlines, hair is one flat colour, cream eyes with solid navy pupils, short pill eyebrows, soft grainy airbrush light rolling across round limbs, richly detailed background full of simplified objects, saturated violet, teal and orange cinematic light. The whole image is sharp: NO blurred shapes, NO silhouettes and NO audience in the foreground. No text, no logo. Vertical 9:16."
+  },
+  "t3": {
+   "refs": [
+    "fiche"
+   ],
+   "prompt": "The boy strides happily to the right with a big step, one arm swinging forward, chin up, laughing, long shadow, crowded little street at sunset with shops, plants, lamp posts and a huge orange sun. Same boy as in the references: same head, same flat plum hair with sharp notches and curled tuft, same big round ear, freckles, mustard yellow t-shirt, dark blue trousers, red shoes. One character only. Drawing style: flat matte cut-out shapes, no outlines, hair is one flat colour, cream eyes with solid navy pupils, short pill eyebrows, soft grainy airbrush light rolling across round limbs, richly detailed background full of simplified objects, saturated violet, teal and orange cinematic light. The whole image is sharp: NO blurred shapes, NO silhouettes and NO audience in the foreground. No text, no logo. Vertical 9:16."
+  },
+  "m1": {
+   "refs": [
+    "acide"
+   ],
+   "prompt": "The green acid slime villain from the reference, one single curled drop on top of the head, no horns, no crown, now ENORMOUS and filling the whole frame, rising from a bubbling green lake in a dark violet stomach cave, deep teal shadows on most of his body, evil half-closed eyes with straight heavy eyelids, wide crooked grin with uneven drooping jelly teeth, two gigantic hands hugging a heap of pizza slices, pasta and candies. One character only. Drawing style: flat matte cut-out shapes, no outlines, hair is one flat colour, cream eyes with solid navy pupils, short pill eyebrows, soft grainy airbrush light rolling across round limbs, richly detailed background full of simplified objects, saturated violet, teal and orange cinematic light. The whole image is sharp: NO blurred shapes, NO silhouettes and NO audience in the foreground. No text, no logo. Vertical 9:16."
+  },
+  "m2": {
+   "refs": [
+    "acide",
+    "fiche"
+   ],
+   "prompt": "The enormous green acid slime villain from the first reference leans down over the tiny boy from the second reference, inside a dark violet stomach cave, villain grinning with heavy half-closed eyes and one giant finger pointing, the tiny boy looks up holding a small wooden shield, strong magenta light from above. Same boy as in the references: same head, same flat plum hair with sharp notches and curled tuft, same big round ear, freckles, mustard yellow t-shirt, dark blue trousers, red shoes. Only these two characters. Drawing style: flat matte cut-out shapes, no outlines, hair is one flat colour, cream eyes with solid navy pupils, short pill eyebrows, soft grainy airbrush light rolling across round limbs, richly detailed background full of simplified objects, saturated violet, teal and orange cinematic light. The whole image is sharp: NO blurred shapes, NO silhouettes and NO audience in the foreground. No text, no logo. Vertical 9:16."
+  }
+ }
+}
