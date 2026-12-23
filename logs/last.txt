@@ -1,15 +1,2 @@
-ok agnes-ref images/ep1115/salon.jpg 1 2038908
-ok agnes-ref images/ep1115/bus_int.jpg 0 1411137
-ok agnes-ref images/ep1115/rue.jpg 0 1194349
-ok agnes-ref images/ep1115/boucherie.jpg 0 1499398
-ok agnes-ref images/ep1115/e11_scotch.jpg 0 1263653
-ok agnes-ref images/ep1115/e11_arrivee.jpg 2 3172393
-ok agnes-ref images/ep1115/e12_montagne.jpg 1 3902756
-ok agnes-ref images/ep1115/e12_sonnette.jpg 0 1271968
-ok agnes-ref images/ep1115/e12_coach.jpg 2 2955357
-ok agnes-ref images/ep1115/e13_chrono.jpg 0 1454122
-ok agnes-ref images/ep1115/e13_said.jpg 2 4743509
-ok agnes-ref images/ep1115/e14_galettes.jpg 0 1733147
-ok agnes-ref images/ep1115/e15_telephone.jpg 0 1462209
-ok agnes-ref images/ep1115/e15_porte.jpg 3 2838646
-ok agnes-ref images/ep1115/e15_fuite.jpg 4 2797159
+ok agnes-ref images/ep1115/terrain_vide.jpg 0 1531850
+ok agnes-ref images/ep1115/vestiaire_vide.jpg 0 1299577
