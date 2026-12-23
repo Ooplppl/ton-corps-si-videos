@@ -52,9 +52,9 @@ def trace(c,g):
         for ring in [p.exterior]+list(p.interiors): q=list(ring.coords); c.move_to(*q[0]); [c.line_to(*z) for z in q[1:]]; c.close_path()
 def it(v,*w): n=len(w)-1; x=cl(v)*n; i=min(int(x),n-1); return w[i]+(w[i+1]-w[i])*(x-i)
 # ------------------------------------------------------------ squelette
-LU_,LF_=150,140
+LU_,LF_=152,146
 BASE=dict(x=0,y=0,lean=0,shr=0,sq=0,rot=0, tilt=.10,yaw=0,nod=0, lx=.5,ly=.1,lid=1,lidb=0,wide=0,bL=0,bR=0,by=0, mo=0,mw=.5,mc=0,mx=0, sue=0,
-  uL=13,fL=-4,gL=-4,uR=13,fR=-6,gR=-4, oL=.35,cL=.25,tL=.5,oR=.35,cR=.25,tR=.5)
+  uL=11,fL=-9,gL=-3,uR=11,fR=-11,gR=-3, oL=.35,cL=.25,tL=.5,oR=.35,cR=.25,tR=.5)
 # (frequence, amortissement) : les masses lourdes freinent sans rebond, les bouts suivent avec retard
 DYN=dict(x=(1.9,.95),y=(2.4,.78),lean=(1.8,.9),shr=(2.4,.8),sq=(3.2,.5),rot=(2,.9),tilt=(1.9,.78),yaw=(2.1,.86),nod=(2.1,.8),lx=(6,1),ly=(6,1),lid=(9,1),lidb=(5,1),wide=(4.5,.7),bL=(3.6,.8),bR=(3.6,.8),by=(3.4,.65),mo=(4.2,.8),mw=(4.2,.8),mc=(4,.85),mx=(4,1),sue=(3,1),
   uL=(2.2,.80),fL=(2.5,.74),gL=(2.9,.55),uR=(2.1,.80),fR=(2.4,.74),gR=(2.8,.55),oL=(4,.75),cL=(4,.8),tL=(4,.8),oR=(4,.75),cR=(4,.8),tR=(4,.8))
@@ -83,14 +83,14 @@ class Jeu:
 def rot(x,y,a): return x*cos(a)-y*sin(a),x*sin(a)+y*cos(a)
 def dr(a,s): a=math.radians(a); return s*sin(a),cos(a)
 # repere : origine = bas du buste ; epaules ~ y=-300 ; tete au-dessus. unites : yeux ecartes de 174
-EPL,EPR=(-128,-262),(112,-266)
+EPL,EPR=(-112,-240),(98,-242)
 def geo(q):
     a=q['lean']; G={}; sq=q['sq']
     def B(x,y): v=cl(-y/320,0,1.3); X,Y=rot(x*(1+.10*sq),y*(1-.10*sq),a*v); return X+q['x'],Y+q['y']
-    G['B']=B
+    G['B']=B; z_=[B(*v) for v in((-154,40),(140,40),(-62,-330),(56,-330),(-134,-150),(118,-150))]; G['bt']=(min(v[0] for v in z_),min(v[1] for v in z_),max(v[0] for v in z_),max(v[1] for v in z_))
     for c_,s,E0 in(('L',-1,EPL),('R',1,EPR)):
-        S=B(E0[0],E0[1]-q['shr']); u=q['u'+c_]; d=dr(u,s); E=(S[0]+d[0]*LU_,S[1]+d[1]*LU_); d2=dr(u+q['f'+c_],s); M=(E[0]+d2[0]*LF_,E[1]+d2[1]*LF_); G[c_]=(S,E,M,u+q['f'+c_]+q['g'+c_],s)
-    N=B(-6,-330-q['shr']*.5); G['N']=N; G['ha']=a*.5+q['tilt']; hx_,hy_=rot(10,-176,G['ha']); G['Q']=(N[0]+hx_,N[1]+hy_); return G
+        u=q['u'+c_]; m_=cl((u-55)/100); S=B(E0[0]-s*12*m_,E0[1]-q['shr']-30*m_); d=dr(u,s); E=(S[0]+d[0]*LU_,S[1]+d[1]*LU_); d2=dr(u+q['f'+c_],s); M=(E[0]+d2[0]*LF_,E[1]+d2[1]*LF_); G[c_]=(S,E,M,u+q['f'+c_]+q['g'+c_],s)
+    N=B(-6,-330-q['shr']*.5); G['N']=N; G['ha']=a*.5+q['tilt']; hx_,hy_=rot(10,-184,G['ha']); G['Q']=(N[0]+hx_,N[1]+hy_); return G
 def ik(q,c_,x,y,w=1,bend=1):
     if w<=0: return q
     S,_,_,_,s=geo(q)[c_]; dx,dy=(x-S[0])*s,y-S[1]; d=min(max(hypot(dx,dy),50),(LU_+LF_)*.995); al=math.degrees(atan2(dx,dy)); A=math.degrees(math.acos(cl((LU_**2+d*d-LF_**2)/(2*LU_*d),-1,1))); Bf=math.degrees(math.acos(cl((LU_**2+LF_**2-d*d)/(2*LU_*LF_),-1,1)))
@@ -106,27 +106,37 @@ def main_g(M,ang,s,o,cu,th,k=1):
         for i in range(3):
             x0=(i-1)*22; an=(i-.95)*(.05+.27*o); L0=-6; L1=(34)*(1-.45*cu)*(1-.6*o); PL.append((Z(x0+sin(an)*L0,-50-L0),Z(x0+sin(an)*L1*.5+1.5,-50-L1*.5),Z(x0+sin(an)*L1,-50-L1)))
     return G_,PL
-def bras(c,G,c_,q,manche=1,col=None):
-    S,E,M,h,s=G[c_]; L=coude(S,E,M,n=9); n=len(L)-1; col=col or COL['peau']; d=(M[0]-E[0],M[1]-E[1]); w=(M[0]+d[0]*.06,M[1]+d[1]*.06)
-    A=[tubes(L,[it(i/n,54,57,55,51,45) for i in range(n+1)])]; g,PL=main_g(w,h,s,q['o'+c_],q['c'+c_],q['t'+c_]); G_m=g[-1]; doigts=list(g); av=tubes(L[-7:],[it(i/n,54,57,55,51,45) for i in range(n-6,n+1)]); g=lisse(unary_union([A[0],lisse(unary_union([av,g[-1]]),60,4)]+g),3.5,5); forme(c,lambda:trace(c,g),col)
-    c.set_line_cap(C.LINE_CAP_ROUND); c.set_line_width(5.5); sc(c,COL['peau2'],.8)
+RB=(43,45,43,37,30); KM=.80      # bras qui s'affine jusqu'au poignet, main plus petite
+from shapely.geometry import box
+from shapely import affinity
+def manche_g(G,c_,q):
+    "manche = prolongement du t-shirt : part de la base du cou, suit l'epaule en pente, ourlet droit a mi-bras"
+    S,E,M,h,s=G[c_]; B=G['B']; ux,uy=(E[0]-S[0])/LU_,(E[1]-S[1])/LU_; H_=.60*LU_; K=B(s*50-7,-286-q['shr']*.6); P1=B(s*70-7,-215)
+    t=unary_union([tubes([K,S],[34,57]),tubes([P1,S],[52,57]),tubes([S,(S[0]+ux*(H_+40),S[1]+uy*(H_+40))],[57,61+2*q['mv']])]); a=atan2(uy,ux)
+    coupe=affinity.translate(affinity.rotate(box(H_,-200,H_+260,200),a,origin=(0,0),use_radians=True),S[0],S[1]); t=lisse(t.difference(coupe),14,7)
+    n=(-uy,ux); o=(S[0]+ux*(H_-8),S[1]+uy*(H_-8)); return t,(o,n)
+def plisser(c,PL):
+    c.set_line_cap(C.LINE_CAP_ROUND); c.set_line_width(4.8); sc(c,COL['peau2'],.8)
     for a_,b_,e_ in PL: c.move_to(*a_); c.curve_to(*b_,*b_,*e_); c.stroke()
-    if manche:   # manche ballon : boule plate, ourlet net
-        a=atan2(E[1]-S[1],E[0]-S[0]); r_=1+.05*q['mv']
-        def p():
-            c.save(); c.translate(*S); c.rotate(a); c.scale(1,r_); c.move_to(92,-58); c.curve_to(66,-92,-20,-100,-58,-62); c.curve_to(-92,-26,-92,26,-58,62); c.curve_to(-20,100,66,92,92,58); c.curve_to(104,30,104,-30,92,-58); c.close_path(); c.restore()
-        forme(c,p,COL['haut'],omb=1.35)
-        if q['f'+c_]<-95:
-            m_=len(L)//2; dv=lisse(unary_union([tubes(L[m_:],[it(i/n,54,57,55,51,45) for i in range(m_,n+1)]),lisse(unary_union([av,G_m]),60,4)]+doigts),3.5,5); forme(c,lambda:trace(c,dv),col); c.set_line_width(5.5); c.set_line_cap(C.LINE_CAP_ROUND); sc(c,COL['peau2'],.8)
-            for a_,b_,e_ in PL: c.move_to(*a_); c.curve_to(*b_,*b_,*e_); c.stroke()
+def bras(c,G,c_,q,manche=1,col=None):
+    S,E,M,h,s=G[c_]; L=coude(S,E,M,n=9); n=len(L)-1; col=col or COL['peau']; d=(M[0]-E[0],M[1]-E[1]); w=(M[0]+d[0]*.05,M[1]+d[1]*.05); R_=[it(i/n,*RB) for i in range(n+1)]
+    g,PL=main_g(w,h,s,q['o'+c_],q['c'+c_],q['t'+c_],KM); pg=lisse(unary_union([tubes(L[-7:],R_[-7:]),g[-1]]),44,4); tout=lisse(unary_union([tubes(L,R_),pg]+g),3,4)
+    forme(c,lambda:trace(c,tout),col); plisser(c,PL)
+    if not manche: return
+    m,((ox,oy),(nx,ny))=manche_g(G,c_,q); forme(c,lambda:trace(c,m),COL['haut'],omb=.55,b=G['bt'])
+    # ourlet + pli d'aisselle : la manche se lit sans faire une boule
+    c.save(); trace(c,m); c.clip(); c.new_path(); c.set_line_width(15); sc(c,COL['col'],.75); c.move_to(ox-nx*90,oy-ny*90); c.line_to(ox+nx*90,oy+ny*90); c.stroke(); c.restore()
+    B=G['B']; ai=B(s*96-7,-150); u_=q['u'+c_]; y1=-226-14*cl((u_-20)/80); hy=B(s*(78-6*cl(u_/90))-7,y1); c.set_line_cap(C.LINE_CAP_ROUND); c.set_line_width(6); sc(c,COL['haut2'],.85*(1-.55*cl((u_-95)/40))); c.move_to(*ai); c.curve_to(*B(s*84-7,-176),*B(s*78-7,-200),*hy); c.stroke()
+    if q['f'+c_]<-95:
+        m_=len(L)//2; dv=lisse(unary_union([tubes(L[m_:],R_[m_:]),pg]+g),3,4); forme(c,lambda:trace(c,dv),col); plisser(c,PL)
 def buste(c,G,q):
-    B=G['B']
-    def p():
-        p_=[B(-150,40),B(-146,-60),B(-150,-170),B(-140,-270),B(-92,-318),B(-30,-330),B(40,-328),B(96,-304),B(126,-250),B(126,-160),B(128,-50),B(136,40)]; smooth(c,p_)
-    forme(c,p,COL['haut']); N=B(-6,-318); a=q['lean']; c.save(); p(); c.clip(); c.new_path(); ell(c,N[0]+14+q['tilt']*60,N[1]+6,168,66); sc(c,'#7a2410',.26); c.fill(); c.restore()
+    B=G['B']; P_=[B(*z) for z in((-154,40),(-146,-50),(-134,-150),(-126,-222),(-104,-272),(-62,-316),(-30,-330),(28,-330),(56,-316),(92,-274),(112,-224),(118,-150),(130,-50),(140,40))]
+    X=[z[0] for z in P_]; Y=[z[1] for z in P_]; G['bt']=(min(X),min(Y),max(X),max(Y))
+    def p(): smooth(c,P_)
+    forme(c,p,COL['haut'],b=G['bt']); N=B(-6,-318); a=q['lean'];
     def e():
-        c.save(); c.translate(*N); c.rotate(a); c.move_to(-60,-26); c.curve_to(-54,30,46,34,58,-26); c.curve_to(40,-50,-46,-50,-60,-26); c.close_path(); c.restore()
-    forme(c,e,COL['peau2'],lum=.5); c.save(); c.translate(*N); c.rotate(a); c.move_to(-62,-24); c.curve_to(-54,38,48,42,60,-24); c.set_line_width(15); c.set_line_cap(C.LINE_CAP_ROUND); sc(c,COL['col']); c.stroke(); c.restore()
+        c.save(); c.translate(*N); c.rotate(a); c.move_to(-54,-30); c.curve_to(-48,24,42,28,52,-30); c.curve_to(36,-54,-40,-54,-54,-30); c.close_path(); c.restore()
+    forme(c,e,COL['peau2'],lum=.5); c.save(); c.translate(*N); c.rotate(a); c.move_to(-56,-26); c.curve_to(-48,32,42,36,54,-26); c.set_line_width(14); c.set_line_cap(C.LINE_CAP_ROUND); sc(c,COL['col']); c.stroke(); c.restore()
 def tete(c,G,q,t,dev=None):
     y_=q['yaw']; n_=q['nod']*16; fx=lambda x,d=1: x+y_*46*d; K=COL
     c.save(); c.translate(*G['Q']); c.rotate(G['ha']); c.scale(1+.02*q['sq'],1-.03*q['sq']); c.translate(0,0)
@@ -189,15 +199,17 @@ def tete(c,G,q,t,dev=None):
 def jambes(c,q,L=(-58,318),R=(52,318),gen=(1,1)):
     "deux jambes a vrais genoux ; L,R = pieds dans le repere du buste (bas du buste = 0)"
     for i,((X,Y),s,col) in enumerate(((R,1,COL['bas2']),(L,-1,COL['bas']))):
-        A=(q['x']+s*62-6,q['y']+8); F=(X,Y-62); d=hypot(F[0]-A[0],F[1]-A[1]); LL=max(d,262); h=math.sqrt(max(0,(LL/2)**2-(d/2)**2)); nx,ny=-(F[1]-A[1])/max(d,1),(F[0]-A[0])/max(d,1); g=gen[1-i]; K_=((A[0]+F[0])/2+abs(nx)*h*s*g,(A[1]+F[1])/2-abs(ny)*h*.2); L_=coude(A,K_,F); n=len(L_)-1
+        A=(q['x']+s*62-6,q['y']+8); F=(X,Y-62); d=hypot(F[0]-A[0],F[1]-A[1]); LL=max(d,247); h=math.sqrt(max(0,(LL/2)**2-(d/2)**2)); nx,ny=-(F[1]-A[1])/max(d,1),(F[0]-A[0])/max(d,1); g=gen[1-i]; K_=((A[0]+F[0])/2+abs(nx)*h*s*g,(A[1]+F[1])/2-abs(ny)*h*.2); L_=coude(A,K_,F); n=len(L_)-1
         forme(c,lambda:membre(c,[(X,Y-66),(X,Y-24)],[27,27]),COL['peau']); forme(c,lambda:(c.move_to(X-46,Y),c.curve_to(X-54,Y-62,X+44,Y-64,X+66,Y-18),c.curve_to(X+72,Y+4,X+60,Y+4,X+50,Y+4),c.line_to(X-40,Y+4),c.curve_to(X-46,Y+4,X-46,Y+2,X-46,Y),c.close_path()),COL['ch'] if i else '#d9c3b8'); forme(c,lambda:membre(c,L_,[it(j/n,76,70,62,56,48) for j in range(n+1)]),col,lum=.4)
     forme(c,lambda:rr(c,q['x']-146,q['y']-50,276,112,56),COL['bas'],omb=.3,lum=.4)
 def dos(c,x,y,k,t,tilt=0,m=0):
     "vu de dos, petit, debout"
-    c.save(); c.translate(x,y); c.scale(k,k); q=dict(BASE); jambes(c,q)
-    for s in(-1,1): forme(c,lambda:membre(c,coude((s*120-6,-250),(s*150-6,-120),(s*146-6,10)),[it(i/27,50,50,46,42,40) for i in range(28)]),COL['peau'])
-    forme(c,lambda:smooth(c,[(-150,40),(-146,-60),(-150,-170),(-140,-270),(-92,-318),(0,-330),(86,-318),(128,-270),(138,-170),(134,-60),(138,40)]),COL['haut'])
-    for s in(-1,1): forme(c,lambda:(c.new_sub_path(),c.arc(s*128-6,-236,82,0,2*pi)),COL['haut'])
+    c.save(); c.translate(x,y); c.scale(k,k); q=dict(BASE,mv=0,m1=0,m2=0); jambes(c,q)
+    G=geo(q); G['bt']=(-150,-330,138,40)
+    for b in 'LR':
+        S,E,M,h_,s_=G[b]; L=coude(S,E,M,n=9); n=len(L)-1; g,_=main_g(M,h_,-s_,0,.8,.2,KM); forme(c,lambda:trace(c,lisse(unary_union([tubes(L,[it(i/n,*RB) for i in range(n+1)])]+g),6,4)),COL['peau'])
+    buste_=[(-154,40),(-146,-50),(-134,-150),(-126,-222),(-104,-272),(-62,-316),(-7,-330),(48,-316),(92,-272),(112,-222),(120,-150),(132,-50),(140,40)]; forme(c,lambda:smooth(c,buste_),COL['haut'])
+    for b in 'LR': m_,_=manche_g(G,b,q); forme(c,lambda:trace(c,m_),COL['haut'],omb=.55,b=G['bt'])
     c.translate(-6,-500); c.rotate(tilt); 
     for s in(-1,1): forme(c,lambda:(c.new_sub_path(),c.arc(s*232,30,62,0,2*pi)),COL['peau'])
     forme(c,lambda:(c.move_to(-228,20),c.curve_to(-262,-190,-130,-268,0,-268),c.curve_to(130,-268,262,-190,228,20),c.curve_to(210,120,120,176,0,178),c.curve_to(-120,176,-210,120,-228,20),c.close_path()),COL['cheveux'],omb=.5,lum=.4)

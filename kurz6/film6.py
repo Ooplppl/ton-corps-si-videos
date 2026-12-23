@@ -72,7 +72,7 @@ def chambre(c,cam,t,n,dessine,app=0,devant=None):
         if devant: devant()
 def bouton(c,app): rr(c,962,1262+7*app,44,16,8); sc(c,'#ff3f78'); c.fill()
 lu0,re0,ma0,vo0,ri0=at(0,'lumière'),at(0,'regarde'),at(0,'main'),at(0,'vois'),at(0,'rien'); cl0=lu0+.16
-A0=acteur(0,[(-1,dict(NEU,mc=.5,mw=.6,lx=.3,uL=24,fL=-34,uR=20,fR=-20)),(.02,dict(lx=.95,ly=.35,yaw=.22,tilt=.13)),(.20,dict(lean=.13,x=10,oR=.2,cR=.1,mc=.2)),(cl0+.03,dict(wide=.7,by=.6,mo=.18,mw=.35,mc=0,lean=.02,x=0,yaw=0)),(cl0+.34,dict(NEU,lx=.3,ly=0,uR=20,fR=-10)),
+A0=acteur(0,[(-1,dict(NEU,mc=.5,mw=.6,lx=.3,uL=24,fL=-34,uR=17,fR=-60)),(.02,dict(lx=.95,ly=.35,yaw=.22,tilt=.13)),(.20,dict(lean=.13,x=10,oR=.2,cR=.1,mc=.2)),(cl0+.03,dict(wide=.7,by=.6,mo=.18,mw=.35,mc=0,lean=.02,x=0,yaw=0)),(cl0+.34,dict(NEU,lx=.3,ly=0,uR=17,fR=-60)),
     (re0-.02,dict(uR=50,fR=112,gR=-6,**OUV('R'),yaw=.26,tilt=.15,lx=.95,ly=.25,by=.3)),(ma0+.12,dict(PLI,lean=.06,tilt=.19,mw=.36,mc=-.2)),(vo0+.05,dict(INT,lean=0,yaw=.05,tilt=.02,lx=.2,ly=0)),(ri0-.12,dict(mc=-.8,mw=.46,bL=.7,bR=.8,by=.6,shr=30,uL=34,fL=100,gL=12,**OUV('L'),uR=38,fR=96,gR=12,tilt=.18,lid=.95))],(cl0+.10,re0+.18,ri0+.62))
 def s0(c,t,u):
     n=ease((t-cl0)/.10); z=ease((t-re0)/1.1); se=t>vo0-.16; cam=Cam(c,-6*u+18*z,-26*z,1.0+.012*u+.12*z,560,1050) if not se else Cam(c,-14,-40,1.33+.03*(t-vo0),545,1090); q=A0(t); app=ease((t-cl0+.09)/.09)*(1-ease((t-cl0-.10)/.2)); w=ease((t-.30)/.46)*(1-ease((t-cl0-.10)/.50))
@@ -84,7 +84,7 @@ def s0(c,t,u):
 def bras_seul(c,q,b='R'): c.save(); c.translate(QX,QY); c.scale(QK,QK); P6.bras(c,geo(q),b,q); c.restore()
 # ------------------------------------------------------------ il s'allume
 br1=at(1,'brille'); t1=br1-.42
-A1=acteur(1,[(-9,dict(INT,uL=20,fL=-20,uR=20,fR=-20,lx=.5)),(B[1]+.12,dict(lx=-.8,yaw=-.22,tilt=.02)),(at(1,'ce')+.05,dict(lx=.9,yaw=.22,tilt=.16)),(t1-.10,dict(WOW,mo=.35,lx=.2,ly=.95,yaw=.05,nod=.8,tilt=.10,uL=40,fL=88,gL=8,uR=40,fR=88,gR=8,**OUV('L'),**OUV('R'))),(br1-.04,dict(sq=.55,y=26,lean=.03)),(br1+.14,dict(RIRE,sq=-.35,y=-34,ly=0,lx=.35,nod=-.3,tilt=.02,uL=78,fL=74,gL=0,uR=80,fR=70,gR=0,lean=-.02)),(br1+.34,dict(sq=0,y=0)),(br1+.75,dict(lid=.0,lidb=1,tilt=.14))],(B[1]+.35,))
+A1=acteur(1,[(-9,dict(INT,uL=11,fL=-10,uR=11,fR=-12,lx=.5)),(B[1]+.12,dict(lx=-.8,yaw=-.22,tilt=.02)),(at(1,'ce')+.05,dict(lx=.9,yaw=.22,tilt=.16)),(t1-.10,dict(WOW,mo=.35,lx=.2,ly=.95,yaw=.05,nod=.8,tilt=.10,uL=40,fL=88,gL=8,uR=40,fR=88,gR=8,**OUV('L'),**OUV('R'))),(br1-.04,dict(sq=.55,y=26,lean=.03)),(br1+.14,dict(RIRE,sq=-.35,y=-34,ly=0,lx=.35,nod=-.3,tilt=.02,uL=78,fL=74,gL=0,uR=80,fR=70,gR=0,lean=-.02)),(br1+.34,dict(sq=0,y=0)),(br1+.75,dict(lid=.0,lidb=1,tilt=.14))],(B[1]+.35,))
 def eclat(c,x,y,p,r0,r1,n=22):
     if not 0<p<1: return
     for i in range(n):
@@ -124,7 +124,7 @@ def s3(c,t,u):
     pill(c,'x 1000',800,556,pop(t,mi3+.30),88,'#ff2f95','#6a0b4a',rot=.05)
 # ------------------------------------------------------------ labo
 no4,ca4,rf4,de4=at(4,'noir'),at(4,'caméra'),at(4,'refroidie'),at(4,'moins'); X4,Y4,K4=385,1142,.84; TW=1.55
-A4=acteur(4,[(-9,dict(NEU,uL=12,fL=10,uR=12,fR=10,lx=.8,mc=.2)),(B[4]+TW-.1,dict(lx=.1,ly=-.9,tilt=-.02,nod=-.6)),(no4-.05,dict(WOW,lx=0,ly=0,nod=0,tilt=.10,y=30,sq=.4,uL=52,fL=60,uR=52,fR=60,**OUV('L'),**OUV('R'))),(no4+.22,dict(y=0,sq=0)),(no4+.55,dict(INT,uL=14,fL=4,uR=14,fR=4,**REP('L'),**REP('R'),lx=-.7,yaw=-.2)),(ca4-.12,dict(lx=.95,yaw=.25,tilt=.14,by=.6,lean=-.05)),(rf4+.20,dict(PLI,lid=.85,mc=-.6,mw=.6,uL=30,fL=-126,uR=26,fR=-118,**POI('L'),**POI('R'),shr=26,y=14,lean=.03,tilt=.13)),(de4+.25,dict(lid=.7,lidb=.2))],(B[4]+.8,ca4+.35))
+A4=acteur(4,[(-9,dict(NEU,uL=9,fL=-6,uR=9,fR=-8,lx=.8,mc=.2)),(B[4]+TW-.1,dict(lx=.1,ly=-.9,tilt=-.02,nod=-.6)),(no4-.05,dict(WOW,lx=0,ly=0,nod=0,tilt=.10,y=30,sq=.4,uL=52,fL=60,uR=52,fR=60,**OUV('L'),**OUV('R'))),(no4+.22,dict(y=0,sq=0)),(no4+.55,dict(INT,uL=9,fL=-6,uR=9,fR=-8,**REP('L'),**REP('R'),lx=-.7,yaw=-.2)),(ca4-.12,dict(lx=.95,yaw=.25,tilt=.14,by=.6,lean=-.05)),(rf4+.20,dict(PLI,lid=.85,mc=-.6,mw=.6,uL=30,fL=-126,uR=26,fR=-118,**POI('L'),**POI('R'),shr=26,y=14,lean=.03,tilt=.13)),(de4+.25,dict(lid=.7,lidb=.2))],(B[4]+.8,ca4+.35))
 def dist4(t): u=cl((t-B[4]+.15)/TW); return (1-(1-u)**1.7)*620
 def temp(c,t,x,y,k):
     fr=ease((t-rf4)/1.1); T__=int(round(20-140*ease((t-rf4)/(de4+.25-rf4))))
@@ -150,7 +150,7 @@ def s4(c,t,u):
         if p<.55: fx,fy=95-190*p/.55,0
         else: s_=(p-.55)/.45; fx,fy=-95+190*sm(s_),-64*sin(pi*s_)
         pieds.append((bx*(1-.6*mv)+fx*mv,318-q['y']+fy*mv))
-    sw=sin(2*pi*ph); q['y']+=(-10*abs(cos(2*pi*ph))+4)*mv; q['uL']+=30*sw*mv; q['uR']+=30*sw*mv; q['fL']+=14*mv; q['fR']+=14*mv; q['lean']+=.05*mv
+    sw=sin(2*pi*ph); q['y']+=(-10*abs(cos(2*pi*ph))+4)*mv; q['uL']+=(15*sw+7)*mv; q['uR']+=(15*sw+7)*mv; q['fL']-=6*mv; q['fR']+=10*mv; q['lean']+=.05*mv
     if t>rf4+.6: q['x']+=4*sin(t*38); q['tilt']+=.012*sin(t*38+1)
     with cam(.7): pose_pl(c,'labo',1.06,-32,-40)
     if n<1: lueur(c,540,1300,900,'#c07aff',.25*(1-n))
@@ -226,7 +226,7 @@ def s7(c,t,u):
     pill(c,"Fin d'après-midi",708,230,pop(t,fi7-.1),78,'#ff2f95','#6a0b4a')
 # ------------------------------------------------------------ fin
 et8,lu8,so8,ja8,no8=at(8,'éteindras'),at(8,'lumière'),at(8,'souviens'),at(8,'jamais'),at(8,'noir'); cl8=lu8+.14; ba8=B[8]+.12; K8=no8+.15
-A8=acteur(8,[(-9,dict(NEU,uL=24,fL=-34,uR=20,fR=-20)),(ba8,dict(mo=1,mw=.6,mc=0,nod=-.8,tilt=.02,lid=0,lidb=0,by=1,bL=.5,bR=.5,shr=26,lean=-.05)),(ba8+.05,dict(uL=20,fL=-152,gL=-8,oL=0,cL=.1)),(ba8+.72,dict(NEU,mc=.4,lid=.8,nod=0,shr=0,lean=0,uL=24,fL=-34,gL=-4,cL=.25)),(et8-.10,dict(lx=.95,ly=.35,yaw=.22,tilt=.14,lean=.13,x=10,oR=.2,cR=.1)),(cl8+.05,dict(NEU,lean=0,x=0,yaw=0,lx=.2,uR=20,fR=-10)),(so8-.05,dict(WOW,wide=.7,mo=.3,uR=48,fR=100,**OUV('R'),lx=.7,ly=.5,yaw=.18,nod=.3,tilt=.15)),(ja8-.12,dict(NEU,mc=.8,mw=.75,lidb=.35,lx=.25,ly=0,yaw=.02,nod=0,tilt=.06,uR=22,fR=-20,**REP('R'))),(K8-.10,dict(uL=30,fL=60)),(K8,dict(RIRE,mo=.75,uL=76,fL=88,gL=4,**OUV('L'),tilt=.17,lean=-.03)),(K8+.55,dict(lid=0,lidb=1))],(cl8+.12,),extra=dict(fL=lambda tt:np.where(tt>K8+.30,15*np.sin((tt-K8-.30)*9.5),0),gL=lambda tt:np.where(tt>K8+.30,20*np.sin((tt-K8-.30)*9.5-.8),0)),dyn=dict(fL=(3.4,.8),gL=(3.6,.6)))
+A8=acteur(8,[(-9,dict(NEU,uL=24,fL=-34,uR=17,fR=-60)),(ba8,dict(mo=1,mw=.6,mc=0,nod=-.8,tilt=.02,lid=0,lidb=0,by=1,bL=.5,bR=.5,shr=26,lean=-.05)),(ba8+.05,dict(uL=20,fL=-152,gL=-8,oL=0,cL=.1)),(ba8+.72,dict(NEU,mc=.4,lid=.8,nod=0,shr=0,lean=0,uL=24,fL=-34,gL=-4,cL=.25)),(et8-.10,dict(lx=.95,ly=.35,yaw=.22,tilt=.14,lean=.13,x=10,oR=.2,cR=.1)),(cl8+.05,dict(NEU,lean=0,x=0,yaw=0,lx=.2,uR=17,fR=-60)),(so8-.05,dict(WOW,wide=.7,mo=.3,uR=48,fR=100,**OUV('R'),lx=.7,ly=.5,yaw=.18,nod=.3,tilt=.15)),(ja8-.12,dict(NEU,mc=.8,mw=.75,lidb=.35,lx=.25,ly=0,yaw=.02,nod=0,tilt=.06,uR=17,fR=-60,**REP('R'))),(K8-.10,dict(uL=30,fL=60)),(K8,dict(RIRE,mo=.75,uL=76,fL=88,gL=4,**OUV('L'),tilt=.17,lean=-.03)),(K8+.55,dict(lid=0,lidb=1))],(cl8+.12,),extra=dict(fL=lambda tt:np.where(tt>K8+.30,15*np.sin((tt-K8-.30)*9.5),0),gL=lambda tt:np.where(tt>K8+.30,20*np.sin((tt-K8-.30)*9.5-.8),0)),dyn=dict(fL=(3.4,.8),gL=(3.6,.6)))
 def s8(c,t,u):
     n=ease((t-cl8)/.10); g=ease((t-cl8-.30)/1.2); z=ease((t-so8)/1.8); cam=Cam(c,-34*z,-14*z,1.0+.010*u+.05*z,540,1050); q=A8(t); app=ease((t-cl8+.09)/.09)*(1-ease((t-cl8-.10)/.2)); w=ease((t-et8-.02)/.44)*(1-ease((t-cl8-.10)/.50)); pu=1+.04*sin(t*3)
     ik(q,'R',(898-QX)/QK,(1250+8*app-34*(1-ease((t-cl8+.2)/.18))-QY)/QK,w); q['gR']+=w*(78-(q['uR']+q['fR'])-q['gR'])
