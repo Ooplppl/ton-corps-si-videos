@@ -190,10 +190,14 @@ def s6(c,t,u):
         with cam(1):
             eclaire(150,150,1500,'#fff0b0',.34,mul=(1,1,1),omb='#c2401a',oa=.30,dx=.6,dy=.8); P6.perso(c,520,1590,1.06,q,t,pieds=((-58,340),(52,340))); lentille(c,520,1400,230,back(P(t,ce6-.34,ce6+.08),1.15),lambda: cellules(c,t))
         pill(c,'Dans tes cellules',540,330,pop(t,ce6-.12)*(1-ease((t-t6)/.15)),78,'#fa572d','#8c2a60')
-    if t>t6: a=ease((t-t6)/.22); c.push_group(); s6o(c,t,t-t6); flou(c,'bulles',fg_bulles,15,30*sin(t*.5),-40*(t-t6)+120); g=c.pop_group(); c.set_source(g); c.paint_with_alpha(a)
+    if t>t6: a=ease((t-t6)/.22); c.push_group(); s6o(c,t,t-t6); bulles_av(c,t-t6); g=c.pop_group(); c.set_source(g); c.paint_with_alpha(a)
 # ------------------------------------------------------------ l'heure
 he7,fo7,fi7=at(7,"l'heure"),at(7,'fort'),at(7,'fin'); TJ=.50
 A7=acteur(7,[(-9,dict(NEU,lid=.55,mo=.5,mw=.4,tilt=.18,uL=12,uR=12)),(B[7]+.30,dict(NEU,lx=.5,ly=-1,nod=-.7,tilt=.02,yaw=.1)),(he7-.1,dict(lx=.95,yaw=.28,tilt=.12,mc=.4)),(fo7-.36,dict(y=88,sq=.55,lean=.05,uL=34,fL=-10,uR=30,fR=-20,ly=0,lx=.2,nod=.4,lid=.8,yaw=.05)),(fo7-.05,dict(RIRE,y=-10,sq=-.6,lean=0,nod=-.4,uL=112,fL=44,gL=0,uR=112,fR=44,**OUV('L'),**OUV('R'))),(fo7+.12,dict(sq=-.2,shr=-14)),(fo7+TJ-.04,dict(y=64,sq=.6)),(fo7+TJ+.16,dict(y=0,sq=0)),(fo7+TJ+.3,dict(lid=0,lidb=1,uL=88,fL=66,uR=88,fR=66,tilt=.14))],(B[7]+.25,he7-.2),dyn=dict(y=(4.2,.7),uL=(3,.75),uR=(2.9,.75)))
+def bulles_av(c,u):
+    "grosses bulles floues au premier plan, chacune a sa vitesse ; elles restent sur les bords, loin des textes"
+    for i,(x,y,r,v) in enumerate(((20,1560,170,34),(1050,1240,130,46),(1000,1960,210,40),(-10,2150,140,52))):
+        X=x+22*sin(u*.8+i*2); Y=y-v*u*1.6; g=C.RadialGradient(X,Y,r*.2,X,Y,r); g.add_color_stop_rgba(0,*hx('#5cf0e0',.10)); g.add_color_stop_rgba(.72,*hx('#8ffaf0',.22)); g.add_color_stop_rgba(.88,*hx('#b8fff6',.26)); g.add_color_stop_rgba(1,*hx('#b8fff6',0)); c.set_source(g); circ(c,X,Y,r); c.fill()
 def rayons(c,x,y,t,a):
     if a<.02: return
     c.save(); c.rectangle(-100,-100,1300,1250); c.clip(); c.new_path(); c.set_operator(C.OPERATOR_ADD)
