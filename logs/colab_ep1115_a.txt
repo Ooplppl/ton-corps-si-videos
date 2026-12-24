@@ -13,8 +13,7 @@ textes encodés 468
 server up 512
 TG2_toni_1_p1 voix 5.84 s -> fenêtre 81
 ===== comfy.txt
- encoding frames: 100%|██████████| 21/21 [00:02<00:00,  7.25it/s][A
-WanVAE encoding frames: 100%|██████████| 21/21 [00:02<00:00,  8.21it/s]
+ncoding frames: 100%|██████████| 21/21 [00:02<00:00,  8.21it/s]
 
 VAE encoding:  67%|██████▋   | 6/9 [00:17<00:08,  2.86s/it]
 
@@ -167,3 +166,4 @@ VAE encoding: 100%|██████████| 9/9 [00:03<00:00,  2.99it/s]
 VAE encoding: 100%|██████████| 9/9 [00:03<00:00,  2.99it/s]
 
 Sampling audio indices 72-153:   0%|          | 0/4 [00:00<?, ?it/s]
+Sampling audio indices 72-153:  25%|██▌       | 1/4 [01:33<04:40, 93.59s/it]
