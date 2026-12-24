@@ -1,11 +1,2 @@
 modèles TTS : ['models/gemini-2.5-flash-preview-tts', 'models/gemini-2.5-pro-preview-tts', 'models/gemini-3.1-flash-tts-preview', 'models/gemini-3.8-flash-tts', 'models/gemini-3.8-flash-lite-tts']
-ok voices/essaiAlgenib/gemini_full.wav models/gemini-3.8-flash-tts
-ok voices/essaiAlnilam/gemini_full.wav models/gemini-3.8-flash-tts
-ok voices/essaiCharon/gemini_full.wav models/gemini-3.8-flash-tts
-err Iapetus models/gemini-3.8-flash-tts 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do'
-err Iapetus models/gemini-3.8-flash-tts 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do'
-err Iapetus models/gemini-3.8-flash-tts 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do'
--> modèle models/gemini-3.8-flash-lite-tts
-ok voices/essaiIapetus/gemini_full.wav models/gemini-3.8-flash-lite-tts
-ok voices/essaiOrus/gemini_full.wav models/gemini-3.8-flash-lite-tts
-ok voices/essaiRasalgethi/gemini_full.wav models/gemini-3.8-flash-lite-tts
+ok voices/gus6grave/gemini_full.wav models/gemini-3.8-flash-tts
