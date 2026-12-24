@@ -1,8 +1,4 @@
 modèles TTS : ['models/gemini-2.5-flash-preview-tts', 'models/gemini-2.5-pro-preview-tts', 'models/gemini-3.1-flash-tts-preview', 'models/gemini-3.8-flash-tts', 'models/gemini-3.8-flash-lite-tts']
-Traceback (most recent call last):
-  File "/home/runner/work/ton-corps-si-videos/ton-corps-si-videos/scripts/gemini_tts.py", line 74, in <module>
-    split(vid, J['lines'], wav)
-    ~~~~~^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/ton-corps-si-videos/ton-corps-si-videos/scripts/gemini_tts.py", line 44, in split
-    import subprocess, numpy as np, soundfile as sf
-ModuleNotFoundError: No module named 'numpy'
+ok voices/gus2/gemini_full.wav models/gemini-3.8-flash-tts
+err Puck models/gemini-3.8-flash-tts 503 b'{\n  "error": {\n    "code": 503,\n    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",\n    "status": "UNAVAILABLE"\n  }\n}\n'
+pas de voix (quota ?) pour gus3
