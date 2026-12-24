@@ -1,27 +1,4 @@
-$ pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
-$ pip install -q qwen-tts soundfile
-  DEPRECATION: Building 'sox' using the legacy setup.py bdist_wheel mechanism, which will be removed in a future version. pip 25.3 will enforce this behaviour change. A possible replacement is to use the standardized build interface by setting the `--use-pep517` option, (possibly combined with `--no-build-isolation`), or adding a `pyproject.toml` file to the source tree of 'sox'. Discussion can be found at https://github.com/pypa/pip/issues/6334
-$ sudo apt-get install -y -q sox >/dev/null
-
-Running kernel seems to be up-to-date.
-
-Restarting services...
-
-Service restarts being deferred:
- systemctl restart hosted-compute-agent.service
-
-No containers need to be restarted.
-
-No user sessions are running outdated binaries.
-
-No VM guests are running outdated hypervisor (qemu) binaries on this host.
-$ python3 scripts/audition_qwen.py D
-[0;93m2026-12-24 06:05:02.872678852 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
-
-********
-Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
-********
- 
-Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files:  75%|███████▌  | 3/4 [00:00<00:00, 28.94it/s]Fetching 4 files: 100%|██████████| 4/4 [00:05<00:00,  1.34s/it]
-Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
-ok D 0 17.0 150
+modèles TTS : ['models/gemini-2.5-flash-preview-tts', 'models/gemini-2.5-pro-preview-tts', 'models/gemini-3.1-flash-tts-preview', 'models/gemini-3.8-flash-tts', 'models/gemini-3.8-flash-lite-tts']
+ok voices/gus7/gemini_full.wav models/gemini-3.8-flash-tts
+ok voices/gus8/gemini_full.wav models/gemini-3.8-flash-tts
+ok voices/gus9/gemini_full.wav models/gemini-3.8-flash-tts
