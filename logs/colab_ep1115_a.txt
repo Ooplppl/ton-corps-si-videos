@@ -17,20 +17,7 @@ TG3_ilyes_1_p3 voix 4.26 s -> fenêtre 81
 ok TG3_ilyes_1_p3 1011 s
 TG3_yemma_1_p1 voix 5.07 s -> fenêtre 81
 ===== comfy.txt
-AE encoding frames: 100%|██████████| 21/21 [00:02<00:00,  6.98it/s][A
-WanVAE encoding frames: 100%|██████████| 21/21 [00:02<00:00,  8.00it/s]
-
-VAE encoding:  67%|██████▋   | 6/9 [00:17<00:08,  2.90s/it]
-
-WanVAE encoding frames:   0%|          | 0/21 [00:00<?, ?it/s][A
-
-WanVAE encoding frames:  19%|█▉        | 4/21 [00:00<00:00, 22.12it/s][A
-
-WanVAE encoding frames:  33%|███▎      | 7/21 [00:00<00:01, 10.26it/s][A
-
-WanVAE encoding frames:  43%|████▎     | 9/21 [00:00<00:01,  8.79it/s][A
-
-WanVAE encoding frames:  52%|█████▏    | 11/21 [00:01<00:01,  8.10it/s][A
+1<00:01,  8.10it/s][A
 
 WanVAE encoding frames:  57%|█████▋    | 12/21 [00:01<00:01,  7.86it/s][A
 
@@ -171,3 +158,22 @@ Sampling audio indices 0-81:   0%|          | 0/4 [00:00<?, ?it/s]
 Sampling audio indices 0-81:  25%|██▌       | 1/4 [01:38<04:56, 98.76s/it]
 Sampling audio indices 0-81:  50%|█████     | 2/4 [03:16<03:16, 98.13s/it]
 Sampling audio indices 0-81:  75%|███████▌  | 3/4 [04:54<01:38, 98.10s/it]
+Sampling audio indices 0-81: 100%|██████████| 4/4 [06:32<00:00, 98.09s/it]Generated new RoPE frequencies
+
+
+VAE decoding:   0%|          | 0/8 [00:00<?, ?it/s][A
+
+
+WanVAE decoding frames:   0%|          | 0/21 [00:00<?, ?it/s][A[A
+
+
+WanVAE decoding frames:  14%|█▍        | 3/21 [00:00<00:00, 25.51it/s][A[A
+
+
+WanVAE decoding frames:  29%|██▊       | 6/21 [00:01<00:02,  5.19it/s][A[A
+
+
+WanVAE decoding frames:  38%|███▊      | 8/21 [00:01<00:03,  4.30it/s][A[A
+
+
+WanVAE decoding frames:  43%|████▎     | 9/21 [00:01<00:02,  4.05it/s][A[A
