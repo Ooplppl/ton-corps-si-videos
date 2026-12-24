@@ -19,9 +19,7 @@ TG3_yemma_1_p1 voix 5.07 s -> fenêtre 81
 ok TG3_yemma_1_p1 1011 s
 TG3_yemma_1_p2 voix 4.42 s -> fenêtre 81
 ===== comfy.txt
-E encoding frames:  95%|█████████▌| 20/21 [00:02<00:00,  7.03it/s][A
-
-WanVAE encoding frames: 100%|██████████| 21/21 [00:02<00:00,  6.98it/s][A
+AE encoding frames: 100%|██████████| 21/21 [00:02<00:00,  6.98it/s][A
 WanVAE encoding frames: 100%|██████████| 21/21 [00:02<00:00,  8.00it/s]
 
 VAE encoding:  67%|██████▋   | 6/9 [00:17<00:08,  2.90s/it]
@@ -174,3 +172,4 @@ Sampling audio indices 0-81:   0%|          | 0/4 [00:00<?, ?it/s]
 Sampling audio indices 0-81:   0%|          | 0/4 [00:00<?, ?it/s]
 Sampling audio indices 0-81:  25%|██▌       | 1/4 [01:39<04:57, 99.02s/it]
 Sampling audio indices 0-81:  50%|█████     | 2/4 [03:18<03:18, 99.00s/it]
+Sampling audio indices 0-81:  75%|███████▌  | 3/4 [04:55<01:38, 98.44s/it]
