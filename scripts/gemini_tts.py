@@ -71,7 +71,7 @@ if sys.argv[1] == 'make':
         if not os.path.exists(wav):
             tts(' '.join(J['lines']), J.get('gvoice', 'Puck'), wav, style=False)
             if not os.path.exists(wav): print('pas de voix (quota ?) pour', vid); continue
-        split(vid, J['lines'], wav)
+        if not J.get('nosplit'): split(vid, J['lines'], wav)
 if sys.argv[1] == 'img':   # essai gratuit de génération d'image (Nano Banana) : si Google refuse ou demande la facturation, on s'arrête
     im = [m['name'] for m in get(f'{B}/models?key={K}&pageSize=200').get('models', []) if 'image' in m['name']]
     print('modèles image :', im, flush=True)
