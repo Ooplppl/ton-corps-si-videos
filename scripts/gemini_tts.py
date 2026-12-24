@@ -63,13 +63,15 @@ def split(vid, lines, wav):
 if sys.argv[1] == 'make':
     import glob
     MODEL = next((m for m in ms if m.endswith('gemini-3.8-flash-tts')), MODEL)
+    M0 = MODEL
     for f in sorted(glob.glob('voice_jobs/*.json')):
         vid = os.path.basename(f)[:-5]; J = json.load(open(f))
         if J.get('engine') != 'gemini': continue
         os.makedirs(f'voices/{vid}', exist_ok=True); wav = f'voices/{vid}/gemini_full.wav'
         if all(os.path.exists(f'voices/{vid}/{i:02d}.txt') and open(f'voices/{vid}/{i:02d}.txt').read() == l + 'gemini-Puck' for i, l in enumerate(J['lines'])): continue
         if not os.path.exists(wav):
-            tts(' '.join(J['lines']), J.get('gvoice', 'Puck'), wav, style=False)
+            MODEL = M0
+            tts(J.get('gstyle', '') + ' '.join(J['lines']), J.get('gvoice', 'Puck'), wav, style=False, model=J.get('gmodel'))
             if not os.path.exists(wav): print('pas de voix (quota ?) pour', vid); continue
         if not J.get('nosplit'): split(vid, J['lines'], wav)
 if sys.argv[1] == 'img':   # essai gratuit de génération d'image (Nano Banana) : si Google refuse ou demande la facturation, on s'arrête

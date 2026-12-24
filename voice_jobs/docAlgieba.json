@@ -1,0 +1,12 @@
+{
+ "engine": "gemini",
+ "gvoice": "Algieba",
+ "nosplit": 1,
+ "gmodel": "models/gemini-2.5-flash-preview-tts",
+ "gstyle": "Lis ce texte en français comme le narrateur d'un documentaire scientifique animé : voix grave, posée, chaleureuse, articulée, débit régulier, un léger sourire, humour pince-sans-rire :\n",
+ "lines": [
+  "Et si tu mettais tes écouteurs à fond ?",
+  "Au fond de ton oreille, il y a un escargot. Enfin, un truc en forme d'escargot.",
+  "Dedans, t'as environ quinze mille petites cellules, avec des poils. Dès qu'il y a du son, elles dansent."
+ ]
+}
