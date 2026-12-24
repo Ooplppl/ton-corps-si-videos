@@ -15,9 +15,7 @@ TG5_ilyes_1 voix 2.3 s -> fenêtre 61
 ok TG5_ilyes_1 350 s
 TG6_kylian_1_p1 voix 3.88 s -> fenêtre 81
 ===== comfy.txt
-coding frames: 100%|██████████| 21/21 [00:02<00:00,  7.87it/s]
-
-VAE encoding:  67%|██████▋   | 6/9 [00:17<00:08,  2.98s/it]
+ 67%|██████▋   | 6/9 [00:17<00:08,  2.98s/it]
 
 WanVAE encoding frames:   0%|          | 0/21 [00:00<?, ?it/s][A
 
@@ -169,3 +167,4 @@ VAE encoding: 100%|██████████| 9/9 [00:03<00:00,  2.84it/s]
 
 Sampling audio indices 72-153:   0%|          | 0/4 [00:00<?, ?it/s]
 Sampling audio indices 72-153:  25%|██▌       | 1/4 [01:40<05:00, 100.02s/it]
+Sampling audio indices 72-153:  50%|█████     | 2/4 [03:20<03:20, 100.20s/it]
