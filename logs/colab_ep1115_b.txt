@@ -8,158 +8,86 @@ $ /usr/bin/python3 -c "import transformers,diffusers,huggingface_hub as h;print(
 deps ok 99
 models ok 335
 $ df -h /content/tmp | tail -1
+server up 373
 ===== comfy.txt
-ncoding frames: 100%|██████████| 21/21 [00:02<00:00,  8.52it/s]
-
-VAE encoding:  67%|██████▋   | 6/9 [00:16<00:08,  2.76s/it]
-
-WanVAE encoding frames:   0%|          | 0/21 [00:00<?, ?it/s][A
-
-WanVAE encoding frames:  19%|█▉        | 4/21 [00:00<00:00, 24.29it/s][A
-
-WanVAE encoding frames:  33%|███▎      | 7/21 [00:00<00:01, 11.07it/s][A
-
-WanVAE encoding frames:  43%|████▎     | 9/21 [00:00<00:01,  9.54it/s][A
-
-WanVAE encoding frames:  52%|█████▏    | 11/21 [00:01<00:01,  8.76it/s][A
-
-WanVAE encoding frames:  57%|█████▋    | 12/21 [00:01<00:01,  8.47it/s][A
-
-WanVAE encoding frames:  62%|██████▏   | 13/21 [00:01<00:00,  8.25it/s][A
-
-WanVAE encoding frames:  67%|██████▋   | 14/21 [00:01<00:00,  8.01it/s][A
-
-WanVAE encoding frames:  71%|███████▏  | 15/21 [00:01<00:00,  7.86it/s][A
-
-WanVAE encoding frames:  76%|███████▌  | 16/21 [00:01<00:00,  7.75it/s][A
-
-WanVAE encoding frames:  81%|████████  | 17/21 [00:01<00:00,  7.63it/s][A
-
-WanVAE encoding frames:  86%|████████▌ | 18/21 [00:02<00:00,  7.59it/s][A
-
-WanVAE encoding frames:  90%|█████████ | 19/21 [00:02<00:00,  7.55it/s][A
-
-WanVAE encoding frames:  95%|█████████▌| 20/21 [00:02<00:00,  7.51it/s][A
-
-WanVAE encoding frames: 100%|██████████| 21/21 [00:02<00:00,  7.46it/s][A
-WanVAE encoding frames: 100%|██████████| 21/21 [00:02<00:00,  8.54it/s]
-
-VAE encoding:  78%|███████▊  | 7/9 [00:19<00:05,  2.76s/it]
-
-WanVAE encoding frames:   0%|          | 0/21 [00:00<?, ?it/s][A
-
-WanVAE encoding frames:  19%|█▉        | 4/21 [00:00<00:00, 24.14it/s][A
-
-WanVAE encoding frames:  33%|███▎      | 7/21 [00:00<00:01, 11.07it/s][A
-
-WanVAE encoding frames:  43%|████▎     | 9/21 [00:00<00:01,  9.53it/s][A
-
-WanVAE encoding frames:  52%|█████▏    | 11/21 [00:01<00:01,  8.70it/s][A
-
-WanVAE encoding frames:  57%|█████▋    | 12/21 [00:01<00:01,  8.44it/s][A
-
-WanVAE encoding frames:  62%|██████▏   | 13/21 [00:01<00:00,  8.20it/s][A
-
-WanVAE encoding frames:  67%|██████▋   | 14/21 [00:01<00:00,  8.00it/s][A
-
-WanVAE encoding frames:  71%|███████▏  | 15/21 [00:01<00:00,  7.82it/s][A
-
-WanVAE encoding frames:  76%|███████▌  | 16/21 [00:01<00:00,  7.69it/s][A
-
-WanVAE encoding frames:  81%|████████  | 17/21 [00:01<00:00,  7.59it/s][A
-
-WanVAE encoding frames:  86%|████████▌ | 18/21 [00:02<00:00,  7.57it/s][A
-
-WanVAE encoding frames:  90%|█████████ | 19/21 [00:02<00:00,  7.50it/s][A
-
-WanVAE encoding frames:  95%|█████████▌| 20/21 [00:02<00:00,  7.47it/s][A
-
-WanVAE encoding frames: 100%|██████████| 21/21 [00:02<00:00,  7.46it/s][A
-WanVAE encoding frames: 100%|██████████| 21/21 [00:02<00:00,  8.51it/s]
-
-VAE encoding:  89%|████████▉ | 8/9 [00:22<00:02,  2.76s/it]
-
-WanVAE encoding frames:   0%|          | 0/21 [00:00<?, ?it/s][A
-
-WanVAE encoding frames:  19%|█▉        | 4/21 [00:00<00:00, 24.26it/s][A
-
-WanVAE encoding frames:  33%|███▎      | 7/21 [00:00<00:01, 11.04it/s][A
-
-WanVAE encoding frames:  43%|████▎     | 9/21 [00:00<00:01,  9.49it/s][A
-
-WanVAE encoding frames:  52%|█████▏    | 11/21 [00:01<00:01,  8.73it/s][A
-
-WanVAE encoding frames:  57%|█████▋    | 12/21 [00:01<00:01,  8.43it/s][A
-
-WanVAE encoding frames:  62%|██████▏   | 13/21 [00:01<00:00,  8.18it/s][A
-
-WanVAE encoding frames:  67%|██████▋   | 14/21 [00:01<00:00,  8.02it/s][A
-
-WanVAE encoding frames:  71%|███████▏  | 15/21 [00:01<00:00,  7.85it/s][A
-
-WanVAE encoding frames:  76%|███████▌  | 16/21 [00:01<00:00,  7.71it/s][A
-
-WanVAE encoding frames:  81%|████████  | 17/21 [00:01<00:00,  7.65it/s][A
-
-WanVAE encoding frames:  86%|████████▌ | 18/21 [00:02<00:00,  7.59it/s][A
-
-WanVAE encoding frames:  90%|█████████ | 19/21 [00:02<00:00,  7.55it/s][A
-
-WanVAE encoding frames:  95%|█████████▌| 20/21 [00:02<00:00,  7.50it/s][A
-
-WanVAE encoding frames: 100%|██████████| 21/21 [00:02<00:00,  7.48it/s][A
-WanVAE encoding frames: 100%|██████████| 21/21 [00:02<00:00,  8.53it/s]
-
-VAE encoding: 100%|██████████| 9/9 [00:24<00:00,  2.76s/it]
-VAE encoding: 100%|██████████| 9/9 [00:24<00:00,  2.76s/it]
-
-VAE encoding:   0%|          | 0/9 [00:00<?, ?it/s]
-
-WanVAE encoding frames:   0%|          | 0/3 [00:00<?, ?it/s][A
-WanVAE encoding frames: 100%|██████████| 3/3 [00:00<00:00, 70.77it/s]
-
-VAE encoding:  11%|█         | 1/9 [00:00<00:02,  3.22it/s]
-
-WanVAE encoding frames:   0%|          | 0/3 [00:00<?, ?it/s][A
-WanVAE encoding frames: 100%|██████████| 3/3 [00:00<00:00, 70.46it/s]
-
-VAE encoding:  22%|██▏       | 2/9 [00:00<00:02,  3.16it/s]
-
-WanVAE encoding frames:   0%|          | 0/3 [00:00<?, ?it/s][A
-WanVAE encoding frames: 100%|██████████| 3/3 [00:00<00:00, 67.45it/s]
-
-VAE encoding:  33%|███▎      | 3/9 [00:00<00:01,  3.15it/s]
-
-WanVAE encoding frames:   0%|          | 0/3 [00:00<?, ?it/s][A
-WanVAE encoding frames: 100%|██████████| 3/3 [00:00<00:00, 70.24it/s]
-
-VAE encoding:  44%|████▍     | 4/9 [00:01<00:01,  3.14it/s]
-
-WanVAE encoding frames:   0%|          | 0/3 [00:00<?, ?it/s][A
-WanVAE encoding frames: 100%|██████████| 3/3 [00:00<00:00, 70.11it/s]
-
-VAE encoding:  56%|█████▌    | 5/9 [00:01<00:01,  3.14it/s]
-
-WanVAE encoding frames:   0%|          | 0/3 [00:00<?, ?it/s][A
-WanVAE encoding frames: 100%|██████████| 3/3 [00:00<00:00, 65.94it/s]
-
-VAE encoding:  67%|██████▋   | 6/9 [00:01<00:00,  3.15it/s]
-
-WanVAE encoding frames:   0%|          | 0/3 [00:00<?, ?it/s][A
-WanVAE encoding frames: 100%|██████████| 3/3 [00:00<00:00, 70.50it/s]
-
-VAE encoding:  78%|███████▊  | 7/9 [00:02<00:00,  3.14it/s]
-
-WanVAE encoding frames:   0%|          | 0/3 [00:00<?, ?it/s][A
-WanVAE encoding frames: 100%|██████████| 3/3 [00:00<00:00, 53.61it/s]
-
-VAE encoding:  89%|████████▉ | 8/9 [00:02<00:00,  3.14it/s]
-
-WanVAE encoding frames:   0%|          | 0/3 [00:00<?, ?it/s][A
-WanVAE encoding frames: 100%|██████████| 3/3 [00:00<00:00, 72.32it/s]
-
-VAE encoding: 100%|██████████| 9/9 [00:02<00:00,  3.13it/s]
-VAE encoding: 100%|██████████| 9/9 [00:02<00:00,  3.14it/s]
-
-Sampling audio indices 72-153:   0%|          | 0/4 [00:00<?, ?it/s]
-Sampling audio indices 72-153:  25%|██▌       | 1/4 [01:16<03:48, 76.32s/it]
+c8a4299b29e.pt
+[32m[INFO][0m [32mPrompt executed in 33.12 seconds[0m
+[32m[INFO][0m ComfyUI is developed by Comfy Org. We also offer commercial products to deploy ComfyUI as scalable cloud endpoints. Visit platform.comfy.org/ascii-job for more information.
+[32m[INFO][0m got prompt
+[32m[INFO][0m Loading prompt embeds from cache: /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper/text_embed_cache/0d70e39723cbc8b9268dba6a5f3265afe5623a9f7348dc87e93a7c8a4299b29e.pt
+[32m[INFO][0m Loading prompt embeds from cache: /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper/text_embed_cache/0d70e39723cbc8b9268dba6a5f3265afe5623a9f7348dc87e93a7c8a4299b29e.pt
+prompt token count: tensor([43], device='cuda:0')
+
+Loading T5 parameters:   0%|          | 0/242 [00:00<?, ?it/s]
+Loading T5 parameters:   0%|          | 1/242 [00:07<29:29,  7.34s/it]
+Loading T5 parameters:   2%|▏         | 4/242 [00:07<05:39,  1.43s/it]
+Loading T5 parameters:   2%|▏         | 6/242 [00:07<03:16,  1.20it/s]
+Loading T5 parameters:   3%|▎         | 8/242 [00:07<02:07,  1.83it/s]
+Loading T5 parameters:   4%|▍         | 10/242 [00:08<01:35,  2.43it/s]
+Loading T5 parameters:   6%|▌         | 14/242 [00:08<00:50,  4.52it/s]
+Loading T5 parameters:   7%|▋         | 16/242 [00:08<00:40,  5.54it/s]
+Loading T5 parameters:   7%|▋         | 18/242 [00:08<00:34,  6.50it/s]
+Loading T5 parameters:   8%|▊         | 20/242 [00:08<00:34,  6.35it/s]
+Loading T5 parameters:  10%|▉         | 24/242 [00:09<00:22,  9.74it/s]
+Loading T5 parameters:  11%|█         | 26/242 [00:09<00:20, 10.71it/s]
+Loading T5 parameters:  12%|█▏        | 28/242 [00:09<00:19, 11.00it/s]
+Loading T5 parameters:  12%|█▏        | 30/242 [00:09<00:23,  9.02it/s]
+Loading T5 parameters:  14%|█▍        | 34/242 [00:09<00:16, 12.93it/s]
+Loading T5 parameters:  15%|█▍        | 36/242 [00:09<00:15, 13.32it/s]
+Loading T5 parameters:  16%|█▌        | 38/242 [00:10<00:15, 12.95it/s]
+Loading T5 parameters:  17%|█▋        | 40/242 [00:10<00:20,  9.91it/s]
+Loading T5 parameters:  18%|█▊        | 44/242 [00:10<00:14, 13.92it/s]
+Loading T5 parameters:  19%|█▉        | 46/242 [00:10<00:13, 14.19it/s]
+Loading T5 parameters:  20%|█▉        | 48/242 [00:10<00:14, 13.55it/s]
+Loading T5 parameters:  21%|██        | 50/242 [00:11<00:18, 10.18it/s]
+Loading T5 parameters:  22%|██▏       | 54/242 [00:11<00:13, 14.20it/s]
+Loading T5 parameters:  23%|██▎       | 56/242 [00:11<00:12, 14.38it/s]
+Loading T5 parameters:  24%|██▍       | 58/242 [00:11<00:13, 13.69it/s]
+Loading T5 parameters:  25%|██▍       | 60/242 [00:11<00:17, 10.24it/s]
+Loading T5 parameters:  26%|██▋       | 64/242 [00:12<00:12, 14.27it/s]
+Loading T5 parameters:  27%|██▋       | 66/242 [00:12<00:12, 14.43it/s]
+Loading T5 parameters:  28%|██▊       | 68/242 [00:12<00:12, 13.72it/s]
+Loading T5 parameters:  29%|██▉       | 70/242 [00:12<00:16, 10.26it/s]
+Loading T5 parameters:  31%|███       | 74/242 [00:12<00:11, 14.29it/s]
+Loading T5 parameters:  31%|███▏      | 76/242 [00:12<00:11, 14.45it/s]
+Loading T5 parameters:  32%|███▏      | 78/242 [00:13<00:11, 13.75it/s]
+Loading T5 parameters:  33%|███▎      | 80/242 [00:13<00:15, 10.25it/s]
+Loading T5 parameters:  35%|███▍      | 84/242 [00:13<00:11, 14.30it/s]
+Loading T5 parameters:  36%|███▌      | 86/242 [00:13<00:10, 14.50it/s]
+Loading T5 parameters:  36%|███▋      | 88/242 [00:13<00:11, 13.80it/s]
+Loading T5 parameters:  37%|███▋      | 90/242 [00:14<00:14, 10.40it/s]
+Loading T5 parameters:  39%|███▉      | 94/242 [00:14<00:10, 14.47it/s]
+Loading T5 parameters:  40%|███▉      | 96/242 [00:14<00:09, 14.61it/s]
+Loading T5 parameters:  40%|████      | 98/242 [00:14<00:10, 13.90it/s]
+Loading T5 parameters:  41%|████▏     | 100/242 [00:14<00:13, 10.40it/s]
+Loading T5 parameters:  43%|████▎     | 104/242 [00:15<00:09, 14.44it/s]
+Loading T5 parameters:  44%|████▍     | 106/242 [00:15<00:09, 14.57it/s]
+Loading T5 parameters:  45%|████▍     | 108/242 [00:15<00:09, 13.83it/s]
+Loading T5 parameters:  45%|████▌     | 110/242 [00:15<00:12, 10.30it/s]
+Loading T5 parameters:  47%|████▋     | 114/242 [00:15<00:08, 14.33it/s]
+Loading T5 parameters:  48%|████▊     | 116/242 [00:16<00:08, 14.48it/s]
+Loading T5 parameters:  49%|████▉     | 118/242 [00:16<00:09, 13.76it/s]
+Loading T5 parameters:  50%|████▉     | 120/242 [00:16<00:11, 10.25it/s]
+Loading T5 parameters:  51%|█████     | 124/242 [00:16<00:08, 14.29it/s]
+Loading T5 parameters:  52%|█████▏    | 126/242 [00:16<00:08, 14.46it/s]
+Loading T5 parameters:  53%|█████▎    | 128/242 [00:16<00:08, 13.97it/s]
+Loading T5 parameters:  54%|█████▎    | 130/242 [00:17<00:10, 10.34it/s]
+Loading T5 parameters:  55%|█████▌    | 134/242 [00:17<00:07, 14.40it/s]
+Loading T5 parameters:  56%|█████▌    | 136/242 [00:17<00:07, 14.55it/s]
+Loading T5 parameters:  57%|█████▋    | 138/242 [00:17<00:07, 13.77it/s]
+Loading T5 parameters:  58%|█████▊    | 140/242 [00:18<00:09, 10.28it/s]
+Loading T5 parameters:  60%|█████▉    | 144/242 [00:18<00:06, 14.39it/s]
+Loading T5 parameters:  60%|██████    | 146/242 [00:18<00:06, 14.55it/s]
+Loading T5 parameters:  61%|██████    | 148/242 [00:18<00:06, 13.98it/s]
+Loading T5 parameters:  62%|██████▏   | 150/242 [00:18<00:08, 10.44it/s]
+Loading T5 parameters:  64%|██████▎   | 154/242 [00:18<00:06, 14.47it/s]
+Loading T5 parameters:  64%|██████▍   | 156/242 [00:19<00:05, 14.61it/s]
+Loading T5 parameters:  65%|██████▌   | 158/242 [00:19<00:06, 13.84it/s]
+Loading T5 parameters:  66%|██████▌   | 160/242 [00:19<00:07, 10.31it/s]
+Loading T5 parameters:  68%|██████▊   | 164/242 [00:19<00:05, 14.33it/s]
+Loading T5 parameters:  69%|██████▊   | 166/242 [00:19<00:05, 14.25it/s]
+Loading T5 parameters:  69%|██████▉   | 168/242 [00:20<00:05, 13.58it/s]
+Loading T5 parameters:  70%|███████   | 170/242 [00:20<00:07, 10.23it/s]
+Loading T5 parameters:  72%|███████▏  | 174/242 [00:20<00:04, 14.25it/s]
+Loading T5 parameters:  73%|███████▎  | 176/242 [00:20<00:04, 14.43it/s]
+Loading T5 parameters:  74%|███████▎  | 178/242 [00:20<00:04, 13.72it/s]
