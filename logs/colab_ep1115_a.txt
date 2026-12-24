@@ -13,25 +13,7 @@ textes encodés 468
 server up 512
 TG2_toni_1_p1 voix 5.84 s -> fenêtre 81
 ===== comfy.txt
-|          | 0/21 [00:00<?, ?it/s][A
-
-WanVAE encoding frames:  19%|█▉        | 4/21 [00:00<00:00, 23.15it/s][A
-
-WanVAE encoding frames:  33%|███▎      | 7/21 [00:00<00:01, 10.67it/s][A
-
-WanVAE encoding frames:  43%|████▎     | 9/21 [00:00<00:01,  9.23it/s][A
-
-WanVAE encoding frames:  52%|█████▏    | 11/21 [00:01<00:01,  8.48it/s][A
-
-WanVAE encoding frames:  57%|█████▋    | 12/21 [00:01<00:01,  8.18it/s][A
-
-WanVAE encoding frames:  62%|██████▏   | 13/21 [00:01<00:01,  7.92it/s][A
-
-WanVAE encoding frames:  67%|██████▋   | 14/21 [00:01<00:00,  7.74it/s][A
-
-WanVAE encoding frames:  71%|███████▏  | 15/21 [00:01<00:00,  7.55it/s][A
-
-WanVAE encoding frames:  76%|███████▌  | 16/21 [00:01<00:00,  7.43it/s][A
+▌  | 16/21 [00:01<00:00,  7.43it/s][A
 
 WanVAE encoding frames:  81%|████████  | 17/21 [00:01<00:00,  7.34it/s][A
 
@@ -165,3 +147,27 @@ Sampling audio indices 72-153:   0%|          | 0/4 [00:00<?, ?it/s]
 Sampling audio indices 72-153:  25%|██▌       | 1/4 [01:33<04:40, 93.59s/it]
 Sampling audio indices 72-153:  50%|█████     | 2/4 [03:05<03:04, 92.49s/it]
 Sampling audio indices 72-153:  75%|███████▌  | 3/4 [04:38<01:32, 92.60s/it]
+Sampling audio indices 72-153: 100%|██████████| 4/4 [06:10<00:00, 92.40s/it]
+
+VAE decoding:   0%|          | 0/8 [00:00<?, ?it/s][A
+
+
+WanVAE decoding frames:   0%|          | 0/21 [00:00<?, ?it/s][A[A
+
+
+WanVAE decoding frames:  14%|█▍        | 3/21 [00:00<00:00, 26.57it/s][A[A
+
+
+WanVAE decoding frames:  29%|██▊       | 6/21 [00:01<00:02,  5.26it/s][A[A
+
+
+WanVAE decoding frames:  38%|███▊      | 8/21 [00:01<00:02,  4.41it/s][A[A
+
+
+WanVAE decoding frames:  43%|████▎     | 9/21 [00:01<00:02,  4.15it/s][A[A
+
+
+WanVAE decoding frames:  48%|████▊     | 10/21 [00:02<00:02,  3.97it/s][A[A
+
+
+WanVAE decoding frames:  52%|█████▏    | 11/21 [00:02<00:02,  3.80it/s][A[A
