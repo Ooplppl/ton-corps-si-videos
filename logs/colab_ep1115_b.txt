@@ -21,9 +21,7 @@ TG6_kylian_1_p3 voix 2.11 s -> fenêtre 57
 ok TG6_kylian_1_p3 350 s
 TG6_coach_1 voix 4.6 s -> fenêtre 81
 ===== comfy.txt
-g:  67%|██████▋   | 6/9 [00:17<00:08,  3.00s/it]
-
-WanVAE encoding frames:   0%|          | 0/21 [00:00<?, ?it/s][A
+0%|          | 0/21 [00:00<?, ?it/s][A
 
 WanVAE encoding frames:  19%|█▉        | 4/21 [00:00<00:00, 21.44it/s][A
 
@@ -177,3 +175,4 @@ Sampling audio indices 0-81:   0%|          | 0/4 [00:00<?, ?it/s]
 Sampling audio indices 0-81:   0%|          | 0/4 [00:00<?, ?it/s]
 Sampling audio indices 0-81:  25%|██▌       | 1/4 [01:43<05:10, 103.57s/it]
 Sampling audio indices 0-81:  50%|█████     | 2/4 [03:24<03:24, 102.05s/it]
+Sampling audio indices 0-81:  75%|███████▌  | 3/4 [05:04<01:41, 101.25s/it]
