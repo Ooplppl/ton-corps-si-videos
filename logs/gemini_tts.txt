@@ -1,14 +1,8 @@
-modèles TTS : ['models/gemini-2.5-flash-preview-tts', 'models/gemini-2.5-pro-preview-tts', 'models/gemini-3.1-flash-tts-preview', 'models/gemini-3.8-flash-tts', 'models/gemini-3.8-flash-lite-tts']
-ok voices/gus6nA/gemini_full.wav models/gemini-2.5-flash-preview-tts
-err Alnilam models/gemini-2.5-flash-preview-tts 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do'
-err Alnilam models/gemini-2.5-flash-preview-tts 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do'
-ok voices/gus6nB/gemini_full.wav models/gemini-2.5-flash-preview-tts
-err Iapetus models/gemini-2.5-flash-preview-tts 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do'
-err Iapetus models/gemini-2.5-flash-preview-tts 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do'
-err Iapetus models/gemini-2.5-flash-preview-tts 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do'
--> modèle models/gemini-3.8-flash-tts
-err Iapetus models/gemini-3.8-flash-tts 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do'
--> modèle models/gemini-3.8-flash-lite-tts
-ok voices/gus6nC/gemini_full.wav models/gemini-3.8-flash-lite-tts
-err Sadaltager models/gemini-2.5-flash-preview-tts 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do'
-ok voices/gus6nD/gemini_full.wav models/gemini-2.5-flash-preview-tts
+$ pip install -q edge-tts
+$ edge-tts --voice fr-FR-HenriNeural --rate=-4% --text "Et si tu mettais tes écouteurs à fond ? Au fond de ton oreille, il y a un escargot. Enfin, un truc en forme d'escargot." --write-media voices/audition/henri.mp3
+$ edge-tts --voice fr-FR-RemyMultilingualNeural --rate=-2% --text "Et si tu mettais tes écouteurs à fond ? Au fond de ton oreille, il y a un escargot. Enfin, un truc en forme d'escargot." --write-media voices/audition/remy.mp3
+$ edge-tts --voice en-US-BrianMultilingualNeural --rate=+0% --text "Et si tu mettais tes écouteurs à fond ? Au fond de ton oreille, il y a un escargot. Enfin, un truc en forme d'escargot." --write-media voices/audition/brian.mp3
+$ edge-tts --voice en-US-AndrewMultilingualNeural --rate=+0% --text "Et si tu mettais tes écouteurs à fond ? Au fond de ton oreille, il y a un escargot. Enfin, un truc en forme d'escargot." --write-media voices/audition/andrew.mp3
+$ edge-tts --voice de-DE-FlorianMultilingualNeural --rate=+0% --text "Et si tu mettais tes écouteurs à fond ? Au fond de ton oreille, il y a un escargot. Enfin, un truc en forme d'escargot." --write-media voices/audition/florian.mp3
+$ edge-tts --voice fr-CH-FabriceNeural --rate=+0% --text "Et si tu mettais tes écouteurs à fond ? Au fond de ton oreille, il y a un escargot. Enfin, un truc en forme d'escargot." --write-media voices/audition/fabrice.mp3
+$ git add voices/audition && git -c user.email=a@b -c user.name=voice-bot commit -qm "auditions edge" && git pull -q --rebase --autostash && git push -q
