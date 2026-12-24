@@ -15,9 +15,7 @@ TG2_toni_1_p1 voix 5.84 s -> fenêtre 81
 ok TG2_toni_1_p1 961 s
 TG2_toni_1_p2 voix 3.96 s -> fenêtre 81
 ===== comfy.txt
-:  67%|██████▋   | 6/9 [00:17<00:08,  2.87s/it]
-
-WanVAE encoding frames:   0%|          | 0/21 [00:00<?, ?it/s][A
+|          | 0/21 [00:00<?, ?it/s][A
 
 WanVAE encoding frames:  19%|█▉        | 4/21 [00:00<00:00, 23.21it/s][A
 
@@ -168,3 +166,4 @@ VAE encoding: 100%|██████████| 9/9 [00:02<00:00,  3.01it/s]
 Sampling audio indices 72-153:   0%|          | 0/4 [00:00<?, ?it/s]
 Sampling audio indices 72-153:  25%|██▌       | 1/4 [01:31<04:34, 91.42s/it]
 Sampling audio indices 72-153:  50%|█████     | 2/4 [03:00<03:00, 90.06s/it]
+Sampling audio indices 72-153:  75%|███████▌  | 3/4 [04:30<01:29, 89.86s/it]
