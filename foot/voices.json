@@ -1811,6 +1811,24 @@
    "lignes": [
     "Dos-d'âne du Lidl. Encore trois minutes."
    ]
+  },
+  {
+   "name": "s11r2_nassim_1",
+   "voice": "Algieba",
+   "style": "Say it calmly and confidently, a little arrogant, with a light Algerian Arabic accent, clear and easy to understand. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Au bled.",
+   "lignes": [
+    "Au bled."
+   ]
+  },
+  {
+   "name": "s11r2_yemma_1",
+   "voice": "Gacrux",
+   "style": "Say it loud, fast and bossy but warm, like a 50-year-old Algerian mother with a strong North African Arabic accent. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
+   "text": "Ilyes ! Ton argent. Et ton bonnet.",
+   "lignes": [
+    "Ilyes ! Ton argent. Et ton bonnet."
+   ]
   }
  ],
  "regle": "Pas de wallah ni de jurons à répétition dans les dialogues."
