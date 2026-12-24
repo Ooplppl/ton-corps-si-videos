@@ -1,25 +1,33 @@
-$ pip install -q edge-tts
-$ edge-tts --voice fr-FR-HenriNeural --rate=-4% --text "Et si tu mettais tes écouteurs à fond ? Au fond de ton oreille, il y a un escargot. Enfin, un truc en forme d'escargot." --write-media voices/audition/henri.mp3
-$ edge-tts --voice fr-FR-RemyMultilingualNeural --rate=-2% --text "Et si tu mettais tes écouteurs à fond ? Au fond de ton oreille, il y a un escargot. Enfin, un truc en forme d'escargot." --write-media voices/audition/remy.mp3
-$ edge-tts --voice en-US-BrianMultilingualNeural --rate=+0% --text "Et si tu mettais tes écouteurs à fond ? Au fond de ton oreille, il y a un escargot. Enfin, un truc en forme d'escargot." --write-media voices/audition/brian.mp3
-$ edge-tts --voice en-US-AndrewMultilingualNeural --rate=+0% --text "Et si tu mettais tes écouteurs à fond ? Au fond de ton oreille, il y a un escargot. Enfin, un truc en forme d'escargot." --write-media voices/audition/andrew.mp3
-$ edge-tts --voice de-DE-FlorianMultilingualNeural --rate=+0% --text "Et si tu mettais tes écouteurs à fond ? Au fond de ton oreille, il y a un escargot. Enfin, un truc en forme d'escargot." --write-media voices/audition/florian.mp3
-$ edge-tts --voice fr-CH-FabriceNeural --rate=+0% --text "Et si tu mettais tes écouteurs à fond ? Au fond de ton oreille, il y a un escargot. Enfin, un truc en forme d'escargot." --write-media voices/audition/fabrice.mp3
-$ git add voices/audition && git -c user.email=a@b -c user.name=voice-bot commit -qm "auditions edge" && git pull -q --rebase --autostash && git push -q
 $ pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
 $ pip install -q qwen-tts soundfile
   DEPRECATION: Building 'sox' using the legacy setup.py bdist_wheel mechanism, which will be removed in a future version. pip 25.3 will enforce this behaviour change. A possible replacement is to use the standardized build interface by setting the `--use-pep517` option, (possibly combined with `--no-build-isolation`), or adding a `pyproject.toml` file to the source tree of 'sox'. Discussion can be found at https://github.com/pypa/pip/issues/6334
-Traceback (most recent call last):
-  File "scripts/audition.py", line 13, in <module>
-    import torch, soundfile as sf
-ModuleNotFoundError: No module named 'torch'
-$ git add voices/audition && git -c user.email=a@b -c user.name=voice-bot commit -qm "auditions qwen" && git pull -q --rebase --autostash && git push -q
-On branch gus-voix
-Your branch is up to date with 'origin/gus-voix'.
+$ sudo apt-get install -y -q sox >/dev/null
 
-Changes not staged for commit:
-  (use "git add <file>..." to update what will be committed)
-  (use "git restore <file>..." to discard changes in working directory)
-	modified:   logs/gemini_tts.txt
+Running kernel seems to be up-to-date.
 
-no changes added to commit (use "git add" and/or "git commit -a")
+Restarting services...
+
+Service restarts being deferred:
+ systemctl restart hosted-compute-agent.service
+
+No containers need to be restarted.
+
+No user sessions are running outdated binaries.
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
+$ python3 scripts/audition_qwen.py
+[0;93m2026-12-24 05:23:53.967536207 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files: 100%|██████████| 4/4 [00:04<00:00,  1.25s/it]Fetching 4 files: 100%|██████████| 4/4 [00:04<00:00,  1.25s/it]
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ok q1 7.9 s en 66
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ok q2 7.6 s en 64
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ok q3 9.8 s en 80
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ok q4 9.0 s en 74
