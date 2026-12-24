@@ -17,9 +17,7 @@ TG5_ibou_1_p2 voix 4.32 s -> fenêtre 81
 ok TG5_ibou_1_p2 821 s
 TG5_coach_1_p1 voix 3.96 s -> fenêtre 81
 ===== comfy.txt
-:  67%|██████▋   | 6/9 [00:16<00:08,  2.76s/it]
-
-WanVAE encoding frames:   0%|          | 0/21 [00:00<?, ?it/s][A
+|          | 0/21 [00:00<?, ?it/s][A
 
 WanVAE encoding frames:  19%|█▉        | 4/21 [00:00<00:00, 23.90it/s][A
 
@@ -170,3 +168,4 @@ VAE encoding: 100%|██████████| 9/9 [00:02<00:00,  3.13it/s]
 Sampling audio indices 72-153:   0%|          | 0/4 [00:00<?, ?it/s]
 Sampling audio indices 72-153:  25%|██▌       | 1/4 [01:15<03:47, 75.77s/it]
 Sampling audio indices 72-153:  50%|█████     | 2/4 [02:31<02:31, 75.69s/it]
+Sampling audio indices 72-153:  75%|███████▌  | 3/4 [03:47<01:15, 75.79s/it]
