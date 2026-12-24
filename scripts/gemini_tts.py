@@ -3,6 +3,8 @@ usage : python3 scripts/gemini_tts.py test   -> voices/gem_<voix>.mp3 (3 phrases
         python3 scripts/gemini_tts.py make     -> pour chaque voice_jobs/*.json avec "engine": "gemini" : tout le texte en 1 requête
                                                   (intonation continue), puis découpe en voices/<vid>/NN.mp3 (une par phrase, comme gen7 l'attend).
 Voix de la chaîne (choix de l'utilisateur, 9/12) : Puck, modèle gemini-3.8-flash-tts, SANS consigne de style (ce modèle lit la consigne à voix haute)."""
+import sys as _s, runpy as _r
+if len(_s.argv) > 1 and _s.argv[1] == 'audition': _r.run_path('scripts/audition.py', run_name='__main__'); _s.exit()
 import os, sys, json, base64, wave, urllib.request
 KEYS = [os.environ[k] for k in ['GEMINI_API_KEY'] + [f'GEMINI_API_KEY_{i}' for i in range(2, 9)] if os.environ.get(k)]   # 22/12 : plusieurs clés gratuites = plusieurs quotas
 K = KEYS[0]; B = 'https://generativelanguage.googleapis.com/v1beta'
