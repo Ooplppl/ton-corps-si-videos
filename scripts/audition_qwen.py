@@ -3,6 +3,7 @@ import subprocess, os, sys, traceback, time, glob
 O = 'voices/audition2'; os.makedirs(O, exist_ok=True); mode = sys.argv[1]
 T = "Et si tu mettais tes écouteurs à fond ? Au fond de ton oreille, il y a un escargot. Enfin, un truc en forme d'escargot. Et tes cellules ? Elles ne repoussent jamais. Les poules, elles, savent les refaire. Pas toi."
 def pousse(n):
+    subprocess.run('git config user.email a@b; git config user.name voice-bot', shell=True)
     for _ in range(6):
         if subprocess.run(f'git add {O}/{mode}*; git -c user.email=a@b -c user.name=voice-bot commit -qm "ton {n}"; git pull -q --rebase --autostash && git push -q', shell=True).returncode == 0: return
         time.sleep(4)
