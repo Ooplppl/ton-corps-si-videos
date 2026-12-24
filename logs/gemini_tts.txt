@@ -1,2 +1,2 @@
 modèles TTS : ['models/gemini-2.5-flash-preview-tts', 'models/gemini-2.5-pro-preview-tts', 'models/gemini-3.1-flash-tts-preview', 'models/gemini-3.8-flash-tts', 'models/gemini-3.8-flash-lite-tts']
-ok voices/foot/s11t_1_kylian_1.wav models/gemini-2.5-flash-preview-tts
+ok voices/foot/s11t_6_coach_2.wav models/gemini-2.5-flash-preview-tts
