@@ -1,0 +1,44 @@
+{
+ "videos": {
+  "TG6_coach_9": {
+   "image": "images/mois/p_coach_terrain.jpg",
+   "prompt": "foot/groupes/TG6_coach_9.wav",
+   "steps": 4,
+   "also": [
+    "ep1115_a",
+    "ep1115_b"
+   ],
+   "desc": "A stone-faced football coach with a grey moustache talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "G15_vieux_1": {
+   "image": "images/ep1115/e15_vieux.jpg",
+   "prompt": "foot/groupes/G15_vieux_1.wav",
+   "steps": 4,
+   "also": [
+    "ep1115_a",
+    "ep1115_b"
+   ],
+   "desc": "A grumpy very old man with thick glasses talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "G14_nassim_2": {
+   "image": "images/ep1115/e14_nassim.jpg",
+   "prompt": "foot/groupes/G14_nassim_2.wav",
+   "steps": 4,
+   "also": [
+    "ep1115_a",
+    "ep1115_b"
+   ],
+   "desc": "A slick young man with black hair and a moustache talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "G13_coach_4": {
+   "image": "images/ep1115/e13_coach.jpg",
+   "prompt": "foot/groupes/G13_coach_4.wav",
+   "steps": 4,
+   "also": [
+    "ep1115_a",
+    "ep1115_b"
+   ],
+   "desc": "A stone-faced football coach with a grey moustache talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  }
+ }
+}

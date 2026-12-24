@@ -1,0 +1,64 @@
+{
+ "videos": {
+  "G14_rayan_1": {
+   "image": "images/ep1115/e14_rayan.jpg",
+   "prompt": "foot/groupes/G14_rayan_1.wav",
+   "steps": 4,
+   "also": [
+    "ep1115_a",
+    "ep1115_b"
+   ],
+   "desc": "A cocky teenage boy talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "G14_yemma_2": {
+   "image": "images/ep1115/e14_yemma.jpg",
+   "prompt": "foot/groupes/G14_yemma_2.wav",
+   "steps": 4,
+   "also": [
+    "ep1115_a",
+    "ep1115_b"
+   ],
+   "desc": "An Algerian mother with a green headscarf and glasses talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "G15_rayan_4": {
+   "image": "images/ep1115/e15_rayan.jpg",
+   "prompt": "foot/groupes/G15_rayan_4.wav",
+   "steps": 4,
+   "also": [
+    "ep1115_a",
+    "ep1115_b"
+   ],
+   "desc": "A cocky teenage boy talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "G14_coach_4": {
+   "image": "images/ep1115/e14_coach.jpg",
+   "prompt": "foot/groupes/G14_coach_4.wav",
+   "steps": 4,
+   "also": [
+    "ep1115_a",
+    "ep1115_b"
+   ],
+   "desc": "A stone-faced football coach with a grey moustache talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "G14_ilyes_2": {
+   "image": "images/ep1115/e14_ilyes.jpg",
+   "prompt": "foot/groupes/G14_ilyes_2.wav",
+   "steps": 4,
+   "also": [
+    "ep1115_a",
+    "ep1115_b"
+   ],
+   "desc": "A cocky young football player with spiky ice-blue hair talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "G15_ilyes_2": {
+   "image": "images/ep1115/e15_ilyes.jpg",
+   "prompt": "foot/groupes/G15_ilyes_2.wav",
+   "steps": 4,
+   "also": [
+    "ep1115_a",
+    "ep1115_b"
+   ],
+   "desc": "A cocky young football player with spiky ice-blue hair talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  }
+ }
+}
