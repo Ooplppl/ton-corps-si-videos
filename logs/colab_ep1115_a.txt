@@ -15,9 +15,7 @@ TG3_ilyes_1_p2 voix 3.62 s -> fenêtre 81
 ok TG3_ilyes_1_p2 1011 s
 TG3_ilyes_1_p3 voix 4.26 s -> fenêtre 81
 ===== comfy.txt
-encoding frames:  95%|█████████▌| 20/21 [00:02<00:00,  7.10it/s][A
-
-WanVAE encoding frames: 100%|██████████| 21/21 [00:02<00:00,  7.06it/s][A
+ encoding frames: 100%|██████████| 21/21 [00:02<00:00,  7.06it/s][A
 WanVAE encoding frames: 100%|██████████| 21/21 [00:02<00:00,  8.02it/s]
 
 VAE encoding:  67%|██████▋   | 6/9 [00:17<00:08,  2.90s/it]
@@ -170,3 +168,4 @@ Sampling audio indices 0-81:   0%|          | 0/4 [00:00<?, ?it/s]
 Sampling audio indices 0-81:   0%|          | 0/4 [00:00<?, ?it/s]
 Sampling audio indices 0-81:  25%|██▌       | 1/4 [01:40<05:01, 100.40s/it]
 Sampling audio indices 0-81:  50%|█████     | 2/4 [03:17<03:17, 98.74s/it] 
+Sampling audio indices 0-81:  75%|███████▌  | 3/4 [04:55<01:38, 98.36s/it]
