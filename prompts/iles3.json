@@ -1,0 +1,23 @@
+{
+ "size": [
+  1344,
+  768
+ ],
+ "style": "highly detailed stylized 3D game concept art for an open world monster catching game, Roblox style, smooth rounded shapes, vivid colors, aerial three-quarter view showing the whole place, paths and hidden corners to explore, no people, no text, no logo",
+ "images": {
+  "01_tortue": "an island that is a gigantic living sea turtle swimming, a whole forest, a pond and a small village on its shell",
+  "02_ciel": "a chain of floating sky islands linked by rope bridges and rainbows, waterfalls falling into the clouds, no sea",
+  "03_lune": "a crescent moon shaped sandy island around a calm bay with a huge pirate shipwreck, palm jungle and cliffs",
+  "04_arbre": "one colossal tree growing from the ocean, spiral stairs around the trunk, wooden platforms, nests and ponds on its branches",
+  "05_dinosaure": "a red desert canyon island with a gigantic dinosaur skeleton forming arches and bridges, cactus, oasis",
+  "06_bonbon": "a candy island, chocolate river, giant lollipops, cotton candy trees, cookie cliffs, whipped cream mountain",
+  "07_spirale": "a tall narrow spiral mountain island, one road climbing around it through five different biomes from beach to snowy top",
+  "08_marais": "a foggy mangrove swamp island made of many tiny islets, stilt houses, glowing lanterns, giant lily pads, big roots",
+  "09_cristal": "an island split in two halves by a deep canyon, the inside full of giant glowing blue and purple crystals, bridges across",
+  "10_robots": "an overgrown ancient island with a giant sleeping stone robot half buried, moss, gears, glowing runes, ruins",
+  "11_sousmarin": "an underwater kingdom inside big air bubbles on the sea floor, coral forests, giant seaweed, a whale passing",
+  "12_miel": "an autumn island with golden and orange trees, giant beehives, honey waterfalls, sunflower fields, a windmill",
+  "13_dragon": "a snowy glacier island shaped like a sleeping dragon, ice spikes on its back, a cave in its open mouth, northern lights",
+  "14_parc": "an abandoned amusement park island taken over by plants, ferris wheel, rollercoaster in the trees, colorful tents, foggy sunset"
+ }
+}
