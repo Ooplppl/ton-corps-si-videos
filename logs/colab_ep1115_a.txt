@@ -12,90 +12,10 @@ server up 370
 textes encodés 525
 server up 570
 TG1_ilyes_1 voix 10.24 s -> fenêtre 81
+ok TG1_ilyes_1 1602 s
+TG2_ilyes_1 voix 10.98 s -> fenêtre 81
 ===== comfy.txt
-nVAE decoding frames:  43%|████▎     | 9/21 [00:01<00:02,  4.40it/s][A[A
-
-
-WanVAE decoding frames:  48%|████▊     | 10/21 [00:01<00:02,  4.17it/s][A[A
-
-
-WanVAE decoding frames:  52%|█████▏    | 11/21 [00:02<00:02,  4.00it/s][A[A
-
-
-WanVAE decoding frames:  57%|█████▋    | 12/21 [00:02<00:02,  3.89it/s][A[A
-
-
-WanVAE decoding frames:  62%|██████▏   | 13/21 [00:02<00:02,  3.82it/s][A[A
-
-
-WanVAE decoding frames:  67%|██████▋   | 14/21 [00:03<00:01,  3.77it/s][A[A
-
-
-WanVAE decoding frames:  71%|███████▏  | 15/21 [00:03<00:01,  3.73it/s][A[A
-
-
-WanVAE decoding frames:  76%|███████▌  | 16/21 [00:03<00:01,  3.70it/s][A[A
-
-
-WanVAE decoding frames:  81%|████████  | 17/21 [00:03<00:01,  3.68it/s][A[A
-
-
-WanVAE decoding frames:  86%|████████▌ | 18/21 [00:04<00:00,  3.66it/s][A[A
-
-
-WanVAE decoding frames:  90%|█████████ | 19/21 [00:04<00:00,  3.65it/s][A[A
-
-
-WanVAE decoding frames:  95%|█████████▌| 20/21 [00:04<00:00,  3.64it/s][A[A
-
-
-WanVAE decoding frames: 100%|██████████| 21/21 [00:05<00:00,  3.64it/s][A[A
-WanVAE decoding frames: 100%|██████████| 21/21 [00:05<00:00,  4.19it/s]
-
-
-VAE decoding:  62%|██████▎   | 5/8 [00:27<00:16,  5.50s/it][A
-
-
-WanVAE decoding frames:   0%|          | 0/21 [00:00<?, ?it/s][A[A
-
-
-WanVAE decoding frames:  19%|█▉        | 4/21 [00:00<00:01, 12.33it/s][A[A
-
-
-WanVAE decoding frames:  29%|██▊       | 6/21 [00:00<00:02,  6.48it/s][A[A
-
-
-WanVAE decoding frames:  33%|███▎      | 7/21 [00:01<00:02,  5.61it/s][A[A
-
-
-WanVAE decoding frames:  38%|███▊      | 8/21 [00:01<00:02,  5.05it/s][A[A
-
-
-WanVAE decoding frames:  43%|████▎     | 9/21 [00:01<00:02,  4.69it/s][A[A
-
-
-WanVAE decoding frames:  48%|████▊     | 10/21 [00:01<00:02,  4.42it/s][A[A
-
-
-WanVAE decoding frames:  52%|█████▏    | 11/21 [00:02<00:02,  4.27it/s][A[A
-
-
-WanVAE decoding frames:  57%|█████▋    | 12/21 [00:02<00:02,  4.14it/s][A[A
-
-
-WanVAE decoding frames:  62%|██████▏   | 13/21 [00:02<00:01,  4.05it/s][A[A
-
-
-WanVAE decoding frames:  67%|██████▋   | 14/21 [00:02<00:01,  4.01it/s][A[A
-
-
-WanVAE decoding frames:  71%|███████▏  | 15/21 [00:03<00:01,  3.97it/s][A[A
-
-
-WanVAE decoding frames:  76%|███████▌  | 16/21 [00:03<00:01,  3.94it/s][A[A
-
-
-WanVAE decoding frames:  81%|████████  | 17/21 [00:03<00:01,  3.92it/s][A[A
+1%|████████  | 17/21 [00:03<00:01,  3.92it/s][A[A
 
 
 WanVAE decoding frames:  86%|████████▌ | 18/21 [00:03<00:00,  3.91it/s][A[A
@@ -231,3 +151,27 @@ VAE decoding: 100%|██████████| 8/8 [00:42<00:00,  5.07s/it]
 VAE decoding: 100%|██████████| 8/8 [00:42<00:00,  5.29s/it]
 
 Sampling audio indices 216-297: 100%|██████████| 4/4 [05:54<00:00, 88.58s/it]
+[32m[INFO][0m [Sampling] Max allocated memory: max_memory=9.971 GB
+[32m[INFO][0m [Sampling] Max reserved memory: max_reserved=11.719 GB
+[32m[INFO][0m [32mPrompt executed in 00:26:37[0m
+[32m[INFO][0m ComfyUI is developed by Comfy Org. We also offer commercial products to deploy ComfyUI as scalable cloud endpoints. Visit platform.comfy.org/ascii-job for more information.
+[32m[INFO][0m got prompt
+[32m[INFO][0m [MultiTalk] --- Raw speaker lengths (samples) ---
+[32m[INFO][0m   speaker 1: 175680 samples (shape: torch.Size([1, 1, 175680]))
+[32m[INFO][0m [MultiTalk] Audio duration (274 frames) is shorter than requested (400 frames). Using 274 frames.
+[32m[INFO][0m [MultiTalk] total raw duration = 10.980s
+[32m[INFO][0m [MultiTalk] multi_audio_type=para | final waveform shape=torch.Size([1, 1, 175680]) | length=175680 samples | seconds=10.980s (expected max of raw)
+[32m[INFO][0m Loading prompt embeds from cache: /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper/text_embed_cache/2d8059b3894e7f7e94fb6a0011b80aaa020bd25676274eff7caf313c37e9fbf3.pt
+[32m[INFO][0m Loading prompt embeds from cache: /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper/text_embed_cache/0d70e39723cbc8b9268dba6a5f3265afe5623a9f7348dc87e93a7c8a4299b29e.pt
+[32m[INFO][0m Model storage policy: fast_disk=False paths=['/content/tmp/hf/split_files/clip_vision/clip_vision_h.safetensors']
+[32m[INFO][0m Requested to load CLIPVisionModelProjection
+[32m[INFO][0m Model CLIPVisionModelProjection prepared for dynamic VRAM loading. 1205MB Staged. 0 patches attached. Force pre-loaded 132 weights: 330 KB.
+[32m[INFO][0m Clip embeds shape: torch.Size([1, 257, 1280]), dtype: torch.float32
+[32m[INFO][0m Combined clip embeds shape: torch.Size([1, 257, 1280])
+[32m[INFO][0m CUDA Compute Capability: 7.5
+[32m[INFO][0m Detected model in_channels: 36
+[32m[INFO][0m Model cross attention type: i2v, num_heads: 40, num_layers: 40
+[32m[INFO][0m Model variant detected: i2v_480
+[32m[INFO][0m InfiniteTalk detected, patching model...
+[32m[INFO][0m Loading LoRA: lightx2v_I2V_14B_480p_cfg_step_distill_rank64_bf16 with strength: 1.0
+[32m[INFO][0m Using GGUF to load and assign model weights to device...
