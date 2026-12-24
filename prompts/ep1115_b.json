@@ -20,9 +20,9 @@
    ],
    "desc": "A ginger-haired football player with black sports glasses talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
   },
-  "TG5_ibou_1": {
+  "TG5_ibou_1_p1": {
    "image": "images/mois/p_ibou_terrain.jpg",
-   "prompt": "foot/groupes/TG5_ibou_1.wav",
+   "prompt": "foot/groupes/TG5_ibou_1_p1.wav",
    "steps": 4,
    "also": [
     "ep1115_a",
@@ -30,9 +30,29 @@
    ],
    "desc": "A young football player with a bleached yellow mohawk talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
   },
-  "TG5_coach_1": {
+  "TG5_ibou_1_p2": {
+   "image": "images/mois/p_ibou_terrain.jpg",
+   "prompt": "foot/groupes/TG5_ibou_1_p2.wav",
+   "steps": 4,
+   "also": [
+    "ep1115_a",
+    "ep1115_b"
+   ],
+   "desc": "A young football player with a bleached yellow mohawk talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "TG5_coach_1_p1": {
    "image": "images/mois/p_coach_terrain.jpg",
-   "prompt": "foot/groupes/TG5_coach_1.wav",
+   "prompt": "foot/groupes/TG5_coach_1_p1.wav",
+   "steps": 4,
+   "also": [
+    "ep1115_a",
+    "ep1115_b"
+   ],
+   "desc": "A stone-faced football coach with a grey moustache talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "TG5_coach_1_p2": {
+   "image": "images/mois/p_coach_terrain.jpg",
+   "prompt": "foot/groupes/TG5_coach_1_p2.wav",
    "steps": 4,
    "also": [
     "ep1115_a",
@@ -50,9 +70,29 @@
    ],
    "desc": "A cocky young football player with spiky ice-blue hair talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
   },
-  "TG6_kylian_1": {
+  "TG6_kylian_1_p1": {
    "image": "images/mois/p_kylian_terrain.jpg",
-   "prompt": "foot/groupes/TG6_kylian_1.wav",
+   "prompt": "foot/groupes/TG6_kylian_1_p1.wav",
+   "steps": 4,
+   "also": [
+    "ep1115_a",
+    "ep1115_b"
+   ],
+   "desc": "A ginger-haired football player with black sports glasses talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "TG6_kylian_1_p2": {
+   "image": "images/mois/p_kylian_terrain.jpg",
+   "prompt": "foot/groupes/TG6_kylian_1_p2.wav",
+   "steps": 4,
+   "also": [
+    "ep1115_a",
+    "ep1115_b"
+   ],
+   "desc": "A ginger-haired football player with black sports glasses talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "TG6_kylian_1_p3": {
+   "image": "images/mois/p_kylian_terrain.jpg",
+   "prompt": "foot/groupes/TG6_kylian_1_p3.wav",
    "steps": 4,
    "also": [
     "ep1115_a",
@@ -70,9 +110,9 @@
    ],
    "desc": "A stone-faced football coach with a grey moustache talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
   },
-  "G13_coach_1": {
+  "G13_coach_1_p1": {
    "image": "images/ep1115/e13_coach.jpg",
-   "prompt": "foot/groupes/G13_coach_1.wav",
+   "prompt": "foot/groupes/G13_coach_1_p1.wav",
    "steps": 4,
    "also": [
     "ep1115_a",
@@ -80,9 +120,29 @@
    ],
    "desc": "A stone-faced football coach with a grey moustache talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
   },
-  "G12_toni_1": {
+  "G13_coach_1_p2": {
+   "image": "images/ep1115/e13_coach.jpg",
+   "prompt": "foot/groupes/G13_coach_1_p2.wav",
+   "steps": 4,
+   "also": [
+    "ep1115_a",
+    "ep1115_b"
+   ],
+   "desc": "A stone-faced football coach with a grey moustache talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "G13_coach_1_p3": {
+   "image": "images/ep1115/e13_coach.jpg",
+   "prompt": "foot/groupes/G13_coach_1_p3.wav",
+   "steps": 4,
+   "also": [
+    "ep1115_a",
+    "ep1115_b"
+   ],
+   "desc": "A stone-faced football coach with a grey moustache talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "G12_toni_1_p1": {
    "image": "images/ep1115/e12_toni.jpg",
-   "prompt": "foot/groupes/G12_toni_1.wav",
+   "prompt": "foot/groupes/G12_toni_1_p1.wav",
    "steps": 4,
    "also": [
     "ep1115_a",
@@ -90,9 +150,19 @@
    ],
    "desc": "A big cheerful chubby football player talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
   },
-  "G15_rayan_1": {
+  "G12_toni_1_p2": {
+   "image": "images/ep1115/e12_toni.jpg",
+   "prompt": "foot/groupes/G12_toni_1_p2.wav",
+   "steps": 4,
+   "also": [
+    "ep1115_a",
+    "ep1115_b"
+   ],
+   "desc": "A big cheerful chubby football player talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "G15_rayan_1_p1": {
    "image": "images/ep1115/e15_rayan.jpg",
-   "prompt": "foot/groupes/G15_rayan_1.wav",
+   "prompt": "foot/groupes/G15_rayan_1_p1.wav",
    "steps": 4,
    "also": [
     "ep1115_a",
@@ -100,9 +170,19 @@
    ],
    "desc": "A cocky teenage boy talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
   },
-  "G11_said_2": {
+  "G15_rayan_1_p2": {
+   "image": "images/ep1115/e15_rayan.jpg",
+   "prompt": "foot/groupes/G15_rayan_1_p2.wav",
+   "steps": 4,
+   "also": [
+    "ep1115_a",
+    "ep1115_b"
+   ],
+   "desc": "A cocky teenage boy talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "G11_said_2_p1": {
    "image": "images/ep1115/e11_said.jpg",
-   "prompt": "foot/groupes/G11_said_2.wav",
+   "prompt": "foot/groupes/G11_said_2_p1.wav",
    "steps": 4,
    "also": [
     "ep1115_a",
@@ -110,9 +190,19 @@
    ],
    "desc": "An old Algerian man with a white beard and white cap talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
   },
-  "G11_ilyes_1": {
+  "G11_said_2_p2": {
+   "image": "images/ep1115/e11_said.jpg",
+   "prompt": "foot/groupes/G11_said_2_p2.wav",
+   "steps": 4,
+   "also": [
+    "ep1115_a",
+    "ep1115_b"
+   ],
+   "desc": "An old Algerian man with a white beard and white cap talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "G11_ilyes_1_p1": {
    "image": "images/ep1115/e11_ilyes.jpg",
-   "prompt": "foot/groupes/G11_ilyes_1.wav",
+   "prompt": "foot/groupes/G11_ilyes_1_p1.wav",
    "steps": 4,
    "also": [
     "ep1115_a",
@@ -120,9 +210,19 @@
    ],
    "desc": "A cocky young football player with spiky ice-blue hair talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
   },
-  "G12_yemma_2": {
+  "G11_ilyes_1_p2": {
+   "image": "images/ep1115/e11_ilyes.jpg",
+   "prompt": "foot/groupes/G11_ilyes_1_p2.wav",
+   "steps": 4,
+   "also": [
+    "ep1115_a",
+    "ep1115_b"
+   ],
+   "desc": "A cocky young football player with spiky ice-blue hair talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "G12_yemma_2_p1": {
    "image": "images/ep1115/e12_yemma.jpg",
-   "prompt": "foot/groupes/G12_yemma_2.wav",
+   "prompt": "foot/groupes/G12_yemma_2_p1.wav",
    "steps": 4,
    "also": [
     "ep1115_a",
@@ -130,9 +230,19 @@
    ],
    "desc": "An Algerian mother with a green headscarf and glasses talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
   },
-  "G11_coach_1": {
+  "G12_yemma_2_p2": {
+   "image": "images/ep1115/e12_yemma.jpg",
+   "prompt": "foot/groupes/G12_yemma_2_p2.wav",
+   "steps": 4,
+   "also": [
+    "ep1115_a",
+    "ep1115_b"
+   ],
+   "desc": "An Algerian mother with a green headscarf and glasses talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "G11_coach_1_p1": {
    "image": "images/ep1115/e11_coach.jpg",
-   "prompt": "foot/groupes/G11_coach_1.wav",
+   "prompt": "foot/groupes/G11_coach_1_p1.wav",
    "steps": 4,
    "also": [
     "ep1115_a",
@@ -140,9 +250,19 @@
    ],
    "desc": "A stone-faced football coach with a grey moustache talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
   },
-  "G15_coach_1": {
+  "G11_coach_1_p2": {
+   "image": "images/ep1115/e11_coach.jpg",
+   "prompt": "foot/groupes/G11_coach_1_p2.wav",
+   "steps": 4,
+   "also": [
+    "ep1115_a",
+    "ep1115_b"
+   ],
+   "desc": "A stone-faced football coach with a grey moustache talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "G15_coach_1_p1": {
    "image": "images/ep1115/e15_coach.jpg",
-   "prompt": "foot/groupes/G15_coach_1.wav",
+   "prompt": "foot/groupes/G15_coach_1_p1.wav",
    "steps": 4,
    "also": [
     "ep1115_a",
@@ -150,9 +270,29 @@
    ],
    "desc": "A stone-faced football coach with a grey moustache talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
   },
-  "G11_kylian_1": {
+  "G15_coach_1_p2": {
+   "image": "images/ep1115/e15_coach.jpg",
+   "prompt": "foot/groupes/G15_coach_1_p2.wav",
+   "steps": 4,
+   "also": [
+    "ep1115_a",
+    "ep1115_b"
+   ],
+   "desc": "A stone-faced football coach with a grey moustache talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "G11_kylian_1_p1": {
    "image": "images/ep1115/e11_kylian.jpg",
-   "prompt": "foot/groupes/G11_kylian_1.wav",
+   "prompt": "foot/groupes/G11_kylian_1_p1.wav",
+   "steps": 4,
+   "also": [
+    "ep1115_a",
+    "ep1115_b"
+   ],
+   "desc": "A ginger-haired football player with black sports glasses talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "G11_kylian_1_p2": {
+   "image": "images/ep1115/e11_kylian.jpg",
+   "prompt": "foot/groupes/G11_kylian_1_p2.wav",
    "steps": 4,
    "also": [
     "ep1115_a",
