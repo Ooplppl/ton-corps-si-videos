@@ -1,0 +1,10 @@
+{
+ "videos": {
+  "TG1_kylian_1": {
+   "image": "images/mois/t1a.jpg",
+   "prompt": "foot/groupes/TG1_kylian_1.wav",
+   "steps": 4,
+   "desc": "A ginger-haired young man with black glasses lies in his bed under the blanket, head on the pillow, holding a phone to his ear and talking sleepily; he stays lying in bed the whole time; the camera stays still, fixed framing."
+  }
+ }
+}
