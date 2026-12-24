@@ -1,2 +1,29 @@
 modèles TTS : ['models/gemini-2.5-flash-preview-tts', 'models/gemini-2.5-pro-preview-tts', 'models/gemini-3.1-flash-tts-preview', 'models/gemini-3.8-flash-tts', 'models/gemini-3.8-flash-lite-tts']
-ok voices/gus6grave/gemini_full.wav models/gemini-3.8-flash-tts
+ok voices/docAlgieba/gemini_full.wav models/gemini-2.5-flash-preview-tts
+ok voices/docAlnilam/gemini_full.wav models/gemini-2.5-flash-preview-tts
+ok voices/docCharon/gemini_full.wav models/gemini-2.5-flash-preview-tts
+ok voices/docEnceladus/gemini_full.wav models/gemini-2.5-flash-preview-tts
+err Fenrir models/gemini-2.5-flash-preview-tts 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do'
+err Fenrir models/gemini-2.5-flash-preview-tts 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do'
+ok voices/docFenrir/gemini_full.wav models/gemini-2.5-flash-preview-tts
+err Iapetus models/gemini-2.5-flash-preview-tts 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do'
+ok voices/docIapetus/gemini_full.wav models/gemini-2.5-flash-preview-tts
+ok voices/docRasalgethi/gemini_full.wav models/gemini-2.5-flash-preview-tts
+err Sadaltager models/gemini-2.5-flash-preview-tts 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do'
+err Sadaltager models/gemini-2.5-flash-preview-tts 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do'
+err Sadaltager models/gemini-2.5-flash-preview-tts 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do'
+-> modèle models/gemini-3.8-flash-tts
+err Sadaltager models/gemini-3.8-flash-tts 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do'
+-> modèle models/gemini-3.8-flash-lite-tts
+ok voices/docSadaltager/gemini_full.wav models/gemini-3.8-flash-lite-tts
+err Schedar models/gemini-2.5-flash-preview-tts 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do'
+err Schedar models/gemini-2.5-flash-preview-tts 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do'
+err Schedar models/gemini-2.5-flash-preview-tts 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do'
+-> modèle models/gemini-3.8-flash-lite-tts
+ok voices/docSchedar/gemini_full.wav models/gemini-3.8-flash-lite-tts
+err Umbriel models/gemini-2.5-flash-preview-tts 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do'
+err Umbriel models/gemini-2.5-flash-preview-tts 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do'
+err Umbriel models/gemini-2.5-flash-preview-tts 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do'
+-> modèle models/gemini-3.8-flash-lite-tts
+err Umbriel models/gemini-3.8-flash-lite-tts 503 b'{\n  "error": {\n    "code": 503,\n    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",\n    "status": "UNAVAILABLE"\n  }\n}\n'
+pas de voix (quota ?) pour docUmbriel
