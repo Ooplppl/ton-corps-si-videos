@@ -13,9 +13,7 @@ textes encodés 482
 server up 523
 TG5_ibou_1 voix 10.32 s -> fenêtre 81
 ===== comfy.txt
-ding frames: 100%|██████████| 21/21 [00:02<00:00,  7.81it/s]
-
-VAE encoding:  67%|██████▋   | 6/9 [00:18<00:09,  3.01s/it]
+%|██████▋   | 6/9 [00:18<00:09,  3.01s/it]
 
 WanVAE encoding frames:   0%|          | 0/21 [00:00<?, ?it/s][A
 
@@ -167,3 +165,4 @@ VAE encoding: 100%|██████████| 9/9 [00:03<00:00,  2.81it/s]
 
 Sampling audio indices 144-225:   0%|          | 0/4 [00:00<?, ?it/s]
 Sampling audio indices 144-225:  25%|██▌       | 1/4 [01:42<05:07, 102.53s/it]
+Sampling audio indices 144-225:  50%|█████     | 2/4 [03:25<03:25, 102.72s/it]
