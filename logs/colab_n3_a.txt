@@ -69,32 +69,7 @@ NG1_ilyes_1 voix 4.72 s -> fenêtre 81
 ok NG1_ilyes_1 852 s
 NG1_yemma_2 voix 3.6 s -> fenêtre 81
 ===== comfy.txt
- 9.30it/s][A
-
-WanVAE encoding frames:  52%|█████▏    | 11/21 [00:01<00:01,  8.55it/s][A
-
-WanVAE encoding frames:  57%|█████▋    | 12/21 [00:01<00:01,  8.29it/s][A
-
-WanVAE encoding frames:  62%|██████▏   | 13/21 [00:01<00:00,  8.04it/s][A
-
-WanVAE encoding frames:  67%|██████▋   | 14/21 [00:01<00:00,  7.85it/s][A
-
-WanVAE encoding frames:  71%|███████▏  | 15/21 [00:01<00:00,  7.72it/s][A
-
-WanVAE encoding frames:  76%|███████▌  | 16/21 [00:01<00:00,  7.60it/s][A
-
-WanVAE encoding frames:  81%|████████  | 17/21 [00:01<00:00,  7.52it/s][A
-
-WanVAE encoding frames:  86%|████████▌ | 18/21 [00:02<00:00,  7.44it/s][A
-
-WanVAE encoding frames:  90%|█████████ | 19/21 [00:02<00:00,  7.39it/s][A
-
-WanVAE encoding frames:  95%|█████████▌| 20/21 [00:02<00:00,  7.36it/s][A
-
-WanVAE encoding frames: 100%|██████████| 21/21 [00:02<00:00,  7.36it/s][A
-WanVAE encoding frames: 100%|██████████| 21/21 [00:02<00:00,  8.37it/s]
-
-VAE encoding:  67%|██████▋   | 6/9 [00:16<00:08,  2.81s/it]
+coding:  67%|██████▋   | 6/9 [00:16<00:08,  2.81s/it]
 
 WanVAE encoding frames:   0%|          | 0/21 [00:00<?, ?it/s][A
 
@@ -225,3 +200,27 @@ VAE encoding:  56%|█████▌    | 5/9 [00:01<00:01,  3.08it/s]
 
 WanVAE encoding frames:   0%|          | 0/3 [00:00<?, ?it/s][A
 WanVAE encoding frames: 100%|██████████| 3/3 [00:00<00:00, 60.19it/s]
+
+VAE encoding:  67%|██████▋   | 6/9 [00:01<00:00,  3.09it/s]
+
+WanVAE encoding frames:   0%|          | 0/3 [00:00<?, ?it/s][A
+
+WanVAE encoding frames:  67%|██████▋   | 2/3 [00:00<00:00, 17.73it/s][A
+WanVAE encoding frames: 100%|██████████| 3/3 [00:00<00:00, 20.19it/s]
+
+VAE encoding:  78%|███████▊  | 7/9 [00:02<00:00,  3.05it/s]
+
+WanVAE encoding frames:   0%|          | 0/3 [00:00<?, ?it/s][A
+WanVAE encoding frames: 100%|██████████| 3/3 [00:00<00:00, 48.13it/s]
+
+VAE encoding:  89%|████████▉ | 8/9 [00:02<00:00,  3.05it/s]
+
+WanVAE encoding frames:   0%|          | 0/3 [00:00<?, ?it/s][A
+
+WanVAE encoding frames: 100%|██████████| 3/3 [00:00<00:00, 21.03it/s][A
+WanVAE encoding frames: 100%|██████████| 3/3 [00:00<00:00, 20.97it/s]
+
+VAE encoding: 100%|██████████| 9/9 [00:02<00:00,  3.06it/s]
+VAE encoding: 100%|██████████| 9/9 [00:02<00:00,  3.07it/s]
+
+Sampling audio indices 72-153:   0%|          | 0/4 [00:00<?, ?it/s]
