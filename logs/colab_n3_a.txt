@@ -67,8 +67,7 @@ redémarrage de ComfyUI puis 2e essai NG1_ilyes_1
 server up 1445
 NG1_ilyes_1 voix 4.72 s -> fenêtre 81
 ===== comfy.txt
- encoding frames: 100%|██████████| 21/21 [00:02<00:00,  7.30it/s][A
-WanVAE encoding frames: 100%|██████████| 21/21 [00:02<00:00,  8.38it/s]
+ncoding frames: 100%|██████████| 21/21 [00:02<00:00,  8.38it/s]
 
 VAE encoding:  67%|██████▋   | 6/9 [00:16<00:08,  2.80s/it]
 
@@ -221,3 +220,4 @@ VAE encoding: 100%|██████████| 9/9 [00:02<00:00,  3.09it/s]
 VAE encoding: 100%|██████████| 9/9 [00:02<00:00,  3.09it/s]
 
 Sampling audio indices 72-153:   0%|          | 0/4 [00:00<?, ?it/s]
+Sampling audio indices 72-153:  25%|██▌       | 1/4 [01:20<04:01, 80.57s/it]
