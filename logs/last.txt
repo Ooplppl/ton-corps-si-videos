@@ -1,3 +1,0 @@
-ok agnes-ref images/n3/n1a.jpg 1 3394443
-ok agnes-ref images/n3/n2a.jpg 1 3051363
-ok agnes-ref images/n3/n3a.jpg 1 3825039
