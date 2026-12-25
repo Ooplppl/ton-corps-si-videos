@@ -27,8 +27,7 @@ NG2_said_5 voix 2.6 s -> fenêtre 69
 ok NG2_said_5 391 s
 NG3_yemma_1 voix 4.64 s -> fenêtre 81
 ===== comfy.txt
- encoding frames: 100%|██████████| 21/21 [00:02<00:00,  7.12it/s][A
-WanVAE encoding frames: 100%|██████████| 21/21 [00:02<00:00,  8.11it/s]
+ncoding frames: 100%|██████████| 21/21 [00:02<00:00,  8.11it/s]
 
 VAE encoding:  67%|██████▋   | 6/9 [00:17<00:08,  2.89s/it]
 
@@ -181,3 +180,4 @@ VAE encoding: 100%|██████████| 9/9 [00:02<00:00,  3.01it/s]
 VAE encoding: 100%|██████████| 9/9 [00:02<00:00,  3.01it/s]
 
 Sampling audio indices 72-153:   0%|          | 0/4 [00:00<?, ?it/s]
+Sampling audio indices 72-153:  25%|██▌       | 1/4 [01:22<04:08, 82.93s/it]
