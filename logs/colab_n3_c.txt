@@ -15,9 +15,7 @@ NG2_kylian_1 voix 5.1 s -> fenêtre 81
 ok NG2_kylian_1 810 s
 NG3_coach_1 voix 5.76 s -> fenêtre 81
 ===== comfy.txt
-E encoding frames:  95%|█████████▌| 20/21 [00:02<00:00,  7.49it/s][A
-
-WanVAE encoding frames: 100%|██████████| 21/21 [00:02<00:00,  7.42it/s][A
+AE encoding frames: 100%|██████████| 21/21 [00:02<00:00,  7.42it/s][A
 WanVAE encoding frames: 100%|██████████| 21/21 [00:02<00:00,  8.52it/s]
 
 VAE encoding:  67%|██████▋   | 6/9 [00:16<00:08,  2.73s/it]
@@ -170,3 +168,4 @@ Sampling audio indices 0-81:   0%|          | 0/4 [00:00<?, ?it/s]
 Sampling audio indices 0-81:   0%|          | 0/4 [00:00<?, ?it/s]
 Sampling audio indices 0-81:  25%|██▌       | 1/4 [01:14<03:44, 74.75s/it]
 Sampling audio indices 0-81:  50%|█████     | 2/4 [02:29<02:28, 74.46s/it]
+Sampling audio indices 0-81:  75%|███████▌  | 3/4 [03:43<01:14, 74.32s/it]
