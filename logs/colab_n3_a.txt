@@ -1,57 +1,5 @@
 ===== log.txt
-$ git clone -q --depth 1 https://github.com/comfyanonymous/ComfyUI /content/tmp/ComfyUI
-$ git clone -q --depth 1 https://github.com/kijai/ComfyUI-WanVideoWrapper /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper
-$ git clone -q --depth 1 https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite /content/tmp/ComfyUI/custom_nodes/ComfyUI-VideoHelperSuite
-$ /usr/bin/python3 -m pip install -q -r /tmp/req.txt
-$ /usr/bin/python3 -m pip install -q torchsde "transformers>=4.49,<5" "diffusers>=0.33,<0.36" "huggingface_hub>=0.34,<1"
-$ /usr/bin/python3 -c "import transformers,diffusers,huggingface_hub as h;print(transformers.__version__,diffusers.__version__,h.__version__);from diffusers import AutoencoderKL"
-deps ok 101
-models ok 323
-$ df -h /content/tmp | tail -1
-server up 361
-textes encodés 486
-server up 527
-echec NG1_coach_1 Traceback (most recent call last):
-  File "/content/kernel.py", line 81, in run_job
-    urllib.request.urlretrieve(j['url'], '/tmp/in.jpg')
-    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/usr/lib/python3.13/urllib/request.py", line 214, in urlretrieve
-    with contextlib.closing(urlopen(url, data)) as fp:
-                            ~~~~~~~^^^^^^^^^^^
-  File "/usr/lib/python3.13/urllib/request.py", line 189, in urlopen
-    return opener.open(url, data, timeout)
-           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
-  File "/usr/lib/python3.13/urllib/request.py", line 495, in open
-    response = meth(req, response)
-  File "/usr/lib/python3.13/urllib/request.py", line 604, in http_response
-    response = self.parent.error(
-        'http', request, response, code, msg, hdrs)
-  File "/usr/lib/python3.13/urllib/request.py", line 533, in error
-    return self._call_chain(*args)
-           ~~~~~~~~~~~~~~~~^^^^^^^
-  File "/usr/lib/python3.13/urllib/request.py", line 466, in _call_chain
-    result = func(*args)
-  File "/usr/lib/python3.13/urllib/request.py", line 613, in http_error_default
-    raise HTTPError(req.full_url, code, msg, hdrs, fp)
-urllib.error.HTTPError: HTTP Error 503: Backend.max_conn reached
-
-redémarrage de ComfyUI puis 2e essai NG1_coach_1
-server up 556
-NG1_coach_1 voix 4.76 s -> fenêtre 81
-ok NG1_coach_1 861 s
-echec NG1_ilyes_1 Traceback (most recent call last):
-  File "/content/kernel.py", line 81, in run_job
-    urllib.request.urlretrieve(j['url'], '/tmp/in.jpg')
-    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/usr/lib/python3.13/urllib/request.py", line 214, in urlretrieve
-    with contextlib.closing(urlopen(url, data)) as fp:
-                            ~~~~~~~^^^^^^^^^^^
-  File "/usr/lib/python3.13/urllib/request.py", line 189, in urlopen
-    return opener.open(url, data, timeout)
-           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
-  File "/usr/lib/python3.13/urllib/request.py", line 495, in open
-    response = meth(req, response)
-  File "/usr/lib/python3.13/urllib/request.py", line 604, in http_response
+le "/usr/lib/python3.13/urllib/request.py", line 604, in http_response
     response = self.parent.error(
         'http', request, response, code, msg, hdrs)
   File "/usr/lib/python3.13/urllib/request.py", line 533, in error
@@ -96,225 +44,128 @@ urllib.error.HTTPError: HTTP Error 503: Backend.max_conn reached
 redémarrage de ComfyUI puis 2e essai NG1_kylian_1
 server up 3180
 NG1_kylian_1 voix 2.74 s -> fenêtre 73
+ok NG1_kylian_1 411 s
+echec NG2_kylian_1 Traceback (most recent call last):
+  File "/content/kernel.py", line 81, in run_job
+    urllib.request.urlretrieve(j['url'], '/tmp/in.jpg')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/urllib/request.py", line 214, in urlretrieve
+    with contextlib.closing(urlopen(url, data)) as fp:
+                            ~~~~~~~^^^^^^^^^^^
+  File "/usr/lib/python3.13/urllib/request.py", line 189, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/urllib/request.py", line 495, in open
+    response = meth(req, response)
+  File "/usr/lib/python3.13/urllib/request.py", line 604, in http_response
+    response = self.parent.error(
+        'http', request, response, code, msg, hdrs)
+  File "/usr/lib/python3.13/urllib/request.py", line 533, in error
+    return self._call_chain(*args)
+           ~~~~~~~~~~~~~~~~^^^^^^^
+  File "/usr/lib/python3.13/urllib/request.py", line 466, in _call_chain
+    result = func(*args)
+  File "/usr/lib/python3.13/urllib/request.py", line 613, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 503: Backend.max_conn reached
+
+redémarrage de ComfyUI puis 2e essai NG2_kylian_1
+server up 3618
+echec NG2_kylian_1 Traceback (most recent call last):
+  File "/content/kernel.py", line 81, in run_job
+    urllib.request.urlretrieve(j['url'], '/tmp/in.jpg')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/urllib/request.py", line 214, in urlretrieve
+    with contextlib.closing(urlopen(url, data)) as fp:
+                            ~~~~~~~^^^^^^^^^^^
+  File "/usr/lib/python3.13/urllib/request.py", line 189, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/urllib/request.py", line 495, in open
+    response = meth(req, response)
+  File "/usr/lib/python3.13/urllib/request.py", line 604, in http_response
+    response = self.parent.error(
+        'http', request, response, code, msg, hdrs)
+  File "/usr/lib/python3.13/urllib/request.py", line 533, in error
+    return self._call_chain(*args)
+           ~~~~~~~~~~~~~~~~^^^^^^^
+  File "/usr/lib/python3.13/urllib/request.py", line 466, in _call_chain
+    result = func(*args)
+  File "/usr/lib/python3.13/urllib/request.py", line 613, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 503: Backend.max_conn reached
+
+echec NG2_ilyes_1 Traceback (most recent call last):
+  File "/content/kernel.py", line 81, in run_job
+    urllib.request.urlretrieve(j['url'], '/tmp/in.jpg')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/urllib/request.py", line 214, in urlretrieve
+    with contextlib.closing(urlopen(url, data)) as fp:
+                            ~~~~~~~^^^^^^^^^^^
+  File "/usr/lib/python3.13/urllib/request.py", line 189, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/urllib/request.py", line 495, in open
+    response = meth(req, response)
+  File "/usr/lib/python3.13/urllib/request.py", line 604, in http_response
+    response = self.parent.error(
+        'http', request, response, code, msg, hdrs)
+  File "/usr/lib/python3.13/urllib/request.py", line 533, in error
+    return self._call_chain(*args)
+           ~~~~~~~~~~~~~~~~^^^^^^^
+  File "/usr/lib/python3.13/urllib/request.py", line 466, in _call_chain
+    result = func(*args)
+  File "/usr/lib/python3.13/urllib/request.py", line 613, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 503: Backend.max_conn reached
+
+redémarrage de ComfyUI puis 2e essai NG2_ilyes_1
+server up 3643
 ===== comfy.txt
-coding frames:  63%|██████▎   | 12/19 [00:02<00:01,  4.09it/s][A[A
-
-
-WanVAE decoding frames:  68%|██████▊   | 13/19 [00:02<00:01,  4.02it/s][A[A
-
-
-WanVAE decoding frames:  74%|███████▎  | 14/19 [00:02<00:01,  3.96it/s][A[A
-
-
-WanVAE decoding frames:  79%|███████▉  | 15/19 [00:03<00:01,  3.92it/s][A[A
-
-
-WanVAE decoding frames:  84%|████████▍ | 16/19 [00:03<00:00,  3.89it/s][A[A
-
-
-WanVAE decoding frames:  89%|████████▉ | 17/19 [00:03<00:00,  3.86it/s][A[A
-
-
-WanVAE decoding frames:  95%|█████████▍| 18/19 [00:03<00:00,  3.84it/s][A[A
-
-
-WanVAE decoding frames: 100%|██████████| 19/19 [00:04<00:00,  3.84it/s][A[A
-WanVAE decoding frames: 100%|██████████| 19/19 [00:04<00:00,  4.46it/s]
-
-
-VAE decoding:  50%|█████     | 4/8 [00:20<00:19,  4.96s/it][A
-
-
-WanVAE decoding frames:   0%|          | 0/19 [00:00<?, ?it/s][A[A
-
-
-WanVAE decoding frames:  21%|██        | 4/19 [00:00<00:01, 11.42it/s][A[A
-
-
-WanVAE decoding frames:  32%|███▏      | 6/19 [00:00<00:02,  5.96it/s][A[A
-
-
-WanVAE decoding frames:  37%|███▋      | 7/19 [00:01<00:02,  5.18it/s][A[A
-
-
-WanVAE decoding frames:  42%|████▏     | 8/19 [00:01<00:02,  4.68it/s][A[A
-
-
-WanVAE decoding frames:  47%|████▋     | 9/19 [00:01<00:02,  4.33it/s][A[A
-
-
-WanVAE decoding frames:  53%|█████▎    | 10/19 [00:02<00:02,  4.09it/s][A[A
-
-
-WanVAE decoding frames:  58%|█████▊    | 11/19 [00:02<00:02,  3.93it/s][A[A
-
-
-WanVAE decoding frames:  63%|██████▎   | 12/19 [00:02<00:01,  3.82it/s][A[A
-
-
-WanVAE decoding frames:  68%|██████▊   | 13/19 [00:02<00:01,  3.74it/s][A[A
-
-
-WanVAE decoding frames:  74%|███████▎  | 14/19 [00:03<00:01,  3.69it/s][A[A
-
-
-WanVAE decoding frames:  79%|███████▉  | 15/19 [00:03<00:01,  3.66it/s][A[A
-
-
-WanVAE decoding frames:  84%|████████▍ | 16/19 [00:03<00:00,  3.63it/s][A[A
-
-
-WanVAE decoding frames:  89%|████████▉ | 17/19 [00:03<00:00,  3.62it/s][A[A
-
-
-WanVAE decoding frames:  95%|█████████▍| 18/19 [00:04<00:00,  3.60it/s][A[A
-
-
-WanVAE decoding frames: 100%|██████████| 19/19 [00:04<00:00,  3.60it/s][A[A
-WanVAE decoding frames: 100%|██████████| 19/19 [00:04<00:00,  4.18it/s]
-
-
-VAE decoding:  62%|██████▎   | 5/8 [00:25<00:15,  5.02s/it][A
-
-
-WanVAE decoding frames:   0%|          | 0/19 [00:00<?, ?it/s][A[A
-
-
-WanVAE decoding frames:  21%|██        | 4/19 [00:00<00:01, 12.25it/s][A[A
-
-
-WanVAE decoding frames:  32%|███▏      | 6/19 [00:00<00:02,  6.38it/s][A[A
-
-
-WanVAE decoding frames:  37%|███▋      | 7/19 [00:01<00:02,  5.53it/s][A[A
-
-
-WanVAE decoding frames:  42%|████▏     | 8/19 [00:01<00:02,  4.97it/s][A[A
-
-
-WanVAE decoding frames:  47%|████▋     | 9/19 [00:01<00:02,  4.61it/s][A[A
-
-
-WanVAE decoding frames:  53%|█████▎    | 10/19 [00:01<00:02,  4.37it/s][A[A
-
-
-WanVAE decoding frames:  58%|█████▊    | 11/19 [00:02<00:01,  4.20it/s][A[A
-
-
-WanVAE decoding frames:  63%|██████▎   | 12/19 [00:02<00:01,  4.08it/s][A[A
-
-
-WanVAE decoding frames:  68%|██████▊   | 13/19 [00:02<00:01,  4.01it/s][A[A
-
-
-WanVAE decoding frames:  74%|███████▎  | 14/19 [00:02<00:01,  3.95it/s][A[A
-
-
-WanVAE decoding frames:  79%|███████▉  | 15/19 [00:03<00:01,  3.91it/s][A[A
-
-
-WanVAE decoding frames:  84%|████████▍ | 16/19 [00:03<00:00,  3.89it/s][A[A
-
-
-WanVAE decoding frames:  89%|████████▉ | 17/19 [00:03<00:00,  3.87it/s][A[A
-
-
-WanVAE decoding frames:  95%|█████████▍| 18/19 [00:03<00:00,  3.85it/s][A[A
-
-
-WanVAE decoding frames: 100%|██████████| 19/19 [00:04<00:00,  3.84it/s][A[A
-WanVAE decoding frames: 100%|██████████| 19/19 [00:04<00:00,  4.47it/s]
-
-
-VAE decoding:  75%|███████▌  | 6/8 [00:29<00:09,  4.94s/it][A
-
-
-WanVAE decoding frames:   0%|          | 0/19 [00:00<?, ?it/s][A[A
-
-
-WanVAE decoding frames:  21%|██        | 4/19 [00:00<00:01, 12.84it/s][A[A
-
-
-WanVAE decoding frames:  32%|███▏      | 6/19 [00:00<00:01,  6.77it/s][A[A
-
-
-WanVAE decoding frames:  37%|███▋      | 7/19 [00:01<00:02,  5.86it/s][A[A
-
-
-WanVAE decoding frames:  42%|████▏     | 8/19 [00:01<00:02,  5.28it/s][A[A
-
-
-WanVAE decoding frames:  47%|████▋     | 9/19 [00:01<00:02,  4.90it/s][A[A
-
-
-WanVAE decoding frames:  53%|█████▎    | 10/19 [00:01<00:01,  4.65it/s][A[A
-
-
-WanVAE decoding frames:  58%|█████▊    | 11/19 [00:02<00:01,  4.46it/s][A[A
-
-
-WanVAE decoding frames:  63%|██████▎   | 12/19 [00:02<00:01,  4.33it/s][A[A
-
-
-WanVAE decoding frames:  68%|██████▊   | 13/19 [00:02<00:01,  4.25it/s][A[A
-
-
-WanVAE decoding frames:  74%|███████▎  | 14/19 [00:02<00:01,  4.19it/s][A[A
-
-
-WanVAE decoding frames:  79%|███████▉  | 15/19 [00:03<00:00,  4.16it/s][A[A
-
-
-WanVAE decoding frames:  84%|████████▍ | 16/19 [00:03<00:00,  4.15it/s][A[A
-
-
-WanVAE decoding frames:  89%|████████▉ | 17/19 [00:03<00:00,  4.11it/s][A[A
-
-
-WanVAE decoding frames:  95%|█████████▍| 18/19 [00:03<00:00,  4.09it/s][A[A
-
-
-WanVAE decoding frames: 100%|██████████| 19/19 [00:04<00:00,  4.07it/s][A[A
-WanVAE decoding frames: 100%|██████████| 19/19 [00:04<00:00,  4.74it/s]
-
-
-VAE decoding:  88%|████████▊ | 7/8 [00:34<00:04,  4.81s/it][A
-
-
-WanVAE decoding frames:   0%|          | 0/19 [00:00<?, ?it/s][A[A
-
-
-WanVAE decoding frames:  21%|██        | 4/19 [00:00<00:01, 13.65it/s][A[A
-
-
-WanVAE decoding frames:  32%|███▏      | 6/19 [00:00<00:01,  7.15it/s][A[A
-
-
-WanVAE decoding frames:  37%|███▋      | 7/19 [00:00<00:01,  6.20it/s][A[A
-
-
-WanVAE decoding frames:  42%|████▏     | 8/19 [00:01<00:01,  5.62it/s][A[A
-
-
-WanVAE decoding frames:  47%|████▋     | 9/19 [00:01<00:01,  5.22it/s][A[A
-
-
-WanVAE decoding frames:  53%|█████▎    | 10/19 [00:01<00:01,  4.93it/s][A[A
-
-
-WanVAE decoding frames:  58%|█████▊    | 11/19 [00:01<00:01,  4.75it/s][A[A
-
-
-WanVAE decoding frames:  63%|██████▎   | 12/19 [00:02<00:01,  4.64it/s][A[A
-
-
-WanVAE decoding frames:  68%|██████▊   | 13/19 [00:02<00:01,  4.54it/s][A[A
-
-
-WanVAE decoding frames:  74%|███████▎  | 14/19 [00:02<00:01,  4.48it/s][A[A
-
-
-WanVAE decoding frames:  79%|███████▉  | 15/19 [00:02<00:00,  4.42it/s][A[A
-
-
-WanVAE decoding frames:  84%|████████▍ | 16/19 [00:03<00:00,  4.40it/s][A[A
+ackend hip: {'available': False, 'disabled': False, 'unavailable_reason': 'PyTorch ROCm/HIP runtime not available', 'capabilities': []}
+[32m[INFO][0m Found comfy_kitchen backend cuda: {'available': True, 'disabled': False, 'unavailable_reason': None, 'capabilities': ['adaln', 'apply_rope', 'apply_rope1', 'apply_rope1_', 'apply_rope_', 'apply_rope_split_half', 'apply_rope_split_half1', 'apply_rope_split_half1_', 'apply_rope_split_half_', 'closest_hit_on_mesh', 'closest_point_on_mesh', 'connected_components', 'convrot_w4a4_linear', 'delaunay3d', 'dequantize_convrot_w4a4_weight', 'dequantize_int8_convrot_weight', 'dequantize_int8_convrot_weight_dtype', 'dequantize_int8_simple', 'dequantize_int8_simple_dtype', 'dequantize_nvfp4', 'dequantize_per_tensor_fp8', 'dequantize_w4a8_int8_weight', 'edge_collapse_checks', 'fp16_conv3d', 'fp16_conv3d_out', 'fp16_linear', 'gemv_awq_w4a16', 'group_norm_silu_pad3d', 'group_norm_silu_pad3d_out', 'group_norm_stats3d', 'int8_linear', 'mesh_bvh', 'min_cut', 'na3d', 'prepare_int4_weight_for_int8_linear', 'quantize_and_rotate_rowwise', 'quantize_convrot_w4a4_weight', 'quantize_int8_convrot_weight', 'quantize_int8_rowwise', 'quantize_int8_tensorwise', 'quantize_mxfp8', 'quantize_nvfp4', 'quantize_per_tensor_fp8', 'quantize_svdquant_w4a4', 'quantize_w4a8_int8_weight', 'rms_adaln', 'rms_rope', 'rms_rope1', 'rms_rope1_', 'rms_rope_', 'rms_rope_split_half', 'rms_rope_split_half1', 'rms_rope_split_half1_', 'rms_rope_split_half_', 'rotate_int8_convrot_weight', 'scaled_mm_nvfp4', 'scaled_mm_svdquant_w4a4', 'sol_attn', 'stochastic_rounding_fp8', 'vsa2_attn', 'w4a8_int8_linear', 'w4a8_packed_linear', 'window_attention']}
+[32m[INFO][0m Found comfy_kitchen backend triton: {'available': True, 'disabled': True, 'unavailable_reason': None, 'capabilities': ['adaln', 'apply_rope', 'apply_rope1', 'apply_rope1_', 'apply_rope_', 'apply_rope_split_half', 'apply_rope_split_half1', 'apply_rope_split_half1_', 'apply_rope_split_half_', 'channel_scale', 'channel_scale_backward', 'dequantize_nvfp4', 'dequantize_per_tensor_fp8', 'int8_linear', 'loha_bypass', 'loha_bypass_backward', 'loha_merge', 'loha_merge_backward', 'lokr_bypass', 'lokr_bypass_backward', 'lokr_merge', 'lokr_merge_backward', 'lora_bypass', 'lora_bypass_backward', 'lora_merge', 'lora_merge_backward', 'na3d', 'oft_apply', 'oft_apply_backward', 'quantize_and_rotate_rowwise', 'quantize_int8_rowwise', 'quantize_mxfp8', 'quantize_nvfp4', 'quantize_per_tensor_fp8', 'rms_adaln', 'rms_rope', 'rms_rope1', 'rms_rope1_', 'rms_rope_', 'rms_rope_split_half', 'rms_rope_split_half1', 'rms_rope_split_half1_', 'rms_rope_split_half_', 'w4a8_int8_linear', 'weight_decompose', 'weight_decompose_backward']}
+[32m[INFO][0m Found comfy_kitchen backend tilelang: {'available': False, 'disabled': False, 'unavailable_reason': 'TileLang is not installed', 'capabilities': []}
+[32m[INFO][0m Found comfy_kitchen backend ascend: {'available': False, 'disabled': False, 'unavailable_reason': "torch-npu is not installed: No module named 'torch_npu'", 'capabilities': []}
+[32m[INFO][0m Checkpoint files will always be loaded safely.
+[32m[INFO][0m Total VRAM 14913 MB, total RAM 12976 MB
+[32m[INFO][0m pytorch version: 2.14.1+cu130
+[32m[INFO][0m Set vram state to: NORMAL_VRAM
+[32m[INFO][0m Disabling smart memory management
+[32m[INFO][0m Device: cuda:0 Tesla T4 : cudaMallocAsync
+[32m[INFO][0m Using async weight offloading with 2 streams
+[32m[INFO][0m Enabled pinned memory 5190.0
+[32m[INFO][0m Using pytorch attention
+[32m[INFO][0m aimdo: /project/src/control.c:283:INFO:comfy-aimdo inited for GPU: Tesla T4 (VRAM: 14912 MB)
+[32m[INFO][0m DynamicVRAM support detected and enabled
+[32m[INFO][0m Python version: 3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]
+[32m[INFO][0m ComfyUI version: 0.50.0
+[32m[INFO][0m comfy-aimdo version: 0.6.2
+[32m[INFO][0m comfy-kitchen version: 0.2.45
+[32m[INFO][0m comfyui-frontend-package version: 1.62.3
+[32m[INFO][0m comfyui-workflow-templates version: 0.11.145
+[32m[INFO][0m comfyui-embedded-docs version: 0.5.21
+[32m[INFO][0m comfy-aimdo version: 0.6.2
+[32m[INFO][0m comfy-kitchen version: 0.2.45
+[32m[INFO][0m [Prompt Server] web root: /usr/local/lib/python3.13/dist-packages/comfyui_frontend_package/static
+[32m[INFO][0m Asset seeder disabled
+[32m[INFO][0m No OpenGL_accelerate module loaded: No module named 'OpenGL_accelerate'
+[1m[33m[WARNING][0m Warning: Could not load sageattention: No module named 'sageattention'
+[1m[33m[WARNING][0m sageattention package is not installed, sageattention will not be available
+[32m[INFO][0m NumExpr defaulting to 2 threads.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1798179211.050929   23874 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+[1m[33m[WARNING][0m WanVideoWrapper WARNING: FantasyPortrait nodes not available: No module named 'onnx'
+[32m[INFO][0m 
+Import times for custom nodes:
+[32m[INFO][0m    0.0 seconds: /content/tmp/ComfyUI/custom_nodes/websocket_image_save.py
+[32m[INFO][0m    0.1 seconds: /content/tmp/ComfyUI/custom_nodes/ComfyUI-VideoHelperSuite
+[32m[INFO][0m   10.7 seconds: /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper
+[32m[INFO][0m 
+[32m[INFO][0m Disabling intermediate node cache.
+[32m[INFO][0m ComfyUI is developed by Comfy Org. We also offer commercial products to deploy ComfyUI as scalable cloud endpoints. Visit platform.comfy.org/ascii for more information.
+[32m[INFO][0m Starting server
+
+[32m[INFO][0m To see the GUI go to: http://127.0.0.1:8188
+[1m[33m[WARNING][0m [DEPRECATION WARNING] GET /system_stats was called without the /api prefix. Unprefixed API routes are deprecated and will be removed; use /api/system_stats instead.
