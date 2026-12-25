@@ -1,0 +1,32 @@
+name: monstres3d
+on:
+  push:
+    paths: ['.github/workflows/monstres3d.yml']
+  workflow_dispatch:
+    inputs:
+      noms: {description: 'numeros separes par des virgules (vide = tous)', default: ''}
+permissions:
+  contents: write
+concurrency: {group: monstres3d, cancel-in-progress: false}
+jobs:
+  m:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: pip install -q -U kaggle six && python3 -u scripts/kaggle_monstres3d.py
+        env:
+          KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+          KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+          KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+          KAGGLE_OWNER: tktpas4
+          NOMS: ${{ inputs.noms }}
+      - if: always()
+        env: {GH_TOKEN: '${{ github.token }}'}
+        run: |
+          ls sortie3d/*.npz >/dev/null 2>&1 || exit 0
+          (cd sortie3d && zip -q0 ../monstres3d.zip *.npz journal.txt)
+          gh release create monstres3d --latest=false -t "Monstres 3D" -n "Modeles bruts du jeu" 2>/dev/null || true
+          gh release upload monstres3d monstres3d.zip --clobber
