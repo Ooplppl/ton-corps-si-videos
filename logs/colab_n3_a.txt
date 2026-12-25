@@ -97,9 +97,7 @@ redémarrage de ComfyUI puis 2e essai NG1_kylian_1
 server up 3180
 NG1_kylian_1 voix 2.74 s -> fenêtre 73
 ===== comfy.txt
-E encoding frames:  74%|███████▎  | 14/19 [00:01<00:00,  7.60it/s][A
-
-WanVAE encoding frames:  79%|███████▉  | 15/19 [00:01<00:00,  7.45it/s][A
+AE encoding frames:  79%|███████▉  | 15/19 [00:01<00:00,  7.45it/s][A
 
 WanVAE encoding frames:  84%|████████▍ | 16/19 [00:01<00:00,  7.33it/s][A
 
@@ -253,3 +251,4 @@ Sampling audio indices 0-73:   0%|          | 0/4 [00:00<?, ?it/s]
 
 Sampling audio indices 0-73:   0%|          | 0/4 [00:00<?, ?it/s]
 Sampling audio indices 0-73:  25%|██▌       | 1/4 [01:09<03:28, 69.66s/it]
+Sampling audio indices 0-73:  50%|█████     | 2/4 [02:19<02:19, 69.92s/it]
