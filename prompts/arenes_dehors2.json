@@ -1,0 +1,33 @@
+{
+ "size": [
+  1024,
+  1024
+ ],
+ "style": "official battle gym building from a japanese monster collecting adventure game, original design, whole isolated building, front three-quarter view from slightly above, centered, welcoming wide entrance, clean architecture with clear simple volumes, bright appealing colors, cheerful anime game look, stylized 3D render, plain light grey background, no people, no creature, no text, no letters, no logo of existing brand",
+ "images": {
+  "01a_plante": "compact friendly town gym with a big curved green leaf shaped roof, cream walls, wooden beams, flower beds, large round golden leaf emblem above glass doors",
+  "01b_plante": "modern round sports stadium, white ring structure with green leaf shaped panels opening like petals, plants growing on the terraces, large leaf emblem over the main entrance",
+  "01c_plante": "elegant victorian glass greenhouse gym with white iron frame, giant tropical plants visible inside, green domes, leaf emblem over the arch",
+  "01d_plante": "japanese style wooden dojo gym with thatched mossy roof, bamboo garden, stone path, green banners with a leaf emblem",
+  "02a_eau": "compact friendly town gym with a big rolling wave shaped blue roof, white walls, round porthole windows, large round water drop emblem above glass doors",
+  "02b_eau": "modern round aquatic stadium, white and blue shell curves, glass ring filled with water around it, large water drop emblem over the main entrance",
+  "02c_eau": "big aquarium gym with a huge curved front window full of water and coral, blue tiles, small fountains on both sides",
+  "02d_eau": "seaside lighthouse gym, white and blue striped tower attached to a round hall, wooden deck, sails as awnings, water drop emblem",
+  "03a_feu": "compact friendly town gym with a big flame shaped red and orange roof, dark brick walls, two braziers, large round flame emblem above the doors",
+  "03b_feu": "modern round racing stadium, black and red panels, orange light strips, tall exhaust towers with flames, large flame emblem over the main entrance",
+  "03c_feu": "traditional japanese hot spring bath house gym with red curved roofs, volcanic stones, steam, lanterns, flame emblem",
+  "03d_feu": "big blacksmith forge gym, stone hall with a glowing giant furnace front, copper roof, tall chimney, flame emblem",
+  "04a_glace": "compact friendly town gym with a big snow covered blue roof with icicles, white walls, warm windows, large round snowflake emblem above glass doors",
+  "04b_glace": "modern round ice skating stadium, white and light blue shell, frosted glass panels, blue light strips, large snowflake emblem over the main entrance",
+  "04c_glace": "cosy alpine ski chalet gym, wood and stone, thick snow on the roof, small ski lift tower, blue banners with snowflake emblem",
+  "04d_glace": "futuristic igloo dome gym made of smooth white blocks and blue glass, polar station details, snowflake emblem",
+  "05a_orage": "compact friendly town gym with a big yellow roof shaped like a lightning bolt, dark walls, neon tubes, large round lightning emblem above glass doors",
+  "05b_orage": "modern round concert stadium, black and yellow panels, giant screens, spotlights, lightning rods, large lightning emblem over the main entrance",
+  "05c_orage": "retro power station gym, brick hall with two copper tesla coils, insulators, cables, yellow doors, lightning emblem",
+  "05d_orage": "music hall gym shaped like a huge amplifier with round speakers and control knobs, neon guitar pick sign, lightning emblem",
+  "06a_ombre": "compact town gym with a big purple witch hat like roof, dark violet walls, glowing round windows, large round crescent moon emblem above the doors",
+  "06b_ombre": "modern round night stadium, black and purple shell, starry glass dome, violet light strips, large crescent moon emblem over the main entrance",
+  "06c_ombre": "gothic observatory gym with a big open telescope dome, dark stone, golden stars, purple stained glass, moon emblem",
+  "06d_ombre": "old grand theater gym with purple curtains at the entrance, columns, golden masks, marquee lights without letters, moon emblem"
+ }
+}

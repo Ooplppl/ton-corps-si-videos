@@ -1,0 +1,27 @@
+{
+ "size": [
+  1024,
+  1024
+ ],
+ "style": "single original character, full body from head to feet, three-quarter front view, centered, monster trainer from a japanese monster collecting anime game, stylized proportions with slightly big head and big expressive eyes, clean stylized 3D render with soft cel shading, smooth volumes, standing relaxed with arms slightly away from the body, legs slightly apart, empty hands, no weapon, no animal, plain light grey background, soft shadow, no text, no logo",
+ "images": {
+  "01a_plante": "cheerful gardener boy with cap, green overalls and rolled sleeves",
+  "01b_plante": "smart botanist girl with round glasses, brown braids, green cardigan and leaf hairpin",
+  "01c_plante": "sturdy bearded lumberjack man, green checked shirt, suspenders",
+  "02a_eau": "young male swimmer with swim cap and goggles, blue zipped sports jacket, long shorts",
+  "02b_eau": "sailor girl with blond pigtails, white and blue uniform, trousers",
+  "02c_eau": "old fisherman with grey moustache, yellow raincoat and hat, rubber boots",
+  "03a_feu": "young street firefighter boy with red helmet and jacket",
+  "03b_feu": "female chef with red bandana, black chef jacket, flame apron",
+  "03c_feu": "muscular blacksmith man with leather apron and red gloves",
+  "04a_glace": "young snowboarder boy with blue beanie, big goggles and puffy jacket",
+  "04b_glace": "girl ice hockey player with white and blue padded jersey and trousers",
+  "04c_glace": "big polar explorer man with thick beard and white parka",
+  "05a_orage": "young electrician boy with yellow helmet, blue work suit, cables on the belt",
+  "05b_orage": "punk girl drummer with short black and yellow hair, yellow jacket, dark trousers",
+  "05c_orage": "tall inventor man with wild white hair, goggles, yellow rubber coat",
+  "06a_ombre": "young magician boy with purple cape and small hat",
+  "06b_ombre": "gothic fortune teller woman with purple shawl and long dark dress, moon earrings",
+  "06c_ombre": "masked theater actor man in dark violet costume"
+ }
+}
