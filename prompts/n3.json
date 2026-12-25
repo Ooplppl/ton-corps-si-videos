@@ -1,0 +1,4 @@
+{"engine":"agnes","try":1,"size":[768,1344],"style":"","images":{
+"n1a":{"refs":["@terrain_vide"],"prompt":"Same neighbourhood football pitch as the reference: close-up of a huge steaming couscous dish with vegetables placed on the wooden team bench at the side of the pitch. Mid-2000s PS2 video game 3D render, low-poly, vertical 9:16. No people. No text."},
+"n2a":{"refs":["@vestiaire_vide"],"prompt":"Same locker room as the reference: close-up of one single old faded football jersey, a bit dirty, hanging alone on a coat hook. Mid-2000s PS2 video game 3D render, low-poly, vertical 9:16. No people. No text. No numbers."},
+"n3a":{"refs":["@salon"],"prompt":"Same family living room as the reference: close-up of one dirty white sock lying on the patterned red rug next to the red velvet sofa. Mid-2000s PS2 video game 3D render, low-poly, vertical 9:16. No people. No text."}}}
