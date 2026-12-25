@@ -1,5 +1,5 @@
 ===== log.txt
-$ git clone -q --depth 1 https://github.com/comfyanonymous/ComfyUI /content/tmp/ComfyUI
+h 1 https://github.com/comfyanonymous/ComfyUI /content/tmp/ComfyUI
 $ git clone -q --depth 1 https://github.com/kijai/ComfyUI-WanVideoWrapper /content/tmp/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper
 $ git clone -q --depth 1 https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite /content/tmp/ComfyUI/custom_nodes/ComfyUI-VideoHelperSuite
 $ /usr/bin/python3 -m pip install -q -r /tmp/req.txt
@@ -16,109 +16,190 @@ ok NG2_kylian_1 810 s
 NG3_coach_1 voix 5.76 s -> fenêtre 81
 ok NG3_coach_1 800 s
 NG3_yemma_3 voix 5.04 s -> fenêtre 81
-===== comfy.txt
-coding frames:  76%|███████▌  | 16/21 [00:03<00:01,  3.75it/s][A[A
+ok NG3_yemma_3 801 s
+--- comfy ---
+ames:   0%|          | 0/21 [00:00<?, ?it/s][A[A
 
 
-WanVAE decoding frames:  81%|████████  | 17/21 [00:03<00:01,  3.73it/s][A[A
+WanVAE decoding frames:  19%|█▉        | 4/21 [00:00<00:01, 12.53it/s][A[A
 
 
-WanVAE decoding frames:  86%|████████▌ | 18/21 [00:04<00:00,  3.72it/s][A[A
-
-
-WanVAE decoding frames:  90%|█████████ | 19/21 [00:04<00:00,  3.70it/s][A[A
-
-
-WanVAE decoding frames:  95%|█████████▌| 20/21 [00:04<00:00,  3.70it/s][A[A
-
-
-WanVAE decoding frames: 100%|██████████| 21/21 [00:04<00:00,  3.69it/s][A[A
-WanVAE decoding frames: 100%|██████████| 21/21 [00:04<00:00,  4.24it/s]
-
-
-VAE decoding:  38%|███▊      | 3/8 [00:16<00:27,  5.45s/it][A
-
-
-WanVAE decoding frames:   0%|          | 0/21 [00:00<?, ?it/s][A[A
-
-
-WanVAE decoding frames:  19%|█▉        | 4/21 [00:00<00:01, 12.43it/s][A[A
-
-
-WanVAE decoding frames:  29%|██▊       | 6/21 [00:00<00:02,  6.54it/s][A[A
+WanVAE decoding frames:  29%|██▊       | 6/21 [00:00<00:02,  6.57it/s][A[A
 
 
 WanVAE decoding frames:  33%|███▎      | 7/21 [00:01<00:02,  5.68it/s][A[A
 
 
-WanVAE decoding frames:  38%|███▊      | 8/21 [00:01<00:02,  5.08it/s][A[A
+WanVAE decoding frames:  38%|███▊      | 8/21 [00:01<00:02,  5.12it/s][A[A
 
 
 WanVAE decoding frames:  43%|████▎     | 9/21 [00:01<00:02,  4.74it/s][A[A
 
 
-WanVAE decoding frames:  48%|████▊     | 10/21 [00:01<00:02,  4.50it/s][A[A
+WanVAE decoding frames:  48%|████▊     | 10/21 [00:01<00:02,  4.49it/s][A[A
 
 
 WanVAE decoding frames:  52%|█████▏    | 11/21 [00:02<00:02,  4.31it/s][A[A
 
 
-WanVAE decoding frames:  57%|█████▋    | 12/21 [00:02<00:02,  4.19it/s][A[A
+WanVAE decoding frames:  57%|█████▋    | 12/21 [00:02<00:02,  4.20it/s][A[A
 
 
 WanVAE decoding frames:  62%|██████▏   | 13/21 [00:02<00:01,  4.11it/s][A[A
 
 
-WanVAE decoding frames:  67%|██████▋   | 14/21 [00:02<00:01,  4.04it/s][A[A
+WanVAE decoding frames:  67%|██████▋   | 14/21 [00:02<00:01,  4.05it/s][A[A
 
 
-WanVAE decoding frames:  71%|███████▏  | 15/21 [00:03<00:01,  4.00it/s][A[A
+WanVAE decoding frames:  71%|███████▏  | 15/21 [00:03<00:01,  4.02it/s][A[A
 
 
-WanVAE decoding frames:  76%|███████▌  | 16/21 [00:03<00:01,  3.99it/s][A[A
+WanVAE decoding frames:  76%|███████▌  | 16/21 [00:03<00:01,  3.98it/s][A[A
 
 
 WanVAE decoding frames:  81%|████████  | 17/21 [00:03<00:01,  3.96it/s][A[A
 
 
-WanVAE decoding frames:  86%|████████▌ | 18/21 [00:03<00:00,  3.95it/s][A[A
+WanVAE decoding frames:  86%|████████▌ | 18/21 [00:03<00:00,  3.97it/s][A[A
 
 
 WanVAE decoding frames:  90%|█████████ | 19/21 [00:04<00:00,  3.95it/s][A[A
 
 
-WanVAE decoding frames:  95%|█████████▌| 20/21 [00:04<00:00,  3.94it/s][A[A
+WanVAE decoding frames:  95%|█████████▌| 20/21 [00:04<00:00,  3.96it/s][A[A
 
 
-WanVAE decoding frames: 100%|██████████| 21/21 [00:04<00:00,  3.93it/s][A[A
-WanVAE decoding frames: 100%|██████████| 21/21 [00:04<00:00,  4.51it/s]
+WanVAE decoding frames: 100%|██████████| 21/21 [00:04<00:00,  3.95it/s][A[A
+WanVAE decoding frames: 100%|██████████| 21/21 [00:04<00:00,  4.52it/s]
 
 
-VAE decoding:  50%|█████     | 4/8 [00:21<00:21,  5.35s/it][A
+VAE decoding:  75%|███████▌  | 6/8 [00:32<00:10,  5.34s/it][A
 
 
 WanVAE decoding frames:   0%|          | 0/21 [00:00<?, ?it/s][A[A
 
 
-WanVAE decoding frames:  19%|█▉        | 4/21 [00:00<00:01, 11.65it/s][A[A
+WanVAE decoding frames:  19%|█▉        | 4/21 [00:00<00:01, 13.32it/s][A[A
 
 
-WanVAE decoding frames:  29%|██▊       | 6/21 [00:00<00:02,  6.16it/s][A[A
+WanVAE decoding frames:  29%|██▊       | 6/21 [00:00<00:02,  6.99it/s][A[A
 
 
-WanVAE decoding frames:  33%|███▎      | 7/21 [00:01<00:02,  5.34it/s][A[A
+WanVAE decoding frames:  33%|███▎      | 7/21 [00:01<00:02,  6.05it/s][A[A
 
 
-WanVAE decoding frames:  38%|███▊      | 8/21 [00:01<00:02,  4.81it/s][A[A
+WanVAE decoding frames:  38%|███▊      | 8/21 [00:01<00:02,  5.44it/s][A[A
 
 
-WanVAE decoding frames:  43%|████▎     | 9/21 [00:01<00:02,  4.45it/s][A[A
+WanVAE decoding frames:  43%|████▎     | 9/21 [00:01<00:02,  5.04it/s][A[A
 
 
-WanVAE decoding frames:  48%|████▊     | 10/21 [00:01<00:02,  4.22it/s][A[A
+WanVAE decoding frames:  48%|████▊     | 10/21 [00:01<00:02,  4.78it/s][A[A
 
 
-WanVAE decoding frames:  52%|█████▏    | 11/21 [00:02<00:02,  4.05it/s][A[A
+WanVAE decoding frames:  52%|█████▏    | 11/21 [00:01<00:02,  4.59it/s][A[A
+
+
+WanVAE decoding frames:  57%|█████▋    | 12/21 [00:02<00:02,  4.48it/s][A[A
+
+
+WanVAE decoding frames:  62%|██████▏   | 13/21 [00:02<00:01,  4.38it/s][A[A
+
+
+WanVAE decoding frames:  67%|██████▋   | 14/21 [00:02<00:01,  4.33it/s][A[A
+
+
+WanVAE decoding frames:  71%|███████▏  | 15/21 [00:02<00:01,  4.29it/s][A[A
+
+
+WanVAE decoding frames:  76%|███████▌  | 16/21 [00:03<00:01,  4.26it/s][A[A
+
+
+WanVAE decoding frames:  81%|████████  | 17/21 [00:03<00:00,  4.23it/s][A[A
+
+
+WanVAE decoding frames:  86%|████████▌ | 18/21 [00:03<00:00,  4.21it/s][A[A
+
+
+WanVAE decoding frames:  90%|█████████ | 19/21 [00:03<00:00,  4.20it/s][A[A
+
+
+WanVAE decoding frames:  95%|█████████▌| 20/21 [00:04<00:00,  4.20it/s][A[A
+
+
+WanVAE decoding frames: 100%|██████████| 21/21 [00:04<00:00,  4.20it/s][A[A
+WanVAE decoding frames: 100%|██████████| 21/21 [00:04<00:00,  4.81it/s]
+
+
+VAE decoding:  88%|████████▊ | 7/8 [00:37<00:05,  5.19s/it][A
+
+
+WanVAE decoding frames:   0%|          | 0/21 [00:00<?, ?it/s][A[A
+
+
+WanVAE decoding frames:  19%|█▉        | 4/21 [00:00<00:01, 14.20it/s][A[A
+
+
+WanVAE decoding frames:  29%|██▊       | 6/21 [00:00<00:02,  7.44it/s][A[A
+
+
+WanVAE decoding frames:  33%|███▎      | 7/21 [00:00<00:02,  6.45it/s][A[A
+
+
+WanVAE decoding frames:  38%|███▊      | 8/21 [00:01<00:02,  5.81it/s][A[A
+
+
+WanVAE decoding frames:  43%|████▎     | 9/21 [00:01<00:02,  5.39it/s][A[A
+
+
+WanVAE decoding frames:  48%|████▊     | 10/21 [00:01<00:02,  5.11it/s][A[A
+
+
+WanVAE decoding frames:  52%|█████▏    | 11/21 [00:01<00:02,  4.91it/s][A[A
+
+
+WanVAE decoding frames:  57%|█████▋    | 12/21 [00:02<00:01,  4.78it/s][A[A
+
+
+WanVAE decoding frames:  62%|██████▏   | 13/21 [00:02<00:01,  4.68it/s][A[A
+
+
+WanVAE decoding frames:  67%|██████▋   | 14/21 [00:02<00:01,  4.61it/s][A[A
+
+
+WanVAE decoding frames:  71%|███████▏  | 15/21 [00:02<00:01,  4.56it/s][A[A
+
+
+WanVAE decoding frames:  76%|███████▌  | 16/21 [00:02<00:01,  4.53it/s][A[A
+
+
+WanVAE decoding frames:  81%|████████  | 17/21 [00:03<00:00,  4.51it/s][A[A
+
+
+WanVAE decoding frames:  86%|████████▌ | 18/21 [00:03<00:00,  4.50it/s][A[A
+
+
+WanVAE decoding frames:  90%|█████████ | 19/21 [00:03<00:00,  4.49it/s][A[A
+
+
+WanVAE decoding frames:  95%|█████████▌| 20/21 [00:03<00:00,  4.48it/s][A[A
+
+
+WanVAE decoding frames: 100%|██████████| 21/21 [00:04<00:00,  4.47it/s][A[A
+WanVAE decoding frames: 100%|██████████| 21/21 [00:04<00:00,  5.13it/s]
+
+
+VAE decoding: 100%|██████████| 8/8 [00:41<00:00,  4.99s/it][A
+VAE decoding: 100%|██████████| 8/8 [00:41<00:00,  5.22s/it]
+
+Sampling audio indices 72-153: 100%|██████████| 4/4 [05:39<00:00, 84.87s/it]
+[32m[INFO][0m [Sampling] Max allocated memory: max_memory=9.969 GB
+[32m[INFO][0m [Sampling] Max reserved memory: max_reserved=11.656 GB
+[32m[INFO][0m [32mPrompt executed in 00:13:17[0m
+
+fini 2842 s
+===== comfy.txt
+    | 11/21 [00:02<00:02,  4.05it/s][A[A
 
 
 WanVAE decoding frames:  57%|█████▋    | 12/21 [00:02<00:02,  3.94it/s][A[A
@@ -238,3 +319,98 @@ WanVAE decoding frames:  52%|█████▏    | 11/21 [00:01<00:02,  4.59it
 
 
 WanVAE decoding frames:  57%|█████▋    | 12/21 [00:02<00:02,  4.48it/s][A[A
+
+
+WanVAE decoding frames:  62%|██████▏   | 13/21 [00:02<00:01,  4.38it/s][A[A
+
+
+WanVAE decoding frames:  67%|██████▋   | 14/21 [00:02<00:01,  4.33it/s][A[A
+
+
+WanVAE decoding frames:  71%|███████▏  | 15/21 [00:02<00:01,  4.29it/s][A[A
+
+
+WanVAE decoding frames:  76%|███████▌  | 16/21 [00:03<00:01,  4.26it/s][A[A
+
+
+WanVAE decoding frames:  81%|████████  | 17/21 [00:03<00:00,  4.23it/s][A[A
+
+
+WanVAE decoding frames:  86%|████████▌ | 18/21 [00:03<00:00,  4.21it/s][A[A
+
+
+WanVAE decoding frames:  90%|█████████ | 19/21 [00:03<00:00,  4.20it/s][A[A
+
+
+WanVAE decoding frames:  95%|█████████▌| 20/21 [00:04<00:00,  4.20it/s][A[A
+
+
+WanVAE decoding frames: 100%|██████████| 21/21 [00:04<00:00,  4.20it/s][A[A
+WanVAE decoding frames: 100%|██████████| 21/21 [00:04<00:00,  4.81it/s]
+
+
+VAE decoding:  88%|████████▊ | 7/8 [00:37<00:05,  5.19s/it][A
+
+
+WanVAE decoding frames:   0%|          | 0/21 [00:00<?, ?it/s][A[A
+
+
+WanVAE decoding frames:  19%|█▉        | 4/21 [00:00<00:01, 14.20it/s][A[A
+
+
+WanVAE decoding frames:  29%|██▊       | 6/21 [00:00<00:02,  7.44it/s][A[A
+
+
+WanVAE decoding frames:  33%|███▎      | 7/21 [00:00<00:02,  6.45it/s][A[A
+
+
+WanVAE decoding frames:  38%|███▊      | 8/21 [00:01<00:02,  5.81it/s][A[A
+
+
+WanVAE decoding frames:  43%|████▎     | 9/21 [00:01<00:02,  5.39it/s][A[A
+
+
+WanVAE decoding frames:  48%|████▊     | 10/21 [00:01<00:02,  5.11it/s][A[A
+
+
+WanVAE decoding frames:  52%|█████▏    | 11/21 [00:01<00:02,  4.91it/s][A[A
+
+
+WanVAE decoding frames:  57%|█████▋    | 12/21 [00:02<00:01,  4.78it/s][A[A
+
+
+WanVAE decoding frames:  62%|██████▏   | 13/21 [00:02<00:01,  4.68it/s][A[A
+
+
+WanVAE decoding frames:  67%|██████▋   | 14/21 [00:02<00:01,  4.61it/s][A[A
+
+
+WanVAE decoding frames:  71%|███████▏  | 15/21 [00:02<00:01,  4.56it/s][A[A
+
+
+WanVAE decoding frames:  76%|███████▌  | 16/21 [00:02<00:01,  4.53it/s][A[A
+
+
+WanVAE decoding frames:  81%|████████  | 17/21 [00:03<00:00,  4.51it/s][A[A
+
+
+WanVAE decoding frames:  86%|████████▌ | 18/21 [00:03<00:00,  4.50it/s][A[A
+
+
+WanVAE decoding frames:  90%|█████████ | 19/21 [00:03<00:00,  4.49it/s][A[A
+
+
+WanVAE decoding frames:  95%|█████████▌| 20/21 [00:03<00:00,  4.48it/s][A[A
+
+
+WanVAE decoding frames: 100%|██████████| 21/21 [00:04<00:00,  4.47it/s][A[A
+WanVAE decoding frames: 100%|██████████| 21/21 [00:04<00:00,  5.13it/s]
+
+
+VAE decoding: 100%|██████████| 8/8 [00:41<00:00,  4.99s/it][A
+VAE decoding: 100%|██████████| 8/8 [00:41<00:00,  5.22s/it]
+
+Sampling audio indices 72-153: 100%|██████████| 4/4 [05:39<00:00, 84.87s/it]
+[32m[INFO][0m [Sampling] Max allocated memory: max_memory=9.969 GB
+[32m[INFO][0m [Sampling] Max reserved memory: max_reserved=11.656 GB
+[32m[INFO][0m [32mPrompt executed in 00:13:17[0m
