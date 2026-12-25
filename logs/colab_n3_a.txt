@@ -124,8 +124,7 @@ NG3_ilyes_1 voix 4.44 s -> fenêtre 81
 ok NG3_ilyes_1 861 s
 NG3_ilyes_2 voix 4.02 s -> fenêtre 81
 ===== comfy.txt
- encoding frames: 100%|██████████| 21/21 [00:02<00:00,  7.37it/s][A
-WanVAE encoding frames: 100%|██████████| 21/21 [00:02<00:00,  8.40it/s]
+ncoding frames: 100%|██████████| 21/21 [00:02<00:00,  8.40it/s]
 
 VAE encoding:  67%|██████▋   | 6/9 [00:16<00:08,  2.80s/it]
 
@@ -278,3 +277,4 @@ VAE encoding: 100%|██████████| 9/9 [00:02<00:00,  3.09it/s]
 VAE encoding: 100%|██████████| 9/9 [00:02<00:00,  3.09it/s]
 
 Sampling audio indices 72-153:   0%|          | 0/4 [00:00<?, ?it/s]
+Sampling audio indices 72-153:  25%|██▌       | 1/4 [01:20<04:02, 80.81s/it]
