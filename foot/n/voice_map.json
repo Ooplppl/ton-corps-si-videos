@@ -1,0 +1,74 @@
+{
+ "n1_coach_1": [
+  "N1_coach1",
+  "N1_coach2",
+  "N1_coach3"
+ ],
+ "n1_coach_2": [
+  "N1_coach4",
+  "N1_coach5",
+  "N1_coach6"
+ ],
+ "n1_yemma_1": [
+  "N1_yemma1",
+  "N1_yemma2",
+  "N1_yemma3"
+ ],
+ "n1_yemma_2": [
+  "N1_yemma4",
+  "N1_yemma5"
+ ],
+ "n1_ilyes_1": [
+  "N1_ilyes1",
+  "N1_ilyes2"
+ ],
+ "n1_kylian_1": [
+  "N1_kylian1"
+ ],
+ "n2_said_1": [
+  "N2_said1",
+  "N2_said2",
+  "N2_said3"
+ ],
+ "n2_said_2": [
+  "N2_said4",
+  "N2_said5",
+  "N2_said6"
+ ],
+ "n2_said_3": [
+  "N2_said7"
+ ],
+ "n2_kylian_1": [
+  "N2_kylian1",
+  "N2_kylian2",
+  "N2_kylian3"
+ ],
+ "n2_ilyes_1": [
+  "N2_ilyes1",
+  "N2_ilyes2",
+  "N2_ilyes3"
+ ],
+ "n3_ilyes_1": [
+  "N3_ilyes1",
+  "N3_ilyes2",
+  "N3_ilyes3"
+ ],
+ "n3_ilyes_2": [
+  "N3_ilyes4",
+  "N3_ilyes5"
+ ],
+ "n3_yemma_1": [
+  "N3_yemma1",
+  "N3_yemma2",
+  "N3_yemma3"
+ ],
+ "n3_yemma_2": [
+  "N3_yemma4",
+  "N3_yemma5",
+  "N3_yemma6"
+ ],
+ "n3_coach_1": [
+  "N3_coach1",
+  "N3_coach2"
+ ]
+}
