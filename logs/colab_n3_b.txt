@@ -15,9 +15,7 @@ NG1_yemma_1 voix 5.93 s -> fenêtre 81
 ok NG1_yemma_1 891 s
 NG1_coach_2 voix 4.72 s -> fenêtre 81
 ===== comfy.txt
- encoding frames:  90%|█████████ | 19/21 [00:02<00:00,  7.15it/s][A
-
-WanVAE encoding frames:  95%|█████████▌| 20/21 [00:02<00:00,  7.13it/s][A
+E encoding frames:  95%|█████████▌| 20/21 [00:02<00:00,  7.13it/s][A
 
 WanVAE encoding frames: 100%|██████████| 21/21 [00:02<00:00,  7.12it/s][A
 WanVAE encoding frames: 100%|██████████| 21/21 [00:02<00:00,  8.09it/s]
@@ -171,3 +169,4 @@ Sampling audio indices 0-81:   0%|          | 0/4 [00:00<?, ?it/s]
 
 Sampling audio indices 0-81:   0%|          | 0/4 [00:00<?, ?it/s]
 Sampling audio indices 0-81:  25%|██▌       | 1/4 [01:24<04:14, 84.98s/it]
+Sampling audio indices 0-81:  50%|█████     | 2/4 [02:49<02:49, 84.63s/it]
