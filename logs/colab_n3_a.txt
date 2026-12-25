@@ -39,13 +39,7 @@ redémarrage de ComfyUI puis 2e essai NG1_coach_1
 server up 556
 NG1_coach_1 voix 4.76 s -> fenêtre 81
 ===== comfy.txt
-21 [00:02<00:00,  7.53it/s][A
-
-WanVAE encoding frames:  90%|█████████ | 19/21 [00:02<00:00,  7.49it/s][A
-
-WanVAE encoding frames:  95%|█████████▌| 20/21 [00:02<00:00,  7.40it/s][A
-
-WanVAE encoding frames: 100%|██████████| 21/21 [00:02<00:00,  7.39it/s][A
+ encoding frames: 100%|██████████| 21/21 [00:02<00:00,  7.39it/s][A
 WanVAE encoding frames: 100%|██████████| 21/21 [00:02<00:00,  8.43it/s]
 
 VAE encoding:  67%|██████▋   | 6/9 [00:16<00:08,  2.79s/it]
@@ -194,3 +188,8 @@ VAE encoding:  89%|████████▉ | 8/9 [00:02<00:00,  3.08it/s]
 
 WanVAE encoding frames:   0%|          | 0/3 [00:00<?, ?it/s][A
 WanVAE encoding frames: 100%|██████████| 3/3 [00:00<00:00, 77.29it/s]
+
+VAE encoding: 100%|██████████| 9/9 [00:02<00:00,  3.09it/s]
+VAE encoding: 100%|██████████| 9/9 [00:02<00:00,  3.09it/s]
+
+Sampling audio indices 72-153:   0%|          | 0/4 [00:00<?, ?it/s]
