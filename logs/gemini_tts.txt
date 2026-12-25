@@ -1,24 +1,39 @@
 modèles TTS : ['models/gemini-2.5-flash-preview-tts', 'models/gemini-2.5-pro-preview-tts', 'models/gemini-3.1-flash-tts-preview', 'models/gemini-3.8-flash-tts', 'models/gemini-3.8-flash-lite-tts']
+ok voices/gus25/gemini_full.wav models/gemini-3.8-flash-tts
+ok voices/gus26/gemini_full.wav models/gemini-3.8-flash-tts
+ok voices/gus27/gemini_full.wav models/gemini-3.8-flash-tts
 err Puck models/gemini-3.8-flash-tts 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do'
 err Puck models/gemini-3.8-flash-tts 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do'
 err Puck models/gemini-3.8-flash-tts 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do'
 -> modèle models/gemini-3.8-flash-lite-tts
-ok voices/gus20/gemini_full.wav models/gemini-3.8-flash-lite-tts
+ok voices/gus28/gemini_full.wav models/gemini-3.8-flash-lite-tts
+err Puck models/gemini-3.8-flash-tts 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do'
+err Puck models/gemini-3.8-flash-tts 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do'
+ok voices/gus29/gemini_full.wav models/gemini-3.8-flash-tts
 err Puck models/gemini-3.8-flash-tts 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do'
 err Puck models/gemini-3.8-flash-tts 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do'
 err Puck models/gemini-3.8-flash-tts 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do'
 -> modèle models/gemini-3.8-flash-lite-tts
-ok voices/gus21/gemini_full.wav models/gemini-3.8-flash-lite-tts
+ok voices/gus30/gemini_full.wav models/gemini-3.8-flash-lite-tts
 err Puck models/gemini-3.8-flash-tts 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do'
 err Puck models/gemini-3.8-flash-tts 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do'
 err Puck models/gemini-3.8-flash-tts 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do'
 -> modèle models/gemini-3.8-flash-lite-tts
-ok voices/gus22/gemini_full.wav models/gemini-3.8-flash-lite-tts
-ok voices/gus23/gemini_full.wav models/gemini-3.8-flash-tts
+ok voices/gus31/gemini_full.wav models/gemini-3.8-flash-lite-tts
 err Puck models/gemini-3.8-flash-tts 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do'
 err Puck models/gemini-3.8-flash-tts 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do'
 err Puck models/gemini-3.8-flash-tts 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do'
 -> modèle models/gemini-3.8-flash-lite-tts
 err Puck models/gemini-3.8-flash-lite-tts 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do'
 -> modèle models/gemini-3.1-flash-tts-preview
-ok voices/gus24/gemini_full.wav models/gemini-3.1-flash-tts-preview
+ok voices/gus32/gemini_full.wav models/gemini-3.1-flash-tts-preview
+err Puck models/gemini-3.8-flash-tts 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do'
+err Puck models/gemini-3.8-flash-tts 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do'
+err Puck models/gemini-3.8-flash-tts 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do'
+-> modèle models/gemini-3.1-flash-tts-preview
+ok voices/gus33/gemini_full.wav models/gemini-3.1-flash-tts-preview
+err Puck models/gemini-3.8-flash-tts 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do'
+err Puck models/gemini-3.8-flash-tts 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do'
+err Puck models/gemini-3.8-flash-tts 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do'
+-> modèle models/gemini-3.1-flash-tts-preview
+ok voices/gus34/gemini_full.wav models/gemini-3.1-flash-tts-preview
