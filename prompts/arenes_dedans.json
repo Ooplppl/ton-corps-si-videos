@@ -1,0 +1,15 @@
+{
+ "size": [
+  1344,
+  768
+ ],
+ "style": "original environment concept art for a monster trainer gym interior, seen from the entrance, clear path crossing three battle platforms one after another, each closed by a decorated gate, leading to a majestic champion stage at the far end, polished stylized adventure game look, smooth organic sculpted shapes, rich lighting, great depth, not blocky, no people, no text, no logo",
+ "images": {
+  "01_plante": "inside a giant greenhouse jungle, mossy ground, hanging vines, giant flowers, small stream, sunlight through a leaf canopy, wooden battle platforms",
+  "02_eau": "underwater temple with a huge glass dome, fish and light rays behind the glass, white coral pillars, water channels, sandy battle platforms",
+  "03_feu": "inside a volcano forge, black basalt platforms over glowing lava lakes, giant chains, lava falls, stone bridges",
+  "04_glace": "inside a crystal ice palace, frozen mirror lake floor, giant icicles, aurora light, snowy battle platforms",
+  "05_orage": "inside an electric power plant concert hall, giant coils with lightning arcs, neon cables, metal battle platforms, big speakers",
+  "06_ombre": "inside a dark dreamlike theater, floating platforms in a starry void, giant crescent moon, purple curtains and lanterns"
+ }
+}

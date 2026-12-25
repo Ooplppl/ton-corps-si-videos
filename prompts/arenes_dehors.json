@@ -1,0 +1,15 @@
+{
+ "size": [
+  1024,
+  1024
+ ],
+ "style": "single original isolated fantasy building, monster trainer gym, whole building visible, three-quarter view from slightly above, centered, one clear entrance door, bold iconic silhouette, polished stylized 3D game asset, smooth organic sculpted shapes, rich painted materials, not blocky, plain light grey background, no people, no text, no logo",
+ "images": {
+  "01_plante": "giant hollow tree stump turned into a stadium, living roots around a round wooden door, huge leaves and pink flowers as roof",
+  "02_eau": "giant pearl shell opened as a stadium, waterfalls on both sides of a round door, corals and wave shaped roof",
+  "03_feu": "dragon skull shaped volcano stadium, glowing lava cracks, stone door between the fangs, smoke chimneys",
+  "04_glace": "palace of ice crystals with a frozen lake entrance, tall blue spires, snow on the roofs",
+  "05_orage": "storm tower stadium with giant metal coils, lightning ball on top, dark cloud ring around it",
+  "06_ombre": "haunted moonlit theater with crooked towers, purple lanterns, crescent moon on the roof"
+ }
+}
