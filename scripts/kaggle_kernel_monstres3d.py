@@ -14,6 +14,8 @@ sh(P + '"numpy<2" pillow imageio tqdm easydict "opencv-python-headless<4.11" sci
 sh('git clone -q --depth 1 --recurse-submodules --shallow-submodules https://github.com/microsoft/TRELLIS.git /tmp/T')
 # TRELLIS n'utilise de kaolin que cette petite verification
 sh("mkdir -p /tmp/T/kaolin/utils && touch /tmp/T/kaolin/__init__.py /tmp/T/kaolin/utils/__init__.py && printf 'def check_tensor(*a, **k):\\n    return True\\n' > /tmp/T/kaolin/utils/testing.py")
+# la partie « texte vers 3D » demande open3d et ne sert pas ici
+sh("sed -i '/trellis_text_to_3d/d' /tmp/T/trellis/pipelines/__init__.py")
 open('/tmp/t/run.py', 'w').write(textwrap.dedent('''
     import os, sys, time, io, json, traceback, urllib.request, zipfile
     os.environ['ATTN_BACKEND'] = 'xformers'; os.environ['SPCONV_ALGO'] = 'native'; sys.path.insert(0, '/tmp/T')
