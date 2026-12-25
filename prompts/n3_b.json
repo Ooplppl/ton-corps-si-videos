@@ -1,0 +1,64 @@
+{
+ "videos": {
+  "NG1_yemma_1": {
+   "image": "images/mois/p_yemma_terrain.jpg",
+   "prompt": "foot/groupes/NG1_yemma_1.wav",
+   "steps": 4,
+   "desc": "An Algerian mother with a green headscarf and glasses talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "NG1_coach_2": {
+   "image": "images/mois/p_coach_terrain.jpg",
+   "prompt": "foot/groupes/NG1_coach_2.wav",
+   "steps": 4,
+   "desc": "A stone-faced football coach with a grey moustache talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "NG1_coach_3": {
+   "image": "images/mois/p_coach_terrain.jpg",
+   "prompt": "foot/groupes/NG1_coach_3.wav",
+   "steps": 4,
+   "desc": "A stone-faced football coach with a grey moustache talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "NG2_said_1": {
+   "image": "images/mois/p_said_vestiaire.jpg",
+   "prompt": "foot/groupes/NG2_said_1.wav",
+   "steps": 4,
+   "desc": "An old Algerian man with a white beard and white cap talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "NG2_said_2": {
+   "image": "images/mois/p_said_vestiaire.jpg",
+   "prompt": "foot/groupes/NG2_said_2.wav",
+   "steps": 4,
+   "desc": "An old Algerian man with a white beard and white cap talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "NG2_said_4": {
+   "image": "images/mois/p_said_vestiaire.jpg",
+   "prompt": "foot/groupes/NG2_said_4.wav",
+   "steps": 4,
+   "desc": "An old Algerian man with a white beard and white cap talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "NG2_said_5": {
+   "image": "images/mois/p_said_vestiaire.jpg",
+   "prompt": "foot/groupes/NG2_said_5.wav",
+   "steps": 4,
+   "desc": "An old Algerian man with a white beard and white cap talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "NG3_yemma_1": {
+   "image": "images/mois/p_yemma_salon.jpg",
+   "prompt": "foot/groupes/NG3_yemma_1.wav",
+   "steps": 4,
+   "desc": "An Algerian mother with a green headscarf and glasses talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "NG3_yemma_2": {
+   "image": "images/mois/p_yemma_salon.jpg",
+   "prompt": "foot/groupes/NG3_yemma_2.wav",
+   "steps": 4,
+   "desc": "An Algerian mother with a green headscarf and glasses talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "NG3_yemma_3": {
+   "image": "images/mois/p_yemma_salon.jpg",
+   "prompt": "foot/groupes/NG3_yemma_3.wav",
+   "steps": 4,
+   "desc": "An Algerian mother with a green headscarf and glasses talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  }
+ }
+}

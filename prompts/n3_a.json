@@ -1,0 +1,76 @@
+{
+ "videos": {
+  "NG1_coach_1": {
+   "image": "images/mois/p_coach_terrain.jpg",
+   "prompt": "foot/groupes/NG1_coach_1.wav",
+   "steps": 4,
+   "desc": "A stone-faced football coach with a grey moustache talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "NG1_ilyes_1": {
+   "image": "images/mois/p_ilyes_terrain.jpg",
+   "prompt": "foot/groupes/NG1_ilyes_1.wav",
+   "steps": 4,
+   "desc": "A cocky young football player with spiky ice-blue hair talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "NG1_yemma_2": {
+   "image": "images/mois/p_yemma_terrain.jpg",
+   "prompt": "foot/groupes/NG1_yemma_2.wav",
+   "steps": 4,
+   "desc": "An Algerian mother with a green headscarf and glasses talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "NG1_kylian_1": {
+   "image": "images/mois/p_kylian_terrain.jpg",
+   "prompt": "foot/groupes/NG1_kylian_1.wav",
+   "steps": 4,
+   "desc": "A ginger-haired football player with black sports glasses talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "NG2_kylian_1": {
+   "image": "images/mois/p_kylian_vestiaire.jpg",
+   "prompt": "foot/groupes/NG2_kylian_1.wav",
+   "steps": 4,
+   "desc": "A ginger-haired football player with black sports glasses talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "NG2_ilyes_1": {
+   "image": "images/mois/p_ilyes_vestiaire.jpg",
+   "prompt": "foot/groupes/NG2_ilyes_1.wav",
+   "steps": 4,
+   "desc": "A cocky young football player with spiky ice-blue hair talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "NG2_said_3": {
+   "image": "images/mois/p_said_vestiaire.jpg",
+   "prompt": "foot/groupes/NG2_said_3.wav",
+   "steps": 4,
+   "desc": "An old Algerian man with a white beard and white cap talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "NG2_ilyes_2": {
+   "image": "images/mois/p_ilyes_vestiaire.jpg",
+   "prompt": "foot/groupes/NG2_ilyes_2.wav",
+   "steps": 4,
+   "desc": "A cocky young football player with spiky ice-blue hair talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "NG3_ilyes_1": {
+   "image": "images/mois/p_ilyes_salon.jpg",
+   "prompt": "foot/groupes/NG3_ilyes_1.wav",
+   "steps": 4,
+   "desc": "A cocky young football player with spiky ice-blue hair talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "NG3_ilyes_2": {
+   "image": "images/mois/p_ilyes_salon.jpg",
+   "prompt": "foot/groupes/NG3_ilyes_2.wav",
+   "steps": 4,
+   "desc": "A cocky young football player with spiky ice-blue hair talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "NG3_ilyes_3": {
+   "image": "images/mois/p_ilyes_salon.jpg",
+   "prompt": "foot/groupes/NG3_ilyes_3.wav",
+   "steps": 4,
+   "desc": "A cocky young football player with spiky ice-blue hair talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "NG3_coach_1": {
+   "image": "images/mois/p_coach_salon.jpg",
+   "prompt": "foot/groupes/NG3_coach_1.wav",
+   "steps": 4,
+   "desc": "A stone-faced football coach with a grey moustache talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  }
+ }
+}
