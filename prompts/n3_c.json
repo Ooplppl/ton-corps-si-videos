@@ -1,0 +1,22 @@
+{
+ "videos": {
+  "NG2_kylian_1": {
+   "image": "images/mois/p_kylian_vestiaire.jpg",
+   "prompt": "foot/groupes/NG2_kylian_1.wav",
+   "steps": 4,
+   "desc": "A ginger-haired football player with black sports glasses talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "NG3_coach_1": {
+   "image": "images/mois/p_coach_salon.jpg",
+   "prompt": "foot/groupes/NG3_coach_1.wav",
+   "steps": 4,
+   "desc": "A stone-faced football coach with a grey moustache talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "NG3_yemma_3": {
+   "image": "images/mois/p_yemma_salon.jpg",
+   "prompt": "foot/groupes/NG3_yemma_3.wav",
+   "steps": 4,
+   "desc": "An Algerian mother with a green headscarf and glasses talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  }
+ }
+}
