@@ -1834,97 +1834,169 @@
    "name": "n1_coach_1",
    "voice": "Orus",
    "style": "Say it at a natural conversational pace, lively and human, in a deep and firm voice, deadpan and dry like a serious Algerian football coach with a North African Arabic accent. Not slow, not robotic. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
-   "text": "Personne ne mange avant le match !\nMoi, madame. Le coach.\nIlyes ! Sur le terrain !"
+   "text": "Personne ne mange avant le match !\nMoi, madame. Le coach.\nIlyes ! Sur le terrain !",
+   "lignes": [
+    "Personne ne mange avant le match !",
+    "Moi, madame. Le coach.",
+    "Ilyes ! Sur le terrain !"
+   ]
   },
   {
    "name": "n1_coach_2",
    "voice": "Orus",
    "style": "Say it at a natural conversational pace, lively and human, in a deep and firm voice, deadpan and dry like a serious Algerian football coach with a North African Arabic accent. Not slow, not robotic. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
-   "text": "Madame, le match commence !\nBon. Juste une cuillère.\nAprès le dessert."
+   "text": "Madame, le match commence !\nBon. Juste une cuillère.\nAprès le dessert.",
+   "lignes": [
+    "Madame, le match commence !",
+    "Bon. Juste une cuillère.",
+    "Après le dessert."
+   ]
   },
   {
    "name": "n1_yemma_1",
    "voice": "Gacrux",
    "style": "Say it loud, fast and bossy but warm, like a 50-year-old Algerian mother with a strong North African Arabic accent. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
-   "text": "Qui a dit ça ?\nLe coach de quoi ? Il est tout maigre.\nMange d'abord."
+   "text": "Qui a dit ça ?\nLe coach de quoi ? Il est tout maigre.\nMange d'abord.",
+   "lignes": [
+    "Qui a dit ça ?",
+    "Le coach de quoi ? Il est tout maigre.",
+    "Mange d'abord."
+   ]
   },
   {
    "name": "n1_yemma_2",
    "voice": "Gacrux",
    "style": "Say it loud, fast and bossy but warm, like a 50-year-old Algerian mother with a strong North African Arabic accent. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
-   "text": "Il a pas fini.\nToi aussi, assieds-toi."
+   "text": "Il a pas fini.\nToi aussi, assieds-toi.",
+   "lignes": [
+    "Il a pas fini.",
+    "Toi aussi, assieds-toi."
+   ]
   },
   {
    "name": "n1_ilyes_1",
    "voice": "Alnilam",
    "style": "Say it in a DEEP, low and confident voice, like a cocky 20-year-old French football star from the Paris suburbs, relaxed and slightly mocking. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
-   "text": "Yemma, rentre à la maison !\nJuste une cuillère."
+   "text": "Yemma, rentre à la maison !\nJuste une cuillère.",
+   "lignes": [
+    "Yemma, rentre à la maison !",
+    "Juste une cuillère."
+   ]
   },
   {
    "name": "n1_kylian_1",
    "voice": "Charon",
    "style": "Say it in a lighter, younger and slightly higher voice than usual, like a cheerful 19-year-old French guy, still clearly masculine (medium pitch), naive and a bit unsure of the Arabic words. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
-   "text": "Coach, question tactique : on joue quand ?"
+   "text": "Coach, question tactique : on joue quand ?",
+   "lignes": [
+    "Coach, question tactique : on joue quand ?"
+   ]
   },
   {
    "name": "n2_said_1",
    "voice": "Algenib",
    "style": "Say it slowly in a raspy old voice with a sly little laugh, like a 65-year-old Algerian man with an Arabic accent. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
-   "text": "Les nouveaux maillots sont arrivés !\nVoilà. Un maillot.\nVous le mettez chacun votre tour."
+   "text": "Les nouveaux maillots sont arrivés !\nVoilà. Un maillot.\nVous le mettez chacun votre tour.",
+   "lignes": [
+    "Les nouveaux maillots sont arrivés !",
+    "Voilà. Un maillot.",
+    "Vous le mettez chacun votre tour."
+   ]
   },
   {
    "name": "n2_said_2",
    "voice": "Algenib",
    "style": "Say it slowly in a raspy old voice with a sly little laugh, like a 65-year-old Algerian man with an Arabic accent. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
-   "text": "Alors cinq minutes chacun.\nIls attendent au chaud.\nIl a déjà servi. En quatre-vingt-dix-huit."
+   "text": "Alors cinq minutes chacun.\nIls attendent au chaud.\nIl a déjà servi. En quatre-vingt-dix-huit.",
+   "lignes": [
+    "Alors cinq minutes chacun.",
+    "Ils attendent au chaud.",
+    "Il a déjà servi. En quatre-vingt-dix-huit."
+   ]
   },
   {
    "name": "n2_said_3",
    "voice": "Algenib",
    "style": "Say it slowly in a raspy old voice with a sly little laugh, like a 65-year-old Algerian man with an Arabic accent. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
-   "text": "Pourquoi ? On avait gagné."
+   "text": "Pourquoi ? On avait gagné.",
+   "lignes": [
+    "Pourquoi ? On avait gagné."
+   ]
   },
   {
    "name": "n2_kylian_1",
    "voice": "Charon",
    "style": "Say it in a lighter, younger and slightly higher voice than usual, like a cheerful 19-year-old French guy, still clearly masculine (medium pitch), naive and a bit unsure of the Arabic words. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
-   "text": "Enfin ! Montre !\nOn est onze !\nIl sent bizarre."
+   "text": "Enfin ! Montre !\nOn est onze !\nIl sent bizarre.",
+   "lignes": [
+    "Enfin ! Montre !",
+    "On est onze !",
+    "Il sent bizarre."
+   ]
   },
   {
    "name": "n2_ilyes_1",
    "voice": "Alnilam",
    "style": "Say it in a DEEP, low and confident voice, like a cocky 20-year-old French football star from the Paris suburbs, relaxed and slightly mocking. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
-   "text": "Un seul ?\nEt les dix autres ?\nQuestion tactique : il a été lavé depuis ?"
+   "text": "Un seul ?\nEt les dix autres ?\nQuestion tactique : il a été lavé depuis ?",
+   "lignes": [
+    "Un seul ?",
+    "Et les dix autres ?",
+    "Question tactique : il a été lavé depuis ?"
+   ]
   },
   {
    "name": "n3_ilyes_1",
    "voice": "Alnilam",
    "style": "Say it in a DEEP, low and confident voice, like a cocky 20-year-old French football star from the Paris suburbs, relaxed and slightly mocking. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
-   "text": "Yemma, je vais au match.\nOui. Nickel.\nJe la range ce soir."
+   "text": "Yemma, je vais au match.\nOui. Nickel.\nJe la range ce soir.",
+   "lignes": [
+    "Yemma, je vais au match.",
+    "Oui. Nickel.",
+    "Je la range ce soir."
+   ]
   },
   {
    "name": "n3_ilyes_2",
    "voice": "Alnilam",
    "style": "Say it in a DEEP, low and confident voice, like a cocky 20-year-old French football star from the Paris suburbs, relaxed and slightly mocking. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
-   "text": "L'équipe m'attend !\nSans moi, ils perdent !"
+   "text": "L'équipe m'attend !\nSans moi, ils perdent !",
+   "lignes": [
+    "L'équipe m'attend !",
+    "Sans moi, ils perdent !"
+   ]
   },
   {
    "name": "n3_yemma_1",
    "voice": "Gacrux",
    "style": "Say it loud, fast and bossy but warm, like a 50-year-old Algerian mother with a strong North African Arabic accent. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
-   "text": "Ta chambre est rangée ?\nUne chaussette m'a dit bonjour.\nCe soir, elle aura des enfants."
+   "text": "Ta chambre est rangée ?\nUne chaussette m'a dit bonjour.\nCe soir, elle aura des enfants.",
+   "lignes": [
+    "Ta chambre est rangée ?",
+    "Une chaussette m'a dit bonjour.",
+    "Ce soir, elle aura des enfants."
+   ]
   },
   {
    "name": "n3_yemma_2",
    "voice": "Gacrux",
    "style": "Say it loud, fast and bossy but warm, like a 50-year-old Algerian mother with a strong North African Arabic accent. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
-   "text": "Elle va t'attendre.\nAvec toi aussi.\nTu sais passer l'aspirateur ?"
+   "text": "Elle va t'attendre.\nAvec toi aussi.\nTu sais passer l'aspirateur ?",
+   "lignes": [
+    "Elle va t'attendre.",
+    "Avec toi aussi.",
+    "Tu sais passer l'aspirateur ?"
+   ]
   },
   {
    "name": "n3_coach_1",
    "voice": "Orus",
    "style": "Say it at a natural conversational pace, lively and human, in a deep and firm voice, deadpan and dry like a serious Algerian football coach with a North African Arabic accent. Not slow, not robotic. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
-   "text": "Madame, on a besoin d'Ilyes.\nQuestion tactique : elle est où, la prise ?"
+   "text": "Madame, on a besoin d'Ilyes.\nQuestion tactique : elle est où, la prise ?",
+   "lignes": [
+    "Madame, on a besoin d'Ilyes.",
+    "Question tactique : elle est où, la prise ?"
+   ]
   }
  ],
  "regle": "Pas de wallah ni de jurons à répétition dans les dialogues."
