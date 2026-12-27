@@ -1,2 +1,14 @@
 modèles TTS : ['models/gemini-2.5-flash-preview-tts', 'models/gemini-2.5-pro-preview-tts', 'models/gemini-3.1-flash-tts-preview', 'models/gemini-3.8-flash-tts', 'models/gemini-3.8-flash-lite-tts']
-ok voices/gus44/gemini_full.wav models/gemini-3.8-flash-tts
+ok voices/gusv38/33.wav models/gemini-3.8-flash-tts
+ok voices/gusv38/28.wav models/gemini-3.8-flash-tts
+ok voices/gusv38/34.wav models/gemini-3.8-flash-tts
+ok voices/gusv38/31.wav models/gemini-3.8-flash-tts
+ok voices/gusv38/22.wav models/gemini-3.8-flash-tts
+ok voices/gusv38/18.wav models/gemini-3.8-flash-tts
+ok voices/gusv38/13b.wav models/gemini-3.8-flash-tts
+ok voices/gusv38/19.wav models/gemini-3.8-flash-tts
+ok voices/gusv38/20.wav models/gemini-3.8-flash-tts
+ok voices/gusv38/14.wav models/gemini-3.8-flash-tts
+ok voices/gusv38/21.wav models/gemini-3.8-flash-tts
+err 35 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 10, model: gemini-3.8-flash-tts, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 8h45m5.470914352s.",     "status": "RESOURCE_EXHAUSTED",     "details": [       {         "@type": "type.googleapis.com/google.rpc.Help",         "links": [           {             "description": "Learn more about Gemini API quotas",             "url": "https://aistudio.google.com/docs/rate-limits"           }        
+QUOTA DU JOUR FINI
