@@ -122,3 +122,20 @@ if sys.argv[1] == 'fimg':   # FC Pas Encore : test d'image par l'API (gratuit ?)
             if 'inlineData' in part:
                 out = f"foot/test/yemma_{m.split('/')[-1]}.png"; open(out, 'wb').write(base64.b64decode(part['inlineData']['data'])); print('ok image', out, flush=True)
                 subprocess_ok = os.system(f'git add {out} && git -c user.email=a@b -c user.name=img-bot commit -qm img && git pull -q --rebase && git push -q')
+if sys.argv[1] == 'gusv38':   # 28/12 : Pauvre Gus, UN SEUL modele de voix (3.8-flash-tts, Puck), jamais de repli : si le quota est fini on s'arrete et on reprend plus tard
+    import time
+    M = 'models/gemini-3.8-flash-tts'; os.makedirs('voices/gusv38', exist_ok=True)
+    for n in open('voice_jobs/gusv38.txt').read().split():
+        out = f'voices/gusv38/{n}.wav'
+        if os.path.exists(out): continue
+        J = json.load(open(f'voice_jobs/gus{n.split("_")[0]}.json')); d = None
+        body = {'contents': [{'parts': [{'text': ' '.join(J['lines'])}]}], 'generationConfig': {'responseModalities': ['AUDIO'], 'speechConfig': {'voiceConfig': {'prebuiltVoiceConfig': {'voiceName': 'Puck'}}}}}
+        for att in range(4):
+            try: d = json.load(urllib.request.urlopen(urllib.request.Request(f'{B}/{M}:generateContent?key={K}', data=json.dumps(body).encode(), headers={'Content-Type': 'application/json'}), timeout=300)); break
+            except urllib.error.HTTPError as e:
+                msg = e.read().decode('utf8', 'ignore'); print('err', n, e.code, msg.replace('\n', ' ')[:900], flush=True)
+                if 'PerDay' in msg: print('QUOTA DU JOUR FINI', flush=True); sys.exit(0)
+                time.sleep(35)
+        try: p = d['candidates'][0]['content']['parts'][0]['inlineData']
+        except (TypeError, KeyError, IndexError): print('rien pour', n, flush=True); continue
+        w = wave.open(out, 'wb'); w.setnchannels(1); w.setsampwidth(2); w.setframerate(int(p['mimeType'].split('rate=')[-1].split(';')[0]) if 'rate=' in p.get('mimeType', '') else 24000); w.writeframes(base64.b64decode(p['data'])); w.close(); print('ok', out, M, flush=True); time.sleep(21)
