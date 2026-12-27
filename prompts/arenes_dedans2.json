@@ -1,0 +1,27 @@
+{
+ "size": [
+  1344,
+  768
+ ],
+ "style": "interior of a battle gym from a japanese monster collecting adventure game, original design, wide view from the entrance slightly above, one straight clear path leading through three round battle courts one behind the other to a raised round champion stage at the far end, clean modern architecture with clear simple volumes, uncluttered, crisp sharp details, bright even lighting, bright appealing colors, cheerful anime game look, stylized 3D render, empty room, no people, no creature, no text, no letters, no logo of existing brand",
+ "images": {
+  "01a_plante": "modern round indoor stadium, white curved walls and white terraces filled with green plants, giant green leaf shaped panels around the hall, light green courts, skylight roof, big leaf emblem behind the champion stage",
+  "01b_plante": "bright greenhouse garden gym, tall trimmed hedges forming a simple maze on both sides, colorful flower beds, small wooden bridges over a stream, glass roof, courts of short grass",
+  "01c_plante": "inside a gigantic hollow tree, warm smooth wooden walls, spiral branches, courts made of giant cut tree trunks linked by leaf bridges, round windows with sunlight",
+  "02a_eau": "modern round aquatic stadium, white shell curved walls, turquoise swimming pools on both sides of the path, white and blue floating courts, blue glass windows, big water drop emblem behind the champion stage",
+  "02b_eau": "aquarium gym, long glass walls full of clear blue water with coral and colorful fish on both sides, light blue tiled floor, round sandy courts, soft light ripples",
+  "02c_eau": "indoor water park gym, big colorful water slides, small waterfalls, stepping platforms over a shallow clear pool, palm trees, white tiles, sunny glass roof",
+  "03a_feu": "modern indoor racing stadium, black and red walls with orange light strips, checkered borders, glossy dark floor with orange lane lines, flame burners on both sides, big flame emblem behind the champion stage",
+  "03b_feu": "volcano gym, clean dark basalt courts connected by stone bridges over glowing orange lava, small lava falls on red rock walls, bright orange light, stone lanterns",
+  "03c_feu": "japanese hot spring gym, red wooden pillars and curved beams, steaming turquoise baths on both sides, volcanic stone path, paper lanterns, wooden courts",
+  "04a_glace": "modern ice skating stadium, shiny pale blue ice floor, white curved stands, frosted glass panels, light blue light strips, big snowflake emblem behind the champion stage",
+  "04b_glace": "ice cave gym, clear light blue ice walls, large clean crystals, snowy round courts, frozen lake path, soft aurora colors on the ceiling",
+  "04c_glace": "cosy winter village gym, indoor snow hills and snowy pine trees, wooden chalet fronts with warm windows, small ski slopes on both sides, wooden fences around snowy courts",
+  "05a_orage": "modern concert stadium, black and yellow walls, giant blank screens, spotlights, big round speakers on both sides, glossy dark floor with yellow light lines, big lightning bolt emblem behind the champion stage",
+  "05b_orage": "clean electric power plant gym, tall copper coils with bright lightning arcs on both sides, glass energy tubes, yellow metal walkways, round metal courts",
+  "05c_orage": "retro arcade gym, giant pinball table floor with colored bumpers, big light bulbs, giant buttons and levers, yellow and dark blue walls, neon tubes",
+  "06a_ombre": "modern planetarium stadium, dark purple round hall with a huge starry dome, violet light strips on the walls, glossy dark floor with violet lines, big golden crescent moon behind the champion stage",
+  "06b_ombre": "friendly haunted manor gym, large hall with purple carpets, tall arched windows with moonlight, floating candles, golden chandeliers, checkered floor, round courts",
+  "06c_ombre": "enchanted night forest gym, dark blue trees with glowing purple mushrooms and fireflies, lantern lit path, round stone courts, giant full moon at the end"
+ }
+}
