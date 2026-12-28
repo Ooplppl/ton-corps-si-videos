@@ -1,0 +1,16 @@
+{
+ "size": [
+  1024,
+  1024
+ ],
+ "style": "seamless tileable game texture, flat front view, perfectly even soft lighting, no shadows, no perspective, fills the whole image, stylized hand painted 3D anime video game look, warm dusk colors, clean and sharp, no text, no logo, no objects, ",
+ "images": {
+  "l_tuile": "dark red curved clay roof tiles of a japanese pagoda, neat vertical rows of round tiles, slightly worn",
+  "l_bois": "dark brown japanese wooden house wall, vertical planks with thin black beams, soft grain",
+  "l_shoji": "japanese paper sliding window lit from inside, warm glowing yellow orange paper, thin dark wooden grid, regular squares",
+  "l_pierre": "grey brown rounded stones of a hot spring pool edge, irregular flat stones with thin joints, slightly wet",
+  "l_erable": "dense red and orange japanese maple leaves, many overlapping star shaped leaves",
+  "l_volcan": "dark purple brown volcanic mountain slope with vertical erosion ridges, seen from the front",
+  "l_sol": "reddish brown autumn ground seen from directly above, short dry orange grass and small fallen red maple leaves"
+ }
+}
