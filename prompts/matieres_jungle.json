@@ -1,0 +1,15 @@
+{
+ "size": [
+  1024,
+  1024
+ ],
+ "style": "seamless tileable game texture, flat front view, perfectly even soft lighting, no shadows, no perspective, fills the whole image, stylized hand painted 3D anime video game look, rich deep jungle colors, clean and sharp, no text, no logo, no objects, ",
+ "images": {
+  "j_temple": "ancient jungle temple wall, large weathered grey green stone blocks in irregular rows, dark joints, patches of moss, a few carved spiral symbols",
+  "j_sol": "dark jungle forest floor seen from directly above, deep green moss and small leaves, a few roots",
+  "j_ecorce": "old giant jungle tree bark, vertical twisted brown ridges with patches of green moss",
+  "j_rocher": "smooth grey brown river boulder surface with green moss patches",
+  "j_feuillage": "very dense dark green tropical jungle leaves, many overlapping pointed leaves, deep teal shadows",
+  "j_eau": "dark blue teal clear stream surface at night seen from above, small ripples with turquoise light reflections"
+ }
+}
