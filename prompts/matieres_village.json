@@ -1,0 +1,21 @@
+{
+ "size": [
+  1024,
+  1024
+ ],
+ "style": "seamless tileable game texture, flat front view, perfectly even soft lighting, no shadows, no perspective, fills the whole image, stylized hand painted 3D anime video game look, warm sunny colors, clean and sharp, no text, no logo, no objects, ",
+ "images": {
+  "v_toit": "cobalt blue roof shingles, neat horizontal overlapping rows of rectangular slightly worn slate tiles, some tiles lighter blue and some darker",
+  "v_mur": "warm cream white painted plaster house wall, very subtle brush marks and a few tiny cracks, almost uniform",
+  "v_herbe": "bright sunny yellow green short meadow grass seen from directly above, soft variations",
+  "v_terre": "golden brown dirt path seen from directly above, packed earth with small pebbles and soft footprints",
+  "v_pierre": "pale beige stone blocks of a harbor quay wall, irregular rectangular blocks with thin joints",
+  "v_bois": "warm brown wooden planks, horizontal boards, soft grain, a few nails",
+  "v_roche": "green mossy mountain slope mixed with beige rock, seen from the front, soft painted ridges",
+  "v_volcan": "reddish brown volcanic rock slope with vertical erosion ridges going down",
+  "v_neige": "snowy alpine mountain face, white snow with blue grey rock ridges",
+  "v_eau": "turquoise tropical sea surface seen from above with small soft waves and light reflections",
+  "v_ecorce": "palm tree trunk bark, horizontal ring segments, light brown",
+  "v_feuillage": "dense small round leaves of a green bush, bright and dark greens"
+ }
+}
