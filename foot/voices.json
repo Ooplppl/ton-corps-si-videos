@@ -2002,133 +2002,223 @@
    "name": "n4_coach_1",
    "voice": "Orus",
    "style": "Say it at a natural conversational pace, lively and human, in a deep and firm voice, deadpan and dry like a serious Algerian football coach with a North African Arabic accent. Not slow, not robotic. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
-   "text": "Tout le monde est là ?\nQuel billet ? C'est notre bus !\nSaïd, roule !"
+   "text": "Tout le monde est là ?\nQuel billet ? C'est notre bus !\nSaïd, roule !",
+   "lignes": [
+    "Tout le monde est là ?",
+    "Quel billet ? C'est notre bus !",
+    "Saïd, roule !"
+   ]
   },
   {
    "name": "n4_kylian_1",
    "voice": "Charon",
    "style": "Say it in a lighter, younger and slightly higher voice than usual, like a cheerful 19-year-old French guy, still clearly masculine (medium pitch), naive and a bit unsure of the Arabic words. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
-   "text": "Oui coach ! Démarre !\nQuestion tactique : et couché ?"
+   "text": "Oui coach ! Démarre !\nQuestion tactique : et couché ?",
+   "lignes": [
+    "Oui coach ! Démarre !",
+    "Question tactique : et couché ?"
+   ]
   },
   {
    "name": "n4_said_1",
    "voice": "Algenib",
    "style": "Say it slowly in a raspy old voice with a sly little laugh, like a 65-year-old Algerian man with an Arabic accent. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
-   "text": "Le billet d'abord.\nJustement. Il est fatigué.\nAssis, deux euros. Debout, trois."
+   "text": "Le billet d'abord.\nJustement. Il est fatigué.\nAssis, deux euros. Debout, trois.",
+   "lignes": [
+    "Le billet d'abord.",
+    "Justement. Il est fatigué.",
+    "Assis, deux euros. Debout, trois."
+   ]
   },
   {
    "name": "n4_said_2",
    "voice": "Algenib",
    "style": "Say it slowly in a raspy old voice with a sly little laugh, like a 65-year-old Algerian man with an Arabic accent. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
-   "text": "Couché, c'est la classe affaires."
+   "text": "Couché, c'est la classe affaires.",
+   "lignes": [
+    "Couché, c'est la classe affaires."
+   ]
   },
   {
    "name": "n4_ilyes_1",
    "voice": "Alnilam",
    "style": "Say it in a DEEP, low and confident voice, like a cocky 20-year-old French football star from the Paris suburbs, relaxed and slightly mocking. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
-   "text": "Coach, on est en retard !"
+   "text": "Coach, on est en retard !",
+   "lignes": [
+    "Coach, on est en retard !"
+   ]
   },
   {
    "name": "n5_coach_1",
    "voice": "Orus",
    "style": "Say it at a natural conversational pace, lively and human, in a deep and firm voice, deadpan and dry like a serious Algerian football coach with a North African Arabic accent. Not slow, not robotic. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
-   "text": "Ilyes ! Régime jusqu'au match !\nMadame ! Il est au régime !\nRepose cette merguez !"
+   "text": "Ilyes ! Régime jusqu'au match !\nMadame ! Il est au régime !\nRepose cette merguez !",
+   "lignes": [
+    "Ilyes ! Régime jusqu'au match !",
+    "Madame ! Il est au régime !",
+    "Repose cette merguez !"
+   ]
   },
   {
    "name": "n5_coach_2",
    "voice": "Orus",
    "style": "Say it at a natural conversational pace, lively and human, in a deep and firm voice, deadpan and dry like a serious Algerian football coach with a North African Arabic accent. Not slow, not robotic. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
-   "text": "Bon. Quatre."
+   "text": "Bon. Quatre.",
+   "lignes": [
+    "Bon. Quatre."
+   ]
   },
   {
    "name": "n5_ilyes_1",
    "voice": "Alnilam",
    "style": "Say it in a DEEP, low and confident voice, like a cocky 20-year-old French football star from the Paris suburbs, relaxed and slightly mocking. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
-   "text": "Oui coach. Juré.\nJe goûte, pour vérifier.\nTrop tard, coach."
+   "text": "Oui coach. Promis.\nJe goûte, pour vérifier.\nTrop tard, coach.",
+   "lignes": [
+    "Oui coach. Promis.",
+    "Je goûte, pour vérifier.",
+    "Trop tard, coach."
+   ]
   },
   {
    "name": "n5_yemma_1",
    "voice": "Gacrux",
    "style": "Say it loud, fast and bossy but warm, like a 50-year-old Algerian mother with a strong North African Arabic accent. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
-   "text": "Deux kilos de merguez !\nLe régime, c'est pour toi.\nEt toi, tu en veux combien ?"
+   "text": "Deux kilos de merguez !\nLe régime, c'est pour toi.\nEt toi, tu en veux combien ?",
+   "lignes": [
+    "Deux kilos de merguez !",
+    "Le régime, c'est pour toi.",
+    "Et toi, tu en veux combien ?"
+   ]
   },
   {
    "name": "n6_ilyes_1",
    "voice": "Alnilam",
    "style": "Say it in a DEEP, low and confident voice, like a cocky 20-year-old French football star from the Paris suburbs, relaxed and slightly mocking. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
-   "text": "Monsieur l'arbitre ! Hier, y avait penalty !\nCe soir, ma mère fait le couscous."
+   "text": "Monsieur l'arbitre ! Hier, y avait penalty !\nCe soir, ma mère fait le couscous.",
+   "lignes": [
+    "Monsieur l'arbitre ! Hier, y avait penalty !",
+    "Ce soir, ma mère fait le couscous."
+   ]
   },
   {
    "name": "n6_arbitre_1",
    "voice": "Rasalgethi",
    "style": "Say it like a strict 40-year-old French football referee. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
-   "text": "Hier, c'était hier.\nMoi, j'ai pas la télé.\nPenalty !"
+   "text": "Hier, c'était hier.\nMoi, j'ai pas la télé.\nPenalty !",
+   "lignes": [
+    "Hier, c'était hier.",
+    "Moi, j'ai pas la télé.",
+    "Penalty !"
+   ]
   },
   {
    "name": "n6_arbitre_2",
    "voice": "Rasalgethi",
    "style": "Say it like a strict 40-year-old French football referee. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
-   "text": "Après le couscous."
+   "text": "Après le couscous.",
+   "lignes": [
+    "Après le couscous."
+   ]
   },
   {
    "name": "n6_kylian_1",
    "voice": "Charon",
    "style": "Say it in a lighter, younger and slightly higher voice than usual, like a cheerful 19-year-old French guy, still clearly masculine (medium pitch), naive and a bit unsure of the Arabic words. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
-   "text": "On a la vidéo !\nQuestion tactique : on le tire quand ?"
+   "text": "On a la vidéo !\nQuestion tactique : on le tire quand ?",
+   "lignes": [
+    "On a la vidéo !",
+    "Question tactique : on le tire quand ?"
+   ]
   },
   {
    "name": "n7_coach_1",
    "voice": "Orus",
    "style": "Say it at a natural conversational pace, lively and human, in a deep and firm voice, deadpan and dry like a serious Algerian football coach with a North African Arabic accent. Not slow, not robotic. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
-   "text": "Ce soir, on joue avec le cœur !\nAvec le cœur, pas le genou !\nAvec le cœur !"
+   "text": "Ce soir, on joue avec le cœur !\nAvec le cœur, pas le genou !\nAvec le cœur !",
+   "lignes": [
+    "Ce soir, on joue avec le cœur !",
+    "Avec le cœur, pas le genou !",
+    "Avec le cœur !"
+   ]
   },
   {
    "name": "n7_coach_2",
    "voice": "Orus",
    "style": "Say it at a natural conversational pace, lively and human, in a deep and firm voice, deadpan and dry like a serious Algerian football coach with a North African Arabic accent. Not slow, not robotic. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
-   "text": "Tu vas tirer avec quoi ?\nRentrez tous chez vous."
+   "text": "Tu vas tirer avec quoi ?\nRentrez tous chez vous.",
+   "lignes": [
+    "Tu vas tirer avec quoi ?",
+    "Rentrez tous chez vous."
+   ]
   },
   {
    "name": "n7_toni_1",
    "voice": "Umbriel",
    "style": "Say it in a warm, jolly and slightly breathless voice, like a big cheerful football player who loves food, with a light Portuguese accent. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
-   "text": "Moi, j'ai mal au genou."
+   "text": "Moi, j'ai mal au genou.",
+   "lignes": [
+    "Moi, j'ai mal au genou."
+   ]
   },
   {
    "name": "n7_ibou_1",
    "voice": "Sadachbia",
    "style": "Say it loud, fast and full of energy, laughing a little, like an excited 22-year-old defender. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
-   "text": "Moi, j'ai faim."
+   "text": "Moi, j'ai faim.",
+   "lignes": [
+    "Moi, j'ai faim."
+   ]
   },
   {
    "name": "n7_kylian_1",
    "voice": "Charon",
    "style": "Say it in a lighter, younger and slightly higher voice than usual, like a cheerful 19-year-old French guy, still clearly masculine (medium pitch), naive and a bit unsure of the Arabic words. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
-   "text": "Moi, j'ai oublié mes chaussures.\nAvec le cœur, coach."
+   "text": "Moi, j'ai oublié mes chaussures.\nAvec le cœur, coach.",
+   "lignes": [
+    "Moi, j'ai oublié mes chaussures.",
+    "Avec le cœur, coach."
+   ]
   },
   {
    "name": "n8_yemma_1",
    "voice": "Gacrux",
    "style": "Say it loud, fast and bossy but warm, like a 50-year-old Algerian mother with a strong North African Arabic accent. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
-   "text": "La photo de l'équipe, elle est où ?\nAlors on la fait ici.\nLes chaussures, dehors."
+   "text": "La photo de l'équipe, elle est où ?\nAlors on la fait ici.\nLes chaussures, dehors.",
+   "lignes": [
+    "La photo de l'équipe, elle est où ?",
+    "Alors on la fait ici.",
+    "Les chaussures, dehors."
+   ]
   },
   {
    "name": "n8_yemma_2",
    "voice": "Gacrux",
    "style": "Say it loud, fast and bossy but warm, like a 50-year-old Algerian mother with a strong North African Arabic accent. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
-   "text": "Le coach a un trou à la chaussette."
+   "text": "Le coach a un trou à la chaussette.",
+   "lignes": [
+    "Le coach a un trou à la chaussette."
+   ]
   },
   {
    "name": "n8_ilyes_1",
    "voice": "Alnilam",
    "style": "Say it in a DEEP, low and confident voice, like a cocky 20-year-old French football star from the Paris suburbs, relaxed and slightly mocking. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
-   "text": "On l'a pas faite.\nSouriez !"
+   "text": "On l'a pas faite.\nSouriez !",
+   "lignes": [
+    "On l'a pas faite.",
+    "Souriez !"
+   ]
   },
   {
    "name": "n8_coach_1",
    "voice": "Orus",
    "style": "Say it at a natural conversational pace, lively and human, in a deep and firm voice, deadpan and dry like a serious Algerian football coach with a North African Arabic accent. Not slow, not robotic. Speak at a lively natural pace. Leave a clear two-second silence between each line. Do not read these instructions.:",
-   "text": "Parfait. Tout le monde en place !\nMais je suis le coach !\nC'est tactique."
+   "text": "Parfait. Tout le monde en place !\nMais je suis le coach !\nC'est tactique.",
+   "lignes": [
+    "Parfait. Tout le monde en place !",
+    "Mais je suis le coach !",
+    "C'est tactique."
+   ]
   }
  ],
  "regle": "Pas de wallah ni de jurons à répétition dans les dialogues."

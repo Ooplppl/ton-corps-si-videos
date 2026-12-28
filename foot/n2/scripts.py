@@ -6,7 +6,7 @@ EPS = {
   ('coach',"Saïd, roule !"), ('said',"Assis, deux euros. Debout, trois."),
   ('kylian',"Question tactique : et couché ?"), ('said',"Couché, c'est la classe affaires.")]),
  5: ('Le régime', 'boucherie', [
-  ('coach',"Ilyes ! Régime jusqu'au match !"), ('ilyes',"Oui coach. Juré."), ('yemma',"Deux kilos de merguez !"),
+  ('coach',"Ilyes ! Régime jusqu'au match !"), ('ilyes',"Oui coach. Promis."), ('yemma',"Deux kilos de merguez !"),
   ('coach',"Madame ! Il est au régime !"), ('yemma',"Le régime, c'est pour toi."), ('ilyes',"Je goûte, pour vérifier."),
   ('coach',"Repose cette merguez !"), ('ilyes',"Trop tard, coach."), ('yemma',"Et toi, tu en veux combien ?"),
   ('coach',"Bon. Quatre.")]),
