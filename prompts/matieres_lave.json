@@ -1,0 +1,16 @@
+{
+ "size": [
+  1024,
+  1024
+ ],
+ "style": "japanese anime adventure game art, stylized 3D render, vivid colors, crisp, no people, no text, no letters, no watermark",
+ "images": {
+  "f_lave_a": "top view straight down of a calm river of liquid glowing lava filling the whole image edge to edge, smooth saturated deep orange surface like orange water, soft broad darker orange patches, thin delicate golden yellow caustic ripple lines stretched horizontally by the current, no cells, no crust, no rocks, no black, even lighting",
+  "f_lave_b": "glossy orange liquid surface seen from above filling the whole image, gentle elongated horizontal waves, saturated orange, few thin bright yellow highlights, looks like sunset light on water, no crust, no cracks, no rocks",
+  "f_chute_a": "flat front view of a wide waterfall of glowing orange lava filling the whole image edge to edge, dozens of thin wavy irregular pale cream and light orange strands falling over a dark red orange background, strands split and join like real water, no rocks, no sky",
+  "f_chute_b": "close front view of a curtain of falling water colored in orange, fine tangled vertical streams with pale peach highlights, deep red orange gaps between the streams, natural irregular flow, fills the whole image, no rocks",
+  "f_source": "top view of a pool of dark crimson red liquid lava filling the whole image, glossy, deep red with thin bright red orange streaks stretched horizontally, no rocks, no crust",
+  "f_ecume": "top view of splashing foam where a lava waterfall hits an orange lava river, pale peach and light yellow foam and small splashes along the top edge of the image fading downward into smooth deep orange liquid, no rocks",
+  "f_roche_b": "flat front view of a natural rock cliff wall filling the whole image edge to edge, large rough dark brown boulders with vertical cracks, matte stone, subtle warm reddish light, no lava, no glowing cracks, even lighting"
+ }
+}
