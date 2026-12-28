@@ -1,0 +1,88 @@
+{
+ "videos": {
+  "MG4_coach_1": {
+   "image": "images/mois/p_coach_bus.jpg",
+   "prompt": "foot/groupes/MG4_coach_1.wav",
+   "steps": 4,
+   "desc": "A stone-faced football coach with a grey moustache talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "MG4_said_1": {
+   "image": "images/mois/p_said_bus.jpg",
+   "prompt": "foot/groupes/MG4_said_1.wav",
+   "steps": 4,
+   "desc": "An old Algerian man with a white beard and white cap talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "MG4_ilyes_1": {
+   "image": "images/mois/p_ilyes_bus.jpg",
+   "prompt": "foot/groupes/MG4_ilyes_1.wav",
+   "steps": 4,
+   "desc": "A cocky young football player with spiky ice-blue hair talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "MG4_said_3": {
+   "image": "images/mois/p_said_bus.jpg",
+   "prompt": "foot/groupes/MG4_said_3.wav",
+   "steps": 4,
+   "desc": "An old Algerian man with a white beard and white cap talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "MG5_coach_1": {
+   "image": "images/mois/p_coach_boucherie.jpg",
+   "prompt": "foot/groupes/MG5_coach_1.wav",
+   "steps": 4,
+   "desc": "A stone-faced football coach with a grey moustache talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "MG5_yemma_1": {
+   "image": "images/mois/p_yemma_boucherie.jpg",
+   "prompt": "foot/groupes/MG5_yemma_1.wav",
+   "steps": 4,
+   "desc": "An Algerian mother with a green headscarf and glasses talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "MG5_coach_3": {
+   "image": "images/mois/p_coach_boucherie.jpg",
+   "prompt": "foot/groupes/MG5_coach_3.wav",
+   "steps": 4,
+   "desc": "A stone-faced football coach with a grey moustache talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "MG6_arbitre_1": {
+   "image": "images/mois/p_arbitre_rue.jpg",
+   "prompt": "foot/groupes/MG6_arbitre_1.wav",
+   "steps": 4,
+   "desc": "A football referee talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "MG6_ilyes_2": {
+   "image": "images/mois/p_ilyes_rue.jpg",
+   "prompt": "foot/groupes/MG6_ilyes_2.wav",
+   "steps": 4,
+   "desc": "A cocky young football player with spiky ice-blue hair talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "MG6_arbitre_2": {
+   "image": "images/mois/p_arbitre_rue.jpg",
+   "prompt": "foot/groupes/MG6_arbitre_2.wav",
+   "steps": 4,
+   "desc": "A football referee talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "MG7_coach_2": {
+   "image": "images/mois/p_coach_vestiaire.jpg",
+   "prompt": "foot/groupes/MG7_coach_2.wav",
+   "steps": 4,
+   "desc": "A stone-faced football coach with a grey moustache talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "MG7_coach_3": {
+   "image": "images/mois/p_coach_vestiaire.jpg",
+   "prompt": "foot/groupes/MG7_coach_3.wav",
+   "steps": 4,
+   "desc": "A stone-faced football coach with a grey moustache talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "MG8_yemma_1": {
+   "image": "images/mois/p_yemma_salon.jpg",
+   "prompt": "foot/groupes/MG8_yemma_1.wav",
+   "steps": 4,
+   "desc": "An Algerian mother with a green headscarf and glasses talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  },
+  "MG8_yemma_2": {
+   "image": "images/mois/p_yemma_salon.jpg",
+   "prompt": "foot/groupes/MG8_yemma_2.wav",
+   "steps": 4,
+   "desc": "An Algerian mother with a green headscarf and glasses talks with lively exaggerated facial expressions and natural head movements; the camera stays still, fixed framing."
+  }
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "engine": "agnes",
+ "try": 1,
+ "size": [
+  768,
+  1344
+ ],
+ "style": "",
+ "images": {
+  "n4a": {
+   "refs": [
+    "@bus_int"
+   ],
+   "prompt": "Same place as the reference: close-up of an old worn bus driver dashboard with a small tin coin box full of coins. Mid-2000s PS2 video game 3D render, low-poly, vertical 9:16. No people. No text."
+  },
+  "n5a": {
+   "refs": [
+    "@boucherie"
+   ],
+   "prompt": "Same place as the reference: close-up of a huge pile of raw merguez sausages on the butcher counter. Mid-2000s PS2 video game 3D render, low-poly, vertical 9:16. No people. No text."
+  },
+  "n6a": {
+   "refs": [
+    "@rue"
+   ],
+   "prompt": "Same place as the reference: close-up of a steaming couscous dish seen through an open ground-floor window on the street. Mid-2000s PS2 video game 3D render, low-poly, vertical 9:16. No people. No text."
+  },
+  "n7a": {
+   "refs": [
+    "@vestiaire_vide"
+   ],
+   "prompt": "Same place as the reference: close-up of a pair of pink fluffy slippers alone under the locker room bench. Mid-2000s PS2 video game 3D render, low-poly, vertical 9:16. No people. No text."
+  },
+  "n8a": {
+   "refs": [
+    "@salon"
+   ],
+   "prompt": "Same place as the reference: close-up of one dark sock with a big hole on the toe, on the living room rug. Mid-2000s PS2 video game 3D render, low-poly, vertical 9:16. No people. No text."
+  }
+ }
+}
