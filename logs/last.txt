@@ -1,7 +1,5 @@
-ok agnes images/matieres_lave/f_lave_a.jpg 892019
-ok agnes images/matieres_lave/f_lave_b.jpg 1139643
-ok agnes images/matieres_lave/f_chute_a.jpg 1803079
-ok agnes images/matieres_lave/f_chute_b.jpg 2200464
-ok agnes images/matieres_lave/f_source.jpg 842793
-ok agnes images/matieres_lave/f_ecume.jpg 1017402
-ok agnes images/matieres_lave/f_roche_b.jpg 1765059
+ok agnes-ref images/n4/n4a.jpg 1 2664527
+ok agnes-ref images/n4/n5a.jpg 1 3664037
+ok agnes-ref images/n4/n6a.jpg 1 2906900
+ok agnes-ref images/n4/n7a.jpg 1 2571216
+ok agnes-ref images/n4/n8a.jpg 1 3317122
