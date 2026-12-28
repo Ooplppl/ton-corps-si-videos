@@ -128,7 +128,7 @@ if sys.argv[1] == 'gusv38':   # 28/12 : Pauvre Gus, UN SEUL modele de voix (3.8-
     for n in open('voice_jobs/gusv38.txt').read().split():
         out = f'voices/gusv38/{n}.wav'
         if os.path.exists(out): continue
-        J = json.load(open(f'voice_jobs/gus{n.split("_")[0]}.json')); d = None
+        q = f'voice_jobs/gusv38/gus{n}.json'; J = json.load(open(q if os.path.exists(q) else f'voice_jobs/gus{n}.json')); d = None
         body = {'contents': [{'parts': [{'text': ' '.join(J['lines'])}]}], 'generationConfig': {'responseModalities': ['AUDIO'], 'speechConfig': {'voiceConfig': {'prebuiltVoiceConfig': {'voiceName': 'Puck'}}}}}
         for att in range(4):
             try: d = json.load(urllib.request.urlopen(urllib.request.Request(f'{B}/{M}:generateContent?key={K}', data=json.dumps(body).encode(), headers={'Content-Type': 'application/json'}), timeout=300)); break
