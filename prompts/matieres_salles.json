@@ -1,0 +1,33 @@
+{
+ "size": [
+  1024,
+  1024
+ ],
+ "style": "japanese anime adventure game art, stylized 3D render, vivid appealing colors, crisp sharp details, no people, no text, no letters, no watermark",
+ "images": {
+  "p_haie": "seamless tileable game texture, flat front view filling the whole image edge to edge, even lighting, no perspective, no border, no vignette, dense trimmed boxwood hedge, thousands of small bright green leaves, sunny yellow-green highlights, darker green gaps",
+  "p_fleurs": "seamless tileable game texture, flat front view filling the whole image edge to edge, even lighting, no perspective, no border, no vignette, top view of a dense flower bed full of small pansies, orange, violet, white, magenta and yellow flowers with a little green foliage",
+  "p_gazon": "seamless tileable game texture, flat front view filling the whole image edge to edge, even lighting, no perspective, no border, no vignette, top view of short fresh bright green lawn grass, soft and uniform",
+  "p_bois": "seamless tileable game texture, flat front view filling the whole image edge to edge, even lighting, no perspective, no border, no vignette, light warm wooden bridge planks, horizontal boards, soft grain",
+  "p_bouquets": "game asset sheet on a plain pure white background, each object fully visible, well separated with wide white space, no shadow, no ground, side view, six rounded clumps of small pansies flowers with green leaves, orange, violet, white, magenta and yellow",
+  "e_coraux": "game asset sheet on a plain pure white background, each object fully visible, well separated with wide white space, no shadow, no ground, side view, nine different colorful corals: purple bushy coral, orange branching coral, pink coral, yellow tube coral, teal coral, red fan coral, beige brain coral, green seaweed, violet coral",
+  "e_poissons": "game asset sheet on a plain pure white background, each object fully visible, well separated with wide white space, no shadow, no ground, side view, nine different tropical fish all facing left: yellow tang, orange fish, blue fish, white and black striped fish, red fish, green fish, silver fish",
+  "e_sol": "seamless tileable game texture, flat front view filling the whole image edge to edge, even lighting, no perspective, no border, no vignette, top view of light blue square tiles under shallow water with soft white light ripples",
+  "e_sable": "seamless tileable game texture, flat front view filling the whole image edge to edge, even lighting, no perspective, no border, no vignette, top view of pale yellow sand with soft light water ripples",
+  "e_roche": "seamless tileable game texture, flat front view filling the whole image edge to edge, even lighting, no perspective, no border, no vignette, coral reef rock covered with small corals, dark teal, olive green, touches of purple, pink and orange",
+  "f_roche": "seamless tileable game texture, flat front view filling the whole image edge to edge, even lighting, no perspective, no border, no vignette, rough dark red brown volcanic rock cliff lit by orange lava glow, deep cracks, big chunky boulders shapes",
+  "f_lave": "seamless tileable game texture, flat front view filling the whole image edge to edge, even lighting, no perspective, no border, no vignette, top view of flowing liquid lava, saturated deep orange with bright yellow ripples like water caustics, no black crust",
+  "f_chute": "seamless tileable game texture, flat front view filling the whole image edge to edge, even lighting, no perspective, no border, no vignette, front view of a lava waterfall, thin vertical flowing streams, orange and red with bright pale yellow strands",
+  "f_pierre": "seamless tileable game texture, flat front view filling the whole image edge to edge, even lighting, no perspective, no border, no vignette, top view of light warm grey stone slab floor, large square tiles, thin joints",
+  "g_cristal": "seamless tileable game texture, flat front view filling the whole image edge to edge, even lighting, no perspective, no border, no vignette, translucent light blue ice crystal surface, large angular facets, white sharp edges and cracks, glowing cyan inside",
+  "g_mur": "seamless tileable game texture, flat front view filling the whole image edge to edge, even lighting, no perspective, no border, no vignette, smooth frosted light cyan ice wall, very soft pale scratches and frost clouds, luminous",
+  "g_blocs": "game asset sheet on a plain pure white background, each object fully visible, well separated with wide white space, no shadow, no ground, side view, four tall pointed ice crystal blocks standing upright, translucent light blue and cyan, large angular facets, white bright edges",
+  "o_feuilles": "seamless tileable game texture, flat front view filling the whole image edge to edge, even lighting, no perspective, no border, no vignette, dense dark blue night tree foliage, many individual pointed leaves, deep blue and teal, a few leaves lit by moonlight in brighter blue",
+  "o_ecorce": "seamless tileable game texture, flat front view filling the whole image edge to edge, even lighting, no perspective, no border, no vignette, dark brown tree bark at night, vertical ridges, warm brown with slight blue moonlight",
+  "o_herbe": "seamless tileable game texture, flat front view filling the whole image edge to edge, even lighting, no perspective, no border, no vignette, top view of dark moss green night grass softly lit by warm lantern light",
+  "o_cercle": "top view exactly from above of one circular stone court made of concentric rings of pale beige cut stone slabs, perfect circle centered and touching the image edges, plain white corners, even lighting",
+  "o_lune": "one full moon, perfect circle centered and nearly filling the image, glowing pale blue white with detailed soft blue grey seas and craters, plain pure black background",
+  "o_plantes": "game asset sheet on a plain pure white background, each object fully visible, well separated with wide white space, no shadow, no ground, side view, six night forest plants glowing slightly: dark blue fern, teal broad leaf plant, dark blue leafy bush, tall blue grass tuft, small plant with tiny blue flowers, teal fern",
+  "o_champis": "game asset sheet on a plain pure white background, each object fully visible, well separated with wide white space, no shadow, no ground, side view, four glowing purple mushrooms with rounded violet caps with light spots, bright lilac edge, pale lilac stems, one tall, one small, two clusters"
+ }
+}
