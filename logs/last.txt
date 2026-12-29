@@ -1,7 +1,0 @@
-ok agnes images/matieres_lanternes/l_tuile.jpg 1789358
-ok agnes images/matieres_lanternes/l_bois.jpg 1264469
-ok agnes images/matieres_lanternes/l_shoji.jpg 1377275
-ok agnes images/matieres_lanternes/l_pierre.jpg 1663239
-ok agnes images/matieres_lanternes/l_erable.jpg 2052792
-ok agnes images/matieres_lanternes/l_volcan.jpg 1562717
-ok agnes images/matieres_lanternes/l_sol.jpg 2522085
