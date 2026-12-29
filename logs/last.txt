@@ -1,0 +1,6 @@
+ok agnes images/matieres_eau/e_mur.jpg 1255134
+ok agnes images/matieres_eau/e_surface.jpg 1644018
+ok agnes images/matieres_eau/e_nacre.jpg 1660838
+ok agnes images/matieres_eau/e_corail.jpg 2144686
+ok agnes images/matieres_eau/e_sable.jpg 1440315
+ok agnes images/matieres_eau/e_marbre.jpg 1557679
