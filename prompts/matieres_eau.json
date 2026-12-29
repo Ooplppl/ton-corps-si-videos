@@ -1,0 +1,15 @@
+{
+ "size": [
+  1024,
+  1024
+ ],
+ "style": "seamless tileable game texture, flat front view, perfectly even soft lighting, no shadows, no perspective, fills the whole image, stylized hand painted 3D anime video game look, bright turquoise underwater colors, clean and sharp, no text, no logo, no objects, ",
+ "images": {
+  "e_mur": "a tall wall of flowing turquoise water seen from the front, glassy vertical streams and soft ripples, bright cyan highlights",
+  "e_surface": "the sea surface seen from below, bright sun light net pattern of caustics, turquoise and white",
+  "e_nacre": "smooth mother of pearl, soft swirls of pink, violet, pale blue and pale green iridescence",
+  "e_corail": "bumpy coral skin seen very close, many small round polyps, pink",
+  "e_sable": "pale sea bed sand seen from directly above, gentle ripples, a few tiny shells and pebbles",
+  "e_marbre": "palace wall made of large smooth pale blue white marble blocks with thin joints and a light pearl shine"
+ }
+}
