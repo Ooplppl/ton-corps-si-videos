@@ -1,6 +1,0 @@
-ok agnes images/fusions2/51_tatoubraise.jpg 1049997
-ok agnes images/fusions2/52_tournelion.jpg 912288
-ok agnes images/fusions2/53_renardautomne.jpg 896974
-ok agnes images/fusions2/54_mangrodile.jpg 885553
-ok agnes images/fusions2/55_algolotl.jpg 971100
-ok agnes images/fusions2/56_loutroseau.jpg 1005048
