@@ -1,2 +1,6 @@
 modèles TTS : ['models/gemini-2.5-flash-preview-tts', 'models/gemini-2.5-pro-preview-tts', 'models/gemini-3.1-flash-tts-preview', 'models/gemini-3.8-flash-tts', 'models/gemini-3.8-flash-lite-tts']
-ok voices/gusv38/55.wav models/gemini-3.8-flash-tts
+ok voices/gusv38/56.wav models/gemini-3.8-flash-tts
+ok voices/gusv38/57.wav models/gemini-3.8-flash-tts
+ok voices/gusv38/58.wav models/gemini-3.8-flash-tts
+ok voices/gusv38/59.wav models/gemini-3.8-flash-tts
+ok voices/gusv38/60.wav models/gemini-3.8-flash-tts
